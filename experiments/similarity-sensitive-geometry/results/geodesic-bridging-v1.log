@@ -1,0 +1,93 @@
+
+R1-original
+  quantile_0.01    distance=0.067769 bottleneck=0.048376 records=  15
+  quantile_0.1     distance=0.110570 bottleneck=0.049293 records=  30
+  quantile_0.25    distance=0.143922 bottleneck=0.061083 records=  45
+  quantile_0.5     distance=0.189461 bottleneck=0.061256 records=  60
+  quantile_0.75    distance=0.241647 bottleneck=0.085566 records=  75
+  quantile_0.99    distance=0.358091 bottleneck=0.117572 records=  90
+  random_42        distance=0.093220 bottleneck=0.051756 records= 105
+  random_137       distance=0.158147 bottleneck=0.067253 records= 120
+  random_271       distance=0.078633 bottleneck=0.051438 records= 135
+  random_577       distance=0.240571 bottleneck=0.051111 records= 150
+
+R2-centred
+  quantile_0.01    distance=0.492937 bottleneck=0.354302 records=  15
+  quantile_0.1     distance=0.748325 bottleneck=0.452714 records=  30
+  quantile_0.25    distance=0.884256 bottleneck=0.470358 records=  45
+  quantile_0.5     distance=1.016308 bottleneck=0.431960 records=  60
+  quantile_0.75    distance=1.131477 bottleneck=0.480649 records=  75
+  quantile_0.99    distance=1.369280 bottleneck=0.368153 records=  90
+  random_42        distance=1.004874 bottleneck=0.474053 records= 105
+  random_137       distance=0.984934 bottleneck=0.474811 records= 120
+  random_271       distance=0.741079 bottleneck=0.368153 records= 135
+  random_577       distance=1.322590 bottleneck=0.368153 records= 150
+
+R3-pca200
+  quantile_0.01    distance=0.467303 bottleneck=0.279336 records=  15
+  quantile_0.1     distance=0.734073 bottleneck=0.380413 records=  30
+  quantile_0.25    distance=0.877594 bottleneck=0.388510 records=  45
+  quantile_0.5     distance=1.017145 bottleneck=0.356140 records=  60
+  quantile_0.75    distance=1.138768 bottleneck=0.455515 records=  75
+  quantile_0.99    distance=1.388408 bottleneck=0.404607 records=  90
+  random_42        distance=1.012849 bottleneck=0.446929 records= 105
+  random_137       distance=0.988727 bottleneck=0.461299 records= 120
+  random_271       distance=0.735417 bottleneck=0.343141 records= 135
+  random_577       distance=1.334470 bottleneck=0.343141 records= 150
+{
+  "experiment": "geodesic-bridging-v1",
+  "counts": [
+    1,
+    2,
+    5,
+    10,
+    25
+  ],
+  "scales": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "quantiles": [
+    0.01,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.99
+  ],
+  "seeds": [
+    42,
+    137,
+    271,
+    577
+  ],
+  "relative_gap_target": 1e-06,
+  "representations": {
+    "R1-original": {
+      "population": 1414,
+      "input_sha256": "a524a80412e7f11473a67b442c64080814738682112d76a142fb8077184a1d76",
+      "records_sha256": "92b73377c32821a91bcf84f292fa078c6ce64da765c5f4cbb2de4eb42ee76815",
+      "records": 150,
+      "uncertified": 0,
+      "monotonicity_violations": 0
+    },
+    "R2-centred": {
+      "population": 1414,
+      "input_sha256": "7d8eb9c64b7f4a47c39f59f3f6c9d4a8be7f19c08e5475faa5be6f834fa40717",
+      "records_sha256": "8520236edda3194f4f28e0fb39eb9f1b1d7a37e301e90a56a914a1eb329aff00",
+      "records": 150,
+      "uncertified": 0,
+      "monotonicity_violations": 0
+    },
+    "R3-pca200": {
+      "population": 1414,
+      "input_sha256": "e66ca78ca5062bc1d3f7f4543021d1c139a1b72012a6877eb6ebe1b8a8343717",
+      "records_sha256": "9beee6188a12bcaf505290620afbd9bdbb0dbc6b5ccdbbc0e33d5cd58f98e034",
+      "records": 150,
+      "uncertified": 0,
+      "monotonicity_violations": 0
+    }
+  },
+  "elapsed_seconds": 96.31377224600874
+}

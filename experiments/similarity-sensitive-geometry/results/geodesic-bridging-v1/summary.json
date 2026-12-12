@@ -1,0 +1,57 @@
+{
+  "experiment": "geodesic-bridging-v1",
+  "counts": [
+    1,
+    2,
+    5,
+    10,
+    25
+  ],
+  "scales": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "quantiles": [
+    0.01,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.99
+  ],
+  "seeds": [
+    42,
+    137,
+    271,
+    577
+  ],
+  "relative_gap_target": 1e-06,
+  "representations": {
+    "R1-original": {
+      "population": 1414,
+      "input_sha256": "a524a80412e7f11473a67b442c64080814738682112d76a142fb8077184a1d76",
+      "records_sha256": "92b73377c32821a91bcf84f292fa078c6ce64da765c5f4cbb2de4eb42ee76815",
+      "records": 150,
+      "uncertified": 0,
+      "monotonicity_violations": 0
+    },
+    "R2-centred": {
+      "population": 1414,
+      "input_sha256": "7d8eb9c64b7f4a47c39f59f3f6c9d4a8be7f19c08e5475faa5be6f834fa40717",
+      "records_sha256": "8520236edda3194f4f28e0fb39eb9f1b1d7a37e301e90a56a914a1eb329aff00",
+      "records": 150,
+      "uncertified": 0,
+      "monotonicity_violations": 0
+    },
+    "R3-pca200": {
+      "population": 1414,
+      "input_sha256": "e66ca78ca5062bc1d3f7f4543021d1c139a1b72012a6877eb6ebe1b8a8343717",
+      "records_sha256": "9beee6188a12bcaf505290620afbd9bdbb0dbc6b5ccdbbc0e33d5cd58f98e034",
+      "records": 150,
+      "uncertified": 0,
+      "monotonicity_violations": 0
+    }
+  },
+  "elapsed_seconds": 96.31377224600874
+}
