@@ -1,0 +1,1106 @@
+[
+  {
+    "scale": 0.01,
+    "bandwidth": 0.010171446528838987,
+    "populations": {
+      "X": {
+        "n": 1414,
+        "diversity": 1404.040128323277,
+        "lower": 1404.040128323277,
+        "upper": 1404.040128323298,
+        "relative_width": 1.4876988529977098e-14,
+        "uniform_diversity": 1400.4790060450403,
+        "support": 1414,
+        "ess": 1411.6461539173686,
+        "iterations": 0,
+        "status": "initial_certificate",
+        "certified": true
+      },
+      "B": {
+        "n": 1344,
+        "diversity": 1334.0613626945399,
+        "lower": 1334.0613626945399,
+        "upper": 1334.0613626945596,
+        "relative_width": 1.4876988529977098e-14,
+        "uniform_diversity": 1330.5066734193456,
+        "support": 1344,
+        "ess": 1341.6482034764967,
+        "iterations": 0,
+        "status": "initial_certificate",
+        "certified": true
+      },
+      "A0": {
+        "n": 60,
+        "diversity": 59.999998671261245,
+        "lower": 59.999998671261245,
+        "upper": 60.0,
+        "relative_width": 2.2145646427773613e-08,
+        "uniform_diversity": 59.999998671261245,
+        "support": 60,
+        "ess": 60.00000000000003,
+        "iterations": 0,
+        "status": "initial_certificate",
+        "certified": true
+      },
+      "A1": {
+        "n": 10,
+        "diversity": 9.999845842722744,
+        "lower": 9.999845842722744,
+        "upper": 9.999845842722744,
+        "relative_width": 0.0,
+        "uniform_diversity": 9.99984583373964,
+        "support": 10,
+        "ess": 9.999999991017138,
+        "iterations": 20,
+        "status": "certified",
+        "certified": true
+      },
+      "A": {
+        "n": 70,
+        "diversity": 69.97876562873697,
+        "lower": 69.97876562873697,
+        "upper": 69.97876562873822,
+        "relative_width": 1.7763568394002505e-14,
+        "uniform_diversity": 69.97864253997707,
+        "support": 70,
+        "ess": 69.99987770011086,
+        "iterations": 0,
+        "status": "initial_certificate",
+        "certified": true
+      },
+      "B+A0": {
+        "n": 1404,
+        "diversity": 1394.0613613658008,
+        "lower": 1394.0613613658008,
+        "upper": 1394.0613628008703,
+        "relative_width": 1.0294163299562342e-09,
+        "uniform_diversity": 1390.5008803726712,
+        "support": 1404,
+        "ess": 1401.6463469301116,
+        "iterations": 20,
+        "status": "certified",
+        "certified": true
+      },
+      "B+A1": {
+        "n": 1354,
+        "diversity": 1344.0612085372634,
+        "lower": 1344.0612085372634,
+        "upper": 1344.0612099208083,
+        "relative_width": 1.0293763619273477e-09,
+        "uniform_diversity": 1340.5055217271956,
+        "support": 1354,
+        "ess": 1351.6478842124434,
+        "iterations": 20,
+        "status": "certified",
+        "certified": true
+      },
+      "replacement": {
+        "n": 1404,
+        "diversity": 1394.061194440622,
+        "lower": 1394.061194440622,
+        "upper": 1394.0611958756913,
+        "relative_width": 1.0294161079116293e-09,
+        "uniform_diversity": 1390.5007166307314,
+        "support": 1404,
+        "ess": 1401.6463487448898,
+        "iterations": 20,
+        "status": "certified",
+        "certified": true
+      }
+    },
+    "effects": {
+      "original_given_background": {
+        "estimate": 59.99999867126098,
+        "lower": 59.9999986712412,
+        "upper": 60.00000010633039,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "developed_given_background": {
+        "estimate": 9.999845842723516,
+        "lower": 9.999845842703735,
+        "upper": 9.999847226268457,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "complete_given_background": {
+        "estimate": 69.97876562873716,
+        "lower": 69.97876562871738,
+        "upper": 69.97876562875808,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "developed_given_originals": {
+        "estimate": 9.978766957476182,
+        "lower": 9.978765522406775,
+        "upper": 9.9787669574971,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "originals_given_developed": {
+        "estimate": 59.97891978601365,
+        "lower": 59.97891840246871,
+        "upper": 59.97891978603457,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "replacement_effect": {
+        "estimate": -0.00016692517874616897,
+        "lower": -0.00016836024815347628,
+        "upper": -0.00016549010956623533
+      },
+      "preservation_effect": {
+        "estimate": 9.978933882654928,
+        "lower": 9.978932447585748,
+        "upper": 9.978933882675847,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      }
+    },
+    "programme_masses": {
+      "A0": 0.04272631389521713,
+      "A1": 0.007114687239349084,
+      "A": 0.04984100113456621,
+      "paired_originals": 0.00711480136070256
+    },
+    "exclusion_thresholds": {
+      "A0": {
+        "estimate": 0.04462514013873564,
+        "lower": 0.044625139063423136,
+        "upper": 0.044625140138751185
+      },
+      "A1": {
+        "estimate": 0.0071580543253129125,
+        "lower": 0.007158053288528032,
+        "upper": 0.0071580543253280116
+      },
+      "A": {
+        "estimate": 0.052455432400346114,
+        "lower": 0.05245543240033057,
+        "upper": 0.05245543240036188
+      }
+    },
+    "version_pairs": [
+      {
+        "subject": "heins-perepiteia",
+        "cosine_distance": 0.13496665940492036,
+        "kernel_similarity": 1.7269208060515083e-06,
+        "relative_distance": 0.1326917061621972,
+        "length_ratio": 1.4470304975922954,
+        "original_mass": 0.0007122291204154811,
+        "developed_mass": 0.000712226613291857
+      },
+      {
+        "subject": "nassikas-thruster",
+        "cosine_distance": 0.13377737080811125,
+        "kernel_similarity": 1.9411181558148866e-06,
+        "relative_distance": 0.13152246381949095,
+        "length_ratio": 1.847036328871893,
+        "original_mass": 0.0007122289540634706,
+        "developed_mass": 0.0007122289723379534
+      },
+      {
+        "subject": "tewari-generator",
+        "cosine_distance": 0.17235973681756478,
+        "kernel_similarity": 4.372045237837391e-08,
+        "relative_distance": 0.16945449826519282,
+        "length_ratio": 1.4520848573518654,
+        "original_mass": 0.0007122300174443909,
+        "developed_mass": 0.0007121773746181487
+      },
+      {
+        "subject": "kanarev-electrolysis",
+        "cosine_distance": 0.13814960229370699,
+        "kernel_similarity": 1.2629000658622318e-06,
+        "relative_distance": 0.13582099842142706,
+        "length_ratio": 1.7800658978583197,
+        "original_mass": 0.0007122292821516448,
+        "developed_mass": 0.0007122294561157807
+      },
+      {
+        "subject": "mach-effect-thruster",
+        "cosine_distance": 0.20286059507855536,
+        "kernel_similarity": 2.1796000993414346e-09,
+        "relative_distance": 0.1994412441764178,
+        "length_ratio": 2.5690789473684212,
+        "original_mass": 0.0007122303432440248,
+        "developed_mass": 0.0007122303541185371
+      },
+      {
+        "subject": "bedini-motor",
+        "cosine_distance": 0.08512828544307083,
+        "kernel_similarity": 0.00023186873819534855,
+        "relative_distance": 0.08369339130054665,
+        "length_ratio": 1.9118409680207433,
+        "original_mass": 0.0007120652500189997,
+        "developed_mass": 0.0007120652499602857
+      },
+      {
+        "subject": "depalma-n-machine",
+        "cosine_distance": 0.1313165680240833,
+        "kernel_similarity": 2.4724179696332513e-06,
+        "relative_distance": 0.12910313951094657,
+        "length_ratio": 1.6517493897477624,
+        "original_mass": 0.0007122283674685506,
+        "developed_mass": 0.000712174186178772
+      },
+      {
+        "subject": "torsion-fields",
+        "cosine_distance": 0.04943079269366879,
+        "kernel_similarity": 0.00775234140234516,
+        "relative_distance": 0.04859760364813227,
+        "length_ratio": 1.933605720122574,
+        "original_mass": 0.0007067513776603056,
+        "developed_mass": 0.0007067513773754781
+      },
+      {
+        "subject": "podkletnov",
+        "cosine_distance": 0.08014514191878819,
+        "kernel_similarity": 0.0003784509064449107,
+        "relative_distance": 0.07879424199060928,
+        "length_ratio": 3.4673469387755103,
+        "original_mass": 0.0007119609134378455,
+        "developed_mass": 0.0007119609134342509
+      },
+      {
+        "subject": "biefeld-brown",
+        "cosine_distance": 0.0621179187854588,
+        "kernel_similarity": 0.0022270265362554923,
+        "relative_distance": 0.06107087975081673,
+        "length_ratio": 2.36046511627907,
+        "original_mass": 0.0007106477347978465,
+        "developed_mass": 0.0007106427419180188
+      }
+    ],
+    "revision_identity_residual": 0.0,
+    "all_certified": true
+  },
+  {
+    "scale": 0.1,
+    "bandwidth": 0.10171446528838989,
+    "populations": {
+      "X": {
+        "n": 1414,
+        "diversity": 827.6062275290735,
+        "lower": 827.6062275290735,
+        "upper": 827.6065586044681,
+        "relative_width": 4.000397575421033e-07,
+        "uniform_diversity": 721.5042978437068,
+        "support": 1394,
+        "ess": 1260.8552680184964,
+        "iterations": 0,
+        "status": "initial_certificate",
+        "certified": true
+      },
+      "B": {
+        "n": 1344,
+        "diversity": 795.7264045500846,
+        "lower": 795.7264045500846,
+        "upper": 795.726759818808,
+        "relative_width": 4.464709495444197e-07,
+        "uniform_diversity": 691.9519669043991,
+        "support": 1325,
+        "ess": 1199.8086268486577,
+        "iterations": 120,
+        "status": "certified",
+        "certified": true
+      },
+      "A0": {
+        "n": 60,
+        "diversity": 37.767955727850584,
+        "lower": 37.767955727850584,
+        "upper": 37.76795905357345,
+        "relative_width": 8.805673479272969e-08,
+        "uniform_diversity": 35.83130201218387,
+        "support": 60,
+        "ess": 56.09774056683148,
+        "iterations": 20,
+        "status": "certified",
+        "certified": true
+      },
+      "A1": {
+        "n": 10,
+        "diversity": 7.619803711228814,
+        "lower": 7.619803711228814,
+        "upper": 7.619804711383271,
+        "relative_width": 1.31257246849259e-07,
+        "uniform_diversity": 7.291676989193094,
+        "support": 10,
+        "ess": 9.5819691599477,
+        "iterations": 20,
+        "status": "certified",
+        "certified": true
+      },
+      "A": {
+        "n": 70,
+        "diversity": 39.30736726610713,
+        "lower": 39.30736726610713,
+        "upper": 39.30736839234888,
+        "relative_width": 2.8652179739907524e-08,
+        "uniform_diversity": 35.63205205381575,
+        "support": 70,
+        "ess": 61.68630458719374,
+        "iterations": 40,
+        "status": "certified",
+        "certified": true
+      },
+      "B+A0": {
+        "n": 1404,
+        "diversity": 826.3292260019472,
+        "lower": 826.3292260019472,
+        "upper": 826.3293520772048,
+        "relative_width": 1.5257267160784238e-07,
+        "uniform_diversity": 721.7912658976851,
+        "support": 1384,
+        "ess": 1255.8477409681918,
+        "iterations": 120,
+        "status": "certified",
+        "certified": true
+      },
+      "B+A1": {
+        "n": 1354,
+        "diversity": 801.9622157330134,
+        "lower": 801.9622157330134,
+        "upper": 801.9627752203126,
+        "relative_width": 6.976479542952774e-07,
+        "uniform_diversity": 697.7932909371457,
+        "support": 1335,
+        "ess": 1209.414313200605,
+        "iterations": 120,
+        "status": "certified",
+        "certified": true
+      },
+      "replacement": {
+        "n": 1404,
+        "diversity": 825.9743625569729,
+        "lower": 825.9743625569729,
+        "upper": 825.9744936982878,
+        "relative_width": 1.5877165293609607e-07,
+        "uniform_diversity": 721.2582659869171,
+        "support": 1384,
+        "ess": 1255.3433997741529,
+        "iterations": 120,
+        "status": "certified",
+        "certified": true
+      }
+    },
+    "effects": {
+      "original_given_background": {
+        "estimate": 30.60282145186261,
+        "lower": 30.6024661831392,
+        "upper": 30.60294752712025,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "developed_given_background": {
+        "estimate": 6.235811182928842,
+        "lower": 6.235455914205431,
+        "upper": 6.236370670227984,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "complete_given_background": {
+        "estimate": 31.879822978988955,
+        "lower": 31.879467710265544,
+        "upper": 31.880154054383524,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "developed_given_originals": {
+        "estimate": 1.2770015271263446,
+        "lower": 1.2768754518687047,
+        "upper": 1.2773326025209144,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "originals_given_developed": {
+        "estimate": 25.644011796060113,
+        "lower": 25.64345230876097,
+        "upper": 25.644342871454683,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "replacement_effect": {
+        "estimate": -0.3548634449742849,
+        "lower": -0.35498952023192487,
+        "upper": -0.35473230365937525
+      },
+      "preservation_effect": {
+        "estimate": 1.6318649721006295,
+        "lower": 1.6317338307857199,
+        "upper": 1.6321960474951993,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      }
+    },
+    "programme_masses": {
+      "A0": 0.03912832061584331,
+      "A1": 0.0037253048510675975,
+      "A": 0.0428536254669109,
+      "paired_originals": 0.005004649350769283
+    },
+    "exclusion_thresholds": {
+      "A0": {
+        "estimate": 0.03197658355091071,
+        "lower": 0.03197586359506066,
+        "upper": 0.0319769963825729
+      },
+      "A1": {
+        "estimate": 0.0015453907316154147,
+        "lower": 0.0015452379231826185,
+        "upper": 0.001545791389590656
+      },
+      "A": {
+        "estimate": 0.040063799311792714,
+        "lower": 0.04006333495372805,
+        "upper": 0.04006421537866278
+      }
+    },
+    "version_pairs": [
+      {
+        "subject": "heins-perepiteia",
+        "cosine_distance": 0.13496665940492036,
+        "kernel_similarity": 0.2652938865546685,
+        "relative_distance": 0.1326917061621972,
+        "length_ratio": 1.4470304975922954,
+        "original_mass": 0.00035435246433927097,
+        "developed_mass": 0.00031829520945495356
+      },
+      {
+        "subject": "nassikas-thruster",
+        "cosine_distance": 0.13377737080811125,
+        "kernel_similarity": 0.26841402042529583,
+        "relative_distance": 0.13152246381949095,
+        "length_ratio": 1.847036328871893,
+        "original_mass": 0.0006130524975928287,
+        "developed_mass": 0.0004893927199964801
+      },
+      {
+        "subject": "tewari-generator",
+        "cosine_distance": 0.17235973681756478,
+        "kernel_similarity": 0.1836827888711656,
+        "relative_distance": 0.16945449826519282,
+        "length_ratio": 1.4520848573518654,
+        "original_mass": 0.00019859827236781268,
+        "developed_mass": 0.0004805869622418317
+      },
+      {
+        "subject": "kanarev-electrolysis",
+        "cosine_distance": 0.13814960229370699,
+        "kernel_similarity": 0.25712061523198615,
+        "relative_distance": 0.13582099842142706,
+        "length_ratio": 1.7800658978583197,
+        "original_mass": 0.0004935638291152097,
+        "developed_mass": 0.0006244339850307976
+      },
+      {
+        "subject": "mach-effect-thruster",
+        "cosine_distance": 0.20286059507855536,
+        "kernel_similarity": 0.13609359359177317,
+        "relative_distance": 0.1994412441764178,
+        "length_ratio": 2.5690789473684212,
+        "original_mass": 0.0005229014120791296,
+        "developed_mass": 0.0006599098814841246
+      },
+      {
+        "subject": "bedini-motor",
+        "cosine_distance": 0.08512828544307083,
+        "kernel_similarity": 0.43303621675734727,
+        "relative_distance": 0.08369339130054665,
+        "length_ratio": 1.9118409680207433,
+        "original_mass": 0.0005423543919422303,
+        "developed_mass": 0.0004516479282259225
+      },
+      {
+        "subject": "depalma-n-machine",
+        "cosine_distance": 0.1313165680240833,
+        "kernel_similarity": 0.2749870165131798,
+        "relative_distance": 0.12910313951094657,
+        "length_ratio": 1.6517493897477624,
+        "original_mass": 0.0005473672615601262,
+        "developed_mass": 6.553483220025711e-05
+      },
+      {
+        "subject": "torsion-fields",
+        "cosine_distance": 0.04943079269366879,
+        "kernel_similarity": 0.6150965470145131,
+        "relative_distance": 0.04859760364813227,
+        "length_ratio": 1.933605720122574,
+        "original_mass": 0.0005423277727534465,
+        "developed_mass": 0.0003413052103225565
+      },
+      {
+        "subject": "podkletnov",
+        "cosine_distance": 0.08014514191878819,
+        "kernel_similarity": 0.45477957866489793,
+        "relative_distance": 0.07879424199060928,
+        "length_ratio": 3.4673469387755103,
+        "original_mass": 0.0006036541297985734,
+        "developed_mass": 0.0002681176086350449
+      },
+      {
+        "subject": "biefeld-brown",
+        "cosine_distance": 0.0621179187854588,
+        "kernel_similarity": 0.5429658797882807,
+        "relative_distance": 0.06107087975081673,
+        "length_ratio": 2.36046511627907,
+        "original_mass": 0.0005864773192206558,
+        "developed_mass": 2.608051347562937e-05
+      }
+    ],
+    "revision_identity_residual": 0.0,
+    "all_certified": true
+  },
+  {
+    "scale": 0.31622776601683794,
+    "bandwidth": 0.3216493812974474,
+    "populations": {
+      "X": {
+        "n": 1414,
+        "diversity": 19.385068603778567,
+        "lower": 19.385068603778567,
+        "upper": 19.385082806565833,
+        "relative_width": 7.326663400419875e-07,
+        "uniform_diversity": 17.871384160408795,
+        "support": 748,
+        "ess": 517.1433778100512,
+        "iterations": 0,
+        "status": "initial_certificate",
+        "certified": true
+      },
+      "B": {
+        "n": 1344,
+        "diversity": 19.32168304471307,
+        "lower": 19.32168304471307,
+        "upper": 19.321699110025108,
+        "relative_width": 8.314654578178704e-07,
+        "uniform_diversity": 17.5921473740976,
+        "support": 702,
+        "ess": 483.83844814965175,
+        "iterations": 460,
+        "status": "certified",
+        "certified": true
+      },
+      "A0": {
+        "n": 60,
+        "diversity": 5.326184887009735,
+        "lower": 5.326184887009735,
+        "upper": 5.326185624215951,
+        "relative_width": 1.3841168344796984e-07,
+        "uniform_diversity": 4.481164707063093,
+        "support": 38,
+        "ess": 27.698961663092998,
+        "iterations": 120,
+        "status": "certified",
+        "certified": true
+      },
+      "A1": {
+        "n": 10,
+        "diversity": 2.89329542046224,
+        "lower": 2.89329542046224,
+        "upper": 2.89329588274427,
+        "relative_width": 1.597769887506928e-07,
+        "uniform_diversity": 2.699082871830707,
+        "support": 10,
+        "ess": 7.98025693207655,
+        "iterations": 60,
+        "status": "certified",
+        "certified": true
+      },
+      "A": {
+        "n": 70,
+        "diversity": 5.3740617693637684,
+        "lower": 5.3740617693637684,
+        "upper": 5.374064136302328,
+        "relative_width": 4.404375426592111e-07,
+        "uniform_diversity": 4.3973602708049,
+        "support": 40,
+        "ess": 28.623004313234865,
+        "iterations": 140,
+        "status": "certified",
+        "certified": true
+      },
+      "B+A0": {
+        "n": 1404,
+        "diversity": 19.384225125685283,
+        "lower": 19.384225125685283,
+        "upper": 19.384241040300346,
+        "relative_width": 8.210085757909269e-07,
+        "uniform_diversity": 17.85105971775411,
+        "support": 748,
+        "ess": 516.0615961295163,
+        "iterations": 380,
+        "status": "certified",
+        "certified": true
+      },
+      "B+A1": {
+        "n": 1354,
+        "diversity": 19.35030037816535,
+        "lower": 19.35030037816535,
+        "upper": 19.350317205129528,
+        "relative_width": 8.695970525884889e-07,
+        "uniform_diversity": 17.652499668341186,
+        "support": 714,
+        "ess": 496.2143931500413,
+        "iterations": 400,
+        "status": "certified",
+        "certified": true
+      },
+      "replacement": {
+        "n": 1404,
+        "diversity": 19.38374408536483,
+        "lower": 19.38374408536483,
+        "upper": 19.38376185270316,
+        "relative_width": 9.166102405977483e-07,
+        "uniform_diversity": 17.850653583259277,
+        "support": 746,
+        "ess": 515.961823856948,
+        "iterations": 360,
+        "status": "certified",
+        "certified": true
+      }
+    },
+    "effects": {
+      "original_given_background": {
+        "estimate": 0.06254208097221436,
+        "lower": 0.06252601566017546,
+        "upper": 0.0625579955872766,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "developed_given_background": {
+        "estimate": 0.028617333452281457,
+        "lower": 0.028601268140242553,
+        "upper": 0.028634160416459054,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "complete_given_background": {
+        "estimate": 0.06338555906549814,
+        "lower": 0.06336949375345924,
+        "upper": 0.06339976185276441,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "developed_given_originals": {
+        "estimate": 0.0008434780932837782,
+        "lower": 0.0008275634782215491,
+        "upper": 0.0008576808805500491,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "originals_given_developed": {
+        "estimate": 0.034768225613216686,
+        "lower": 0.03475139864903909,
+        "upper": 0.034782428400482956,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "replacement_effect": {
+        "estimate": -0.00048104032045159784,
+        "lower": -0.000496954935513827,
+        "upper": -0.0004632729821238968
+      },
+      "preservation_effect": {
+        "estimate": 0.001324518413735376,
+        "lower": 0.001306751075407675,
+        "upper": 0.001338721201001647,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      }
+    },
+    "programme_masses": {
+      "A0": 0.036825906560448166,
+      "A1": 0.0037464766103501813,
+      "A": 0.04057238317079835,
+      "paired_originals": 0.004269720192184986
+    },
+    "exclusion_thresholds": {
+      "A0": {
+        "estimate": 0.0017967796330671248,
+        "lower": 0.0017959084742975584,
+        "upper": 0.0017975136158470129
+      },
+      "A1": {
+        "estimate": 4.3513634814695834e-05,
+        "lower": 4.269259118783175e-05,
+        "upper": 4.424633303568015e-05
+      },
+      "A": {
+        "estimate": 0.0032805402572237963,
+        "lower": 0.0032797060648035448,
+        "upper": 0.003281275327105204
+      }
+    },
+    "version_pairs": [
+      {
+        "subject": "heins-perepiteia",
+        "cosine_distance": 0.13496665940492036,
+        "kernel_similarity": 0.6573044207690092,
+        "relative_distance": 0.1326917061621972,
+        "length_ratio": 1.4470304975922954,
+        "original_mass": 0.0,
+        "developed_mass": 0.0
+      },
+      {
+        "subject": "nassikas-thruster",
+        "cosine_distance": 0.13377737080811125,
+        "kernel_similarity": 0.6597392820867819,
+        "relative_distance": 0.13152246381949095,
+        "length_ratio": 1.847036328871893,
+        "original_mass": 0.0017930399728457232,
+        "developed_mass": 0.0005771193609081401
+      },
+      {
+        "subject": "tewari-generator",
+        "cosine_distance": 0.17235973681756478,
+        "kernel_similarity": 0.5851645587612694,
+        "relative_distance": 0.16945449826519282,
+        "length_ratio": 1.4520848573518654,
+        "original_mass": 0.0,
+        "developed_mass": 0.0006217123350664188
+      },
+      {
+        "subject": "kanarev-electrolysis",
+        "cosine_distance": 0.13814960229370699,
+        "kernel_similarity": 0.6508320165989696,
+        "relative_distance": 0.13582099842142706,
+        "length_ratio": 1.7800658978583197,
+        "original_mass": 0.0,
+        "developed_mass": 0.0004884952401732488
+      },
+      {
+        "subject": "mach-effect-thruster",
+        "cosine_distance": 0.20286059507855536,
+        "kernel_similarity": 0.5322251893364494,
+        "relative_distance": 0.1994412441764178,
+        "length_ratio": 2.5690789473684212,
+        "original_mass": 0.00036827677053543186,
+        "developed_mass": 0.0011466615773423712
+      },
+      {
+        "subject": "bedini-motor",
+        "cosine_distance": 0.08512828544307083,
+        "kernel_similarity": 0.7674655077189636,
+        "relative_distance": 0.08369339130054665,
+        "length_ratio": 1.9118409680207433,
+        "original_mass": 4.667104831038277e-06,
+        "developed_mass": 0.0009124880968600024
+      },
+      {
+        "subject": "depalma-n-machine",
+        "cosine_distance": 0.1313165680240833,
+        "kernel_similarity": 0.6648060241176996,
+        "relative_distance": 0.12910313951094657,
+        "length_ratio": 1.6517493897477624,
+        "original_mass": 0.0001576483472710145,
+        "developed_mass": 0.0
+      },
+      {
+        "subject": "torsion-fields",
+        "cosine_distance": 0.04943079269366879,
+        "kernel_similarity": 0.857547149722788,
+        "relative_distance": 0.04859760364813227,
+        "length_ratio": 1.933605720122574,
+        "original_mass": 0.0015893263692788751,
+        "developed_mass": 0.0
+      },
+      {
+        "subject": "podkletnov",
+        "cosine_distance": 0.08014514191878819,
+        "kernel_similarity": 0.7794480241175207,
+        "relative_distance": 0.07879424199060928,
+        "length_ratio": 3.4673469387755103,
+        "original_mass": 0.0003567616274229026,
+        "developed_mass": 0.0
+      },
+      {
+        "subject": "biefeld-brown",
+        "cosine_distance": 0.0621179187854588,
+        "kernel_similarity": 0.8243805041952526,
+        "relative_distance": 0.06107087975081673,
+        "length_ratio": 2.36046511627907,
+        "original_mass": 0.0,
+        "developed_mass": 0.0
+      }
+    ],
+    "revision_identity_residual": 0.0,
+    "all_certified": true
+  },
+  {
+    "scale": 1.0,
+    "bandwidth": 1.0171446528838988,
+    "populations": {
+      "X": {
+        "n": 1414,
+        "diversity": 2.640602285307864,
+        "lower": 2.640602285307864,
+        "upper": 2.640604903059914,
+        "relative_width": 9.91346582157604e-07,
+        "uniform_diversity": 2.6151568770194915,
+        "support": 504,
+        "ess": 318.1448778388996,
+        "iterations": 0,
+        "status": "initial_certificate",
+        "certified": true
+      },
+      "B": {
+        "n": 1344,
+        "diversity": 2.6397611092857067,
+        "lower": 2.6397611092857067,
+        "upper": 2.639763522778014,
+        "relative_width": 9.142843642173659e-07,
+        "uniform_diversity": 2.6038660656882997,
+        "support": 472,
+        "ess": 296.3961101799871,
+        "iterations": 1500,
+        "status": "certified",
+        "certified": true
+      },
+      "A0": {
+        "n": 60,
+        "diversity": 1.7740967170345878,
+        "lower": 1.7740967170345878,
+        "upper": 1.774097266800711,
+        "relative_width": 3.098850913652029e-07,
+        "uniform_diversity": 1.643036379571419,
+        "support": 29,
+        "ess": 17.3317901355709,
+        "iterations": 260,
+        "status": "certified",
+        "certified": true
+      },
+      "A1": {
+        "n": 10,
+        "diversity": 1.4716650570619647,
+        "lower": 1.4716650570619647,
+        "upper": 1.4716651777748648,
+        "relative_width": 8.202471035723136e-08,
+        "uniform_diversity": 1.4202359941973077,
+        "support": 8,
+        "ess": 6.640332580529136,
+        "iterations": 100,
+        "status": "certified",
+        "certified": true
+      },
+      "A": {
+        "n": 70,
+        "diversity": 1.7808891156698994,
+        "lower": 1.7808891156698994,
+        "upper": 1.780890754080426,
+        "relative_width": 9.199958110883699e-07,
+        "uniform_diversity": 1.6338418185828332,
+        "support": 27,
+        "ess": 17.236695929101895,
+        "iterations": 300,
+        "status": "certified",
+        "certified": true
+      },
+      "B+A0": {
+        "n": 1404,
+        "diversity": 2.640589905785068,
+        "lower": 2.640589905785068,
+        "upper": 2.6405922606109713,
+        "relative_width": 8.917802412078402e-07,
+        "uniform_diversity": 2.6141039167621165,
+        "support": 499,
+        "ess": 317.10115595500884,
+        "iterations": 1380,
+        "status": "certified",
+        "certified": true
+      },
+      "B+A1": {
+        "n": 1354,
+        "diversity": 2.640229194607003,
+        "lower": 2.640229194607003,
+        "upper": 2.6402314174457193,
+        "relative_width": 8.419112706992138e-07,
+        "uniform_diversity": 2.606187246591394,
+        "support": 479,
+        "ess": 310.69720653586427,
+        "iterations": 1500,
+        "status": "certified",
+        "certified": true
+      },
+      "replacement": {
+        "n": 1404,
+        "diversity": 2.640590897535437,
+        "lower": 2.640590897535437,
+        "upper": 2.6405934507467106,
+        "relative_width": 9.669090641484246e-07,
+        "uniform_diversity": 2.6141344194836535,
+        "support": 504,
+        "ess": 318.017603963445,
+        "iterations": 1100,
+        "status": "certified",
+        "certified": true
+      }
+    },
+    "effects": {
+      "original_given_background": {
+        "estimate": 0.0008287964993614061,
+        "lower": 0.0008263830070540656,
+        "upper": 0.0008311513252645675,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "developed_given_background": {
+        "estimate": 0.00046808532129638536,
+        "lower": 0.0004656718289890449,
+        "upper": 0.0004703081600125891,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "complete_given_background": {
+        "estimate": 0.000841176022157164,
+        "lower": 0.0008387625298498236,
+        "upper": 0.000843793774207402,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "developed_given_originals": {
+        "estimate": 1.2379522795757936e-05,
+        "lower": 1.0024696892596552e-05,
+        "upper": 1.499727484599589e-05,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "originals_given_developed": {
+        "estimate": 0.00037309070086077867,
+        "lower": 0.0003708678621445749,
+        "upper": 0.0003757084529110166,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      },
+      "replacement_effect": {
+        "estimate": 9.917503689393925e-07,
+        "lower": -1.3630755342219913e-06,
+        "upper": 3.544961642454325e-06
+      },
+      "preservation_effect": {
+        "estimate": 1.1387772426818543e-05,
+        "lower": 8.83456115330361e-06,
+        "upper": 1.4005524477056497e-05,
+        "monotonicity_violation": false,
+        "strict_positive": true
+      }
+    },
+    "programme_masses": {
+      "A0": 0.03701940311740603,
+      "A1": 0.004865112268913521,
+      "A": 0.04188451538631954,
+      "paired_originals": 0.004383500785651664
+    },
+    "exclusion_thresholds": {
+      "A0": {
+        "estimate": 0.00014130996718875188,
+        "lower": 0.00014046793765642995,
+        "upper": 0.00014230145385796256
+      },
+      "A1": {
+        "estimate": 4.68816561349783e-06,
+        "lower": 3.7963819867758986e-06,
+        "upper": 5.67951684327106e-06
+      },
+      "A": {
+        "estimate": 0.00031865611596382237,
+        "lower": 0.00031774154109354136,
+        "upper": 0.00031964777844462056
+      }
+    },
+    "version_pairs": [
+      {
+        "subject": "heins-perepiteia",
+        "cosine_distance": 0.13496665940492036,
+        "kernel_similarity": 0.8757350342104849,
+        "relative_distance": 0.1326917061621972,
+        "length_ratio": 1.4470304975922954,
+        "original_mass": 0.0,
+        "developed_mass": 0.00010459783130136068
+      },
+      {
+        "subject": "nassikas-thruster",
+        "cosine_distance": 0.13377737080811125,
+        "kernel_similarity": 0.8767595795476466,
+        "relative_distance": 0.13152246381949095,
+        "length_ratio": 1.847036328871893,
+        "original_mass": 0.0010816064245544412,
+        "developed_mass": 0.002462740140264993
+      },
+      {
+        "subject": "tewari-generator",
+        "cosine_distance": 0.17235973681756478,
+        "kernel_similarity": 0.8441251627658343,
+        "relative_distance": 0.16945449826519282,
+        "length_ratio": 1.4520848573518654,
+        "original_mass": 0.0,
+        "developed_mass": 0.00021952060220546468
+      },
+      {
+        "subject": "kanarev-electrolysis",
+        "cosine_distance": 0.13814960229370699,
+        "kernel_similarity": 0.872998886682237,
+        "relative_distance": 0.13582099842142706,
+        "length_ratio": 1.7800658978583197,
+        "original_mass": 0.0,
+        "developed_mass": 0.0
+      },
+      {
+        "subject": "mach-effect-thruster",
+        "cosine_distance": 0.20286059507855536,
+        "kernel_similarity": 0.819188351485192,
+        "relative_distance": 0.1994412441764178,
+        "length_ratio": 2.5690789473684212,
+        "original_mass": 0.0,
+        "developed_mass": 0.0008540433854751704
+      },
+      {
+        "subject": "bedini-motor",
+        "cosine_distance": 0.08512828544307083,
+        "kernel_similarity": 0.919713204938568,
+        "relative_distance": 0.08369339130054665,
+        "length_ratio": 1.9118409680207433,
+        "original_mass": 0.0,
+        "developed_mass": 0.0012242103096665323
+      },
+      {
+        "subject": "depalma-n-machine",
+        "cosine_distance": 0.1313165680240833,
+        "kernel_similarity": 0.8788833132756378,
+        "relative_distance": 0.12910313951094657,
+        "length_ratio": 1.6517493897477624,
+        "original_mass": 0.0,
+        "developed_mass": 0.0
+      },
+      {
+        "subject": "torsion-fields",
+        "cosine_distance": 0.04943079269366879,
+        "kernel_similarity": 0.9525643610116828,
+        "relative_distance": 0.04859760364813227,
+        "length_ratio": 1.933605720122574,
+        "original_mass": 0.003301894361097223,
+        "developed_mass": 0.0
+      },
+      {
+        "subject": "podkletnov",
+        "cosine_distance": 0.08014514191878819,
+        "kernel_similarity": 0.9242300726221225,
+        "relative_distance": 0.07879424199060928,
+        "length_ratio": 3.4673469387755103,
+        "original_mass": 0.0,
+        "developed_mass": 0.0
+      },
+      {
+        "subject": "biefeld-brown",
+        "cosine_distance": 0.0621179187854588,
+        "kernel_similarity": 0.9407565568224753,
+        "relative_distance": 0.06107087975081673,
+        "length_ratio": 2.36046511627907,
+        "original_mass": 0.0,
+        "developed_mass": 0.0
+      }
+    ],
+    "revision_identity_residual": 0.0,
+    "all_certified": true
+  }
+]
