@@ -1,0 +1,1020 @@
+=== EXISTING ENRICHMENT IMPLEMENTATION ===
+#!/usr/bin/env python3
+
+"""Measure provenance-defined historical programme enrichment."""
+
+import hashlib
+import json
+import time
+from pathlib import Path
+
+import numpy as np
+
+from analyze_optimized_diversity import optimize
+
+BASE = Path("experiments/similarity-sensitive-geometry")
+
+SOURCE = BASE / "results/similarity-geometry-v1"
+
+OPT = BASE / "results/optimized-diversity-v1"
+
+MANIFEST = (
+    BASE / "results/antigravity-provenance-v1/"
+    "membership-manifest.json"
+)
+
+OUT = BASE / "results/historical-enrichment-v1"
+
+NAMES = [
+    "R1-original",
+    "R2-centred",
+    "R3-pca200"
+]
+
+SCALES = [0.01, 0.1, 10 ** -0.5, 1.0]
+
+TOLERANCE = 1e-6
+
+OUT.mkdir(parents=True, exist_ok=True)
+
+
+def sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def solve(z, candidates=None):
+
+    n = len(z)
+
+    uniform = np.full(n, 1.0 / n)
+
+    starts = [uniform]
+
+    if candidates:
+        starts.extend(candidates)
+
+    spectral_bound = float(z.sum(axis=1).max())
+
+    p, _, iterations, status = optimize(
+        z,
+        spectral_bound,
+        starts
+    )
+
+    ordinary = z @ p
+    energy = float(p @ ordinary)
+
+    gap = max(
+        0.0,
+        2.0 * (energy - float(ordinary.min()))
+    )
+
+    lower_energy = max(1.0 / n, energy - gap)
+
+    lower = 1.0 / energy
+    upper = 1.0 / lower_energy
+
+    relative_width = upper / lower - 1.0
+
+    result = {
+        "n": n,
+        "diversity": lower,
+        "lower": lower,
+        "upper": upper,
+        "relative_width": relative_width,
+        "uniform_diversity": float(
+            n * n / z.sum()
+        ),
+        "support": int(np.sum(p > 1e-10)),
+        "ess": float(1.0 / np.dot(p, p)),
+        "iterations": int(iterations),
+        "status": str(status),
+        "certified": bool(
+            relative_width <= TOLERANCE * 1.01
+        )
+    }
+
+    return result, p
+
+
+def difference(a, b):
+
+    return {
+        "estimate": (
+            a["diversity"] - b["diversity"]
+        ),
+        "lower": a["lower"] - b["upper"],
+        "upper": a["upper"] - b["lower"]
+    }
+
+
+def enrichment(a, b):
+
+    result = difference(a, b)
+
+    result["monotonicity_violation"] = (
+        result["upper"] < -1e-9
+    )
+
+    result["lower"] = max(
+        0.0, result["lower"]
+    )
+
+    result["strict_positive"] = (
+        result["lower"] > 0
+    )
+
+    return result
+
+
+def exclusion_threshold(full, reduced):
+
+    return {
+        "estimate": max(
+            0.0,
+            full["diversity"]
+            / reduced["diversity"] - 1.0
+        ),
+        "lower": max(
+            0.0,
+            full["lower"]
+            / reduced["upper"] - 1.0
+        ),
+        "upper": max(
+            0.0,
+            full["upper"]
+            / reduced["lower"] - 1.0
+        )
+    }
+
+
+def main():
+
+    start = time.time()
+
+    manifest = json.loads(MANIFEST.read_text())
+
+    assert manifest["total_members"] == 70
+
+    a0_rows = {
+        r["matrix_row"]
+        for r in manifest["members"]
+        if r["population"] == "A0-original"
+    }
+
+    a1_rows = {
+        r["matrix_row"]
+        for r in manifest["members"]
+        if r["population"] == "A1-developed"
+    }
+
+    assert len(a0_rows) == 60
+    assert len(a1_rows) == 10
+    assert not a0_rows & a1_rows
+
+    summary = {
+        "experiment": "historical-enrichment-v1",
+        "manifest_sha256": sha256(MANIFEST),
+        "representations": {}
+    }
+
+    for name in NAMES:
+
+        path = SOURCE / name / "geometry.npz"
+
+        assert sha256(path) == (
+            manifest["input_sha256"]["geometry"][name]
+        )
+
+        with np.load(path) as data:
+            rows = data["matrix_rows"].astype(int)
+            distance = data["distance"].astype(float)
+
+        n = len(rows)
+
+        assert n == 1414
+
+        row_index = {
+            row: i for i, row in enumerate(rows)
+        }
+
+        a0 = np.isin(rows, list(a0_rows))
+        a1 = np.isin(rows, list(a1_rows))
+        a = a0 | a1
+        b = ~a
+
+        paired_original_rows = {
+            r["original_matrix_row"]
+            for r in manifest["version_pairs"]
+        }
+
+        paired_originals = np.isin(
+            rows, list(paired_original_rows)
+        )
+
+        assert paired_originals.sum() == 10
+
+        masks = {
+            "X": np.ones(n, dtype=bool),
+            "B": b,
+            "A0": a0,
+            "A1": a1,
+            "A": a,
+            "B+A0": ~a1,
+            "B+A1": ~a0,
+            "replacement": ~paired_originals
+        }
+
+        pairwise = distance[
+            np.triu_indices(n, k=1)
+        ]
+
+        median = float(np.median(pairwise))
+
+        with np.load(
+            OPT / name /
+            "pairwise_median-probabilities.npz"
+        ) as data:
+
+            assert np.array_equal(
+                rows, data["matrix_rows"]
+            )
+
+            baseline_p = data["probabilities"].copy()
+            bandwidths = data["bandwidths"].copy()
+
+        records = []
+
+        for scale in SCALES:
+
+            h = scale * median
+
+            j = int(np.argmin(
+                np.abs(np.log(bandwidths / h))
+            ))
+
+            assert np.isclose(
+                bandwidths[j], h,
+                rtol=1e-8, atol=1e-12
+            )
+
+            z = np.exp(-distance / h)
+
+            np.fill_diagonal(z, 1.0)
+
+            results = {}
+            probabilities = {}
+
+            for label, mask in masks.items():
+
+                sub = z[np.ix_(mask, mask)]
+
+                candidate = baseline_p[j, mask]
+
+                starts = []
+
+                if candidate.sum() > 0:
+                    starts.append(
+                        candidate / candidate.sum()
+                    )
+
+                result, p = solve(sub, starts)
+
+                results[label] = result
+                probabilities[label] = p
+
+            effects = {
+                "original_given_background":
+                    enrichment(
+                        results["B+A0"],
+                        results["B"]
+                    ),
+
+                "developed_given_background":
+                    enrichment(
+                        results["B+A1"],
+                        results["B"]
+                    ),
+
+                "complete_given_background":
+                    enrichment(
+                        results["X"],
+                        results["B"]
+                    ),
+
+                "developed_given_originals":
+                    enrichment(
+                        results["X"],
+                        results["B+A0"]
+                    ),
+
+                "originals_given_developed":
+                    enrichment(
+                        results["X"],
+                        results["B+A1"]
+                    ),
+
+                "replacement_effect":
+                    difference(
+                        results["replacement"],
+                        results["B+A0"]
+                    ),
+
+                "preservation_effect":
+                    enrichment(
+                        results["X"],
+                        results["replacement"]
+                    )
+            }
+
+            # Verify the revision decomposition.
+            addition = effects[
+                "developed_given_originals"
+            ]["estimate"]
+
+            replacement = effects[
+                "replacement_effect"
+            ]["estimate"]
+
+            preservation = effects[
+                "preservation_effect"
+            ]["estimate"]
+
+            residual = (
+                addition - replacement - preservation
+            )
+
+            assert abs(residual) < 1e-9
+
+            p_full = probabilities["X"]
+
+            masses = {
+                "A0": float(p_full[a0].sum()),
+                "A1": float(p_full[a1].sum()),
+                "A": float(p_full[a].sum()),
+                "paired_originals": float(
+                    p_full[paired_originals].sum()
+                )
+            }
+
+            thresholds = {
+                "A0": exclusion_threshold(
+                    results["X"], results["B+A1"]
+                ),
+                "A1": exclusion_threshold(
+                    results["X"], results["B+A0"]
+                ),
+                "A": exclusion_threshold(
+                    results["X"], results["B"]
+                )
+            }
+
+            pairs = []
+
+            for pair in manifest["version_pairs"]:
+
+                i = row_index[
+                    pair["original_matrix_row"]
+                ]
+
+                j = row_index[
+                    pair["developed_matrix_row"]
+                ]
+
+                delta = float(distance[i, j])
+
+                pairs.append({
+                    "subject": pair["subject"],
+                    "cosine_distance": delta,
+                    "kernel_similarity": float(z[i, j]),
+                    "relative_distance": delta / median,
+                    "length_ratio": (
+                        pair["developed_tokens"]
+                        / pair["original_tokens"]
+                    ),
+                    "original_mass": float(p_full[i]),
+                    "developed_mass": float(p_full[j])
+                })
+
+            record = {
+                "scale": scale,
+                "bandwidth": h,
+                "populations": results,
+                "effects": effects,
+                "programme_masses": masses,
+                "exclusion_thresholds": thresholds,
+                "version_pairs": pairs,
+                "revision_identity_residual": residual,
+                "all_certified": all(
+                    r["certified"]
+                    for r in results.values()
+                )
+            }
+
+            records.append(record)
+
+            print(
+                f"\n{name} scale={scale:.6f}",
+                flush=True
+            )
+
+            for label, result in results.items():
+                print(
+                    f"  {label:14s}"
+                    f" n={result['n']:4d}"
+                    f" D+={result['diversity']:.8f}"
+                    f" certified={result['certified']}"
+                )
+
+            print("  Marginal effects:")
+
+            for label, effect in effects.items():
+                print(
+                    f"    {label:30s}"
+                    f" {effect['estimate']:12.8f}"
+                    f" [{effect['lower']:.8f},"
+                    f" {effect['upper']:.8f}]"
+                )
+
+            print("  Programme masses:", masses)
+
+            print("  Exclusion thresholds:")
+
+            for label, result in thresholds.items():
+                print(
+                    f"    {label:4s}"
+                    f" {result['estimate']:.8f}"
+                    f" [{result['lower']:.8f},"
+                    f" {result['upper']:.8f}]"
+                )
+
+        output = OUT / f"{name}.json"
+
+        output.write_text(
+            json.dumps(records, indent=2) + "\n"
+        )
+
+        summary["representations"][name] = {
+            "input_sha256": sha256(path),
+            "output_sha256": sha256(output),
+            "pairwise_median": median,
+            "records": len(records),
+            "uncertified_records": sum(
+                not r["all_certified"]
+                for r in records
+            ),
+            "monotonicity_violations": sum(
+                effect.get(
+                    "monotonicity_violation", False
+                )
+                for r in records
+                for effect in r["effects"].values()
+            )
+        }
+
+        print("\nPaired revision distances:")
+
+        for pair in records[-1]["version_pairs"]:
+            print(
+                f"  {pair['subject']:32s}"
+                f" delta={pair['cosine_distance']:.8f}"
+                f" normalized="
+                f"{pair['relative_distance']:.6f}"
+                f" length={pair['length_ratio']:.3f}"
+            )
+
+    summary["elapsed_seconds"] = time.time() - start
+
+    (OUT / "summary.json").write_text(
+        json.dumps(summary, indent=2) + "\n"
+    )
+
+    print("\nSummary:")
+    print(json.dumps(summary, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+
+=== PROVENANCE MANIFEST STRUCTURE ===
+
+ artifact-fidelity-audit.json
+Count: 70
+Example record:
+{
+  "manuscript_id": "93214d22144fc61eee75c2b74efe1656f8d28b608411533e8e71b974cfee13e7",
+  "matrix_row": 918,
+  "subject": "adamski-contactee",
+  "population": "A0-original",
+  "selected_artifact_id": "pdf:75d350207dac6c88a5f46aa11b21668cf1f58a49b3e4659aa626c743addc5c6c",
+  "status": "historically_exact",
+  "selected_matches": [
+    {
+      "commit": "4f54775bb753151c8a541ff191c59e19ef558b80",
+      "path": "full-series/volume-6-institutional-history-and-legend/adamski-contactee.pdf",
+      "format": ".pdf",
+      "subject": "adamski-contactee",
+      "layer": "full-series",
+      "volume": "volume-6-institutional-history-and-legend",
+      "sha256": "75d350207dac6c88a5f46aa11b21668cf1f58a49b3e4659aa626c743addc5c6c",
+      "bytes": 28086,
+      "phase": "august"
+    },
+    {
+      "commit": "38d851b5d575abe9a5cd426b87593ed3b7ee9d7c",
+      "path": "full-series/volume-6-institutional-history-and-legend/adamski-contactee.pdf",
+      "format": ".pdf",
+      "subject": "adamski-contactee",
+      "layer": "full-series",
+      "volume": "volume-6-institutional-history-and-legend",
+      "sha256": "75d350207dac6c88a5f46aa11b21668cf1f58a49b3e4659aa626c743addc5c6c",
+      "bytes": 28086,
+      "phase": "november"
+    }
+  ],
+  "august_artifacts": [
+    {
+      "commit": "4f54775bb753151c8a541ff191c59e19ef558b80",
+      "path": "full-series/volume-6-institutional-history-and-legend/adamski-contactee.pdf",
+      "format": ".pdf",
+      "subject": "adamski-contactee",
+      "layer": "full-series",
+      "volume": "volume-6-institutional-history-and-legend",
+      "sha256": "75d350207dac6c88a5f46aa11b21668cf1f58a49b3e4659aa626c743addc5c6c",
+      "bytes": 28086,
+      "phase": "august"
+    },
+    {
+      "commit": "4f54775bb753151c8a541ff191c59e19ef558b80",
+      "path": "full-series/volume-6-institutional-history-and-legend/adamski-contactee.tex",
+      "format": ".tex",
+      "subject": "adamski-contactee",
+      "layer": "full-series",
+      "volume": "volume-6-institutional-history-and-legend",
+      "sha256": "0f2581d8576601106a08ec5c9002d9848cf0c7c3fb00be7d7a6f58e3792a056e",
+      "bytes": 7476,
+      "phase": "august"
+    }
+  ]
+}
+
+ august_original.json
+Count: 162
+Example record:
+{
+  "commit": "4f54775bb753151c8a541ff191c59e19ef558b80",
+  "path": "alcubierre.pdf",
+  "format": ".pdf",
+  "subject": "alcubierre",
+  "layer": "root",
+  "volume": null,
+  "sha256": "d5531b54f61035c4e59b67b5eb51b4e04e30347ef4ae9a8a126f0ca97b906687",
+  "bytes": 24196
+}
+
+ historical-text-cache-audit.json
+Count: 11
+Example record:
+{
+  "subject": "alcubierre",
+  "manuscript_id": "e255b1c2e6f16c8f2016dd812ec8bc2635062d165608686bf51255de1ac21a68",
+  "matrix_row": 943,
+  "status": "verified_cached_text",
+  "distinct_verified_texts": 1,
+  "matches": [
+    {
+      "historical_path": "alcubierre.pdf",
+      "pdf_sha256": "d5531b54f61035c4e59b67b5eb51b4e04e30347ef4ae9a8a126f0ca97b906687",
+      "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/d5531b54f61035c4e59b67b5eb51b4e04e30347ef4ae9a8a126f0ca97b906687.txt",
+      "expected_text_sha256": "e13a820db4f5c437c67f9637f3162bc00cd6d11b9893e043c72df11971087b38",
+      "observed_text_sha256": "e13a820db4f5c437c67f9637f3162bc00cd6d11b9893e043c72df11971087b38",
+      "verified": true,
+      "words": 855,
+      "characters": 5665,
+      "pages": "2",
+      "replacement_characters": 0
+    },
+    {
+      "historical_path": "build/alcubierre.pdf",
+      "pdf_sha256": "d5531b54f61035c4e59b67b5eb51b4e04e30347ef4ae9a8a126f0ca97b906687",
+      "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/d5531b54f61035c4e59b67b5eb51b4e04e30347ef4ae9a8a126f0ca97b906687.txt",
+      "expected_text_sha256": "e13a820db4f5c437c67f9637f3162bc00cd6d11b9893e043c72df11971087b38",
+      "observed_text_sha256": "e13a820db4f5c437c67f9637f3162bc00cd6d11b9893e043c72df11971087b38",
+      "verified": true,
+      "words": 855,
+      "characters": 5665,
+      "pages": "2",
+      "replacement_characters": 0
+    },
+    {
+      "historical_path": "full-series/volume-1-original-fourteen/alcubierre.pdf",
+      "pdf_sha256": "28a63c764b7dc7055e6ea638b361ee12567c5505318e599aa1e4ac86fcb711c9",
+      "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/28a63c764b7dc7055e6ea638b361ee12567c5505318e599aa1e4ac86fcb711c9.txt",
+      "expected_text_sha256": "e13a820db4f5c437c67f9637f3162bc00cd6d11b9893e043c72df11971087b38",
+      "observed_text_sha256": "e13a820db4f5c437c67f9637f3162bc00cd6d11b9893e043c72df11971087b38",
+      "verified": true,
+      "words": 855,
+      "characters": 5665,
+      "pages": "2",
+      "replacement_characters": 0
+    }
+  ]
+}
+
+ membership-candidates.json
+Count: 70
+Example record:
+{
+  "manuscript_id": "00e83b6e714728d8c0273f8333a6c1f9ee14621e30a4a7774faa44419ea65606",
+  "matrix_row": 882,
+  "title": "A Single Author's Sources Are Not a Documentary Record: Die Glocke and the Nazi Bell Legend",
+  "date": "2026-08-29",
+  "date_basis": "pdf_metadata_creation",
+  "date_precision": "day",
+  "source_status": "fulltext_candidate",
+  "source_tokens": 1335,
+  "representation": "pdf_fulltext",
+  "classification": "exact_artifact_hash",
+  "exact_artifact_matches": [
+    {
+      "phase": "august",
+      "path": "full-series/volume-6-institutional-history-and-legend/die-glocke.pdf",
+      "subject": "die-glocke",
+      "volume": "volume-6-institutional-history-and-legend",
+      "format": ".pdf"
+    },
+    {
+      "phase": "november",
+      "path": "full-series/volume-6-institutional-history-and-legend/die-glocke.pdf",
+      "subject": "die-glocke",
+      "volume": "volume-6-institutional-history-and-legend",
+      "format": ".pdf"
+    },
+    {
+      "phase": "august",
+      "path": "full-series/volume-6-institutional-history-and-legend/die-glocke.tex",
+      "subject": "die-glocke",
+      "volume": "volume-6-institutional-history-and-legend",
+      "format": ".tex"
+    },
+    {
+      "phase": "november",
+      "path": "full-series/volume-6-institutional-history-and-legend/die-glocke.tex",
+      "subject": "die-glocke",
+      "volume": "volume-6-institutional-history-and-legend",
+      "format": ".tex"
+    }
+  ],
+  "title_provenance_matches": [
+    {
+      "document_id": "2fe5bf4b3e6565a035f80d0082d4ac91e40cc9a577669e30ed094160c77a74db",
+      "title": "A Single Author's Sources Are Not a Documentary Record: Die Glocke and the Nazi Bell Legend",
+      "source_paths": [
+        "/home/bonobo/flyxion-corpus/imports/local/antigravity/full-series/volume-6-institutional-history-and-legend/die-glocke.tex"
+      ],
+      "historical_source_matches": [
+        {
+          "phase": "august",
+          "path": "full-series/volume-6-institutional-history-and-legend/die-glocke.tex",
+          "subject": "die-glocke",
+          "volume": "volume-6-institutional-history-and-legend",
+          "format": ".tex"
+        },
+        {
+          "phase": "november",
+          "path": "full-series/volume-6-institutional-history-and-legend/die-glocke.tex",
+          "subject": "die-glocke",
+          "volume": "volume-6-institutional-history-and-legend",
+          "format": ".tex"
+        }
+      ]
+    }
+  ]
+}
+
+ membership-manifest.json
+Keys: ['experiment', 'membership_basis', 'original_revision', 'developed_revision', 'population_counts', 'total_members', 'chronological_discrepancies', 'paired_versions', 'input_sha256', 'members', 'version_pairs']
+[
+  {
+    "subject": "heins-perepiteia",
+    "original_manuscript_id": "34d2356aa71831d851088c5d06665b7ab8d08e254b16887d49d0ebf3571689a1",
+    "developed_manuscript_id": "b7ffc313ca0ed5919fb01e04b444aae690f2c5c9141ca81bf5a264c1836e41c9",
+    "original_matrix_row": 892,
+    "developed_matrix_row": 927,
+    "original_tokens": 1246,
+    "developed_tokens": 1803
+  },
+  {
+    "subject": "nassikas-thruster",
+    "original_manuscript_id": "ac6c4a2beeb1535e76683321d4c6ab239a927db62492a1d2a499160e594b8426",
+    "developed_manuscript_id": "c20ce6dadee24847bdb34b20e9b3103623ff8d1003d68a048876d0fc2078abab",
+    "original_matrix_row": 923,
+    "developed_matrix_row": 932,
+    "original_tokens": 1046,
+    "developed_tokens": 1932
+  },
+  {
+    "subject": "tewari-generator",
+    "original_manuscript_id": "02ee1c43efcdd402d4320c49d416837451b5db8876030e133ca894ab4b390ba2",
+    "developed_manuscript_id": "d8672d96bbc2ad7e52768e17481f29be602ee2b1da4a5a2622f6410767269e03",
+    "original_matrix_row": 884,
+    "developed_matrix_row": 938,
+    "original_tokens": 1367,
+    "developed_tokens": 1985
+  },
+  {
+    "subject": "kanarev-electrolysis",
+    "original_manuscript_id": "e9abcaca877c64fa3f539893fc00f923d23c08df2b0239152607a767b10c57da",
+    "developed_manuscript_id": "f2d73b6b15c302f7f52f05e97db21b9386b78c2379077bd5b5996c5056f599ab",
+    "original_matrix_row": 944,
+    "developed_matrix_row": 946,
+    "original_tokens": 1214,
+    "developed_tokens": 2161
+  },
+  {
+    "subject": "mach-effect-thruster",
+    "original_manuscript_id": "d9db4e10822af430f9fe5a84edddddb7b99f0a29b291ac5d5738f061d2a912cc",
+    "developed_manuscript_id": "f742a78fbb964bcfce6085c1ee1588e5c67ca840257080f25f792007b25091ad",
+    "original_matrix_row": 939,
+    "developed_matrix_row": 947,
+    "original_tokens": 1216,
+    "developed_tokens": 3124
+  },
+  {
+    "subject": "bedini-motor",
+    "original_manuscript_id": "6bc89218d4f5513cf2ec59a339e5c6bc04c55f4e9e7bf75092d52d59f97b55a6",
+    "developed_manuscript_id": "f74e5e99c371ff5518935f4c1cacaba28a1c7e37726fd31c6629940988d029a5",
+    "original_matrix_row": 906,
+    "developed_matrix_row": 948,
+    "original_tokens": 1157,
+    "developed_tokens": 2212
+  },
+  {
+    "subject": "depalma-n-machine",
+    "original_manuscript_id": "ece51bc92ce837824374472d6c9cf7f4b17cdba63236e0f94293d87cb6b43049",
+    "developed_manuscript_id": "feec752dc2a4467f577c5ab594adc398d239e829c7271dad57d99fcf0bf92714",
+    "original_matrix_row": 945,
+    "developed_matrix_row": 950,
+    "original_tokens": 1229,
+    "developed_tokens": 2030
+  },
+  {
+    "subject": "torsion-fields",
+    "original_manuscript_id": "8dfd200666fffe16ae894ea9b8c37e97a94adc7978697ec4fd7638d27c314491",
+    "developed_manuscript_id": "6962cd9b44f91c52a12a95df361078c628a5856d3134c3abc0cfc8c4d89e885d",
+    "original_matrix_row": 914,
+    "developed_matrix_row": 1309,
+    "original_tokens": 979,
+    "developed_tokens": 1893
+  },
+  {
+    "subject": "podkletnov",
+    "original_manuscript_id": "47f63f3f8b5e7d42d50f40588de2d2c11e837d402bc2050acbcdfaee8135aa7f",
+    "developed_manuscript_id": "8f2ba69bf005bd58c71c44c06fd3baeadeb1744e96af756ee53f3f4b2883de9e",
+    "original_matrix_row": 896,
+    "developed_matrix_row": 1311,
+    "original_tokens": 980,
+    "developed_tokens": 3398
+  },
+  {
+    "subject": "biefeld-brown",
+    "original_manuscript_id": "51f05fd75d3f582db41bdde31e57c47a9a302e9f23cf9ece29aec79677b24c5e",
+    "developed_manuscript_id": "d87e2bb611e6b8a77ed5f136a106391b374aa41d2ca4e8e22acb9bb679c48a8c",
+    "original_matrix_row": 900,
+    "developed_matrix_row": 1313,
+    "original_tokens": 1118,
+    "developed_tokens": 2639
+  }
+]
+Example member:
+{
+  "manuscript_id": "93214d22144fc61eee75c2b74efe1656f8d28b608411533e8e71b974cfee13e7",
+  "matrix_row": 918,
+  "title": "The Landing Gear Was a Chicken Brooder Warmer: George Adamski's Contactee Propulsion Claims",
+  "subject": "adamski-contactee",
+  "population": "A0-original",
+  "recorded_date": "2026-08-29",
+  "date_basis": "pdf_metadata_creation",
+  "date_precision": "day",
+  "first_observed_snapshot_date": "2026-08-29",
+  "source_tokens": 1213,
+  "selected_artifact_id": "pdf:75d350207dac6c88a5f46aa11b21668cf1f58a49b3e4659aa626c743addc5c6c",
+  "exact_artifact_matches": [
+    {
+      "phase": "august",
+      "path": "full-series/volume-6-institutional-history-and-legend/adamski-contactee.pdf",
+      "subject": "adamski-contactee",
+      "volume": "volume-6-institutional-history-and-legend",
+      "format": ".pdf"
+    },
+    {
+      "phase": "november",
+      "path": "full-series/volume-6-institutional-history-and-legend/adamski-contactee.pdf",
+      "subject": "adamski-contactee",
+      "volume": "volume-6-institutional-history-and-legend",
+      "format": ".pdf"
+    },
+    {
+      "phase": "august",
+      "path": "full-series/volume-6-institutional-history-and-legend/adamski-contactee.tex",
+      "subject": "adamski-contactee",
+      "volume": "volume-6-institutional-history-and-legend",
+      "format": ".tex"
+    },
+    {
+      "phase": "november",
+      "path": "full-series/volume-6-institutional-history-and-legend/adamski-contactee.tex",
+      "subject": "adamski-contactee",
+      "volume": "volume-6-institutional-history-and-legend",
+      "format": ".tex"
+    }
+  ]
+}
+
+ november_development.json
+Count: 197
+Example record:
+{
+  "commit": "38d851b5d575abe9a5cd426b87593ed3b7ee9d7c",
+  "path": "alcubierre.pdf",
+  "format": ".pdf",
+  "subject": "alcubierre",
+  "layer": "root",
+  "volume": null,
+  "sha256": "d5531b54f61035c4e59b67b5eb51b4e04e30347ef4ae9a8a126f0ca97b906687",
+  "bytes": 24196
+}
+
+ november_expansion.json
+Count: 193
+Example record:
+{
+  "commit": "afdcd8c4de59b7be0ff1b56ce774adf86b2cc017",
+  "path": "alcubierre.pdf",
+  "format": ".pdf",
+  "subject": "alcubierre",
+  "layer": "root",
+  "volume": null,
+  "sha256": "d5531b54f61035c4e59b67b5eb51b4e04e30347ef4ae9a8a126f0ca97b906687",
+  "bytes": 24196
+}
+
+ programme-provenance.json
+Count: 81
+Example record:
+{
+  "document_id": "781d0681ebcbc8ddc311268917a1d84f74196ed55cb70dacd710b46a778cbb49",
+  "title": "Metric Engineering Without an Engineer: The Alcubierre Drive as a Solved Equation Mistaken for a Blueprint",
+  "source_paths": [
+    "/home/bonobo/flyxion-corpus/imports/local/antigravity/developed/volume-1-original-fourteen/alcubierre.tex"
+  ],
+  "historical_source_matches": [
+    {
+      "phase": "november",
+      "path": "developed/volume-1-original-fourteen/alcubierre.tex",
+      "subject": "alcubierre",
+      "volume": "volume-1-original-fourteen",
+      "format": ".tex"
+    }
+  ]
+}
+
+ summary.json
+Keys: ['august_original', 'november_expansion', 'november_development', 'historical_changes']
+
+=== RECOVERED ROW MAPPING ===
+[
+  {
+    "supplementary_id": "historical-august-alcubierre",
+    "original_corpus_id": "e255b1c2e6f16c8f2016dd812ec8bc2635062d165608686bf51255de1ac21a68",
+    "original_matrix_row": 943,
+    "subject": "alcubierre",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:28a63c764b7dc7055e6ea638b361ee12567c5505318e599aa1e4ac86fcb711c9",
+    "text_sha256": "e13a820db4f5c437c67f9637f3162bc00cd6d11b9893e043c72df11971087b38",
+    "extended_matrix_row": 1419,
+    "historical_version": "2026-08-29",
+    "source_tokens": 1030
+  },
+  {
+    "supplementary_id": "historical-august-cold-fusion-antigravity",
+    "original_corpus_id": "99a4f117a6a1a260ade841c8f6dd46915fe0454ae9e24376c48019740ae0f3d5",
+    "original_matrix_row": 921,
+    "subject": "cold-fusion-antigravity",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:49e64a44a9085c703c9f1d8219f5be554ac7f64937edd476b2856f8b74e6b00c",
+    "text_sha256": "0ef593fd93fcc53f1dd5f16517ab80b4273223e150d31ad49ff064548c526dbc",
+    "extended_matrix_row": 1420,
+    "historical_version": "2026-08-29",
+    "source_tokens": 1049
+  },
+  {
+    "supplementary_id": "historical-august-dean-drive",
+    "original_corpus_id": "338114a75317316a609116801494cc58d94e724d26048db9fc58c0534c51f3e1",
+    "original_matrix_row": 891,
+    "subject": "dean-drive",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:e02e25d751a9b958a17899868fb2fce0f8460c6250e4350dfc290c64d9bec55f",
+    "text_sha256": "20ff60e0346b9606a662dc26e007d5c79aa6064601d0c3881fb735385d8cd05f",
+    "extended_matrix_row": 1421,
+    "historical_version": "2026-08-29",
+    "source_tokens": 1127
+  },
+  {
+    "supplementary_id": "historical-august-depalma-spinning-ball",
+    "original_corpus_id": "c0c6fe96c74ec4350b89fc0091255836f6756ca2ed43583d1c7f8c9304fa1384",
+    "original_matrix_row": 930,
+    "subject": "depalma-spinning-ball",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:5c4457e622c7d1255beeef087a1cc93c678eac9e7f37606827a64af3203048d4",
+    "text_sha256": "f5e7007c901c03bdf9fc1d1c767ec46b15d1fbe18e4137077fb802859dd65c94",
+    "extended_matrix_row": 1422,
+    "historical_version": "2026-08-29",
+    "source_tokens": 932
+  },
+  {
+    "supplementary_id": "historical-august-emdrive",
+    "original_corpus_id": "dfb5d8ffb9a6f301b45ad3a07c00c3b88e74baf6e7dd70bb9fbba3aa65cfe9b9",
+    "original_matrix_row": 942,
+    "subject": "emdrive",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:9a1d3d327cd91bdce9d8765b6b81311557ec87855b3fac9bc07e0005c33e5bb3",
+    "text_sha256": "719ec7bdcdaf681a002ffa56d62b9fabf8a909941a19d50c4ca758226beb13cb",
+    "extended_matrix_row": 1423,
+    "historical_version": "2026-08-29",
+    "source_tokens": 1038
+  },
+  {
+    "supplementary_id": "historical-august-grasp-program",
+    "original_corpus_id": "6afcf40c124bc52351188ae7357b2ed039f4e59b091d3c88e66afc6a6034151a",
+    "original_matrix_row": 905,
+    "subject": "grasp-program",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:e808422ff6d008e3a43d43e9c440443f3bf76d3e66eec8eb793c25d9fb539f2e",
+    "text_sha256": "0c4b500e98e487672af92fdce7d1476bf77f96166b8cb8df357a0b8e2a981ae2",
+    "extended_matrix_row": 1424,
+    "historical_version": "2026-08-29",
+    "source_tokens": 906
+  },
+  {
+    "supplementary_id": "historical-august-hutchison-effect",
+    "original_corpus_id": "0a7a3e792cabdf6ff11444de42fe4dd1be2dd2a13ce9b46695974b2a4051d5ba",
+    "original_matrix_row": 888,
+    "subject": "hutchison-effect",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:f1ed9379d14c0ba7319741ccb3ef571e4fce4b0a66bbe2911be8b12763abaa61",
+    "text_sha256": "d62ec643b59b256f6c942c63b7f15050362cb48ec768f3133bba610d26be6cfa",
+    "extended_matrix_row": 1425,
+    "historical_version": "2026-08-29",
+    "source_tokens": 884
+  },
+  {
+    "supplementary_id": "historical-august-lifters",
+    "original_corpus_id": "923ba22d10cff8f0bb5e9d9961ede468cda4ed67e2c6413315bdd4ccea075e39",
+    "original_matrix_row": 917,
+    "subject": "lifters",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:4f54bc9a5f380a754dba9177b605dec4e402d05c3e034b2f9ac0ea68fef1fe21",
+    "text_sha256": "66a1c24a8804e4ac8465faa16dd0d84d7bfa55ef93b270d79b7047905d93f43d",
+    "extended_matrix_row": 1426,
+    "historical_version": "2026-08-29",
+    "source_tokens": 919
+  },
+  {
+    "supplementary_id": "historical-august-patent-antigravity",
+    "original_corpus_id": "6cf16d52d2900f9a13aed7e7a8ae9e7b1686a5871f572907aebebbacb7b1c854",
+    "original_matrix_row": 907,
+    "subject": "patent-antigravity",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:0129f17af80a792005b2b36e54303ba746be095223a0b639e2fff5f4e6d240f0",
+    "text_sha256": "5b980d70118cda605f57a75043d22db1ad79db3addf6e21119215ba27fcf44a1",
+    "extended_matrix_row": 1427,
+    "historical_version": "2026-08-29",
+    "source_tokens": 964
+  },
+  {
+    "supplementary_id": "historical-august-searl-effect",
+    "original_corpus_id": "b6d27c05d61d9b1d594799412423d7da946acdac7fb9c77b6d87c06f554a3d71",
+    "original_matrix_row": 926,
+    "subject": "searl-effect",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:92e83086124c09f86b92c8e5ad4a746d0ea9912cda32b87d94055794d4ae43d6",
+    "text_sha256": "55ee18e3ccf7f37eb8900f39c604ac769eb71c42fca36907014e88f856d91460",
+    "extended_matrix_row": 1428,
+    "historical_version": "2026-08-29",
+    "source_tokens": 910
+  },
+  {
+    "supplementary_id": "historical-august-zero-point-energy",
+    "original_corpus_id": "7cf59efde946c31b78bc6a75d69e7274b81bd4e3c2f0a19918430ea9aa92c0ba",
+    "original_matrix_row": 911,
+    "subject": "zero-point-energy",
+    "role": "historical_recovery",
+    "historical_artifact_id": "pdf:f4421a4efc82cbbad65ff30b43354f1d59292f86069b796b04a413fb12598b03",
+    "text_sha256": "97b07b93df34e949fed619de516a8ef81110134e38813d51367138654fafb283",
+    "extended_matrix_row": 1429,
+    "historical_version": "2026-08-29",
+    "source_tokens": 1045
+  }
+]
+
