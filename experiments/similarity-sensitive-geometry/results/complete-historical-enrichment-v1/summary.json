@@ -1,0 +1,40 @@
+{
+  "experiment": "complete-historical-enrichment-v1",
+  "membership_sha256": "95cfd966135afa8a0d0496fb035fc3f6271cad83b037abd99d4b0348f563141b",
+  "representations": {
+    "R1-original": {
+      "geometry_sha256": "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286",
+      "results_sha256": "fc3986cadc8e51b048c73c097d1b28f06d62d3f9c33860e54ca1582ad8485dca",
+      "witness_sha256": "97f16fba6780f316d6bfe084bf66f4d7d0b8600d13b6c91e5569cc643b8f8d71",
+      "pairwise_median": 0.18946134896006805,
+      "records": 4,
+      "solves": 200,
+      "uncertified": 0,
+      "monotonicity_violations": 0
+    },
+    "R2-centred": {
+      "geometry_sha256": "8af6bfb6d8a1c991616c0bb8ea25b6d277702e479b60a56717e369280d502127",
+      "results_sha256": "862c6d81e0bb8517a4e4df43c8daa7f108702c8a2efffe98e6c3a0b6a0abdbc1",
+      "witness_sha256": "a0b3524e6068181dea4f1da6b7f24c0a763ffa70a2829db49c95ba933594dda3",
+      "pairwise_median": 1.01630829953453,
+      "records": 4,
+      "solves": 200,
+      "uncertified": 0,
+      "monotonicity_violations": 0
+    },
+    "R3-pca200": {
+      "geometry_sha256": "8dc5e300c1d3e0d873ee34428a408032699c2564ceae0d25ba391c87be250592",
+      "results_sha256": "5b1fcd3d480cdc3259e2cff4b74ccfd02fff86738a8a01d261e1641ec70e46d1",
+      "witness_sha256": "fb3a07b084a22cf05022fc168b38b0aa1d678b10d02814e7b78cf70f38ae3901",
+      "pairwise_median": 1.0171446528838988,
+      "records": 4,
+      "solves": 200,
+      "uncertified": 0,
+      "monotonicity_violations": 0
+    }
+  },
+  "total_solves": 600,
+  "total_uncertified": 0,
+  "total_monotonicity_violations": 0,
+  "elapsed_seconds": 90.80439263299922
+}
