@@ -1,0 +1,489 @@
+{
+  "experiment": "matched-control-feasibility-v1",
+  "programme_population": 60,
+  "candidate_population": 863,
+  "programme_total_tokens": 71616,
+  "matched_total_tokens": 86078,
+  "programme_median_tokens": 1209.0,
+  "matched_median_tokens": 1486.5,
+  "mean_absolute_log_error": 0.19515163814292083,
+  "median_multiplicative_error": 1.1516702586206895,
+  "maximum_multiplicative_error": 2.023493360572013,
+  "minimum_feasible_caliper": 1.4418103448275854,
+  "caliper_tests": [
+    {
+      "factor": 1.05,
+      "maximum_matching": 26,
+      "complete": false,
+      "candidate_union": 38
+    },
+    {
+      "factor": 1.1,
+      "maximum_matching": 31,
+      "complete": false,
+      "candidate_union": 46
+    },
+    {
+      "factor": 1.15,
+      "maximum_matching": 39,
+      "complete": false,
+      "candidate_union": 51
+    },
+    {
+      "factor": 1.2,
+      "maximum_matching": 42,
+      "complete": false,
+      "candidate_union": 54
+    },
+    {
+      "factor": 1.25,
+      "maximum_matching": 50,
+      "complete": false,
+      "candidate_union": 55
+    },
+    {
+      "factor": 1.5,
+      "maximum_matching": 60,
+      "complete": true,
+      "candidate_union": 71
+    },
+    {
+      "factor": 2.0,
+      "maximum_matching": 60,
+      "complete": true,
+      "candidate_union": 113
+    },
+    {
+      "factor": 3.0,
+      "maximum_matching": 60,
+      "complete": true,
+      "candidate_union": 168
+    }
+  ],
+  "optimal_assignment": [
+    {
+      "programme_row": 882,
+      "control_row": 182,
+      "programme_tokens": 1335,
+      "control_tokens": 1337,
+      "multiplicative_error": 1.0014981273408239
+    },
+    {
+      "programme_row": 883,
+      "control_row": 245,
+      "programme_tokens": 1197,
+      "control_tokens": 1345,
+      "multiplicative_error": 1.1236424394319136
+    },
+    {
+      "programme_row": 884,
+      "control_row": 55,
+      "programme_tokens": 1367,
+      "control_tokens": 1417,
+      "multiplicative_error": 1.0365764447695691
+    },
+    {
+      "programme_row": 885,
+      "control_row": 280,
+      "programme_tokens": 1187,
+      "control_tokens": 1465,
+      "multiplicative_error": 1.234203875315922
+    },
+    {
+      "programme_row": 886,
+      "control_row": 199,
+      "programme_tokens": 1205,
+      "control_tokens": 1213,
+      "multiplicative_error": 1.0066390041493778
+    },
+    {
+      "programme_row": 887,
+      "control_row": 198,
+      "programme_tokens": 1238,
+      "control_tokens": 1243,
+      "multiplicative_error": 1.0040387722132473
+    },
+    {
+      "programme_row": 890,
+      "control_row": 65,
+      "programme_tokens": 1298,
+      "control_tokens": 1301,
+      "multiplicative_error": 1.00231124807396
+    },
+    {
+      "programme_row": 892,
+      "control_row": 15,
+      "programme_tokens": 1246,
+      "control_tokens": 1262,
+      "multiplicative_error": 1.0128410914927766
+    },
+    {
+      "programme_row": 893,
+      "control_row": 177,
+      "programme_tokens": 1196,
+      "control_tokens": 1425,
+      "multiplicative_error": 1.1914715719063553
+    },
+    {
+      "programme_row": 894,
+      "control_row": 194,
+      "programme_tokens": 1559,
+      "control_tokens": 1559,
+      "multiplicative_error": 1.0
+    },
+    {
+      "programme_row": 895,
+      "control_row": 278,
+      "programme_tokens": 1230,
+      "control_tokens": 1242,
+      "multiplicative_error": 1.0097560975609758
+    },
+    {
+      "programme_row": 896,
+      "control_row": 190,
+      "programme_tokens": 980,
+      "control_tokens": 989,
+      "multiplicative_error": 1.0091836734693884
+    },
+    {
+      "programme_row": 897,
+      "control_row": 267,
+      "programme_tokens": 1126,
+      "control_tokens": 1865,
+      "multiplicative_error": 1.6563055062166951
+    },
+    {
+      "programme_row": 898,
+      "control_row": 274,
+      "programme_tokens": 1182,
+      "control_tokens": 1543,
+      "multiplicative_error": 1.3054145516074442
+    },
+    {
+      "programme_row": 899,
+      "control_row": 250,
+      "programme_tokens": 1298,
+      "control_tokens": 1328,
+      "multiplicative_error": 1.0231124807395997
+    },
+    {
+      "programme_row": 900,
+      "control_row": 283,
+      "programme_tokens": 1118,
+      "control_tokens": 1920,
+      "multiplicative_error": 1.7173524150268338
+    },
+    {
+      "programme_row": 901,
+      "control_row": 284,
+      "programme_tokens": 1145,
+      "control_tokens": 1810,
+      "multiplicative_error": 1.5807860262008722
+    },
+    {
+      "programme_row": 902,
+      "control_row": 159,
+      "programme_tokens": 1297,
+      "control_tokens": 1338,
+      "multiplicative_error": 1.0316114109483419
+    },
+    {
+      "programme_row": 903,
+      "control_row": 586,
+      "programme_tokens": 1353,
+      "control_tokens": 1359,
+      "multiplicative_error": 1.0044345898004434
+    },
+    {
+      "programme_row": 904,
+      "control_row": 137,
+      "programme_tokens": 1110,
+      "control_tokens": 1950,
+      "multiplicative_error": 1.7567567567567572
+    },
+    {
+      "programme_row": 906,
+      "control_row": 358,
+      "programme_tokens": 1157,
+      "control_tokens": 1771,
+      "multiplicative_error": 1.5306828003457218
+    },
+    {
+      "programme_row": 908,
+      "control_row": 180,
+      "programme_tokens": 1118,
+      "control_tokens": 1120,
+      "multiplicative_error": 1.0017889087656526
+    },
+    {
+      "programme_row": 909,
+      "control_row": 110,
+      "programme_tokens": 1363,
+      "control_tokens": 1429,
+      "multiplicative_error": 1.0484225972120318
+    },
+    {
+      "programme_row": 910,
+      "control_row": 14,
+      "programme_tokens": 1102,
+      "control_tokens": 1107,
+      "multiplicative_error": 1.0045372050816703
+    },
+    {
+      "programme_row": 912,
+      "control_row": 306,
+      "programme_tokens": 1323,
+      "control_tokens": 1478,
+      "multiplicative_error": 1.1171579743008309
+    },
+    {
+      "programme_row": 913,
+      "control_row": 192,
+      "programme_tokens": 1390,
+      "control_tokens": 1482,
+      "multiplicative_error": 1.066187050359712
+    },
+    {
+      "programme_row": 914,
+      "control_row": 16,
+      "programme_tokens": 979,
+      "control_tokens": 1981,
+      "multiplicative_error": 2.023493360572013
+    },
+    {
+      "programme_row": 915,
+      "control_row": 197,
+      "programme_tokens": 1409,
+      "control_tokens": 1491,
+      "multiplicative_error": 1.0581973030518097
+    },
+    {
+      "programme_row": 916,
+      "control_row": 18,
+      "programme_tokens": 1332,
+      "control_tokens": 1505,
+      "multiplicative_error": 1.1298798798798793
+    },
+    {
+      "programme_row": 918,
+      "control_row": 181,
+      "programme_tokens": 1213,
+      "control_tokens": 1536,
+      "multiplicative_error": 1.2662819455894478
+    },
+    {
+      "programme_row": 919,
+      "control_row": 176,
+      "programme_tokens": 1173,
+      "control_tokens": 1176,
+      "multiplicative_error": 1.002557544757033
+    },
+    {
+      "programme_row": 920,
+      "control_row": 854,
+      "programme_tokens": 1344,
+      "control_tokens": 1547,
+      "multiplicative_error": 1.1510416666666663
+    },
+    {
+      "programme_row": 923,
+      "control_row": 184,
+      "programme_tokens": 1046,
+      "control_tokens": 1068,
+      "multiplicative_error": 1.0210325047801145
+    },
+    {
+      "programme_row": 924,
+      "control_row": 276,
+      "programme_tokens": 1231,
+      "control_tokens": 1553,
+      "multiplicative_error": 1.261575954508529
+    },
+    {
+      "programme_row": 925,
+      "control_row": 297,
+      "programme_tokens": 1373,
+      "control_tokens": 1584,
+      "multiplicative_error": 1.153678077203205
+    },
+    {
+      "programme_row": 928,
+      "control_row": 191,
+      "programme_tokens": 1254,
+      "control_tokens": 1593,
+      "multiplicative_error": 1.270334928229665
+    },
+    {
+      "programme_row": 929,
+      "control_row": 201,
+      "programme_tokens": 1392,
+      "control_tokens": 1604,
+      "multiplicative_error": 1.1522988505747127
+    },
+    {
+      "programme_row": 931,
+      "control_row": 263,
+      "programme_tokens": 1290,
+      "control_tokens": 1622,
+      "multiplicative_error": 1.2573643410852717
+    },
+    {
+      "programme_row": 933,
+      "control_row": 277,
+      "programme_tokens": 1155,
+      "control_tokens": 1784,
+      "multiplicative_error": 1.5445887445887454
+    },
+    {
+      "programme_row": 934,
+      "control_row": 243,
+      "programme_tokens": 1200,
+      "control_tokens": 1671,
+      "multiplicative_error": 1.3924999999999994
+    },
+    {
+      "programme_row": 935,
+      "control_row": 251,
+      "programme_tokens": 1336,
+      "control_tokens": 1676,
+      "multiplicative_error": 1.254491017964072
+    },
+    {
+      "programme_row": 936,
+      "control_row": 188,
+      "programme_tokens": 1164,
+      "control_tokens": 1630,
+      "multiplicative_error": 1.4003436426116846
+    },
+    {
+      "programme_row": 937,
+      "control_row": 311,
+      "programme_tokens": 1286,
+      "control_tokens": 1680,
+      "multiplicative_error": 1.3063763608087096
+    },
+    {
+      "programme_row": 939,
+      "control_row": 281,
+      "programme_tokens": 1216,
+      "control_tokens": 1695,
+      "multiplicative_error": 1.3939144736842097
+    },
+    {
+      "programme_row": 940,
+      "control_row": 310,
+      "programme_tokens": 1231,
+      "control_tokens": 1696,
+      "multiplicative_error": 1.3777416734362304
+    },
+    {
+      "programme_row": 941,
+      "control_row": 146,
+      "programme_tokens": 1355,
+      "control_tokens": 1698,
+      "multiplicative_error": 1.253136531365313
+    },
+    {
+      "programme_row": 944,
+      "control_row": 309,
+      "programme_tokens": 1214,
+      "control_tokens": 1707,
+      "multiplicative_error": 1.4060955518945635
+    },
+    {
+      "programme_row": 945,
+      "control_row": 806,
+      "programme_tokens": 1229,
+      "control_tokens": 1729,
+      "multiplicative_error": 1.4068348250610263
+    },
+    {
+      "programme_row": 949,
+      "control_row": 307,
+      "programme_tokens": 1270,
+      "control_tokens": 1745,
+      "multiplicative_error": 1.3740157480314958
+    },
+    {
+      "programme_row": 1419,
+      "control_row": 270,
+      "programme_tokens": 1030,
+      "control_tokens": 1109,
+      "multiplicative_error": 1.0766990291262137
+    },
+    {
+      "programme_row": 1420,
+      "control_row": 239,
+      "programme_tokens": 1049,
+      "control_tokens": 1053,
+      "multiplicative_error": 1.003813155386082
+    },
+    {
+      "programme_row": 1421,
+      "control_row": 108,
+      "programme_tokens": 1127,
+      "control_tokens": 1841,
+      "multiplicative_error": 1.6335403726708075
+    },
+    {
+      "programme_row": 1422,
+      "control_row": 204,
+      "programme_tokens": 932,
+      "control_tokens": 916,
+      "multiplicative_error": 1.0174672489082972
+    },
+    {
+      "programme_row": 1423,
+      "control_row": 279,
+      "programme_tokens": 1038,
+      "control_tokens": 1081,
+      "multiplicative_error": 1.0414258188824663
+    },
+    {
+      "programme_row": 1424,
+      "control_row": 519,
+      "programme_tokens": 906,
+      "control_tokens": 595,
+      "multiplicative_error": 1.522689075630252
+    },
+    {
+      "programme_row": 1425,
+      "control_row": 273,
+      "programme_tokens": 884,
+      "control_tokens": 797,
+      "multiplicative_error": 1.1091593475533246
+    },
+    {
+      "programme_row": 1426,
+      "control_row": 140,
+      "programme_tokens": 919,
+      "control_tokens": 579,
+      "multiplicative_error": 1.5872193436960267
+    },
+    {
+      "programme_row": 1427,
+      "control_row": 178,
+      "programme_tokens": 964,
+      "control_tokens": 974,
+      "multiplicative_error": 1.0103734439834025
+    },
+    {
+      "programme_row": 1428,
+      "control_row": 238,
+      "programme_tokens": 910,
+      "control_tokens": 857,
+      "multiplicative_error": 1.0618436406067675
+    },
+    {
+      "programme_row": 1429,
+      "control_row": 148,
+      "programme_tokens": 1045,
+      "control_tokens": 2007,
+      "multiplicative_error": 1.9205741626794255
+    }
+  ],
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+    "experiments/similarity-sensitive-geometry/results/complete-historical-enrichment-v1/membership-manifest.json": "95cfd966135afa8a0d0496fb035fc3f6271cad83b037abd99d4b0348f563141b"
+  }
+}
