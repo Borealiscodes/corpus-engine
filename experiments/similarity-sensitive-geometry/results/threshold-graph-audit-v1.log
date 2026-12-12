@@ -1,0 +1,29 @@
+
+R1-original
+ threshold     edges  isolated  components   largest  noncliques   open wedges  weight sum
+     0.850    282198        22          25      1388           1      56392600      53.535
+     0.900     66161       117         136      1219           5       7403968     218.440
+     0.925     17069       280         322      1020          11        882135     458.269
+     0.950      1866       722         823       425          19         22101     936.202
+     0.975       121      1208        1303         7           5            20    1306.060
+     0.990        39      1336        1375         2           0             0    1375.000
+
+R2-centred
+ threshold     edges  isolated  components   largest  noncliques   open wedges  weight sum
+     0.850       167      1167        1274        14          13            60    1281.196
+     0.900        96      1251        1329         7           1            12    1329.386
+     0.925        71      1292        1350         7           1            11    1350.710
+     0.950        37      1347        1379         5           1             4    1379.533
+     0.975        16      1382        1398         2           0             0    1398.000
+     0.990         3      1408        1411         2           0             0    1411.000
+
+R3-pca200
+ threshold     edges  isolated  components   largest  noncliques   open wedges  weight sum
+     0.850       207      1137        1251        14          15            86    1259.977
+     0.900       120      1221        1310        12           5            29    1312.990
+     0.925        86      1271        1339         7           1            12    1339.386
+     0.950        51      1319        1365         5           1             4    1365.533
+     0.975        19      1376        1395         2           0             0    1395.000
+     0.990         4      1406        1410         2           0             0    1410.000
+
+Results: experiments/similarity-sensitive-geometry/results/threshold-graph-audit-v1
