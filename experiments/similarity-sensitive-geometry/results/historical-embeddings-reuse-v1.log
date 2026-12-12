@@ -1,0 +1,110 @@
+llama_context: n_ctx_seq (512) > n_ctx_train (0) -- possible training context overflow
+llama_context: n_ctx_seq (512) > n_ctx_train (0) -- possible training context overflow
+
+Original configuration verified.
+Registry population: 14
+Available texts: 14
+Coverage: {'fulltext_candidate': 14}
+[1/14] cached The Screen Went Dark When the Prism Was Removed in the Dark: N-Rays an
+[2/14] cached The Landing Gear Was a Chicken Brooder Warmer: George Adamski's Contac
+[3/14] cached The Demonstration That Never Left the Room: The Yildiz Motor and the O
+[4/14] cached Metric Engineering Without an Engineer: The Alcubierre Drive as a Solv
+[5/14] cached Two Unproven Effects Do Not Average to One Proven Effect: Cold Fusion 
+[6/14] cached The Center of Mass Does Not Negotiate: The Dean Drive and the Recurrin
+[7/14] cached The Ball That Fell Faster: Bruce DePalma’s Spin Experiments and the Ti
+[8/14] cached Conservation Is Not Optional: The EmDrive and the Persistence of React
+[9/14] cached A Feasibility Study Is Not a Discovery: Boeing’s GRASP Program and the
+[10/14] cached A Garage Full of Transmitters: The Hutchison Effect and the Problem of
+[11/14] cached High Voltage, Low Content: Lifters, Asymmetric Capacitors, and the Ion
+[12/14] cached Gravity Has No Off Switch: A Survey of Patent-Office Antigravity Claim
+[13/14] cached Rollers Without Rails: The Searl Effect Generator and the Standard of 
+[14/14] cached The Vacuum Owes You Nothing: Zero-Point Energy Extraction and Its Anti
+{
+  "run_identity": "a06d020d0bf90e9ae3804345b203bb054a1af96fd9ecb867f18e4e0459af718d",
+  "registry_population": 14,
+  "embedded_manuscripts": 14,
+  "fulltext_candidates": 14,
+  "source_statuses": {
+    "fulltext_candidate": 14
+  },
+  "representations": {
+    "pdf_fulltext": 14
+  },
+  "total_chunks": 37,
+  "total_words": 11921,
+  "total_source_tokens": 14487,
+  "manuscript_matrix_shape": [
+    14,
+    768
+  ],
+  "passage_matrix_shape": [
+    37,
+    768
+  ],
+  "cache_hits_current_invocation": 0,
+  "generated_vectors_current_invocation": 0,
+  "api_calls_current_invocation": 0,
+  "elapsed_seconds": 0.06509750500845257,
+  "matrix_sha256": "9f25f7f914458f3569dfc837a4c0617a2ca5dccc3509f1be7a7a551092ac76f1",
+  "index_sha256": "f206119585fbf1b1268841a0cf9d1dc300d7b93fef18e6c347e752d7e14ea3fe",
+  "numerical_validation": "passed"
+}
+Output: /home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/historical-embeddings-v1/embeddings/historical-fulltext-v1/a06d020d0bf90e9a/full
+
+Historical reconstruction and reproduction:
+alcubierre                       historical_recovery      tokens  2588 ->  1030 distance=5.9373543089e-02
+cold-fusion-antigravity          historical_recovery      tokens  1869 ->  1049 distance=2.9402820573e-02
+dean-drive                       historical_recovery      tokens  2188 ->  1127 distance=1.8481762286e-02
+depalma-spinning-ball            historical_recovery      tokens  2149 ->   932 distance=4.0878251217e-02
+emdrive                          historical_recovery      tokens  2524 ->  1038 distance=3.3376002203e-02
+grasp-program                    historical_recovery      tokens  1563 ->   906 distance=1.9746649773e-02
+hutchison-effect                 historical_recovery      tokens  1884 ->   884 distance=3.2584964111e-02
+lifters                          historical_recovery      tokens  2356 ->   919 distance=3.5153062108e-02
+patent-antigravity               historical_recovery      tokens  1951 ->   964 distance=3.9061701884e-02
+searl-effect                     historical_recovery      tokens  2079 ->   910 distance=3.5657409452e-02
+zero-point-energy                historical_recovery      tokens  2214 ->  1045 distance=2.3758900982e-02
+adamski-contactee                reproducibility_control  tokens  1213 ->  1213 distance=2.2204460493e-16
+n-rays-blondlot                  reproducibility_control  tokens  1297 ->  1297 distance=0.0000000000e+00
+yildiz-motor                     reproducibility_control  tokens  1173 ->  1173 distance=0.0000000000e+00
+
+Reconstruction summary:
+{
+  "supplementary_run": "experiments/similarity-sensitive-geometry/results/historical-embeddings-v1/embeddings/historical-fulltext-v1/a06d020d0bf90e9a",
+  "historical_recoveries": 11,
+  "reproducibility_controls": 3,
+  "maximum_control_mean_distance": 2.220446049250313e-16,
+  "maximum_control_passage_distance": 2.220446049250313e-16,
+  "minimum_revision_mean_distance": 0.01848176228620113,
+  "median_revision_mean_distance": 0.033376002203006294,
+  "maximum_revision_mean_distance": 0.05937354308936682,
+  "embedding_execution": {
+    "run_identity": "a06d020d0bf90e9ae3804345b203bb054a1af96fd9ecb867f18e4e0459af718d",
+    "registry_population": 14,
+    "embedded_manuscripts": 14,
+    "fulltext_candidates": 14,
+    "source_statuses": {
+      "fulltext_candidate": 14
+    },
+    "representations": {
+      "pdf_fulltext": 14
+    },
+    "total_chunks": 37,
+    "total_words": 11921,
+    "total_source_tokens": 14487,
+    "manuscript_matrix_shape": [
+      14,
+      768
+    ],
+    "passage_matrix_shape": [
+      37,
+      768
+    ],
+    "cache_hits_current_invocation": 0,
+    "generated_vectors_current_invocation": 0,
+    "api_calls_current_invocation": 0,
+    "elapsed_seconds": 0.06509750500845257,
+    "matrix_sha256": "9f25f7f914458f3569dfc837a4c0617a2ca5dccc3509f1be7a7a551092ac76f1",
+    "index_sha256": "f206119585fbf1b1268841a0cf9d1dc300d7b93fef18e6c347e752d7e14ea3fe",
+    "numerical_validation": "passed"
+  }
+}
