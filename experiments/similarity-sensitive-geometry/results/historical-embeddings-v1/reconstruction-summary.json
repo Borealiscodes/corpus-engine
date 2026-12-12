@@ -1,0 +1,40 @@
+{
+  "supplementary_run": "experiments/similarity-sensitive-geometry/results/historical-embeddings-v1/embeddings/historical-fulltext-v1/a06d020d0bf90e9a",
+  "historical_recoveries": 11,
+  "reproducibility_controls": 3,
+  "maximum_control_mean_distance": 2.220446049250313e-16,
+  "maximum_control_passage_distance": 2.220446049250313e-16,
+  "minimum_revision_mean_distance": 0.01848176228620113,
+  "median_revision_mean_distance": 0.033376002203006294,
+  "maximum_revision_mean_distance": 0.05937354308936682,
+  "embedding_execution": {
+    "run_identity": "a06d020d0bf90e9ae3804345b203bb054a1af96fd9ecb867f18e4e0459af718d",
+    "registry_population": 14,
+    "embedded_manuscripts": 14,
+    "fulltext_candidates": 14,
+    "source_statuses": {
+      "fulltext_candidate": 14
+    },
+    "representations": {
+      "pdf_fulltext": 14
+    },
+    "total_chunks": 37,
+    "total_words": 11921,
+    "total_source_tokens": 14487,
+    "manuscript_matrix_shape": [
+      14,
+      768
+    ],
+    "passage_matrix_shape": [
+      37,
+      768
+    ],
+    "cache_hits_current_invocation": 0,
+    "generated_vectors_current_invocation": 37,
+    "api_calls_current_invocation": 14,
+    "elapsed_seconds": 6.909216935004224,
+    "matrix_sha256": "9f25f7f914458f3569dfc837a4c0617a2ca5dccc3509f1be7a7a551092ac76f1",
+    "index_sha256": "f206119585fbf1b1268841a0cf9d1dc300d7b93fef18e6c347e752d7e14ea3fe",
+    "numerical_validation": "passed"
+  }
+}
