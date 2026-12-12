@@ -1,0 +1,121 @@
+
+R1-original
+  scale=0.01 baseline=1406.137478
+    isolated         records=  120 solves=   40 uncertified=   0
+    dense_distinct   records=  240 solves=   80 uncertified=   0
+    central          records=  360 solves=  120 uncertified=   0
+    random_42        records=  480 solves=  160 uncertified=   0
+  scale=0.1 baseline=793.830221
+    isolated         records=  600 solves=  200 uncertified=   0
+    dense_distinct   records=  720 solves=  240 uncertified=   0
+    central          records=  840 solves=  280 uncertified=   0
+    random_42        records=  960 solves=  320 uncertified=   0
+  scale=1 baseline=6.000221
+    isolated         records= 1080 solves=  360 uncertified=   0
+    dense_distinct   records= 1200 solves=  400 uncertified=   0
+    central          records= 1320 solves=  440 uncertified=   0
+    random_42        records= 1440 solves=  480 uncertified=   0
+
+R2-centred
+  scale=0.01 baseline=1406.947011
+    isolated         records=  120 solves=   40 uncertified=   0
+    dense_distinct   records=  240 solves=   80 uncertified=   0
+    central          records=  360 solves=  120 uncertified=   0
+    random_42        records=  480 solves=  160 uncertified=   0
+  scale=0.1 baseline=883.579832
+    isolated         records=  600 solves=  200 uncertified=   0
+    dense_distinct   records=  720 solves=  240 uncertified=   0
+    central          records=  840 solves=  280 uncertified=   0
+    random_42        records=  960 solves=  320 uncertified=   0
+  scale=1 baseline=2.645333
+    isolated         records= 1080 solves=  360 uncertified=   0
+    dense_distinct   records= 1200 solves=  400 uncertified=   0
+    central          records= 1320 solves=  440 uncertified=   0
+    random_42        records= 1440 solves=  480 uncertified=   0
+
+R3-pca200
+  scale=0.01 baseline=1404.040128
+    isolated         records=  120 solves=   40 uncertified=   0
+    dense_distinct   records=  240 solves=   80 uncertified=   0
+    central          records=  360 solves=  120 uncertified=   0
+    random_42        records=  480 solves=  160 uncertified=   0
+  scale=0.1 baseline=827.606228
+    isolated         records=  600 solves=  200 uncertified=   0
+    dense_distinct   records=  720 solves=  240 uncertified=   0
+    central          records=  840 solves=  280 uncertified=   0
+    random_42        records=  960 solves=  320 uncertified=   0
+  scale=1 baseline=2.640602
+    isolated         records= 1080 solves=  360 uncertified=   0
+    dense_distinct   records= 1200 solves=  400 uncertified=   0
+    central          records= 1320 solves=  440 uncertified=   0
+    random_42        records= 1440 solves=  480 uncertified=   0
+{
+  "experiment": "optimized-differentiation-v1",
+  "relative_gap_target": 1e-06,
+  "normalized_bandwidths": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "relative_parent_distances": [
+    0.0,
+    0.01,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "counts": [
+    1,
+    2,
+    10,
+    100
+  ],
+  "modes": [
+    "coherent",
+    "antipodal",
+    "orthogonal"
+  ],
+  "seeds": [
+    42,
+    137
+  ],
+  "targets": [
+    "isolated",
+    "dense_distinct",
+    "central",
+    "random_42"
+  ],
+  "representations": {
+    "R1-original": {
+      "population": 1414,
+      "input_sha256": "a524a80412e7f11473a67b442c64080814738682112d76a142fb8077184a1d76",
+      "records_sha256": "0319fa869ebd0448894c40a4a1587033f17a2a43ea42489941c7024141070d0b",
+      "records": 1440,
+      "numerical_solves": 480,
+      "uncertified_records": 0,
+      "maximum_relative_interval": 9.984053084277633e-07,
+      "monotonicity_violations": 0
+    },
+    "R2-centred": {
+      "population": 1414,
+      "input_sha256": "7d8eb9c64b7f4a47c39f59f3f6c9d4a8be7f19c08e5475faa5be6f834fa40717",
+      "records_sha256": "168034d93da4591d86e17490525bcb03aa33deda0b529ed4965501c9bdc1222f",
+      "records": 1440,
+      "numerical_solves": 480,
+      "uncertified_records": 0,
+      "maximum_relative_interval": 9.999382695191628e-07,
+      "monotonicity_violations": 0
+    },
+    "R3-pca200": {
+      "population": 1414,
+      "input_sha256": "e66ca78ca5062bc1d3f7f4543021d1c139a1b72012a6877eb6ebe1b8a8343717",
+      "records_sha256": "245b9385d66a9bb78dc11a69a9d3cf368c22a72ef11f8fb3d2b2838a2b1f8dc0",
+      "records": 1440,
+      "numerical_solves": 480,
+      "uncertified_records": 0,
+      "maximum_relative_interval": 9.979683663896566e-07,
+      "monotonicity_violations": 0
+    }
+  },
+  "elapsed_seconds": 259.714634191012
+}
