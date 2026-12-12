@@ -1,0 +1,102 @@
+
+R1-original
+  Population: 1425
+  Dimension: 768
+  Preceding median: 0.1664496134
+  Retrospective geometry preceding median: 0.1664496134
+  Mean distance change: 0.0000000000
+
+R2-centred
+  Population: 1425
+  Dimension: 768
+  Preceding median: 1.0159319888
+  Retrospective geometry preceding median: 0.9791517083
+  Mean distance change: 0.0640494406
+
+R3-pca200
+  Population: 1425
+  Dimension: 200
+  Preceding median: 1.0166278433
+  Retrospective geometry preceding median: 0.9778837800
+  Mean distance change: 0.0688830755
+
+{
+  "experiment": "preceding-geometry-v1",
+  "training_cutoff": "2026-08-29",
+  "training_population": 863,
+  "transformed_population": 1425,
+  "preprocessing_refitted_after_cutoff": false,
+  "source_geometry_sha256": "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286",
+  "chronology_sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+  "preprocessing_sha256": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+  "pca_dimensions": 200,
+  "pca_explained_variance_ratio": 0.964350785290351,
+  "representations": {
+    "R1-original": {
+      "population": 1425,
+      "dimension": 768,
+      "preceding_median": 0.16644961342152031,
+      "retrospective_preceding_median": 0.16644961342152031,
+      "absolute_bandwidths": [
+        0.001664496134215203,
+        0.016644961342152032,
+        0.052635989406653656,
+        0.16644961342152031
+      ],
+      "retrospective_geometry_preceding_bandwidths": [
+        0.001664496134215203,
+        0.016644961342152032,
+        0.052635989406653656,
+        0.16644961342152031
+      ],
+      "distance_mean_absolute_change": 0.0,
+      "distance_max_absolute_change": 0.0,
+      "geometry_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+      "retrospective_geometry_sha256": "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286"
+    },
+    "R2-centred": {
+      "population": 1425,
+      "dimension": 768,
+      "preceding_median": 1.0159319887781793,
+      "retrospective_preceding_median": 0.9791517082504086,
+      "absolute_bandwidths": [
+        0.010159319887781793,
+        0.10159319887781793,
+        0.3212659032363669,
+        1.0159319887781793
+      ],
+      "retrospective_geometry_preceding_bandwidths": [
+        0.009791517082504086,
+        0.09791517082504086,
+        0.3096349572915974,
+        0.9791517082504086
+      ],
+      "distance_mean_absolute_change": 0.06404944058311282,
+      "distance_max_absolute_change": 0.2977249585480468,
+      "geometry_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+      "retrospective_geometry_sha256": "8af6bfb6d8a1c991616c0bb8ea25b6d277702e479b60a56717e369280d502127"
+    },
+    "R3-pca200": {
+      "population": 1425,
+      "dimension": 200,
+      "preceding_median": 1.0166278432621592,
+      "retrospective_preceding_median": 0.9778837799537207,
+      "absolute_bandwidths": [
+        0.010166278432621592,
+        0.10166278432621592,
+        0.32148595174530864,
+        1.0166278432621592
+      ],
+      "retrospective_geometry_preceding_bandwidths": [
+        0.009778837799537208,
+        0.09778837799537207,
+        0.30923400315886623,
+        0.9778837799537207
+      ],
+      "distance_mean_absolute_change": 0.06888307554167167,
+      "distance_max_absolute_change": 0.3124779515106847,
+      "geometry_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34",
+      "retrospective_geometry_sha256": "8dc5e300c1d3e0d873ee34428a408032699c2564ceae0d25ba391c87be250592"
+    }
+  }
+}

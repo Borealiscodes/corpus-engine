@@ -1,0 +1,37 @@
+{
+  "experiment": "chronological-precision-v1",
+  "geometry_policy": "frozen_retrospective",
+  "bandwidth_policy": "original_absolute_bandwidth",
+  "precision_manifest_sha256": "a2f2f5b26582c511cf67a4b46093cbc839a206097686a968e296d5ed3aea2ba4",
+  "chronology_sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+  "correspondence_sha256": "232df9458a0e39654732ae197bfd4fa312b77c35cb9316cf7d1cdab20a85c778",
+  "records": 108,
+  "new_optimization_solves": 648,
+  "reused_optimization_solves": 0,
+  "uncertified": 0,
+  "bound_violations": 0,
+  "outputs": [
+    {
+      "representation": "R1-original",
+      "records": 36,
+      "geometry_sha256": "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286",
+      "primary_sha256": "4b2a1bf4fa39264c790b55a6f7f8e280577577e92e9e8274130db6bee9bfdf4f",
+      "output_sha256": "c0ef5ffe2063113a4bf122812c1231ef9efcdb7ca21c99ff13373f6c15892c1f"
+    },
+    {
+      "representation": "R2-centred",
+      "records": 36,
+      "geometry_sha256": "8af6bfb6d8a1c991616c0bb8ea25b6d277702e479b60a56717e369280d502127",
+      "primary_sha256": "c7f80e6eaa30450a0324fd92855edf2a9c5945939136d2fc8461560f96d931c2",
+      "output_sha256": "d2166b0ef6ebe3879b278bcba2aa975708a79cf3de757296a6beec939ece5c39"
+    },
+    {
+      "representation": "R3-pca200",
+      "records": 36,
+      "geometry_sha256": "8dc5e300c1d3e0d873ee34428a408032699c2564ceae0d25ba391c87be250592",
+      "primary_sha256": "e287300e1708c506d325439f6a2a01bb88dbf010fd1d155d9796244e428c3044",
+      "output_sha256": "fbc25a1ce382791f9395212e58492555976f612127a58924f18cb2764b219221"
+    }
+  ],
+  "elapsed_seconds": 76.93065176600066
+}

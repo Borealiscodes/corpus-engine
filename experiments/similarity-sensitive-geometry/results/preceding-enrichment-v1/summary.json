@@ -1,0 +1,34 @@
+{
+  "experiment": "preceding-enrichment-v1",
+  "training_population": 863,
+  "training_cutoff": "2026-08-29",
+  "calibration_sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+  "chronology_sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+  "correspondence_sha256": "232df9458a0e39654732ae197bfd4fa312b77c35cb9316cf7d1cdab20a85c778",
+  "optimization_solves": 640,
+  "reused_solves": 128,
+  "uncertified": 0,
+  "bound_violations": 0,
+  "records": 240,
+  "outputs": [
+    {
+      "representation": "R1-original",
+      "records": 80,
+      "primary_sha256": "4b2a1bf4fa39264c790b55a6f7f8e280577577e92e9e8274130db6bee9bfdf4f",
+      "output_sha256": "197c952f31993a61aa8b873ccb85178d79076599124b0405640026696e3c4a1e"
+    },
+    {
+      "representation": "R2-centred",
+      "records": 80,
+      "primary_sha256": "c7f80e6eaa30450a0324fd92855edf2a9c5945939136d2fc8461560f96d931c2",
+      "output_sha256": "535890148994832880f4d208173e21661053987867488297328b74ffcf44bc81"
+    },
+    {
+      "representation": "R3-pca200",
+      "records": 80,
+      "primary_sha256": "e287300e1708c506d325439f6a2a01bb88dbf010fd1d155d9796244e428c3044",
+      "output_sha256": "1cf8fc8d6f671c4a344c287ed8e5f8d01b89e9f3aeb4f25336383dc70c71a1df"
+    }
+  ],
+  "elapsed_seconds": 62.39663248800207
+}
