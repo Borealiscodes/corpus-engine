@@ -1,0 +1,1287 @@
+{
+  "experiment": "neighbourhood-heterogeneity-v1",
+  "population": 1414,
+  "source_sha256": "12b6db2d40b1de0ab5e25c5bdb80facd26f9a9e52ed77d09c25ee2f9bc059930",
+  "representations": {
+    "R1-original": {
+      "scale_matched": [
+        {
+          "setting": 0.005,
+          "density": 1.0010100191092813e-06,
+          "arithmetic_neighbourhood_size": 1.0014144271570014,
+          "harmonic_neighbourhood_size": 1.0007077140835103,
+          "density_lower_bound": 1412.002824858757,
+          "weight_sum": 1413.0,
+          "neighbourhood_heterogeneity": 1.0007062132764093,
+          "isolated_fraction": 0.9985855728429985,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.01,
+          "density": 3.0030300573278436e-06,
+          "arithmetic_neighbourhood_size": 1.0042432814710043,
+          "harmonic_neighbourhood_size": 1.0021261516654856,
+          "density_lower_bound": 1408.025352112676,
+          "weight_sum": 1411.0,
+          "neighbourhood_heterogeneity": 1.002112638016681,
+          "isolated_fraction": 0.9957567185289957,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.025,
+          "density": 1.701717032485778e-05,
+          "arithmetic_neighbourhood_size": 1.024045261669024,
+          "harmonic_neighbourhood_size": 1.012168933428776,
+          "density_lower_bound": 1380.7983425414363,
+          "weight_sum": 1397.0,
+          "neighbourhood_heterogeneity": 1.011733543530146,
+          "isolated_fraction": 0.9759547383309759,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.05,
+          "density": 3.803838072615269e-05,
+          "arithmetic_neighbourhood_size": 1.0537482319660538,
+          "harmonic_neighbourhood_size": 1.0276162790697674,
+          "density_lower_bound": 1341.876510067114,
+          "weight_sum": 1376.0,
+          "neighbourhood_heterogeneity": 1.0254296797632887,
+          "isolated_fraction": 0.9462517680339463,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.1,
+          "density": 8.00808015287425e-05,
+          "arithmetic_neighbourhood_size": 1.113154172560113,
+          "harmonic_neighbourhood_size": 1.0558542413381122,
+          "density_lower_bound": 1270.2642947903432,
+          "weight_sum": 1339.2,
+          "neighbourhood_heterogeneity": 1.0542687891743305,
+          "isolated_fraction": 0.8974540311173974,
+          "open_wedge_fraction": 0.3333333333333333
+        },
+        {
+          "setting": 0.15,
+          "density": 0.00017017170324857783,
+          "arithmetic_neighbourhood_size": 1.2404526166902405,
+          "harmonic_neighbourhood_size": 1.1077143459341094,
+          "density_lower_bound": 1139.9064994298744,
+          "weight_sum": 1276.502380952381,
+          "neighbourhood_heterogeneity": 1.119830776989889,
+          "isolated_fraction": 0.8210749646393211,
+          "open_wedge_fraction": 0.4791666666666667
+        },
+        {
+          "setting": 0.2,
+          "density": 0.00044645046852273947,
+          "arithmetic_neighbourhood_size": 1.6308345120226309,
+          "harmonic_neighbourhood_size": 1.2074354115619288,
+          "density_lower_bound": 867.040763226366,
+          "weight_sum": 1171.0771329547647,
+          "neighbourhood_heterogeneity": 1.350659833566581,
+          "isolated_fraction": 0.7121640735502122,
+          "open_wedge_fraction": 0.6513470681458003
+        },
+        {
+          "setting": 0.3,
+          "density": 0.003865900693800044,
+          "arithmetic_neighbourhood_size": 6.462517680339462,
+          "harmonic_neighbourhood_size": 1.8051661909173866,
+          "density_lower_bound": 218.80017509301817,
+          "weight_sum": 783.3073802924507,
+          "neighbourhood_heterogeneity": 3.5800125843566826,
+          "isolated_fraction": 0.3939179632248939,
+          "open_wedge_fraction": 0.6476181806144068
+        },
+        {
+          "setting": 0.5,
+          "density": 0.052389861370122456,
+          "arithmetic_neighbourhood_size": 75.02687411598303,
+          "harmonic_neighbourhood_size": 5.539935958684795,
+          "density_lower_bound": 18.846580197571825,
+          "weight_sum": 255.23760753647588,
+          "neighbourhood_heterogeneity": 13.542913614076278,
+          "isolated_fraction": 0.0983026874115983,
+          "open_wedge_fraction": 0.5166425594552502
+        },
+        {
+          "setting": 0.75,
+          "density": 0.2406287944536037,
+          "arithmetic_neighbourhood_size": 341.00848656294204,
+          "harmonic_neighbourhood_size": 21.01957751202628,
+          "density_lower_bound": 4.146524370263757,
+          "weight_sum": 67.27061945897745,
+          "neighbourhood_heterogeneity": 16.22337491644802,
+          "isolated_fraction": 0.02263083451202263,
+          "open_wedge_fraction": 0.35718545942701996
+        },
+        {
+          "setting": 1.0,
+          "density": 0.5000005005050095,
+          "arithmetic_neighbourhood_size": 707.5007072135785,
+          "harmonic_neighbourhood_size": 94.47958403017239,
+          "density_lower_bound": 1.998584574662687,
+          "weight_sum": 14.966196290072935,
+          "neighbourhood_heterogeneity": 7.4883977790126135,
+          "isolated_fraction": 0.002828854314002829,
+          "open_wedge_fraction": 0.21569905910249984
+        }
+      ],
+      "density_matched": [
+        {
+          "setting": 0.0001,
+          "density": 0.00010110201193003741,
+          "arithmetic_neighbourhood_size": 1.1428571428571428,
+          "harmonic_neighbourhood_size": 1.0711850710840636,
+          "density_lower_bound": 1237.25,
+          "weight_sum": 1320.0333333333333,
+          "neighbourhood_heterogeneity": 1.066909139893581,
+          "isolated_fraction": 0.8712871287128713,
+          "open_wedge_fraction": 0.4
+        },
+        {
+          "setting": 0.0005,
+          "density": 0.0005015060195737499,
+          "arithmetic_neighbourhood_size": 1.7086280056577086,
+          "harmonic_neighbourhood_size": 1.2250274595281485,
+          "density_lower_bound": 827.5645695364238,
+          "weight_sum": 1154.2598404648327,
+          "neighbourhood_heterogeneity": 1.394767106947816,
+          "isolated_fraction": 0.695898161244696,
+          "open_wedge_fraction": 0.664763458401305
+        },
+        {
+          "setting": 0.001,
+          "density": 0.0010010100191092813,
+          "arithmetic_neighbourhood_size": 2.4144271570014144,
+          "harmonic_neighbourhood_size": 1.3484454244852149,
+          "density_lower_bound": 585.6461628588166,
+          "weight_sum": 1048.6149267329906,
+          "neighbourhood_heterogeneity": 1.7905264189117263,
+          "isolated_fraction": 0.6004243281471005,
+          "open_wedge_fraction": 0.6442383583267561
+        },
+        {
+          "setting": 0.005,
+          "density": 0.005001046055469969,
+          "arithmetic_neighbourhood_size": 8.066478076379067,
+          "harmonic_neighbourhood_size": 1.9568001731982358,
+          "density_lower_bound": 175.2933543748904,
+          "weight_sum": 722.6082761884308,
+          "neighbourhood_heterogeneity": 4.1222799276407684,
+          "isolated_fraction": 0.3521923620933522,
+          "open_wedge_fraction": 0.638227700597074
+        },
+        {
+          "setting": 0.01,
+          "density": 0.01000109110092083,
+          "arithmetic_neighbourhood_size": 15.131541725601132,
+          "harmonic_neighbourhood_size": 2.5001889800072994,
+          "density_lower_bound": 93.44718638997944,
+          "weight_sum": 565.5572483948281,
+          "neighbourhood_heterogeneity": 6.052159195404883,
+          "isolated_fraction": 0.2567185289957567,
+          "open_wedge_fraction": 0.6064517086491086
+        },
+        {
+          "setting": 0.025,
+          "density": 0.025001226237273407,
+          "arithmetic_neighbourhood_size": 36.32673267326732,
+          "harmonic_neighbourhood_size": 3.6414049939450504,
+          "density_lower_bound": 38.92450258926139,
+          "weight_sum": 388.3116550757764,
+          "neighbourhood_heterogeneity": 9.97602099565185,
+          "isolated_fraction": 0.16548797736916548,
+          "open_wedge_fraction": 0.5631934243835359
+        },
+        {
+          "setting": 0.05,
+          "density": 0.05000145146452771,
+          "arithmetic_neighbourhood_size": 71.65205091937766,
+          "harmonic_neighbourhood_size": 5.337792061041577,
+          "density_lower_bound": 19.734257175569503,
+          "weight_sum": 264.90353761065813,
+          "neighbourhood_heterogeneity": 13.42353731655032,
+          "isolated_fraction": 0.10396039603960396,
+          "open_wedge_fraction": 0.52023876792591
+        },
+        {
+          "setting": 0.1,
+          "density": 0.1000009009090172,
+          "arithmetic_neighbourhood_size": 142.3012729844413,
+          "harmonic_neighbourhood_size": 8.868104745159172,
+          "density_lower_bound": 9.936664446807875,
+          "weight_sum": 159.44782347906516,
+          "neighbourhood_heterogeneity": 16.04641319354276,
+          "isolated_fraction": 0.057284299858557285,
+          "open_wedge_fraction": 0.4608243466247074
+        },
+        {
+          "setting": 0.25,
+          "density": 0.25000125126252387,
+          "arithmetic_neighbourhood_size": 354.25176803394623,
+          "harmonic_neighbourhood_size": 22.62511546857862,
+          "density_lower_bound": 3.991511483054908,
+          "weight_sum": 62.49691861081281,
+          "neighbourhood_heterogeneity": 15.657456799543194,
+          "isolated_fraction": 0.019094766619519095,
+          "open_wedge_fraction": 0.35149655917487715
+        },
+        {
+          "setting": 0.5,
+          "density": 0.5000005005050095,
+          "arithmetic_neighbourhood_size": 707.5007072135785,
+          "harmonic_neighbourhood_size": 94.47958403017239,
+          "density_lower_bound": 1.998584574662687,
+          "weight_sum": 14.966196290072935,
+          "neighbourhood_heterogeneity": 7.4883977790126135,
+          "isolated_fraction": 0.002828854314002829,
+          "open_wedge_fraction": 0.21569905910249984
+        }
+      ]
+    },
+    "R2-centred": {
+      "scale_matched": [
+        {
+          "setting": 0.005,
+          "density": 2.0020200382185626e-06,
+          "arithmetic_neighbourhood_size": 1.002828854314003,
+          "harmonic_neighbourhood_size": 1.001416430594901,
+          "density_lower_bound": 1410.0112834978843,
+          "weight_sum": 1412.0,
+          "neighbourhood_heterogeneity": 1.0014104259486365,
+          "isolated_fraction": 0.9971711456859972,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.01,
+          "density": 3.0030300573278436e-06,
+          "arithmetic_neighbourhood_size": 1.0042432814710043,
+          "harmonic_neighbourhood_size": 1.0021261516654856,
+          "density_lower_bound": 1408.025352112676,
+          "weight_sum": 1411.0,
+          "neighbourhood_heterogeneity": 1.002112638016681,
+          "isolated_fraction": 0.9957567185289957,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.025,
+          "density": 1.60161603057485e-05,
+          "arithmetic_neighbourhood_size": 1.0226308345120225,
+          "harmonic_neighbourhood_size": 1.011444921316166,
+          "density_lower_bound": 1382.7081604426005,
+          "weight_sum": 1398.0,
+          "neighbourhood_heterogeneity": 1.0110593399206558,
+          "isolated_fraction": 0.9773691654879774,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.05,
+          "density": 3.703737070704341e-05,
+          "arithmetic_neighbourhood_size": 1.0523338048090523,
+          "harmonic_neighbourhood_size": 1.02498429420577,
+          "density_lower_bound": 1343.6801075268818,
+          "weight_sum": 1379.5333333333333,
+          "neighbourhood_heterogeneity": 1.0266828582231833,
+          "isolated_fraction": 0.9526166902404526,
+          "open_wedge_fraction": 0.4
+        },
+        {
+          "setting": 0.1,
+          "density": 9.909999189181885e-05,
+          "arithmetic_neighbourhood_size": 1.14002828854314,
+          "harmonic_neighbourhood_size": 1.0645758045086906,
+          "density_lower_bound": 1240.320099255583,
+          "weight_sum": 1328.2285714285713,
+          "neighbourhood_heterogeneity": 1.0708756330125981,
+          "isolated_fraction": 0.8833097595473833,
+          "open_wedge_fraction": 0.16
+        },
+        {
+          "setting": 0.15,
+          "density": 0.00016917069322946852,
+          "arithmetic_neighbourhood_size": 1.239038189533239,
+          "harmonic_neighbourhood_size": 1.1041592825672377,
+          "density_lower_bound": 1141.2077625570778,
+          "weight_sum": 1280.6123376623377,
+          "neighbourhood_heterogeneity": 1.1221552986924128,
+          "isolated_fraction": 0.8253182461103253,
+          "open_wedge_fraction": 0.29245283018867924
+        },
+        {
+          "setting": 0.2,
+          "density": 0.00029129391556080087,
+          "arithmetic_neighbourhood_size": 1.4115983026874117,
+          "harmonic_neighbourhood_size": 1.1597199293057252,
+          "density_lower_bound": 1001.7014028056111,
+          "weight_sum": 1219.2598956598956,
+          "neighbourhood_heterogeneity": 1.2171889669365907,
+          "isolated_fraction": 0.7574257425742574,
+          "open_wedge_fraction": 0.3183856502242152
+        },
+        {
+          "setting": 0.3,
+          "density": 0.0009519605281729265,
+          "arithmetic_neighbourhood_size": 2.345120226308345,
+          "harmonic_neighbourhood_size": 1.4143519591231062,
+          "density_lower_bound": 602.9541616405307,
+          "weight_sum": 999.7511516699674,
+          "neighbourhood_heterogeneity": 1.6580881520907371,
+          "isolated_fraction": 0.545968882602546,
+          "open_wedge_fraction": 0.4468988954970263
+        },
+        {
+          "setting": 0.5,
+          "density": 0.011872979836655185,
+          "arithmetic_neighbourhood_size": 17.776520509193777,
+          "harmonic_neighbourhood_size": 5.614534528399599,
+          "density_lower_bound": 79.54312539783578,
+          "weight_sum": 251.84634502605067,
+          "neighbourhood_heterogeneity": 3.1661610449229713,
+          "isolated_fraction": 0.05091937765205092,
+          "open_wedge_fraction": 0.5221976838136277
+        },
+        {
+          "setting": 0.75,
+          "density": 0.1105065010595691,
+          "arithmetic_neighbourhood_size": 157.14568599717114,
+          "harmonic_neighbourhood_size": 120.39661862357728,
+          "density_lower_bound": 8.998019837626686,
+          "weight_sum": 11.744515885623853,
+          "neighbourhood_heterogeneity": 1.3052333844066721,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.49808450387925024
+        },
+        {
+          "setting": 1.0,
+          "density": 0.5000005005050095,
+          "arithmetic_neighbourhood_size": 707.5007072135785,
+          "harmonic_neighbourhood_size": 703.7691997589167,
+          "density_lower_bound": 1.998584574662687,
+          "weight_sum": 2.009181419823971,
+          "neighbourhood_heterogeneity": 1.0053021749970588,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.37315639444302523
+        }
+      ],
+      "density_matched": [
+        {
+          "setting": 0.0001,
+          "density": 0.00010110201193003741,
+          "arithmetic_neighbourhood_size": 1.1428571428571428,
+          "harmonic_neighbourhood_size": 1.0661812228014995,
+          "density_lower_bound": 1237.25,
+          "weight_sum": 1326.2285714285713,
+          "neighbourhood_heterogeneity": 1.071916404468435,
+          "isolated_fraction": 0.8804809052333805,
+          "open_wedge_fraction": 0.16
+        },
+        {
+          "setting": 0.0005,
+          "density": 0.0005015060195737499,
+          "arithmetic_neighbourhood_size": 1.7086280056577086,
+          "harmonic_neighbourhood_size": 1.255071925344442,
+          "density_lower_bound": 827.5645695364238,
+          "weight_sum": 1126.628658841159,
+          "neighbourhood_heterogeneity": 1.3613785562040936,
+          "isolated_fraction": 0.6584158415841584,
+          "open_wedge_fraction": 0.35739030023094687
+        },
+        {
+          "setting": 0.001,
+          "density": 0.0010010100191092813,
+          "arithmetic_neighbourhood_size": 2.4144271570014144,
+          "harmonic_neighbourhood_size": 1.436020248090631,
+          "density_lower_bound": 585.6461628588166,
+          "weight_sum": 984.6657816142149,
+          "neighbourhood_heterogeneity": 1.6813322515554345,
+          "isolated_fraction": 0.5311173974540311,
+          "open_wedge_fraction": 0.4598688319800125
+        },
+        {
+          "setting": 0.005,
+          "density": 0.005001046055469969,
+          "arithmetic_neighbourhood_size": 8.066478076379067,
+          "harmonic_neighbourhood_size": 2.8166752487046987,
+          "density_lower_bound": 175.2933543748904,
+          "weight_sum": 502.0103047556706,
+          "neighbourhood_heterogeneity": 2.863829644574251,
+          "isolated_fraction": 0.1775106082036775,
+          "open_wedge_fraction": 0.5325398437644278
+        },
+        {
+          "setting": 0.01,
+          "density": 0.01000109110092083,
+          "arithmetic_neighbourhood_size": 15.131541725601132,
+          "harmonic_neighbourhood_size": 4.7021850484084515,
+          "density_lower_bound": 93.44718638997944,
+          "weight_sum": 300.71126198629645,
+          "neighbourhood_heterogeneity": 3.2179809109645108,
+          "isolated_fraction": 0.07425742574257425,
+          "open_wedge_fraction": 0.5208065513771745
+        },
+        {
+          "setting": 0.025,
+          "density": 0.025001226237273407,
+          "arithmetic_neighbourhood_size": 36.32673267326732,
+          "harmonic_neighbourhood_size": 13.862031289278566,
+          "density_lower_bound": 38.92450258926139,
+          "weight_sum": 102.00525236829054,
+          "neighbourhood_heterogeneity": 2.620592315454073,
+          "isolated_fraction": 0.004243281471004243,
+          "open_wedge_fraction": 0.5092107671907933
+        },
+        {
+          "setting": 0.05,
+          "density": 0.05000145146452771,
+          "arithmetic_neighbourhood_size": 71.65205091937766,
+          "harmonic_neighbourhood_size": 38.21157960287605,
+          "density_lower_bound": 19.734257175569503,
+          "weight_sum": 37.004489599628414,
+          "neighbourhood_heterogeneity": 1.8751397263353295,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.5034879268522046
+        },
+        {
+          "setting": 0.1,
+          "density": 0.1000009009090172,
+          "arithmetic_neighbourhood_size": 142.3012729844413,
+          "harmonic_neighbourhood_size": 105.06185380948753,
+          "density_lower_bound": 9.936664446807875,
+          "weight_sum": 13.458738340597506,
+          "neighbourhood_heterogeneity": 1.3544523328370102,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.4988185228515719
+        },
+        {
+          "setting": 0.25,
+          "density": 0.25000125126252387,
+          "arithmetic_neighbourhood_size": 354.25176803394623,
+          "harmonic_neighbourhood_size": 334.8208841447786,
+          "density_lower_bound": 3.991511483054908,
+          "weight_sum": 4.223153533602694,
+          "neighbourhood_heterogeneity": 1.0580336675796054,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.47072858824861114
+        },
+        {
+          "setting": 0.5,
+          "density": 0.5000005005050095,
+          "arithmetic_neighbourhood_size": 707.5007072135785,
+          "harmonic_neighbourhood_size": 703.7691997589167,
+          "density_lower_bound": 1.998584574662687,
+          "weight_sum": 2.009181419823971,
+          "neighbourhood_heterogeneity": 1.0053021749970588,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.37315639444302523
+        }
+      ]
+    },
+    "R3-pca200": {
+      "scale_matched": [
+        {
+          "setting": 0.005,
+          "density": 2.0020200382185626e-06,
+          "arithmetic_neighbourhood_size": 1.002828854314003,
+          "harmonic_neighbourhood_size": 1.001416430594901,
+          "density_lower_bound": 1410.0112834978843,
+          "weight_sum": 1412.0,
+          "neighbourhood_heterogeneity": 1.0014104259486365,
+          "isolated_fraction": 0.9971711456859972,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.01,
+          "density": 4.004040076437125e-06,
+          "arithmetic_neighbourhood_size": 1.0056577086280056,
+          "harmonic_neighbourhood_size": 1.0028368794326241,
+          "density_lower_bound": 1406.0450070323488,
+          "weight_sum": 1410.0,
+          "neighbourhood_heterogeneity": 1.002812849480543,
+          "isolated_fraction": 0.9943422913719944,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.025,
+          "density": 1.9019190363076345e-05,
+          "arithmetic_neighbourhood_size": 1.0268741159830268,
+          "harmonic_neighbourhood_size": 1.0136200716845878,
+          "density_lower_bound": 1376.9944903581268,
+          "weight_sum": 1395.0,
+          "neighbourhood_heterogeneity": 1.0130759489365788,
+          "isolated_fraction": 0.9731258840169731,
+          "open_wedge_fraction": 0.0
+        },
+        {
+          "setting": 0.05,
+          "density": 5.1051510974573346e-05,
+          "arithmetic_neighbourhood_size": 1.072135785007072,
+          "harmonic_neighbourhood_size": 1.0354928477273837,
+          "density_lower_bound": 1318.8627968337732,
+          "weight_sum": 1365.5333333333333,
+          "neighbourhood_heterogeneity": 1.0353869535266316,
+          "isolated_fraction": 0.9328147100424328,
+          "open_wedge_fraction": 0.4
+        },
+        {
+          "setting": 0.1,
+          "density": 0.00012112221231222303,
+          "arithmetic_neighbourhood_size": 1.1711456859971712,
+          "harmonic_neighbourhood_size": 1.077752377795267,
+          "density_lower_bound": 1207.3647342995168,
+          "weight_sum": 1311.9896825396825,
+          "neighbourhood_heterogeneity": 1.086655627142254,
+          "isolated_fraction": 0.862093352192362,
+          "open_wedge_fraction": 0.25
+        },
+        {
+          "setting": 0.15,
+          "density": 0.00021421614408938618,
+          "arithmetic_neighbourhood_size": 1.3026874115983027,
+          "harmonic_neighbourhood_size": 1.1261900630623198,
+          "density_lower_bound": 1085.4484256243213,
+          "weight_sum": 1255.5607142857143,
+          "neighbourhood_heterogeneity": 1.1567207475228949,
+          "isolated_fraction": 0.7991513437057991,
+          "open_wedge_fraction": 0.28846153846153844
+        },
+        {
+          "setting": 0.2,
+          "density": 0.00038638986737618255,
+          "arithmetic_neighbourhood_size": 1.545968882602546,
+          "harmonic_neighbourhood_size": 1.2082180264041105,
+          "density_lower_bound": 914.636779505947,
+          "weight_sum": 1170.3185758685759,
+          "neighbourhood_heterogeneity": 1.2795446259013756,
+          "isolated_fraction": 0.7022630834512023,
+          "open_wedge_fraction": 0.3294460641399417
+        },
+        {
+          "setting": 0.3,
+          "density": 0.0013633756460268412,
+          "arithmetic_neighbourhood_size": 2.9264497878359266,
+          "harmonic_neighbourhood_size": 1.5605865504268426,
+          "density_lower_bound": 483.17931367810536,
+          "weight_sum": 906.0695798084706,
+          "neighbourhood_heterogeneity": 1.8752242783557893,
+          "isolated_fraction": 0.4625176803394625,
+          "open_wedge_fraction": 0.4963008094699278
+        },
+        {
+          "setting": 0.5,
+          "density": 0.015349487633021719,
+          "arithmetic_neighbourhood_size": 22.68882602545969,
+          "harmonic_neighbourhood_size": 7.698054636757348,
+          "density_lower_bound": 62.321426344990954,
+          "weight_sum": 183.68277009210982,
+          "neighbourhood_heterogeneity": 2.947345413362369,
+          "isolated_fraction": 0.024045261669024046,
+          "open_wedge_fraction": 0.5179505513915668
+        },
+        {
+          "setting": 0.75,
+          "density": 0.12188698396682253,
+          "arithmetic_neighbourhood_size": 173.22630834512023,
+          "harmonic_neighbourhood_size": 136.8866117284552,
+          "density_lower_bound": 8.162732401956381,
+          "weight_sum": 10.329717290431448,
+          "neighbourhood_heterogeneity": 1.265472979116123,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.49779741289531837
+        },
+        {
+          "setting": 1.0,
+          "density": 0.5000005005050095,
+          "arithmetic_neighbourhood_size": 707.5007072135785,
+          "harmonic_neighbourhood_size": 703.7721573323693,
+          "density_lower_bound": 1.998584574662687,
+          "weight_sum": 2.0091729763219557,
+          "neighbourhood_heterogeneity": 1.0052979502561485,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.3733544007010171
+        }
+      ],
+      "density_matched": [
+        {
+          "setting": 0.0001,
+          "density": 0.00010110201193003741,
+          "arithmetic_neighbourhood_size": 1.1428571428571428,
+          "harmonic_neighbourhood_size": 1.065846361481072,
+          "density_lower_bound": 1237.25,
+          "weight_sum": 1326.645238095238,
+          "neighbourhood_heterogeneity": 1.0722531728391498,
+          "isolated_fraction": 0.8811881188118812,
+          "open_wedge_fraction": 0.18181818181818182
+        },
+        {
+          "setting": 0.0005,
+          "density": 0.0005015060195737499,
+          "arithmetic_neighbourhood_size": 1.7086280056577086,
+          "harmonic_neighbourhood_size": 1.2551516553423474,
+          "density_lower_bound": 827.5645695364238,
+          "weight_sum": 1126.5570929070927,
+          "neighbourhood_heterogeneity": 1.3612920784394567,
+          "isolated_fraction": 0.6591230551626591,
+          "open_wedge_fraction": 0.3498233215547703
+        },
+        {
+          "setting": 0.001,
+          "density": 0.0010010100191092813,
+          "arithmetic_neighbourhood_size": 2.4144271570014144,
+          "harmonic_neighbourhood_size": 1.439982937129948,
+          "density_lower_bound": 585.6461628588166,
+          "weight_sum": 981.9560798534634,
+          "neighbourhood_heterogeneity": 1.6767053933386504,
+          "isolated_fraction": 0.5282885431400283,
+          "open_wedge_fraction": 0.45616
+        },
+        {
+          "setting": 0.005,
+          "density": 0.005001046055469969,
+          "arithmetic_neighbourhood_size": 8.066478076379067,
+          "harmonic_neighbourhood_size": 2.865289340948946,
+          "density_lower_bound": 175.2933543748904,
+          "weight_sum": 493.4929187750728,
+          "neighbourhood_heterogeneity": 2.815240318350382,
+          "isolated_fraction": 0.16831683168316833,
+          "open_wedge_fraction": 0.5341732550579056
+        },
+        {
+          "setting": 0.01,
+          "density": 0.01000109110092083,
+          "arithmetic_neighbourhood_size": 15.131541725601132,
+          "harmonic_neighbourhood_size": 4.9026662305423905,
+          "density_lower_bound": 93.44718638997944,
+          "weight_sum": 288.41449397291865,
+          "neighbourhood_heterogeneity": 3.0863903464068985,
+          "isolated_fraction": 0.06294200848656294,
+          "open_wedge_fraction": 0.5213071331054038
+        },
+        {
+          "setting": 0.025,
+          "density": 0.025001226237273407,
+          "arithmetic_neighbourhood_size": 36.32673267326732,
+          "harmonic_neighbourhood_size": 14.568571883564795,
+          "density_lower_bound": 38.92450258926139,
+          "weight_sum": 97.05824368380075,
+          "neighbourhood_heterogeneity": 2.4934999095037247,
+          "isolated_fraction": 0.002828854314002829,
+          "open_wedge_fraction": 0.510211226074889
+        },
+        {
+          "setting": 0.05,
+          "density": 0.05000145146452771,
+          "arithmetic_neighbourhood_size": 71.65205091937766,
+          "harmonic_neighbourhood_size": 39.172269914801625,
+          "density_lower_bound": 19.734257175569503,
+          "weight_sum": 36.09696356824362,
+          "neighbourhood_heterogeneity": 1.8291523844601927,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.5044406566963487
+        },
+        {
+          "setting": 0.1,
+          "density": 0.1000009009090172,
+          "arithmetic_neighbourhood_size": 142.3012729844413,
+          "harmonic_neighbourhood_size": 105.42399496108499,
+          "density_lower_bound": 9.936664446807875,
+          "weight_sum": 13.412506332376683,
+          "neighbourhood_heterogeneity": 1.3497996640799732,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.4994990172618206
+        },
+        {
+          "setting": 0.25,
+          "density": 0.25000125126252387,
+          "arithmetic_neighbourhood_size": 354.25176803394623,
+          "harmonic_neighbourhood_size": 334.61843914230576,
+          "density_lower_bound": 3.991511483054908,
+          "weight_sum": 4.225708552177716,
+          "neighbourhood_heterogeneity": 1.058673780625971,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.4709667483329412
+        },
+        {
+          "setting": 0.5,
+          "density": 0.5000005005050095,
+          "arithmetic_neighbourhood_size": 707.5007072135785,
+          "harmonic_neighbourhood_size": 703.7721573323693,
+          "density_lower_bound": 1.998584574662687,
+          "weight_sum": 2.0091729763219557,
+          "neighbourhood_heterogeneity": 1.0052979502561485,
+          "isolated_fraction": 0.0,
+          "open_wedge_fraction": 0.3733544007010171
+        }
+      ]
+    }
+  },
+  "cross_representation": [
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.005,
+      "intersection": 1,
+      "union": 2,
+      "edge_jaccard": 0.5
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.01,
+      "intersection": 3,
+      "union": 3,
+      "edge_jaccard": 1.0
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.025,
+      "intersection": 10,
+      "union": 23,
+      "edge_jaccard": 0.43478260869565216
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.05,
+      "intersection": 32,
+      "union": 43,
+      "edge_jaccard": 0.7441860465116279
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.1,
+      "intersection": 65,
+      "union": 114,
+      "edge_jaccard": 0.5701754385964912
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.15,
+      "intersection": 117,
+      "union": 222,
+      "edge_jaccard": 0.527027027027027
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.2,
+      "intersection": 187,
+      "union": 550,
+      "edge_jaccard": 0.34
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.3,
+      "intersection": 679,
+      "union": 4134,
+      "edge_jaccard": 0.16424770198355104
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.5,
+      "intersection": 9118,
+      "union": 55080,
+      "edge_jaccard": 0.16554103122730573
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 0.75,
+      "intersection": 85835,
+      "union": 264946,
+      "edge_jaccard": 0.3239716772474391
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "scale_matched",
+      "setting": 1.0,
+      "intersection": 349456,
+      "union": 649536,
+      "edge_jaccard": 0.5380086708050055
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.0001,
+      "intersection": 75,
+      "union": 127,
+      "edge_jaccard": 0.5905511811023622
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.0005,
+      "intersection": 249,
+      "union": 753,
+      "edge_jaccard": 0.33067729083665337
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.001,
+      "intersection": 422,
+      "union": 1578,
+      "edge_jaccard": 0.2674271229404309
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.005,
+      "intersection": 1969,
+      "union": 8023,
+      "edge_jaccard": 0.24541941916988658
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.01,
+      "intersection": 4079,
+      "union": 15903,
+      "edge_jaccard": 0.25649248569452304
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.025,
+      "intersection": 10976,
+      "union": 38976,
+      "edge_jaccard": 0.28160919540229884
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.05,
+      "intersection": 23907,
+      "union": 75995,
+      "edge_jaccard": 0.31458648595302324
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.1,
+      "intersection": 52953,
+      "union": 146847,
+      "edge_jaccard": 0.3605998079633905
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.25,
+      "intersection": 152635,
+      "union": 346863,
+      "edge_jaccard": 0.44004405197441065
+    },
+    {
+      "a": "R1-original",
+      "b": "R2-centred",
+      "condition": "density_matched",
+      "setting": 0.5,
+      "intersection": 349456,
+      "union": 649536,
+      "edge_jaccard": 0.5380086708050055
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.005,
+      "intersection": 1,
+      "union": 2,
+      "edge_jaccard": 0.5
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.01,
+      "intersection": 3,
+      "union": 4,
+      "edge_jaccard": 0.75
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.025,
+      "intersection": 11,
+      "union": 25,
+      "edge_jaccard": 0.44
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.05,
+      "intersection": 36,
+      "union": 53,
+      "edge_jaccard": 0.6792452830188679
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.1,
+      "intersection": 68,
+      "union": 133,
+      "edge_jaccard": 0.5112781954887218
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.15,
+      "intersection": 121,
+      "union": 263,
+      "edge_jaccard": 0.4600760456273764
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.2,
+      "intersection": 214,
+      "union": 618,
+      "edge_jaccard": 0.34627831715210355
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.3,
+      "intersection": 851,
+      "union": 4373,
+      "edge_jaccard": 0.1946032471987194
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.5,
+      "intersection": 11175,
+      "union": 56496,
+      "edge_jaccard": 0.1978016142735769
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.75,
+      "intersection": 92782,
+      "union": 269368,
+      "edge_jaccard": 0.344443289477592
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 1.0,
+      "intersection": 349425,
+      "union": 649567,
+      "edge_jaccard": 0.5379352707264994
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.0001,
+      "intersection": 73,
+      "union": 129,
+      "edge_jaccard": 0.5658914728682171
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.0005,
+      "intersection": 247,
+      "union": 755,
+      "edge_jaccard": 0.3271523178807947
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.001,
+      "intersection": 418,
+      "union": 1582,
+      "edge_jaccard": 0.26422250316055623
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.005,
+      "intersection": 1971,
+      "union": 8021,
+      "edge_jaccard": 0.24572995885799775
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.01,
+      "intersection": 4095,
+      "union": 15887,
+      "edge_jaccard": 0.25775791527664127
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.025,
+      "intersection": 11001,
+      "union": 38951,
+      "edge_jaccard": 0.282431773253575
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.05,
+      "intersection": 24015,
+      "union": 75887,
+      "edge_jaccard": 0.3164573642389342
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.1,
+      "intersection": 53208,
+      "union": 146592,
+      "edge_jaccard": 0.36296660117878193
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.25,
+      "intersection": 152979,
+      "union": 346519,
+      "edge_jaccard": 0.44147362770872595
+    },
+    {
+      "a": "R1-original",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.5,
+      "intersection": 349425,
+      "union": 649567,
+      "edge_jaccard": 0.5379352707264994
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.005,
+      "intersection": 2,
+      "union": 2,
+      "edge_jaccard": 1.0
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.01,
+      "intersection": 3,
+      "union": 4,
+      "edge_jaccard": 0.75
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.025,
+      "intersection": 16,
+      "union": 19,
+      "edge_jaccard": 0.8421052631578947
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.05,
+      "intersection": 37,
+      "union": 51,
+      "edge_jaccard": 0.7254901960784313
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.1,
+      "intersection": 99,
+      "union": 121,
+      "edge_jaccard": 0.8181818181818182
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.15,
+      "intersection": 169,
+      "union": 214,
+      "edge_jaccard": 0.7897196261682243
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.2,
+      "intersection": 291,
+      "union": 386,
+      "edge_jaccard": 0.7538860103626943
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.3,
+      "intersection": 951,
+      "union": 1362,
+      "edge_jaccard": 0.698237885462555
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.5,
+      "intersection": 11861,
+      "union": 15334,
+      "edge_jaccard": 0.7735098473979393
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 0.75,
+      "intersection": 110395,
+      "union": 121764,
+      "edge_jaccard": 0.906630859695805
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "scale_matched",
+      "setting": 1.0,
+      "intersection": 496800,
+      "union": 502192,
+      "edge_jaccard": 0.9892630706980597
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.0001,
+      "intersection": 98,
+      "union": 104,
+      "edge_jaccard": 0.9423076923076923
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.0005,
+      "intersection": 488,
+      "union": 514,
+      "edge_jaccard": 0.9494163424124513
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.001,
+      "intersection": 966,
+      "union": 1034,
+      "edge_jaccard": 0.9342359767891683
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.005,
+      "intersection": 4850,
+      "union": 5142,
+      "edge_jaccard": 0.9432127576818359
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.01,
+      "intersection": 9738,
+      "union": 10244,
+      "edge_jaccard": 0.9506052323311207
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.025,
+      "intersection": 24465,
+      "union": 25487,
+      "edge_jaccard": 0.959901126064268
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.05,
+      "intersection": 49090,
+      "union": 50812,
+      "edge_jaccard": 0.9661103676296938
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.1,
+      "intersection": 98561,
+      "union": 101239,
+      "edge_jaccard": 0.9735477434585486
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.25,
+      "intersection": 247531,
+      "union": 251967,
+      "edge_jaccard": 0.9823945199172908
+    },
+    {
+      "a": "R2-centred",
+      "b": "R3-pca200",
+      "condition": "density_matched",
+      "setting": 0.5,
+      "intersection": 496800,
+      "union": 502192,
+      "edge_jaccard": 0.9892630706980597
+    }
+  ]
+}
