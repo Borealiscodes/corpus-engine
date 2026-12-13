@@ -108,7 +108,10 @@ export class FloorRenderer {
         return this.textures.get(kind);
     }
 
-    render(ctx,player,fov,atmosphere={}) {
+    render(
+        ctx,player,fov,atmosphere={},
+        planeHeight=0.625
+    ) {
         const W=ctx.canvas.width;
         const H=ctx.canvas.height;
 
@@ -144,7 +147,7 @@ export class FloorRenderer {
         const rightY=directionX*plane;
 
         const focal=width/(2*plane);
-        const eyeHeight=0.625;
+        const eyeHeight=planeHeight;
 
         for(let y=0;y<height;y++) {
             const distance=eyeHeight*focal/(y+0.5);

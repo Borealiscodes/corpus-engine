@@ -1,3 +1,4 @@
+import {objectHeight} from "./js/geometry.js";
 import {browseShelf} from "./js/shelf-reader.js";
 import {Discovery} from "./js/discovery.js";
 import {ArchiveSession} from "./js/session.js";
@@ -153,9 +154,15 @@ function render() {
     }
 
     // Draw distant labels before nearer labels.
-    visible.sort(
-        (a,b) => b.projection.depth-a.projection.depth
-    );
+    visible.sort((a,b)=>{
+        if (a.obj === target) return -1;
+        if (b.obj === target) return 1;
+
+        return a.projection.depth -
+               b.projection.depth;
+    });
+
+    const occupiedLabels=[];
 
     for (const {obj, projection:p} of visible) {
         const door=obj.type==="door";
@@ -176,12 +183,39 @@ function render() {
             ? `bold ${fontSize}px Georgia`
             : `${fontSize}px Georgia`;
 
+        const elevation=objectHeight(obj);
+
         const y=Math.max(
-            28,H/2-p.scale*0.65-8
+            28,
+            H/2 -
+            p.scale*(
+                elevation -
+                renderer.geometry.eyeHeight
+            ) - 10
         );
 
         const width=ctx.measureText(label).width+20;
         const height=fontSize+12;
+
+        const bounds={
+            left:p.x-width/2,
+            right:p.x+width/2,
+            top:y-height/2,
+            bottom:y+height/2
+        };
+
+        const overlaps=occupiedLabels.some(other=>
+            bounds.left < other.right+4 &&
+            bounds.right > other.left-4 &&
+            bounds.top < other.bottom+4 &&
+            bounds.bottom > other.top-4
+        );
+
+        if (overlaps && !selected)
+            continue;
+
+        occupiedLabels.push(bounds);
+
 
         ctx.fillStyle=door
             ? "#14291fed"

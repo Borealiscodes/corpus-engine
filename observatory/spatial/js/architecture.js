@@ -1,3 +1,4 @@
+import {verticalGeometry} from "./geometry.js";
 import {composeShelves} from "./collections.js";
 import {furnish} from "./furniture.js";
 import {extendShelving} from "./shelving.js";
@@ -207,7 +208,8 @@ export function buildArchitecture(
     const kind=classify(room);
     const style={
         ...STYLES[kind],
-        ...architecturalIdentity(room,kind)
+        ...architecturalIdentity(room,kind),
+        ...verticalGeometry(kind)
     };
     const seed=hash(room.id);
 
