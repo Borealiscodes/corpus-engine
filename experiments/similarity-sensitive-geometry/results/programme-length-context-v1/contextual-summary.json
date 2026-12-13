@@ -1,0 +1,1966 @@
+[
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "family": "contiguous",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.24028328314518607,
+            "lower": 0.24012172457396447,
+            "upper": 0.24059697717877954,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.2218359923792832,
+          "maximum_estimate": 0.26581891801458823,
+          "minimum_lower_bound": 0.22167443380806162,
+          "maximum_upper_bound": 0.26589854455642126,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.004562450817954932,
+            "lower": 0.004559367607791956,
+            "upper": 0.004568418705618299,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.004212177358468818,
+          "maximum_estimate": 0.005047316334489875,
+          "minimum_lower_bound": 0.004209095344343884,
+          "maximum_upper_bound": 0.0050488410078635615,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.24117529733655374,
+            "lower": 0.24101373876533216,
+            "upper": 0.24133690947496692,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.24117529733655374,
+          "maximum_estimate": 0.24117529733655374,
+          "minimum_lower_bound": 0.24101373876533216,
+          "maximum_upper_bound": 0.2413369094749669,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.0008920141913677067,
+            "lower": 0.0005783201577742152,
+            "upper": 0.0010536263297808547,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.024643620678034495,
+          "maximum_estimate": 0.019339304957270542,
+          "minimum_lower_bound": -0.024723247219867517,
+          "maximum_upper_bound": 0.01950091709568369,
+          "classifications": {
+            "negative": 2,
+            "positive": 3
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.25498079462377066,
+            "lower": 0.2543483069498734,
+            "upper": 0.2553355505838454,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.23697564352710287,
+          "maximum_estimate": 0.282006524579856,
+          "minimum_lower_bound": 0.23634315585320564,
+          "maximum_upper_bound": 0.28212897415119187,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.0048449665307060625,
+            "lower": 0.004832910172630197,
+            "upper": 0.004851762145416028,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.004502845256151338,
+          "maximum_estimate": 0.005358490528850066,
+          "minimum_lower_bound": 0.004490791607193948,
+          "maximum_upper_bound": 0.00536087776959333,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.24748883490281062,
+            "lower": 0.2468563472289134,
+            "upper": 0.2481215636773868,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.2474888349028106,
+          "maximum_estimate": 0.2474888349028106,
+          "minimum_lower_bound": 0.24685634722891336,
+          "maximum_upper_bound": 0.2481215636773868,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": -0.007491959720960041,
+            "lower": -0.007846715681034767,
+            "upper": -0.0068592309463838316,
+            "classification": "negative"
+          },
+          "minimum_estimate": -0.03451768967704538,
+          "maximum_estimate": 0.01051319137570772,
+          "minimum_lower_bound": -0.034640139248381274,
+          "maximum_upper_bound": 0.011145920150283928,
+          "classifications": {
+            "negative": 3,
+            "positive": 2
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": 0.014697511478584602,
+          "lower": 0.013751329771093881,
+          "upper": 0.015213826009880905,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.013617655099096737,
+        "maximum_estimate": 0.016187606565267743,
+        "minimum_lower_bound": 0.012554167980397324,
+        "maximum_upper_bound": 0.01647161470782521,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": 0.0002825157127511302,
+          "lower": 0.00026449146701189774,
+          "upper": 0.0002923945376240722,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.00026210684731323153,
+        "maximum_estimate": 0.00031117419436019114,
+        "minimum_lower_bound": 0.00024157342786146688,
+        "maximum_upper_bound": 0.0003166463008803175,
+        "classifications": {
+          "positive": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "family": "distributed",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.22077941818772617,
+            "lower": 0.22061785961650457,
+            "upper": 0.22111976612861783,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.19554049070166002,
+          "maximum_estimate": 0.24427897175053204,
+          "minimum_lower_bound": 0.19537893213043844,
+          "maximum_upper_bound": 0.24444783666785952,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.004192115339499372,
+            "lower": 0.00418903339387788,
+            "upper": 0.004198588392959317,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.003712883643287156,
+          "maximum_estimate": 0.004638320152297009,
+          "minimum_lower_bound": 0.003709803334042399,
+          "maximum_upper_bound": 0.004641538238244631,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.24117529733655374,
+            "lower": 0.24101373876533216,
+            "upper": 0.24133690947496692,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.24117529733655374,
+          "maximum_estimate": 0.24117529733655374,
+          "minimum_lower_bound": 0.24101373876533216,
+          "maximum_upper_bound": 0.2413369094749669,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.020395879148827588,
+            "lower": 0.02005553120793593,
+            "upper": 0.02055749128724074,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.003103674413978297,
+          "maximum_estimate": 0.04563480663489372,
+          "minimum_lower_bound": -0.0032725393313057793,
+          "maximum_upper_bound": 0.04579641877330687,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.2273585111811599,
+            "lower": 0.22672602350726268,
+            "upper": 0.22787639408163615,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.20105056020577194,
+          "maximum_estimate": 0.2508891148094108,
+          "minimum_lower_bound": 0.2004180725318747,
+          "maximum_upper_bound": 0.2510418825463603,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.004320107240897225,
+            "lower": 0.004308055038967454,
+            "upper": 0.0043299965872795184,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0038202219763804127,
+          "maximum_estimate": 0.004767219295726307,
+          "minimum_lower_bound": 0.0038081737328376423,
+          "maximum_upper_bound": 0.004770175950302895,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.24748883490281062,
+            "lower": 0.2468563472289134,
+            "upper": 0.2481215636773868,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.2474888349028106,
+          "maximum_estimate": 0.2474888349028106,
+          "minimum_lower_bound": 0.24685634722891336,
+          "maximum_upper_bound": 0.2481215636773868,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.02013032372165071,
+            "lower": 0.01961244082117446,
+            "upper": 0.020763052496226918,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.00340027990660019,
+          "maximum_estimate": 0.04643827469703865,
+          "minimum_lower_bound": -0.0035530476435496894,
+          "maximum_upper_bound": 0.04707100347161486,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": 0.0065790929934337345,
+          "lower": 0.005606257378644841,
+          "upper": 0.007258534465131561,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.005510069504111925,
+        "maximum_estimate": 0.007574347613626742,
+        "minimum_lower_bound": 0.0046112451731232795,
+        "maximum_upper_bound": 0.008308249747756236,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": 0.00012799190139785286,
+          "lower": 0.00010946664600813786,
+          "upper": 0.00014096319340163805,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.00010733833309325676,
+        "maximum_estimate": 0.00014708219963103456,
+        "minimum_lower_bound": 9.022356038472946e-05,
+        "maximum_upper_bound": 0.00016109224850174159,
+        "classifications": {
+          "positive": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "family": "contiguous",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 5.762537747413367,
+            "lower": 5.762463858074559,
+            "upper": 5.7626056898505995,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.092368338320114,
+          "maximum_estimate": 6.042700752759927,
+          "minimum_lower_bound": 5.092294448981306,
+          "maximum_upper_bound": 6.042771178978867,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.40319720927906694,
+            "lower": 0.40319109999797853,
+            "upper": 0.4032025789334578,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.35630633457514144,
+          "maximum_estimate": 0.42279984736151144,
+          "minimum_lower_bound": 0.35630033453856796,
+          "maximum_upper_bound": 0.4228054207422646,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 6.592638438290379,
+            "lower": 6.592564548951572,
+            "upper": 6.592705294736817,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.592638438290379,
+          "maximum_estimate": 6.592638438290379,
+          "minimum_lower_bound": 6.592564548951572,
+          "maximum_upper_bound": 6.592705294736817,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.830100690877012,
+            "lower": 0.8300327484397798,
+            "upper": 0.8301675473234498,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.5499376855304519,
+          "maximum_estimate": 1.5002700999702654,
+          "minimum_lower_bound": 0.5498672593115117,
+          "maximum_upper_bound": 1.500336956416703,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 4.8415917592025215,
+            "lower": 4.841488232426278,
+            "upper": 4.8416633339125195,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.187308757297345,
+          "maximum_estimate": 5.080738113953004,
+          "minimum_lower_bound": 4.187205230521101,
+          "maximum_upper_bound": 5.080807957022245,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.41374483164319703,
+            "lower": 0.4137323662840855,
+            "upper": 0.41375293345637565,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.3578321847423662,
+          "maximum_estimate": 0.43418140977811615,
+          "minimum_lower_bound": 0.3578202083685379,
+          "maximum_upper_bound": 0.43418946167156863,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 5.570587338938239,
+            "lower": 5.570483812161996,
+            "upper": 5.570680472685211,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.570587338938239,
+          "maximum_estimate": 5.570587338938239,
+          "minimum_lower_bound": 5.570483812161996,
+          "maximum_upper_bound": 5.570680472685211,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.7289955797357182,
+            "lower": 0.7289240050257205,
+            "upper": 0.7290887134826904,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.4898492249852353,
+          "maximum_estimate": 1.3832785816408943,
+          "minimum_lower_bound": 0.48977938191599435,
+          "maximum_upper_bound": 1.3833717153878666,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -0.9209459882108462,
+          "lower": -0.9211174574243217,
+          "upper": -0.9208005241620414,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.9619626388069236,
+        "maximum_estimate": -0.8835587173549015,
+        "minimum_lower_bound": -0.962136591802107,
+        "maximum_upper_bound": -0.883414344387333,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": 0.010547622364130116,
+          "lower": 0.01052978735062765,
+          "upper": 0.010561833458397108,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.0015258501672247848,
+        "maximum_estimate": 0.016135715860853328,
+        "minimum_lower_bound": 0.00150793563342827,
+        "maximum_upper_bound": 0.016149937592185526,
+        "classifications": {
+          "positive": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "family": "distributed",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 3.640912940357225,
+            "lower": 3.6408390510184176,
+            "upper": 3.6409771154908044,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.053154726820466,
+          "maximum_estimate": 4.306709306496174,
+          "minimum_lower_bound": 3.0530808374816587,
+          "maximum_upper_bound": 4.306762309805563,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.25474990379698936,
+            "lower": 0.2547441403625925,
+            "upper": 0.2547547831338179,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.21362523237331918,
+          "maximum_estimate": 0.3013348024201465,
+          "minimum_lower_bound": 0.21361956474956376,
+          "maximum_upper_bound": 0.30133897122710107,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 6.592638438290379,
+            "lower": 6.592564548951572,
+            "upper": 6.592705294736817,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.592638438290379,
+          "maximum_estimate": 6.592638438290379,
+          "minimum_lower_bound": 6.592564548951572,
+          "maximum_upper_bound": 6.592705294736817,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 2.951725497933154,
+            "lower": 2.9516613227995747,
+            "upper": 2.951792354379592,
+            "classification": "positive"
+          },
+          "minimum_estimate": 2.285929131794205,
+          "maximum_estimate": 3.539483711469913,
+          "minimum_lower_bound": 2.2858761284848157,
+          "maximum_upper_bound": 3.5395505679163506,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 2.6505355562133306,
+            "lower": 2.650432029437087,
+            "upper": 2.650636962230675,
+            "classification": "positive"
+          },
+          "minimum_estimate": 2.114969582464454,
+          "maximum_estimate": 3.3001425616791096,
+          "minimum_lower_bound": 2.1148660556882106,
+          "maximum_upper_bound": 3.300248945429061,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.22650513343785622,
+            "lower": 0.2264943055876434,
+            "upper": 0.22651488610724912,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.18073761220449794,
+          "maximum_estimate": 0.2820181866811042,
+          "minimum_lower_bound": 0.1807271846151487,
+          "maximum_upper_bound": 0.2820286310994164,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 5.570587338938239,
+            "lower": 5.570483812161996,
+            "upper": 5.570680472685211,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.570587338938239,
+          "maximum_estimate": 5.570587338938239,
+          "minimum_lower_bound": 5.570483812161996,
+          "maximum_upper_bound": 5.570680472685211,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 2.920051782724909,
+            "lower": 2.919950376707564,
+            "upper": 2.920144916471881,
+            "classification": "positive"
+          },
+          "minimum_estimate": 2.2704447772591294,
+          "maximum_estimate": 3.455617756473785,
+          "minimum_lower_bound": 2.270338393509178,
+          "maximum_upper_bound": 3.4557108902207574,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -0.9903773841438949,
+          "lower": -0.9905450860537174,
+          "upper": -0.9902020887877427,
+          "classification": "negative"
+        },
+        "minimum_estimate": -1.0080184430283907,
+        "maximum_estimate": -0.9381851443560123,
+        "minimum_lower_bound": -1.0081996544042369,
+        "maximum_upper_bound": -0.9380169266331109,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": -0.028244770359133146,
+          "lower": -0.028260477546174497,
+          "upper": -0.028229254255343415,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.03288762016882124,
+        "maximum_estimate": -0.01931661573904231,
+        "minimum_lower_bound": -0.03290236239623262,
+        "maximum_upper_bound": -0.01930029935466937,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "family": "contiguous",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 3.1095161559045446,
+            "lower": 3.109300855758875,
+            "upper": 3.109758777950879,
+            "classification": "positive"
+          },
+          "minimum_estimate": 2.7872554923076223,
+          "maximum_estimate": 3.579180348605064,
+          "minimum_lower_bound": 2.787040192161953,
+          "maximum_upper_bound": 3.57939221846334,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.10309417987538444,
+            "lower": 0.10308619739192694,
+            "upper": 0.1031029754573338,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.09240981705046858,
+          "maximum_estimate": 0.11866562004023208,
+          "minimum_lower_bound": 0.09240192207721232,
+          "maximum_upper_bound": 0.11867350955612505,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 4.344879244884737,
+            "lower": 4.344663944739068,
+            "upper": 4.345105045046125,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.344879244884737,
+          "maximum_estimate": 4.344879244884737,
+          "minimum_lower_bound": 4.344663944739068,
+          "maximum_upper_bound": 4.345105045046125,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 1.2353630889801934,
+            "lower": 1.2351204669338587,
+            "upper": 1.2355888891415816,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.7656988962796731,
+          "maximum_estimate": 1.5576237525771148,
+          "minimum_lower_bound": 0.7654870264213969,
+          "maximum_upper_bound": 1.557849552738503,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 1.8555406746067091,
+            "lower": 1.854992498557658,
+            "upper": 1.8558518495741512,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.5324370168751784,
+          "maximum_estimate": 2.2365275960229383,
+          "minimum_lower_bound": 1.5318888408261273,
+          "maximum_upper_bound": 2.237064547990258,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.07086364823648007,
+            "lower": 0.07084106921684817,
+            "upper": 0.07087699736156097,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0585242237987699,
+          "maximum_estimate": 0.0854136516675078,
+          "minimum_lower_bound": 0.05850193113441741,
+          "maximum_upper_bound": 0.08543592426406768,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 2.894611180113543,
+            "lower": 2.894063004064492,
+            "upper": 2.8951593505479423,
+            "classification": "positive"
+          },
+          "minimum_estimate": 2.894611180113543,
+          "maximum_estimate": 2.894611180113543,
+          "minimum_lower_bound": 2.894063004064492,
+          "maximum_upper_bound": 2.8951593505479423,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 1.0390705055068339,
+            "lower": 1.038759330539392,
+            "upper": 1.0396186759412331,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.6580835840906047,
+          "maximum_estimate": 1.3621741632383646,
+          "minimum_lower_bound": 0.6575466321232852,
+          "maximum_upper_bound": 1.3627223336727639,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -1.2539754812978345,
+          "lower": -1.2547662793932206,
+          "upper": -1.2534490061847239,
+          "classification": "negative"
+        },
+        "minimum_estimate": -1.3426527525821257,
+        "maximum_estimate": -1.1626313703333153,
+        "minimum_lower_bound": -1.343412798489453,
+        "maximum_upper_bound": -1.1623100303721685,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": -0.03223053163890437,
+          "lower": -0.03226190624048562,
+          "upper": -0.03220920003036597,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.03388559325169868,
+        "maximum_estimate": -0.02931344741729014,
+        "minimum_lower_bound": -0.033914763554620315,
+        "maximum_upper_bound": -0.029299998415045228,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "family": "distributed",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 3.235332436193039,
+            "lower": 3.23511713604737,
+            "upper": 3.235559224518579,
+            "classification": "positive"
+          },
+          "minimum_estimate": 2.953202121578215,
+          "maximum_estimate": 3.7507218004524248,
+          "minimum_lower_bound": 2.952986821432546,
+          "maximum_upper_bound": 3.7507928162856388,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.10726554467330772,
+            "lower": 0.10725752802431517,
+            "upper": 0.10727384570198276,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0979116799738209,
+          "maximum_estimate": 0.12435297601658074,
+          "minimum_lower_bound": 0.09790373993759369,
+          "maximum_upper_bound": 0.12435623702551718,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 4.344879244884737,
+            "lower": 4.344663944739068,
+            "upper": 4.345105045046125,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.344879244884737,
+          "maximum_estimate": 4.344879244884737,
+          "minimum_lower_bound": 4.344663944739068,
+          "maximum_upper_bound": 4.345105045046125,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 1.1095468086916982,
+            "lower": 1.1093200203661584,
+            "upper": 1.1097726088530862,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.5941574444323123,
+          "maximum_estimate": 1.391677123306522,
+          "minimum_lower_bound": 0.5940864285990983,
+          "maximum_upper_bound": 1.3919029234679101,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 1.808281872532439,
+            "lower": 1.8077336964833879,
+            "upper": 1.8086826000328073,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.566184165349,
+          "maximum_estimate": 2.267132021751422,
+          "minimum_lower_bound": 1.565635989299949,
+          "maximum_upper_bound": 2.267350184037923,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.06905882058053103,
+            "lower": 0.06903628344469447,
+            "upper": 0.06907555250158696,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.05981303739965744,
+          "maximum_estimate": 0.08658244375543249,
+          "minimum_lower_bound": 0.059790714826407604,
+          "maximum_upper_bound": 0.08659256559119524,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 2.894611180113543,
+            "lower": 2.894063004064492,
+            "upper": 2.8951593505479423,
+            "classification": "positive"
+          },
+          "minimum_estimate": 2.894611180113543,
+          "maximum_estimate": 2.894611180113543,
+          "minimum_lower_bound": 2.894063004064492,
+          "maximum_upper_bound": 2.8951593505479423,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 1.0863293075811045,
+            "lower": 1.0859285800807357,
+            "upper": 1.0868774780155037,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.6274791583621209,
+          "maximum_estimate": 1.328427014764543,
+          "minimum_lower_bound": 0.6272609960756199,
+          "maximum_upper_bound": 1.3289751851989422,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -1.4270505636606003,
+          "lower": -1.4278255280351915,
+          "upper": -1.4264345360145625,
+          "classification": "negative"
+        },
+        "minimum_estimate": -1.4835897787010026,
+        "maximum_estimate": -1.387017956229215,
+        "minimum_lower_bound": -1.4842089705832677,
+        "maximum_upper_bound": -1.3863446575209082,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": -0.03820672409277669,
+          "lower": -0.03823756225728829,
+          "upper": -0.03818197552272819,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.03908263556470098,
+        "maximum_estimate": -0.037292292280376726,
+        "minimum_lower_bound": -0.03911457225331565,
+        "maximum_upper_bound": -0.037271747806208205,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "family": "contiguous",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.010143018264745507,
+            "lower": 0.010125950196425038,
+            "upper": 0.01015878327094839,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.008738628360479339,
+          "maximum_estimate": 0.011385820355894083,
+          "minimum_lower_bound": 0.00872156029215887,
+          "maximum_upper_bound": 0.011400775855875622,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.22242042057484224,
+            "lower": 0.22198814818002063,
+            "upper": 0.2228343965240515,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.19162436115694262,
+          "maximum_estimate": 0.24967311366771966,
+          "minimum_lower_bound": 0.19120013242611844,
+          "maximum_upper_bound": 0.2500776854857392,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.015654223545656265,
+            "lower": 0.015637155477335796,
+            "upper": 0.01566919243289533,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.015654223545656265,
+          "maximum_estimate": 0.015654223545656265,
+          "minimum_lower_bound": 0.015637155477335796,
+          "maximum_upper_bound": 0.01566919243289533,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.005511205280910758,
+            "lower": 0.005495440274707875,
+            "upper": 0.005526174168149822,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.004268403189762182,
+          "maximum_estimate": 0.006915595185176926,
+          "minimum_lower_bound": 0.004253447689780643,
+          "maximum_upper_bound": 0.00693056407241599,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.004156286085510885,
+            "lower": 0.004140108340767057,
+            "upper": 0.004173495974271901,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.002897388950483304,
+          "maximum_estimate": 0.005728997528237301,
+          "minimum_lower_bound": 0.0028812112057394756,
+          "maximum_upper_bound": 0.005746905009072378,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.18199767003816442,
+            "lower": 0.18116448350048722,
+            "upper": 0.182831437310014,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.1268724114108874,
+          "maximum_estimate": 0.25086439680569506,
+          "minimum_lower_bound": 0.12607716923825713,
+          "maximum_upper_bound": 0.25175893528353704,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.006548676633457263,
+            "lower": 0.006532498888713435,
+            "upper": 0.006561796784740892,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.006548676633457262,
+          "maximum_estimate": 0.006548676633457262,
+          "minimum_lower_bound": 0.006532498888713434,
+          "maximum_upper_bound": 0.006561796784740892,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.0023923905479463774,
+            "lower": 0.002375180659185361,
+            "upper": 0.002405510699230007,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0008196791052199615,
+          "maximum_estimate": 0.0036512876829739582,
+          "minimum_lower_bound": 0.0008017716243848838,
+          "maximum_upper_bound": 0.003664407834257588,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -0.005986732179234622,
+          "lower": -0.006018674930181335,
+          "upper": -0.005952454222153136,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.006721524940740409,
+        "maximum_estimate": -0.005512661839325972,
+        "minimum_lower_bound": -0.006753973062721741,
+        "maximum_upper_bound": -0.005478585806169889,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": -0.04042275053667783,
+          "lower": -0.041669913023564265,
+          "upper": -0.03915671087000665,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.06475194974605522,
+        "maximum_estimate": 0.0011912831379753963,
+        "minimum_lower_bound": -0.0659707005387084,
+        "maximum_upper_bound": 0.0025252121780411085,
+        "classifications": {
+          "unresolved": 1,
+          "negative": 4
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "family": "distributed",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.00708654392533461,
+            "lower": 0.007069475857014141,
+            "upper": 0.007100513528874331,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0056953841284332896,
+          "maximum_estimate": 0.008473457672749873,
+          "minimum_lower_bound": 0.00567831606011282,
+          "maximum_upper_bound": 0.008487605673924037,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.15539675066675676,
+            "lower": 0.15498198427402776,
+            "upper": 0.15575080253384144,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.12489080667283974,
+          "maximum_estimate": 0.185809585480761,
+          "minimum_lower_bound": 0.12448400816847208,
+          "maximum_upper_bound": 0.18617687156410906,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.015654223545656265,
+            "lower": 0.015637155477335796,
+            "upper": 0.01566919243289533,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.015654223545656265,
+          "maximum_estimate": 0.015654223545656265,
+          "minimum_lower_bound": 0.015637155477335796,
+          "maximum_upper_bound": 0.01566919243289533,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.008567679620321657,
+            "lower": 0.008553710016781936,
+            "upper": 0.00858264850756072,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.007180765872906392,
+          "maximum_estimate": 0.009958839417222975,
+          "minimum_lower_bound": 0.007166617871732228,
+          "maximum_upper_bound": 0.00997380830446204,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.001321484190928146,
+            "lower": 0.0013053064461843178,
+            "upper": 0.001337547790927829,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.00043535265471916773,
+          "maximum_estimate": 0.0020781842748469614,
+          "minimum_lower_bound": 0.00041917490997533946,
+          "maximum_upper_bound": 0.002088786959408395,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.05786585398430979,
+            "lower": 0.05711811109006525,
+            "upper": 0.05859494931676122,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.01906345404856287,
+          "maximum_estimate": 0.09100064051187862,
+          "minimum_lower_bound": 0.018342420007292835,
+          "maximum_upper_bound": 0.09150504142745111,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.006548676633457263,
+            "lower": 0.006532498888713435,
+            "upper": 0.006561796784740892,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.006548676633457262,
+          "maximum_estimate": 0.006548676633457262,
+          "minimum_lower_bound": 0.006532498888713434,
+          "maximum_upper_bound": 0.006561796784740892,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.005227192442529116,
+            "lower": 0.005211128842529434,
+            "upper": 0.005240312593812746,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.004470492358610301,
+          "maximum_estimate": 0.006113323978738094,
+          "minimum_lower_bound": 0.004459889674048867,
+          "maximum_upper_bound": 0.006126444130021724,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -0.005765059734406465,
+          "lower": -0.005795207082690013,
+          "upper": -0.0057319280660863125,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.006734729615420321,
+        "maximum_estimate": -0.004827602449967827,
+        "minimum_lower_bound": -0.006765055361338312,
+        "maximum_upper_bound": -0.004791089799450532,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": -0.09753089668244695,
+          "lower": -0.0986326914437762,
+          "upper": -0.09638703495726654,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.11376856464744893,
+        "maximum_estimate": -0.06816139232263366,
+        "minimum_lower_bound": -0.11479979918635844,
+        "maximum_upper_bound": -0.0672412415552408,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "family": "contiguous",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 3.6925046252528317,
+            "lower": 3.6923237135750013,
+            "upper": 3.692691660437413,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.2609320097254795,
+          "maximum_estimate": 4.315807359032874,
+          "minimum_lower_bound": 3.260751098047649,
+          "maximum_upper_bound": 4.315917247198172,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.15759847355222212,
+            "lower": 0.15758946275514454,
+            "upper": 0.15760714403124132,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.13917867660223351,
+          "maximum_estimate": 0.1842014353285897,
+          "minimum_lower_bound": 0.13916981651157678,
+          "maximum_upper_bound": 0.1842069291876664,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 4.880157027070595,
+            "lower": 4.879976115392765,
+            "upper": 4.880337691075738,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.880157027070595,
+          "maximum_estimate": 4.880157027070595,
+          "minimum_lower_bound": 4.879976115392765,
+          "maximum_upper_bound": 4.880337691075738,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 1.1876524018177634,
+            "lower": 1.1874653666331825,
+            "upper": 1.1878330658229062,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.5643496680377211,
+          "maximum_estimate": 1.6192250173451157,
+          "minimum_lower_bound": 0.5642397798724232,
+          "maximum_upper_bound": 1.6194056813502584,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 2.300262745070245,
+            "lower": 2.299697009847296,
+            "upper": 2.300605210437607,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.8915770145099486,
+          "maximum_estimate": 2.806373623648483,
+          "minimum_lower_bound": 1.8910112792869995,
+          "maximum_upper_bound": 2.8068421796079974,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.11781800075876561,
+            "lower": 0.11778507457028348,
+            "upper": 0.11783893634164724,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.09688537651119114,
+          "maximum_estimate": 0.14374067937630305,
+          "minimum_lower_bound": 0.09685315221541131,
+          "maximum_upper_bound": 0.14376882023185675,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 3.2574301007507533,
+            "lower": 3.256864365527804,
+            "upper": 3.2579108454388006,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.257430100750753,
+          "maximum_estimate": 3.257430100750753,
+          "minimum_lower_bound": 3.256864365527804,
+          "maximum_upper_bound": 3.2579108454388006,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.9571673556805081,
+            "lower": 0.9568248903131462,
+            "upper": 0.9576481003685559,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.45105647710227004,
+          "maximum_estimate": 1.3658530862408043,
+          "minimum_lower_bound": 0.4505879211427555,
+          "maximum_upper_bound": 1.366333830928852,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -1.392241880182587,
+          "lower": -1.3929946505901172,
+          "upper": -1.3917185031373949,
+          "classification": "negative"
+        },
+        "minimum_estimate": -1.5094337353843912,
+        "maximum_estimate": -1.3030382573427914,
+        "minimum_lower_bound": -1.5101093587726382,
+        "maximum_upper_bound": -1.3025880026940513,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": -0.039780472793456464,
+          "lower": -0.03982206946095784,
+          "upper": -0.039750526413497314,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.042293300091042374,
+        "maximum_estimate": -0.03493259815676135,
+        "minimum_lower_bound": -0.042331465201764215,
+        "maximum_upper_bound": -0.03490620593319449,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "family": "distributed",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 3.7218862384778957,
+            "lower": 3.721705326800066,
+            "upper": 3.7220471939854862,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.352061105134112,
+          "maximum_estimate": 4.319811383693377,
+          "minimum_lower_bound": 3.3518801934562816,
+          "maximum_upper_bound": 4.319884267027874,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.15885249971189272,
+            "lower": 0.15884347865466986,
+            "upper": 0.15886006256045238,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.14306812503633318,
+          "maximum_estimate": 0.1843723296777112,
+          "minimum_lower_bound": 0.14305923312312951,
+          "maximum_upper_bound": 0.18437624488558216,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 4.880157027070595,
+            "lower": 4.879976115392765,
+            "upper": 4.880337691075738,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.880157027070595,
+          "maximum_estimate": 4.880157027070595,
+          "minimum_lower_bound": 4.879976115392765,
+          "maximum_upper_bound": 4.880337691075738,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 1.1582707885926993,
+            "lower": 1.1581098330851092,
+            "upper": 1.158451452597842,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.560345643377218,
+          "maximum_estimate": 1.5280959219364831,
+          "minimum_lower_bound": 0.5602727600427215,
+          "maximum_upper_bound": 1.5282765859416259,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 2.1933787812741006,
+            "lower": 2.192813046051151,
+            "upper": 2.1936745346592037,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.8920035143142968,
+          "maximum_estimate": 2.695765883958302,
+          "minimum_lower_bound": 1.8914377790913477,
+          "maximum_upper_bound": 2.6962456562338275,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.11234347183609272,
+            "lower": 0.11231072921426966,
+            "upper": 0.11236185707622048,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.09690722156101425,
+          "maximum_estimate": 0.13807542101107004,
+          "minimum_lower_bound": 0.09687499653274714,
+          "maximum_upper_bound": 0.13810397316536793,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 3.2574301007507533,
+            "lower": 3.256864365527804,
+            "upper": 3.2579108454388006,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.257430100750753,
+          "maximum_estimate": 3.257430100750753,
+          "minimum_lower_bound": 3.256864365527804,
+          "maximum_upper_bound": 3.2579108454388006,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 1.0640513194766528,
+            "lower": 1.0637555660915496,
+            "upper": 1.0645320641647005,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.561664216792451,
+          "maximum_estimate": 1.365426586436456,
+          "minimum_lower_bound": 0.5611844445169254,
+          "maximum_upper_bound": 1.3659073311245038,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -1.5285074572037958,
+          "lower": -1.529234147934335,
+          "upper": -1.528030792140862,
+          "classification": "negative"
+        },
+        "minimum_estimate": -1.6240454997350753,
+        "maximum_estimate": -1.4600575908198152,
+        "minimum_lower_bound": -1.624684118292521,
+        "maximum_upper_bound": -1.459491147477138,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": -0.04650902787580001,
+          "lower": -0.04654933334618269,
+          "upper": -0.04648162157844937,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.047807434174427524,
+        "maximum_estimate": -0.045605396672361395,
+        "minimum_lower_bound": -0.04784242838469621,
+        "maximum_upper_bound": -0.045580185845964696,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "family": "contiguous",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.006662539780777621,
+            "lower": 0.006651615670755717,
+            "upper": 0.006677900289893303,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.005308909227732528,
+          "maximum_estimate": 0.008566972560924313,
+          "minimum_lower_bound": 0.005297985117710624,
+          "maximum_upper_bound": 0.008583378558515875,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.22779433019338954,
+            "lower": 0.22727171946265698,
+            "upper": 0.2284226569089841,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.18151327592488872,
+          "maximum_estimate": 0.2929074858106333,
+          "minimum_lower_bound": 0.18102101008082744,
+          "maximum_upper_bound": 0.2936009899038383,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.00957761755076092,
+            "lower": 0.009566693440739016,
+            "upper": 0.009587066167110692,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.00957761755076092,
+          "maximum_estimate": 0.00957761755076092,
+          "minimum_lower_bound": 0.009566693440739016,
+          "maximum_upper_bound": 0.009587066167110692,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.0029150777699832988,
+            "lower": 0.002899717260867618,
+            "upper": 0.0029245263863330708,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0010106449898366066,
+          "maximum_estimate": 0.004268708323028392,
+          "minimum_lower_bound": 0.0009942389922450445,
+          "maximum_upper_bound": 0.004278156939378164,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.003316523882717348,
+            "lower": 0.0032986102592438725,
+            "upper": 0.003333313455271281,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0022973011497988693,
+          "maximum_estimate": 0.005355401009193628,
+          "minimum_lower_bound": 0.0022793875263253938,
+          "maximum_upper_bound": 0.00537180703734208,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.2143387088517727,
+            "lower": 0.2129869067233936,
+            "upper": 0.2155613575818904,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.148468872742789,
+          "maximum_estimate": 0.3461062782257281,
+          "minimum_lower_bound": 0.14717704132988965,
+          "maximum_upper_bound": 0.3473882769129409,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.003989832242893954,
+            "lower": 0.003971918619420478,
+            "upper": 0.004003036717897146,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.003989832242893954,
+          "maximum_estimate": 0.003989832242893954,
+          "minimum_lower_bound": 0.003971918619420478,
+          "maximum_upper_bound": 0.004003036717897146,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.0006733083601766055,
+            "lower": 0.0006565187876226731,
+            "upper": 0.0006865128351797977,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.001365568766299674,
+          "maximum_estimate": 0.0016925310930950843,
+          "minimum_lower_bound": -0.0013819747944481264,
+          "maximum_upper_bound": 0.0017057355680982766,
+          "classifications": {
+            "negative": 1,
+            "positive": 4
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -0.003346015898060273,
+          "lower": -0.003379290030649429,
+          "upper": -0.003318302215484437,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.003933460738181793,
+        "maximum_estimate": -0.0030116080779336585,
+        "minimum_lower_bound": -0.003965196011531447,
+        "maximum_upper_bound": -0.002982279579054392,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": -0.01345562134161686,
+          "lower": -0.015435750185590529,
+          "upper": -0.011710361880766545,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.033044403182099724,
+        "maximum_estimate": 0.05319879241509479,
+        "minimum_lower_bound": -0.03506328824121682,
+        "maximum_upper_bound": 0.05504609427726481,
+        "classifications": {
+          "positive": 1,
+          "negative": 4
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "family": "distributed",
+    "contextual": {
+      "2026-08-29": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.004737323342454402,
+            "lower": 0.0047263992324324995,
+            "upper": 0.0047516864218195565,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.003495559984294516,
+          "maximum_estimate": 0.005779094368822513,
+          "minimum_lower_bound": 0.0034846358742726125,
+          "maximum_upper_bound": 0.0057932750889690965,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.1619705747675038,
+            "lower": 0.16149112239671454,
+            "upper": 0.1625350469687395,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.11951429506965701,
+          "maximum_estimate": 0.197589053752211,
+          "minimum_lower_bound": 0.11906267981313144,
+          "maximum_upper_bound": 0.1981633792929987,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.00957761755076092,
+            "lower": 0.009566693440739016,
+            "upper": 0.009587066167110692,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.00957761755076092,
+          "maximum_estimate": 0.00957761755076092,
+          "minimum_lower_bound": 0.009566693440739016,
+          "maximum_upper_bound": 0.009587066167110692,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.004840294208306517,
+            "lower": 0.004825931128941363,
+            "upper": 0.004849742824656289,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.003798523181938407,
+          "maximum_estimate": 0.006082057566466403,
+          "minimum_lower_bound": 0.003784342461791823,
+          "maximum_upper_bound": 0.006091506182816175,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      },
+      "2026-12-13": {
+        "differential_compression": {
+          "mean": {
+            "estimate": 0.0016347140679521034,
+            "lower": 0.0016168004444786278,
+            "upper": 0.0016505789860360666,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.000534965817855948,
+          "maximum_estimate": 0.002728239610785721,
+          "minimum_lower_bound": 0.0005170521943824724,
+          "maximum_upper_bound": 0.0027430415735381075,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "normalized_compression": {
+          "mean": {
+            "estimate": 0.10564751379978055,
+            "lower": 0.10439466878316399,
+            "upper": 0.10674095064879455,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.034573513333221714,
+          "maximum_estimate": 0.17631935613711097,
+          "minimum_lower_bound": 0.03338537712585336,
+          "maximum_upper_bound": 0.17738918749461474,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "theoretical_contraction": {
+          "mean": {
+            "estimate": 0.003989832242893954,
+            "lower": 0.003971918619420478,
+            "upper": 0.004003036717897146,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.003989832242893954,
+          "maximum_estimate": 0.003989832242893954,
+          "minimum_lower_bound": 0.003971918619420478,
+          "maximum_upper_bound": 0.004003036717897146,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "control_contraction": {
+          "mean": {
+            "estimate": 0.0023551181749418503,
+            "lower": 0.0023392532568578873,
+            "upper": 0.0023683226499450426,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0012615926321082327,
+          "maximum_estimate": 0.0034548664250380057,
+          "minimum_lower_bound": 0.0012467906693558461,
+          "maximum_upper_bound": 0.003468070900041198,
+          "classifications": {
+            "positive": 5
+          }
+        }
+      }
+    },
+    "chronological": {
+      "absolute_change": {
+        "mean": {
+          "estimate": -0.0031026092745022995,
+          "lower": -0.003134885977340929,
+          "upper": -0.0030758202463964327,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.004051525819409818,
+        "maximum_estimate": -0.0022857216235436795,
+        "minimum_lower_bound": -0.004083620163029877,
+        "maximum_upper_bound": -0.002259995550769389,
+        "classifications": {
+          "negative": 5
+        }
+      },
+      "normalized_change": {
+        "mean": {
+          "estimate": -0.05632306096772324,
+          "lower": -0.05814037818557553,
+          "upper": -0.05475017174791999,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.08594058522658742,
+        "maximum_estimate": 0.0048904448554165925,
+        "minimum_lower_bound": -0.08777321930978328,
+        "maximum_upper_bound": 0.0064459300878489945,
+        "classifications": {
+          "negative": 4,
+          "positive": 1
+        }
+      }
+    }
+  }
+]

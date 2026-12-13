@@ -1,0 +1,77 @@
+=== Joint chronological classifications ===
+absolute=negative   normalized=negative   count=42
+absolute=negative   normalized=positive   count=7
+absolute=negative   normalized=unresolved count=1
+absolute=positive   normalized=positive   count=10
+
+=== Configuration-level attenuation ===
+R1-original     0.100000 contiguous   absolute=-6.1317% relative=-6.2071% background=+0.0710%
+R1-original     0.100000 distributed  absolute=-2.9802% relative=-3.0534% background=+0.0710%
+R1-original     0.316228 contiguous   absolute=+16.0341% relative=-2.5519% background=+18.1235%
+R1-original     0.316228 distributed  absolute=+27.4793% relative=+11.4267% background=+18.1235%
+R2-centred      0.100000 contiguous   absolute=+40.6038% relative=+31.5820% background=+13.1863%
+R2-centred      0.100000 distributed  absolute=+44.3320% relative=+35.8764% background=+13.1863%
+R2-centred      0.316228 contiguous   absolute=+59.4226% relative=+18.9717% background=+49.9220%
+R2-centred      0.316228 distributed  absolute=+81.9422% relative=+63.9407% background=+49.9220%
+R3-pca200       0.100000 contiguous   absolute=+37.9586% relative=+25.5465% background=+16.6709%
+R3-pca200       0.100000 distributed  absolute=+41.2435% relative=+29.4886% background=+16.6709%
+R3-pca200       0.316228 contiguous   absolute=+51.2847% relative=+7.9169% background=+47.0964%
+R3-pca200       0.316228 distributed  absolute=+66.4551% relative=+36.5924% background=+47.0964%
+
+=== Unresolved contrasts ===
+{
+  "representation": "R2-centred",
+  "scale": 0.31622776601683794,
+  "family": "contiguous",
+  "seed": 42,
+  "absolute_classification": "negative",
+  "normalized_classification": "unresolved",
+  "initial_compression": {
+    "estimate": 0.011385820355894083,
+    "lower": 0.011368752287573614,
+    "upper": 0.011400775855875622,
+    "classification": "positive"
+  },
+  "final_compression": {
+    "estimate": 0.005728997528237301,
+    "lower": 0.005712819783493472,
+    "upper": 0.005746905009072378,
+    "classification": "positive"
+  },
+  "initial_normalized_compression": {
+    "estimate": 0.24967311366771966,
+    "lower": 0.24923372310549594,
+    "upper": 0.2500776854857392,
+    "classification": "positive"
+  },
+  "final_normalized_compression": {
+    "estimate": 0.25086439680569506,
+    "lower": 0.24998380723925895,
+    "upper": 0.25175893528353704,
+    "classification": "positive"
+  },
+  "absolute_change": {
+    "estimate": -0.005656822827656782,
+    "lower": -0.00568795607238215,
+    "upper": -0.005621847278501235,
+    "classification": "negative"
+  },
+  "normalized_change": {
+    "estimate": 0.0011912831379753963,
+    "lower": -9.387824648027232e-05,
+    "upper": 0.0025252121780411085,
+    "classification": "unresolved"
+  },
+  "absolute_reduction_percent": 49.68305006435854,
+  "normalized_reduction_percent": -0.4771371336205643,
+  "complete_enrichment_reduction_percent": 49.921990841830066,
+  "log_decomposition": {
+    "absolute": -0.6868281887946265,
+    "background": -0.69158821321786,
+    "relative": 0.004760024423233628,
+    "error": 9.454242944073599e-17
+  }
+}
+
+Maximum decomposition error: 2.498001805406602e-16
+Audit complete.

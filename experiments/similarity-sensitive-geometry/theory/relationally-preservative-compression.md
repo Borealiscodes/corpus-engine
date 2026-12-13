@@ -536,3 +536,110 @@ specified sampling controls. Numerical certification
 establishes optimization accuracy, not independent
 semantic validity or statistical generalizability.
 
+
+## Historically conditioned organizational complementarity
+
+Experiment E8d evaluates exact length-controlled theoretical
+augmentation within two frozen chronological backgrounds,
+containing 863 and 1,299 manuscripts respectively.
+
+All 120 contextual optimization solves were certified,
+with no detected enrichment-bound violations.
+
+The differential compression contrast
+
+    C_t = D*(B_t union IO_m) - D*(B_t union IT)
+
+was certified positive in all 60 comparisons at each
+chronological endpoint.
+
+The sign of organizational complementarity therefore
+persists under historical contextualization, although
+its magnitude is not chronologically invariant.
+
+### Joint chronological classifications
+
+Absolute and normalized chronological changes yielded
+the following joint classifications:
+
+    Absolute attenuation, relative attenuation: 42
+    Absolute attenuation, relative strengthening: 7
+    Absolute attenuation, relative unresolved: 1
+    Absolute strengthening, relative strengthening: 10
+    Absolute strengthening, relative attenuation: 0
+
+Normalization uses the contextual enrichment of the
+complete programme:
+
+    C_hat_t = C_t / G_t(ITO).
+
+The exact logarithmic decomposition
+
+    log(C_1 / C_0)
+      = log(G_1(ITO) / G_0(ITO))
+      + log(C_hat_1 / C_hat_0)
+
+was verified with maximum numerical discrepancy
+2.498001805406602e-16.
+
+### Representation-dependent chronological regimes
+
+The original embedding geometry at the narrower
+bandwidth exhibits absolute and relative strengthening
+in all ten comparisons.
+
+At broader bandwidths and after centring or PCA
+projection, attenuation predominates.
+
+The greatest mean absolute attenuation, 81.9422 percent,
+occurs in the centred representation at the broader
+bandwidth under distributed sampling.
+
+Nevertheless, all final contextual compression
+contrasts remain certified positive.
+
+Distributed sampling exhibits greater mean absolute
+and normalized attenuation than contiguous sampling
+in all six representation-bandwidth configurations.
+
+This secondary observation establishes sensitivity to
+sampling topology but does not independently identify
+discourse continuity as its cause.
+
+### Near-proportional attenuation
+
+One normalized chronological comparison remains
+numerically unresolved: R2-centred, broader bandwidth,
+contiguous sampling, seed 42.
+
+Absolute compression diminishes by 49.6831 percent,
+while complete programme enrichment diminishes by
+49.9220 percent.
+
+The normalized change has estimate 0.00119128 and
+certified interval [-0.00009388, 0.00252521].
+
+This comparison exhibits nearly proportional
+attenuation of compression and complete enrichment.
+
+The unresolved classification is retained rather than
+interpreted as either equality or certified strengthening.
+
+### Structural persistence and marginal novelty
+
+The organizing contribution of a theoretical component
+may remain detectable while its marginal magnitude
+diminishes within a developing intellectual environment.
+
+Structural persistence is therefore distinguishable
+from marginal novelty.
+
+We designate this dependence of organizational efficacy
+upon the surrounding representational environment
+historically conditioned organizational complementarity.
+
+The chronological backgrounds are nested observational
+corpus snapshots. The experiment does not independently
+identify intellectual influence, causal assimilation,
+or semantic correctness.
+

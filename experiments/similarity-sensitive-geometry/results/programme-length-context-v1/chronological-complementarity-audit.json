@@ -1,0 +1,3614 @@
+{
+  "experiment": "programme-length-context-audit-v1",
+  "population": 53,
+  "records": 60,
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "maximum_log_decomposition_error": 2.498001805406602e-16,
+  "joint_classifications": [
+    {
+      "absolute": "negative",
+      "normalized": "negative",
+      "count": 42
+    },
+    {
+      "absolute": "negative",
+      "normalized": "positive",
+      "count": 7
+    },
+    {
+      "absolute": "negative",
+      "normalized": "unresolved",
+      "count": 1
+    },
+    {
+      "absolute": "positive",
+      "normalized": "positive",
+      "count": 10
+    }
+  ],
+  "unresolved_count": 1,
+  "unresolved": [
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "unresolved",
+      "initial_compression": {
+        "estimate": 0.011385820355894083,
+        "lower": 0.011368752287573614,
+        "upper": 0.011400775855875622,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.005728997528237301,
+        "lower": 0.005712819783493472,
+        "upper": 0.005746905009072378,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.24967311366771966,
+        "lower": 0.24923372310549594,
+        "upper": 0.2500776854857392,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.25086439680569506,
+        "lower": 0.24998380723925895,
+        "upper": 0.25175893528353704,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.005656822827656782,
+        "lower": -0.00568795607238215,
+        "upper": -0.005621847278501235,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": 0.0011912831379753963,
+        "lower": -9.387824648027232e-05,
+        "upper": 0.0025252121780411085,
+        "classification": "unresolved"
+      },
+      "absolute_reduction_percent": 49.68305006435854,
+      "normalized_reduction_percent": -0.4771371336205643,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -0.6868281887946265,
+        "background": -0.69158821321786,
+        "relative": 0.004760024423233628,
+        "error": 9.454242944073599e-17
+      }
+    }
+  ],
+  "aggregate_configurations": [
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "contiguous",
+      "absolute_reduction_percent": {
+        "mean": -6.131659330574575,
+        "minimum": -6.824704587132424,
+        "maximum": -5.481769362490718
+      },
+      "normalized_reduction_percent": {
+        "mean": -6.207118656394407,
+        "minimum": -6.900656666275373,
+        "maximum": -5.556766618282061
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 0.07104921663863006,
+        "minimum": 0.07104921663863006,
+        "maximum": 0.07104921663863006
+      },
+      "joint_classifications": [
+        {
+          "absolute": "positive",
+          "normalized": "positive",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "distributed",
+      "absolute_reduction_percent": {
+        "mean": -2.980210919988373,
+        "minimum": -3.236198659589329,
+        "maximum": -2.7059812031750674
+      },
+      "normalized_reduction_percent": {
+        "mean": -3.0534295744202256,
+        "minimum": -3.3095993206191165,
+        "maximum": -2.779004881012015
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 0.07104921663863006,
+        "minimum": 0.07104921663863006,
+        "maximum": 0.07104921663863006
+      },
+      "joint_classifications": [
+        {
+          "absolute": "positive",
+          "normalized": "positive",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "absolute_reduction_percent": {
+        "mean": 16.034089348568763,
+        "minimum": 14.932406691089506,
+        "maximum": 17.77286168033424
+      },
+      "normalized_reduction_percent": {
+        "mean": -2.5518933459226916,
+        "minimum": -3.8974351439492683,
+        "maximum": -0.42824110018817585
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 18.123490545219077,
+        "minimum": 18.123490545219077,
+        "maximum": 18.123490545219077
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "positive",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "absolute_reduction_percent": {
+        "mean": 27.479313780834293,
+        "minimum": 23.37206143211883,
+        "maximum": 30.728385172048966
+      },
+      "normalized_reduction_percent": {
+        "mean": 11.426749012526326,
+        "minimum": 6.410350077024773,
+        "maximum": 15.39500732354908
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 18.123490545219077,
+        "minimum": 18.123490545219077,
+        "maximum": 18.123490545219077
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "negative",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "contiguous",
+      "absolute_reduction_percent": {
+        "mean": 40.6037964842836,
+        "minimum": 37.51285550909459,
+        "maximum": 45.01985838383102
+      },
+      "normalized_reduction_percent": {
+        "mean": 31.58199846436217,
+        "minimum": 28.0215688094417,
+        "maximum": 36.668824085207795
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 13.18629281391993,
+        "minimum": 13.18629281391993,
+        "maximum": 13.18629281391993
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "negative",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "distributed",
+      "absolute_reduction_percent": {
+        "mean": 44.331962927714144,
+        "minimum": 39.554780589753335,
+        "maximum": 46.96657726522224
+      },
+      "normalized_reduction_percent": {
+        "mean": 35.87644292972688,
+        "minimum": 30.37364562639182,
+        "maximum": 38.911233659099786
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 13.18629281391993,
+        "minimum": 13.18629281391993,
+        "maximum": 13.18629281391993
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "negative",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "absolute_reduction_percent": {
+        "mean": 59.42262907002489,
+        "minimum": 49.68305006435854,
+        "maximum": 66.84389321799269
+      },
+      "normalized_reduction_percent": {
+        "mean": 18.971677165095226,
+        "minimum": -0.4771371336205643,
+        "maximum": 33.79108447126021
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 49.921990841830066,
+        "minimum": 49.921990841830066,
+        "maximum": 49.921990841830066
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "negative",
+          "count": 4
+        },
+        {
+          "absolute": "negative",
+          "normalized": "unresolved",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "absolute_reduction_percent": {
+        "mean": 81.9422289295862,
+        "minimum": 71.36797747681801,
+        "maximum": 92.81302929969742
+      },
+      "normalized_reduction_percent": {
+        "mean": 63.940716945478265,
+        "minimum": 42.82515817921478,
+        "maximum": 85.64844964662481
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 49.921990841830066,
+        "minimum": 49.921990841830066,
+        "maximum": 49.921990841830066
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "negative",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "contiguous",
+      "absolute_reduction_percent": {
+        "mean": 37.95856328106913,
+        "minimum": 34.97453917226368,
+        "maximum": 41.992749040198774
+      },
+      "normalized_reduction_percent": {
+        "mean": 25.54650471109742,
+        "minimum": 21.96549439482396,
+        "maximum": 30.387772842469797
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 16.670887675332224,
+        "minimum": 16.670887675332224,
+        "maximum": 16.670887675332224
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "negative",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "distributed",
+      "absolute_reduction_percent": {
+        "mean": 41.24345136783084,
+        "minimum": 37.5952872818845,
+        "maximum": 43.557010001504736
+      },
+      "normalized_reduction_percent": {
+        "mean": 29.488570089116916,
+        "minimum": 25.11055143012493,
+        "maximum": 32.26498108058383
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 16.670887675332224,
+        "minimum": 16.670887675332224,
+        "maximum": 16.670887675332224
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "negative",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "absolute_reduction_percent": {
+        "mean": 51.28465840160743,
+        "minimum": 37.487823485968775,
+        "maximum": 56.727435877066924
+      },
+      "normalized_reduction_percent": {
+        "mean": 7.916856156448816,
+        "minimum": -18.162319159534277,
+        "maximum": 18.204951133036516
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 47.096352747078555,
+        "minimum": 47.096352747078555,
+        "maximum": 47.096352747078555
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "negative",
+          "count": 4
+        },
+        {
+          "absolute": "negative",
+          "normalized": "positive",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "absolute_reduction_percent": {
+        "mean": 66.45508519994209,
+        "minimum": 45.587141916732165,
+        "maximum": 84.69584786816593
+      },
+      "normalized_reduction_percent": {
+        "mean": 36.592434469240715,
+        "minimum": -2.8527538434754085,
+        "maximum": 71.07165020462942
+      },
+      "complete_enrichment_reduction_percent": {
+        "mean": 47.096352747078555,
+        "minimum": 47.096352747078555,
+        "maximum": 47.096352747078555
+      },
+      "joint_classifications": [
+        {
+          "absolute": "negative",
+          "normalized": "negative",
+          "count": 4
+        },
+        {
+          "absolute": "negative",
+          "normalized": "positive",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 42,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.24841714779677204,
+        "lower": 0.24825558922555047,
+        "upper": 0.24857876445469174,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.2620348028958688,
+        "lower": 0.26140231522197155,
+        "upper": 0.26266742743905525,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.004716895009606584,
+        "lower": 0.00471381127208099,
+        "upper": 0.004719975664991268,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.004979001856919816,
+        "lower": 0.00496694443747301,
+        "upper": 0.004991078909178926,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.013617655099096737,
+        "lower": 0.012823550767279812,
+        "upper": 0.01441183821350478,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.00026210684731323153,
+        "lower": 0.00024696877248174195,
+        "upper": 0.00027726763709793635,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -5.481769362490718,
+      "normalized_reduction_percent": -5.556766618282061,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.05336794974472776,
+        "background": -0.0007107446855612303,
+        "relative": 0.054078694430288864,
+        "error": 1.3183898417423734e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 137,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.22728006877525786,
+        "lower": 0.22711851020403628,
+        "upper": 0.22777255399682872,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.24095920965112327,
+        "lower": 0.24032672197722604,
+        "upper": 0.24123974242274926,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.004315548389864355,
+        "lower": 0.004312466022770383,
+        "upper": 0.004324910514284478,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.0045785381904847305,
+        "lower": 0.004566483942145945,
+        "upper": 0.004583920443433385,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.013679140875865414,
+        "lower": 0.012554167980397324,
+        "upper": 0.014121232218712976,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.0002629898006203755,
+        "lower": 0.00024157342786146688,
+        "upper": 0.0002714544206630018,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -6.018627567994894,
+      "normalized_reduction_percent": -6.094006528533957,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.05844462445849312,
+        "background": -0.0007107446855612303,
+        "relative": 0.05915536914405438,
+        "error": 2.7755575615628914e-17
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 271,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.26581891801458823,
+        "lower": 0.26565735944336666,
+        "upper": 0.26589854455642126,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.282006524579856,
+        "lower": 0.28137403690595875,
+        "upper": 0.28212897415119187,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.005047316334489875,
+        "lower": 0.0050442314687130126,
+        "upper": 0.0050488410078635615,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.005358490528850066,
+        "lower": 0.0053464301043876445,
+        "upper": 0.00536087776959333,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.016187606565267743,
+        "lower": 0.01547549234953749,
+        "upper": 0.01647161470782521,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.00031117419436019114,
+        "lower": 0.000297589096524083,
+        "upper": 0.0003166463008803175,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -6.089712006268622,
+      "normalized_reduction_percent": -6.165141507653127,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.059114889862273694,
+        "background": -0.0007107446855612303,
+        "relative": 0.059825634547835155,
+        "error": 2.2898349882893854e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 577,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.2218359923792832,
+        "lower": 0.22167443380806162,
+        "upper": 0.22230368928990174,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.23697564352710287,
+        "lower": 0.23634315585320564,
+        "upper": 0.23719783743922562,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.004212177358468818,
+        "lower": 0.004209095344343884,
+        "upper": 0.0042210685453679024,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.004502845256151338,
+        "lower": 0.004490791607193948,
+        "upper": 0.004507118127619595,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.015139651147819677,
+        "lower": 0.014039466563303904,
+        "upper": 0.015523403631164001,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.00029066789768252,
+        "lower": 0.0002697230618260455,
+        "upper": 0.000298022783275711,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -6.824704587132424,
+      "normalized_reduction_percent": -6.900656666275373,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.06601903014741696,
+        "background": -0.0007107446855612303,
+        "relative": 0.06672977483297828,
+        "error": 8.326672684688674e-17
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 997,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.23806428876002883,
+        "lower": 0.23790273018880725,
+        "upper": 0.23843133359605417,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.25292779246490227,
+        "lower": 0.25229530479100504,
+        "upper": 0.2534437714670048,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.0045203169973450285,
+        "lower": 0.004517233931051509,
+        "upper": 0.004527297795584283,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.004805956821124361,
+        "lower": 0.004793900771950434,
+        "upper": 0.004815815477254903,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.014863503704873438,
+        "lower": 0.013863971194950864,
+        "upper": 0.015541041278197554,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.0002856398237793328,
+        "lower": 0.00026660297636615145,
+        "upper": 0.00029858154620339417,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -6.243483128986216,
+      "normalized_reduction_percent": -6.319021961227511,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.06056328467875075,
+        "background": -0.0007107446855612303,
+        "relative": 0.06127402936431189,
+        "error": 9.71445146547012e-17
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 42,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.219841082509447,
+        "lower": 0.21967952393822543,
+        "upper": 0.22032259447973956,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.22652099286347038,
+        "lower": 0.22588850518957315,
+        "upper": 0.22685997368114386,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.004174298409720307,
+        "lower": 0.004171216524936213,
+        "upper": 0.0041834518192790165,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.004304193304225852,
+        "lower": 0.004292141228312039,
+        "upper": 0.00431068306038653,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.006679910354023377,
+        "lower": 0.005565910709833588,
+        "upper": 0.007180449742918427,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.00012989489450554535,
+        "lower": 0.00010868940903302222,
+        "upper": 0.00013946653545031731,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -3.0385177682776154,
+      "normalized_reduction_percent": -3.111777878722588,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.029932691251653126,
+        "background": -0.0007107446855612303,
+        "relative": 0.030643435937214122,
+        "error": 2.3592239273284576e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 137,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.23405076172264216,
+        "lower": 0.2338892031514206,
+        "upper": 0.23435848401084058,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.2416251093362689,
+        "lower": 0.24099262166237168,
+        "upper": 0.24219745289917682,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.004444108950430901,
+        "lower": 0.004441026144356135,
+        "upper": 0.004449963148871604,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.004591191150061936,
+        "lower": 0.004579136801529537,
+        "upper": 0.004602118392857877,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.007574347613626742,
+        "lower": 0.006634137651531091,
+        "upper": 0.008308249747756236,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.00014708219963103456,
+        "lower": 0.00012917365265793356,
+        "upper": 0.00016109224850174159,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -3.236198659589329,
+      "normalized_reduction_percent": -3.3095993206191165,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.03184936776201306,
+        "background": -0.0007107446855612303,
+        "relative": 0.0325601124475741,
+        "error": 1.942890293094024e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 271,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.21018578425434953,
+        "lower": 0.21002422568312795,
+        "upper": 0.21066308812589796,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.2167067786908774,
+        "lower": 0.21607429101698017,
+        "upper": 0.217463041672886,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.003990965541761486,
+        "lower": 0.003987884282982813,
+        "upper": 0.004000038585948415,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.004117710478091616,
+        "lower": 0.004105659878859047,
+        "upper": 0.00413212712136251,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.006520994436527872,
+        "lower": 0.005411202891082212,
+        "upper": 0.007438815989758041,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.00012674493633012957,
+        "lower": 0.00010562129291063257,
+        "upper": 0.00014424283837969655,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -3.102490712995465,
+      "normalized_reduction_percent": -3.1757963080329743,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.030553362967997915,
+        "background": -0.0007107446855612303,
+        "relative": 0.031264107653558984,
+        "error": 1.5959455978986625e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 577,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.19554049070166002,
+        "lower": 0.19537893213043844,
+        "upper": 0.19580682735875143,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.20105056020577194,
+        "lower": 0.2004180725318747,
+        "upper": 0.20181961960861372,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.003712883643287156,
+        "lower": 0.003709803334042399,
+        "upper": 0.003717950172452913,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.0038202219763804127,
+        "lower": 0.0038081737328376423,
+        "upper": 0.003834878411487779,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.005510069504111925,
+        "lower": 0.0046112451731232795,
+        "upper": 0.006440687478175278,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.00010733833309325676,
+        "lower": 9.022356038472946e-05,
+        "upper": 0.00012507507744538007,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -2.8178662559043888,
+      "normalized_reduction_percent": -2.890969483714434,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.027788948195813724,
+        "background": -0.0007107446855612303,
+        "relative": 0.028499692881374702,
+        "error": 2.498001805406602e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 997,
+      "absolute_classification": "positive",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.24427897175053204,
+        "lower": 0.24411741317931046,
+        "upper": 0.24444783666785952,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.2508891148094108,
+        "lower": 0.25025662713551355,
+        "upper": 0.2510418825463603,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.004638320152297009,
+        "lower": 0.0046352366830718405,
+        "upper": 0.004641538238244631,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.004767219295726307,
+        "lower": 0.004755163553299003,
+        "upper": 0.004770175950302895,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": 0.006610143058878748,
+        "lower": 0.005808790467654035,
+        "upper": 0.006924469367049824,
+        "classification": "positive"
+      },
+      "normalized_change": {
+        "estimate": 0.00012889914342929798,
+        "lower": 0.00011362531505437149,
+        "upper": 0.0001349392672310547,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": -2.7059812031750674,
+      "normalized_reduction_percent": -2.779004881012015,
+      "complete_enrichment_reduction_percent": 0.07104921663863006,
+      "log_decomposition": {
+        "absolute": 0.026700168814098865,
+        "background": -0.0007107446855612303,
+        "relative": 0.027410913499660183,
+        "error": 9.020562075079397e-17
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 6.042700752759927,
+        "lower": 6.04262686342112,
+        "upper": 6.042771178978867,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 5.080738113953004,
+        "lower": 5.08063458717676,
+        "upper": 5.080807957022245,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.42279984736151144,
+        "lower": 0.4227936924109681,
+        "upper": 0.4228054207422646,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.43418140977811615,
+        "lower": 0.434168765690461,
+        "upper": 0.43418946167156863,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.9619626388069236,
+        "lower": -0.962136591802107,
+        "upper": -0.9618189063988751,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": 0.011381562416604707,
+        "lower": 0.011363344948196352,
+        "upper": 0.011395769260600541,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": 15.919415476061083,
+      "normalized_reduction_percent": -2.6919504554298035,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.17339450744619014,
+        "background": -0.1999580561136907,
+        "relative": 0.026563548667500617,
+        "error": 6.938893903907228e-17
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 5.092368338320114,
+        "lower": 5.092294448981306,
+        "upper": 5.092445429437106,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 4.187308757297345,
+        "lower": 4.187205230521101,
+        "upper": 4.187417942433726,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.35630633457514144,
+        "lower": 0.35630033453856796,
+        "upper": 0.3563122727351096,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.3578321847423662,
+        "lower": 0.3578202083685379,
+        "upper": 0.3578432323359721,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.9050595810227691,
+        "lower": -0.9052401989160046,
+        "upper": -0.9048765065475806,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": 0.0015258501672247848,
+        "lower": 0.00150793563342827,
+        "upper": 0.0015428977974041302,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": 17.77286168033424,
+      "normalized_reduction_percent": -0.42824110018817585,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.1956847885391552,
+        "background": -0.1999580561136907,
+        "relative": 0.004273267574535382,
+        "error": 1.1796119636642288e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 5.820180945864664,
+        "lower": 5.820107056525856,
+        "upper": 5.82025487518365,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 4.861938067477851,
+        "lower": 4.861834540701608,
+        "upper": 4.861970303667192,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.40723042828225947,
+        "lower": 0.40722430960473616,
+        "upper": 0.4072362229914988,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.4154835531857427,
+        "lower": 0.4154710726206037,
+        "upper": 0.41548830159871536,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.9582428783868124,
+        "lower": -0.9584203344820423,
+        "upper": -0.958136752858664,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": 0.008253124903483233,
+        "lower": 0.008234849629104868,
+        "upper": 0.008263991993979203,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": 16.46414239178697,
+      "normalized_reduction_percent": -2.0266474040989024,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.17989421387731114,
+        "background": -0.1999580561136907,
+        "relative": 0.0200638422363796,
+        "error": 4.5102810375396984e-17
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 5.917055004148395,
+        "lower": 5.916981114809587,
+        "upper": 5.917117938334954,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 5.033496286793493,
+        "lower": 5.03339276001725,
+        "upper": 5.033566770422254,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.41400857910115363,
+        "lower": 0.4140024446321612,
+        "upper": 0.414013614846504,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.43014429496200696,
+        "lower": 0.43013168618102826,
+        "upper": 0.4301523822243467,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.8835587173549015,
+        "lower": -0.8837251783177038,
+        "upper": -0.883414344387333,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": 0.016135715860853328,
+        "lower": 0.016118071334524253,
+        "upper": 0.016149937592185526,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": 14.932406691089506,
+      "normalized_reduction_percent": -3.8974351439492683,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.1617240301150704,
+        "background": -0.1999580561136907,
+        "relative": 0.03823402599862035,
+        "error": 4.85722573273506e-17
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 5.940383695973736,
+        "lower": 5.940309806634929,
+        "upper": 5.940439027318419,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 5.044477570490912,
+        "lower": 5.044374043714669,
+        "upper": 5.044553696017175,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.4156408570752686,
+        "lower": 0.41563471880345915,
+        "upper": 0.41564536335191204,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.4310827155477531,
+        "lower": 0.43107009855979656,
+        "upper": 0.4310912894512753,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.8959061254828242,
+        "lower": -0.8960649836037504,
+        "upper": -0.8957561106177536,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": 0.015441858472484526,
+        "lower": 0.01542473520788451,
+        "upper": 0.015456570647816137,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": 15.081620503572013,
+      "normalized_reduction_percent": -3.7151926259473056,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.1634796320432151,
+        "background": -0.1999580561136907,
+        "relative": 0.03647842407047563,
+        "error": 4.85722573273506e-17
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.577876414637771,
+        "lower": 3.5778025252989636,
+        "upper": 3.577943589504315,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.581792085491685,
+        "lower": 2.5816885587154417,
+        "upper": 2.5819005546466087,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.25033932075757404,
+        "lower": 0.25033356759878,
+        "upper": 0.2503444032458127,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.22063056632545244,
+        "lower": 0.22061978985139552,
+        "upper": 0.2206408943999037,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.9960843291460861,
+        "lower": -0.9962550307888733,
+        "upper": -0.9959019706523549,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.029708754432121592,
+        "lower": -0.029724613394417176,
+        "upper": -0.029692673198876307,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 27.840098810314306,
+      "normalized_reduction_percent": 11.867394359870154,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.32628567955719817,
+        "background": -0.1999580561136907,
+        "relative": -0.12632762344350743,
+        "error": 5.551115123125783e-17
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.469101101939529,
+        "lower": 3.4690272126007216,
+        "upper": 3.46916711273839,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.4660688425676085,
+        "lower": 2.4659653157913652,
+        "upper": 2.466176568148498,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.242728454774427,
+        "lower": 0.2427227193471291,
+        "upper": 0.24273344419016132,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.21074127866095235,
+        "lower": 0.2107305886738782,
+        "upper": 0.2107514957402561,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.0030322593719205,
+        "lower": -1.0032017969470246,
+        "upper": -1.0028506444522236,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03198717611347465,
+        "lower": -0.032002855516283124,
+        "upper": -0.03197122360687302,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 28.913318750241622,
+      "normalized_reduction_percent": 13.178173174299257,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.3412701909209428,
+        "background": -0.1999580561136907,
+        "relative": -0.14131213480725194,
+        "error": 1.6653345369377348e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.7977231518921855,
+        "lower": 3.797649262553378,
+        "upper": 3.7978008364917883,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.7897047088637947,
+        "lower": 2.7896011820875515,
+        "upper": 2.789794832080659,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.26572170865948,
+        "lower": 0.2657159196634039,
+        "upper": 0.2657275499946331,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.2383980233172741,
+        "lower": 0.2383870914575313,
+        "upper": 0.23840686886050755,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.0080184430283907,
+        "lower": -1.0081996544042369,
+        "upper": -1.0078544304727188,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.027323685342205917,
+        "lower": -0.02734045853710179,
+        "upper": -0.027309050802896362,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 26.542704739447732,
+      "normalized_reduction_percent": 10.282820127888371,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.308465965488241,
+        "background": -0.1999580561136907,
+        "relative": -0.1085079093745501,
+        "error": 2.220446049250313e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.053154726820466,
+        "lower": 3.0530808374816587,
+        "upper": 3.053211728913965,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.114969582464454,
+        "lower": 2.1148660556882106,
+        "upper": 2.115063910848548,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.21362523237331918,
+        "lower": 0.21361956474956376,
+        "upper": 0.21362954701138132,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.18073761220449794,
+        "lower": 0.1807271846151487,
+        "upper": 0.18074654043616176,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.9381851443560123,
+        "lower": -0.9383456732257542,
+        "upper": -0.9380169266331109,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03288762016882124,
+        "lower": -0.03290236239623262,
+        "upper": -0.032873024313402,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 30.728385172048966,
+      "normalized_reduction_percent": 15.39500732354908,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.36713496214285407,
+        "background": -0.1999580561136907,
+        "relative": -0.16717690602916324,
+        "error": 1.3877787807814457e-16
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 4.306709306496174,
+        "lower": 4.306635417157366,
+        "upper": 4.306762309805563,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 3.3001425616791096,
+        "lower": 3.3000390349028663,
+        "upper": 3.300248945429061,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.3013348024201465,
+        "lower": 0.30132893045408576,
+        "upper": 0.30133897122710107,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.2820181866811042,
+        "lower": 0.2820068733402633,
+        "upper": 0.2820286310994164,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.0065667448170643,
+        "lower": -1.006723274902697,
+        "upper": -1.0063864717283053,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.01931661573904231,
+        "lower": -0.019332097886837762,
+        "upper": -0.01930029935466937,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 23.37206143211883,
+      "normalized_reduction_percent": 6.410350077024773,
+      "complete_enrichment_reduction_percent": 18.123490545219077,
+      "log_decomposition": {
+        "absolute": -0.26620844247839665,
+        "background": -0.1999580561136907,
+        "relative": -0.06625038636470586,
+        "error": 9.71445146547012e-17
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.579180348605064,
+        "lower": 3.578965048459395,
+        "upper": 3.57939221846334,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.2365275960229383,
+        "lower": 2.235979419973887,
+        "upper": 2.237064547990258,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.11866562004023208,
+        "lower": 0.11865751001899955,
+        "upper": 0.11867350955612505,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.0854136516675078,
+        "lower": 0.08539073499271874,
+        "upper": 0.08543592426406768,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.3426527525821257,
+        "lower": -1.343412798489453,
+        "upper": -1.3419005004691371,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.033251968372724275,
+        "lower": -0.03328277456340631,
+        "upper": -0.033221585754931865,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 37.51285550909459,
+      "normalized_reduction_percent": 28.0215688094417,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.47020933854795677,
+        "background": -0.1414056598990231,
+        "relative": -0.3288036786489337,
+        "error": 0.0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 2.7872554923076223,
+        "lower": 2.787040192161953,
+        "upper": 2.787442615149075,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.5324370168751784,
+        "lower": 1.5318888408261273,
+        "upper": 1.5326410065889604,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.09240981705046858,
+        "lower": 0.09240192207721232,
+        "upper": 0.09241669468903772,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.0585242237987699,
+        "lower": 0.05850193113441741,
+        "upper": 0.05853322430082564,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.2548184754324438,
+        "lower": -1.255553774322948,
+        "upper": -1.2543991855729928,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03388559325169868,
+        "lower": -0.033914763554620315,
+        "upper": -0.03386869777638668,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 45.01985838383102,
+      "normalized_reduction_percent": 36.668824085207795,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.5981981274782272,
+        "background": -0.1414056598990231,
+        "relative": -0.4567924675792043,
+        "error": 1.6653345369377348e-16
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.3838330004184627,
+        "lower": 3.3836177002727936,
+        "upper": 3.38413324419696,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.0962038758844983,
+        "lower": 2.095655699835447,
+        "upper": 2.0964212113754,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.11218899356768995,
+        "lower": 0.1121809365932226,
+        "upper": 0.11219976587724192,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.08005464721171363,
+        "lower": 0.08003185490084656,
+        "upper": 0.08006460251742084,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.2876291245339644,
+        "lower": -1.2884775443615126,
+        "upper": -1.2871964888973935,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.032134346355976326,
+        "lower": -0.03216791097639536,
+        "upper": -0.032116334075801764,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 38.05238392009089,
+      "normalized_reduction_percent": 28.64304717787477,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.47888106001076575,
+        "background": -0.1414056598990231,
+        "relative": -0.3374754001117428,
+        "error": 1.6653345369377348e-16
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 2.996055557749969,
+        "lower": 2.9958402576043,
+        "upper": 2.996106541532299,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.8334241874166537,
+        "lower": 1.8328760113676026,
+        "upper": 1.8335302272321314,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.09933246045395445,
+        "lower": 0.09932450878083436,
+        "upper": 0.09933487491358127,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.07001901303666432,
+        "lower": 0.06999645361808836,
+        "upper": 0.07002451036578913,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.1626313703333153,
+        "lower": -1.1632305301646966,
+        "upper": -1.1623100303721685,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.02931344741729014,
+        "lower": -0.02933842129549291,
+        "upper": -0.029299998415045228,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 38.80540089872194,
+      "normalized_reduction_percent": 29.510441283067166,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.4911112503431862,
+        "background": -0.1414056598990231,
+        "relative": -0.3497055904441633,
+        "error": 1.6653345369377348e-16
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 2.8012563804416004,
+        "lower": 2.8010410802959314,
+        "upper": 2.8017192704127183,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.5791106968342774,
+        "lower": 1.5785625207852263,
+        "upper": 1.579602254684005,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.09287400826457713,
+        "lower": 0.09286610948936587,
+        "upper": 0.09289003225068299,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.06030670546774472,
+        "lower": 0.060284371438169816,
+        "upper": 0.060326725359701565,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.222145683607323,
+        "lower": -1.223156749627492,
+        "upper": -1.2214388256119264,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03256730279683241,
+        "lower": -0.03260566081251317,
+        "upper": -0.032539384129664305,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 43.628483709679564,
+      "normalized_reduction_percent": 35.06611096621942,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.5732061853683076,
+        "background": -0.1414056598990231,
+        "relative": -0.4318005254692846,
+        "error": 1.1102230246251565e-16
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.1357591024865314,
+        "lower": 3.1355438023408624,
+        "upper": 3.135892717870661,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.7457826580698566,
+        "lower": 1.7452344820208054,
+        "upper": 1.7460753050796711,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.10396424933948617,
+        "lower": 0.10395625972973063,
+        "upper": 0.10396943718589532,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.06667195705910944,
+        "lower": 0.06664947531410363,
+        "upper": 0.06668451192352243,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.389976444416675,
+        "lower": -1.3906582358498554,
+        "upper": -1.3894684972611913,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.037292292280376726,
+        "lower": -0.03731996187179169,
+        "upper": -0.037271747806208205,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 44.3266334877089,
+      "normalized_reduction_percent": 35.87030399132879,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.585668312973486,
+        "background": -0.1414056598990231,
+        "relative": -0.4442626530744629,
+        "error": 0.0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.0591867052771704,
+        "lower": 3.0589714051315013,
+        "upper": 3.0594526117790792,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.632427787671645,
+        "lower": 1.631879611622594,
+        "upper": 1.633021732705629,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.10142553653157832,
+        "lower": 0.10141756771513281,
+        "upper": 0.10143509193757691,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.06234290096687734,
+        "lower": 0.06232051968426126,
+        "upper": 0.0623668732323151,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.4267589176055253,
+        "lower": -1.4275730001564853,
+        "upper": -1.4259496724258724,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03908263556470098,
+        "lower": -0.03911457225331565,
+        "upper": -0.03905069448281771,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 46.638504120861015,
+      "normalized_reduction_percent": 38.53332888461753,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.6280807510566628,
+        "background": -0.1414056598990231,
+        "relative": -0.48667509115763974,
+        "error": 0.0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.2777924511708534,
+        "lower": 3.2775771510251843,
+        "upper": 3.2781830475569222,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.8298827298202696,
+        "lower": 1.8293345537712185,
+        "upper": 1.830323614429176,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.10867328150507245,
+        "lower": 0.10866525332602091,
+        "upper": 0.10868702379533822,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.06988376372157842,
+        "lower": 0.06986120744167036,
+        "upper": 0.06990204634085806,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.4479097213505838,
+        "lower": -1.4488484937857038,
+        "upper": -1.4472535365960084,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03878951778349403,
+        "lower": -0.03882581635366786,
+        "upper": -0.03876320698516285,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 44.17331917502523,
+      "normalized_reduction_percent": 35.69370248719643,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.5829182798933709,
+        "background": -0.1414056598990231,
+        "relative": -0.4415126199943477,
+        "error": 5.551115123125783e-17
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 2.953202121578215,
+        "lower": 2.952986821432546,
+        "upper": 2.9534749291005937,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.566184165349,
+        "lower": 1.565635989299949,
+        "upper": 1.566642163911638,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.0979116799738209,
+        "lower": 0.09790373993759369,
+        "upper": 0.09792143856558613,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.05981303739965744,
+        "lower": 0.059790714826407604,
+        "upper": 0.059831765420043974,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.387017956229215,
+        "lower": -1.3878389398006448,
+        "upper": -1.3863446575209082,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03809864257416346,
+        "lower": -0.03813072373917853,
+        "upper": -0.03807197451754971,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 46.96657726522224,
+      "normalized_reduction_percent": 38.911233659099786,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.6342478535544007,
+        "background": -0.1414056598990231,
+        "relative": -0.4928421936553778,
+        "error": 1.6653345369377348e-16
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.7507218004524248,
+        "lower": 3.7505065003067557,
+        "upper": 3.7507928162856388,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.267132021751422,
+        "lower": 2.266583845702371,
+        "upper": 2.267350184037923,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.12435297601658074,
+        "lower": 0.12434481941309768,
+        "upper": 0.12435623702551718,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.08658244375543249,
+        "lower": 0.08655949995702947,
+        "upper": 0.08659256559119524,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.4835897787010026,
+        "lower": -1.4842089705832677,
+        "upper": -1.4831563162688326,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03777053226114825,
+        "lower": -0.03779673706848771,
+        "upper": -0.037752253821902435,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 39.554780589753335,
+      "normalized_reduction_percent": 30.37364562639182,
+      "complete_enrichment_reduction_percent": 13.18629281391993,
+      "log_decomposition": {
+        "absolute": -0.5034326954251537,
+        "background": -0.1414056598990231,
+        "relative": -0.3620270355261307,
+        "error": 1.1102230246251565e-16
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "unresolved",
+      "initial_compression": {
+        "estimate": 0.011385820355894083,
+        "lower": 0.011368752287573614,
+        "upper": 0.011400775855875622,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.005728997528237301,
+        "lower": 0.005712819783493472,
+        "upper": 0.005746905009072378,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.24967311366771966,
+        "lower": 0.24923372310549594,
+        "upper": 0.2500776854857392,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.25086439680569506,
+        "lower": 0.24998380723925895,
+        "upper": 0.25175893528353704,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.005656822827656782,
+        "lower": -0.00568795607238215,
+        "upper": -0.005621847278501235,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": 0.0011912831379753963,
+        "lower": -9.387824648027232e-05,
+        "upper": 0.0025252121780411085,
+        "classification": "unresolved"
+      },
+      "absolute_reduction_percent": 49.68305006435854,
+      "normalized_reduction_percent": -0.4771371336205643,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -0.6868281887946265,
+        "background": -0.69158821321786,
+        "relative": 0.004760024423233628,
+        "error": 9.454242944073599e-17
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.008738628360479339,
+        "lower": 0.00872156029215887,
+        "upper": 0.008755258241745167,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.002897388950483304,
+        "lower": 0.0028812112057394756,
+        "upper": 0.002915922005310989,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.19162436115694262,
+        "lower": 0.19120013242611844,
+        "upper": 0.19204786977696553,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.1268724114108874,
+        "lower": 0.12607716923825713,
+        "upper": 0.12773996059931836,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.005841239409996035,
+        "lower": -0.005874047036005692,
+        "upper": -0.005805638286847881,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.06475194974605522,
+        "lower": -0.0659707005387084,
+        "upper": -0.06346017182680008,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 66.84389321799269,
+      "normalized_reduction_percent": 33.79108447126021,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -1.1039432696702196,
+        "background": -0.69158821321786,
+        "relative": -0.41235505645235965,
+        "error": 5.551115123125783e-17
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.010791227622082289,
+        "lower": 0.01077415955376182,
+        "upper": 0.010807497999319793,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.00406970268134188,
+        "lower": 0.004053524936598052,
+        "upper": 0.004089221767671347,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.23663463118910386,
+        "lower": 0.23619864616557815,
+        "upper": 0.237064048949682,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.17820630979526267,
+        "lower": 0.177375732964291,
+        "upper": 0.17913957456091228,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.006721524940740409,
+        "lower": -0.006753973062721741,
+        "upper": -0.006684937786090472,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.05842832139384119,
+        "lower": -0.05968831598539101,
+        "upper": -0.05705907160466586,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 62.28693505626764,
+      "normalized_reduction_percent": 24.69136537633364,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -0.9751636013371603,
+        "background": -0.69158821321786,
+        "relative": -0.2835753881193003,
+        "error": 0.0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.009360862815757542,
+        "lower": 0.009343794747437073,
+        "upper": 0.00937552534292152,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.0038482009764315706,
+        "lower": 0.0038320232316877423,
+        "upper": 0.003865208941267184,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.205268983066002,
+        "lower": 0.2048411904781103,
+        "upper": 0.20565351934029674,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.16850707510020865,
+        "lower": 0.1676831745427114,
+        "upper": 0.1693260783266199,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.005512661839325972,
+        "lower": -0.005543502111233778,
+        "upper": -0.005478585806169889,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.036761907965793345,
+        "lower": -0.03797034479758535,
+        "upper": -0.03551511215149042,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 58.890531223748646,
+      "normalized_reduction_percent": 17.90913922634525,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -0.8889317071697884,
+        "background": -0.69158821321786,
+        "relative": -0.1973434939519285,
+        "error": 8.326672684688674e-17
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.010438552169514281,
+        "lower": 0.010421484101193812,
+        "upper": 0.01045485891487985,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.004237140291060371,
+        "lower": 0.004220962546316542,
+        "upper": 0.004250222148037608,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.22890101379444297,
+        "lower": 0.2284670487248004,
+        "upper": 0.22932885906757391,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.1855381570787682,
+        "lower": 0.18470253351791766,
+        "upper": 0.18619263777968242,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.006201411878453911,
+        "lower": -0.0062338963685633075,
+        "upper": -0.006171261953156204,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.043362856715674775,
+        "lower": -0.04462632554965626,
+        "upper": -0.04227441094511797,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 59.40873578775696,
+      "normalized_reduction_percent": 18.943933885157605,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -0.9016173097183163,
+        "background": -0.69158821321786,
+        "relative": -0.21002909650045626,
+        "error": 5.551115123125783e-17
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.007948099578975132,
+        "lower": 0.007931031510654662,
+        "upper": 0.007959215520873641,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.001487374289279586,
+        "lower": 0.0014711965445357578,
+        "upper": 0.001502757747161354,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.17428930964965886,
+        "lower": 0.1738696086841507,
+        "upper": 0.17458655629269723,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.06512993801539084,
+        "lower": 0.0643771950347418,
+        "upper": 0.065832424551506,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.006460725289695546,
+        "lower": -0.006488018976337884,
+        "upper": -0.0064282737634933085,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.10915937163426802,
+        "lower": -0.11020936125795543,
+        "upper": -0.1080371841326447,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 81.28641602309447,
+      "normalized_reduction_percent": 62.63113432125622,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -1.6759205099625607,
+        "background": -0.69158821321786,
+        "relative": -0.9843322967447006,
+        "error": 1.1102230246251565e-16
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.006057526500015342,
+        "lower": 0.006040458431694873,
+        "upper": 0.006069812246671802,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.00043535265471916773,
+        "lower": 0.00041917490997533946,
+        "upper": 0.0004507143820262627,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.1328320186960118,
+        "lower": 0.13242314601584199,
+        "upper": 0.13314221919365127,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.01906345404856287,
+        "lower": 0.018342420007292835,
+        "upper": 0.019744779626038215,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.0056221738452961745,
+        "lower": -0.005650637336696462,
+        "upper": -0.00558974404966861,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.11376856464744893,
+        "lower": -0.11479979918635844,
+        "upper": -0.11267836638980377,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 92.81302929969742,
+      "normalized_reduction_percent": 85.64844964662481,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -2.6329004242733363,
+        "background": -0.69158821321786,
+        "relative": -1.9413122110554761,
+        "error": 0.0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.007258251746499411,
+        "lower": 0.007241183678178942,
+        "upper": 0.007273774297296143,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.0020781842748469614,
+        "lower": 0.002062006530103133,
+        "upper": 0.002088786959408395,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.15916203283451227,
+        "lower": 0.15874628298269192,
+        "upper": 0.15955130282436134,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.09100064051187862,
+        "lower": 0.09023008995256254,
+        "upper": 0.09150504142745111,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.00518006747165245,
+        "lower": -0.00521176776719301,
+        "upper": -0.005152396718770547,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.06816139232263366,
+        "lower": -0.06932121287179879,
+        "upper": -0.0672412415552408,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 71.36797747681801,
+      "normalized_reduction_percent": 42.82515817921478,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -1.2506444258809912,
+        "background": -0.69158821321786,
+        "relative": -0.559056212663131,
+        "error": 2.220446049250313e-16
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.0056953841284332896,
+        "lower": 0.00567831606011282,
+        "upper": 0.005712159905606029,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.0008677816784654624,
+        "lower": 0.0008516039337216341,
+        "upper": 0.0008872262606622883,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.12489080667283974,
+        "lower": 0.12448400816847208,
+        "upper": 0.12529706279438835,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.03799888658605381,
+        "lower": 0.0372648187199562,
+        "upper": 0.038867379639529805,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.004827602449967827,
+        "lower": -0.004860555971884395,
+        "upper": -0.004791089799450532,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.08689192008678592,
+        "lower": -0.08803224407443215,
+        "upper": -0.08561662852894228,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 84.76342141466452,
+      "normalized_reduction_percent": 69.57431247474078,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -1.8814711632085739,
+        "background": -0.69158821321786,
+        "relative": -1.189882949990714,
+        "error": 0.0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.008473457672749873,
+        "lower": 0.008456389604429404,
+        "upper": 0.008487605673924037,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.0017387280573295527,
+        "lower": 0.0017225503125857244,
+        "upper": 0.001758253605380844,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.185809585480761,
+        "lower": 0.18538687551898209,
+        "upper": 0.18617687156410906,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.07613635075966278,
+        "lower": 0.07537603173577286,
+        "upper": 0.07702512133928098,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.006734729615420321,
+        "lower": -0.006765055361338312,
+        "upper": -0.00669813599904856,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.10967323472109823,
+        "lower": -0.1108008398283362,
+        "upper": -0.1083617541797011,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 79.48030043365654,
+      "normalized_reduction_percent": 59.02453010555473,
+      "complete_enrichment_reduction_percent": 49.921990841830066,
+      "log_decomposition": {
+        "absolute": -1.5837848068091038,
+        "background": -0.69158821321786,
+        "relative": -0.8921965935912436,
+        "error": 2.220446049250313e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 4.315807359032874,
+        "lower": 4.315626447355044,
+        "upper": 4.315917247198172,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.806373623648483,
+        "lower": 2.8058078884255337,
+        "upper": 2.8068421796079974,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.1842014353285897,
+        "lower": 0.1841922068723728,
+        "upper": 0.1842069291876664,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.14374067937630305,
+        "lower": 0.143706883973396,
+        "upper": 0.14376882023185675,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.5094337353843912,
+        "lower": -1.5101093587726382,
+        "upper": -1.5087842677470462,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.04046075595228665,
+        "lower": -0.04050004521427039,
+        "upper": -0.04042338664051606,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 34.97453917226368,
+      "normalized_reduction_percent": 21.96549439482396,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.4303912877467495,
+        "background": -0.18237221018080246,
+        "relative": -0.24801907756594707,
+        "error": 2.7755575615628914e-17
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.2609320097254795,
+        "lower": 3.260751098047649,
+        "upper": 3.2610569727454504,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.8915770145099486,
+        "lower": 1.8910112792869995,
+        "upper": 1.8918412208108748,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.13917867660223351,
+        "lower": 0.13916981651157678,
+        "upper": 0.13918461741717553,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.09688537651119114,
+        "lower": 0.09685315221541131,
+        "upper": 0.09690170055088768,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.3693549952155308,
+        "lower": -1.3700456934584508,
+        "upper": -1.3689098772367743,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.042293300091042374,
+        "lower": -0.042331465201764215,
+        "upper": -0.04226811596068911,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 41.992749040198774,
+      "normalized_reduction_percent": 30.387772842469797,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.5446021667072924,
+        "background": -0.18237221018080246,
+        "relative": -0.3622299565264899,
+        "error": 5.551115123125783e-17
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.8023328135737984,
+        "lower": 3.802151901895968,
+        "upper": 3.802524631838196,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.388721616461112,
+        "lower": 2.3881558812381627,
+        "upper": 2.388958141264766,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.1622860113047862,
+        "lower": 0.1622769621553838,
+        "upper": 0.16229490638313288,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.1223488081193528,
+        "lower": 0.12231573000817884,
+        "upper": 0.1223644478653559,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.4136111971126866,
+        "lower": -1.4143687506000333,
+        "upper": -1.4131937606312022,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03993720318543341,
+        "lower": -0.03997917637495403,
+        "upper": -0.039912514290027915,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 37.177471473993315,
+      "normalized_reduction_percent": 24.609147063469393,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.46485644235321905,
+        "background": -0.18237221018080246,
+        "relative": -0.2824842321724166,
+        "error": 0.0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.725170115907531,
+        "lower": 3.7249892042297006,
+        "upper": 3.7253314245820093,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.4221318585647396,
+        "lower": 2.4215661233417904,
+        "upper": 2.4224012015356493,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.1589926577137822,
+        "lower": 0.1589836355098197,
+        "upper": 0.15900023624736037,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.12406005955702086,
+        "lower": 0.12402692406580312,
+        "upper": 0.12407742957662521,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.3030382573427914,
+        "lower": -1.3037653012402188,
+        "upper": -1.3025880026940513,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03493259815676135,
+        "lower": -0.03497331218155725,
+        "upper": -0.03490620593319449,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 34.97929535562548,
+      "normalized_reduction_percent": 21.971202103965602,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.43046443382293953,
+        "background": -0.18237221018080246,
+        "relative": -0.24809222364213718,
+        "error": 1.1102230246251565e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "contiguous",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.3582808280244762,
+        "lower": 3.358099916346646,
+        "upper": 3.3586280258232364,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.9925096121669412,
+        "lower": 1.991943876943992,
+        "upper": 1.9929833089687463,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.1433335868117188,
+        "lower": 0.1433246927265697,
+        "upper": 0.14334903092087137,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.10205508022996027,
+        "lower": 0.10202268258862804,
+        "upper": 0.10208228348351071,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.365771215857535,
+        "lower": -1.3666841488792443,
+        "upper": -1.3651166073778995,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.04127850658175852,
+        "lower": -0.04132634833224333,
+        "upper": -0.04124240924305898,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 40.66876136326443,
+      "normalized_reduction_percent": 28.798907150758357,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.5220342288625556,
+        "background": -0.18237221018080246,
+        "relative": -0.3396620186817532,
+        "error": 1.1102230246251565e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.6418843249124393,
+        "lower": 3.641703413234609,
+        "upper": 3.6422214845511007,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.1443562705112527,
+        "lower": 2.1437905352883035,
+        "upper": 2.144611118721855,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.15543796655926073,
+        "lower": 0.15542897343894027,
+        "upper": 0.15545303504742927,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.10983256988689934,
+        "lower": 0.10979991145823495,
+        "upper": 0.10984878759297557,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.4975280544011866,
+        "lower": -1.4984309492627972,
+        "upper": -1.497092294512754,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.045605396672361395,
+        "lower": -0.04565312358919432,
+        "upper": -0.045580185845964696,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 41.11959416605554,
+      "normalized_reduction_percent": 29.33993391825178,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.5296618190310262,
+        "background": -0.18237221018080246,
+        "relative": -0.34728960885022386,
+        "error": 1.6653345369377348e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.571029557607517,
+        "lower": 3.5708486459296864,
+        "upper": 3.571072808423878,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.0423213388921795,
+        "lower": 2.0417556036692304,
+        "upper": 2.042470581258044,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.15241383949526577,
+        "lower": 0.15240487111763748,
+        "upper": 0.1524163505156135,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.10460640532083824,
+        "lower": 0.10457392213091729,
+        "upper": 0.10461706324605463,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.5287082187153374,
+        "lower": -1.5293172047546477,
+        "upper": -1.5283780646716423,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.047807434174427524,
+        "lower": -0.04784242838469621,
+        "upper": -0.04778780787158285,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 42.8086128679239,
+      "normalized_reduction_percent": 31.366859028515258,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.5587668735538887,
+        "background": -0.18237221018080246,
+        "relative": -0.3763946633730862,
+        "error": 0.0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.724644821042034,
+        "lower": 3.7244639093642036,
+        "upper": 3.724745746333042,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.1924468986944703,
+        "lower": 2.191881163471521,
+        "upper": 2.1926562711031465,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.15897023779089273,
+        "lower": 0.15896121577036476,
+        "upper": 0.15897523901373542,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.1122957414006417,
+        "lower": 0.1122630003792699,
+        "upper": 0.1123097007593449,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.5321979223475637,
+        "lower": -1.5328645828615208,
+        "upper": -1.531807638261057,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.04667449639025102,
+        "lower": -0.046712238634465525,
+        "upper": -0.046651515011019856,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 41.136752521785546,
+      "normalized_reduction_percent": 29.360524988108793,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.5299532717823006,
+        "background": -0.18237221018080246,
+        "relative": -0.34758106160149815,
+        "error": 5.551115123125783e-17
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 3.352061105134112,
+        "lower": 3.3518801934562816,
+        "upper": 3.3523116635915358,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 1.8920035143142968,
+        "lower": 1.8914377790913477,
+        "upper": 1.8923890459791437,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.14306812503633318,
+        "lower": 0.14305923312312951,
+        "upper": 0.14307944333990144,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.09690722156101425,
+        "lower": 0.09687499653274714,
+        "upper": 0.09692976061735936,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.4600575908198152,
+        "lower": -1.460873884500188,
+        "upper": -1.459491147477138,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.046160903475318926,
+        "lower": -0.0462044468071543,
+        "upper": -0.04612947250577015,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 43.557010001504736,
+      "normalized_reduction_percent": 32.26498108058383,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.571939083821017,
+        "background": -0.18237221018080246,
+        "relative": -0.3895668736402145,
+        "error": 5.551115123125783e-17
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "family": "distributed",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 4.319811383693377,
+        "lower": 4.319630472015547,
+        "upper": 4.319884267027874,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 2.695765883958302,
+        "lower": 2.6952001487353527,
+        "upper": 2.6962456562338275,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.1843723296777112,
+        "lower": 0.1843630998232772,
+        "upper": 0.18437624488558216,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.13807542101107004,
+        "lower": 0.13804181557017906,
+        "upper": 0.13810397316536793,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -1.6240454997350753,
+        "lower": -1.624684118292521,
+        "upper": -1.6233848157817192,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.04629690866664116,
+        "lower": -0.0463344293154031,
+        "upper": -0.046259126657909266,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 37.5952872818845,
+      "normalized_reduction_percent": 25.11055143012493,
+      "complete_enrichment_reduction_percent": 16.670887675332224,
+      "log_decomposition": {
+        "absolute": -0.47152938913575393,
+        "background": -0.18237221018080246,
+        "relative": -0.28915717895495135,
+        "error": 1.1102230246251565e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.008566972560924313,
+        "lower": 0.00855604845090241,
+        "upper": 0.008583378558515875,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.005355401009193628,
+        "lower": 0.005337487385720152,
+        "upper": 0.00537180703734208,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.2929074858106333,
+        "lower": 0.2923421826356761,
+        "upper": 0.2936009899038383,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.3461062782257281,
+        "lower": 0.3446345092676258,
+        "upper": 0.3473882769129409,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.0032115715517306853,
+        "lower": -0.003245891172795723,
+        "upper": -0.003184241413560329,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": 0.05319879241509479,
+        "lower": 0.05103351936378747,
+        "upper": 0.05504609427726481,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": 37.487823485968775,
+      "normalized_reduction_percent": -18.162319159534277,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -0.46980882399701057,
+        "background": -0.6366979033205267,
+        "relative": 0.16688907932351624,
+        "error": 1.3877787807814457e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.005308909227732528,
+        "lower": 0.005297985117710624,
+        "upper": 0.005327767245777437,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.0022973011497988693,
+        "lower": 0.0022793875263253938,
+        "upper": 0.002315705538656232,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.18151327592488872,
+        "lower": 0.18102101008082744,
+        "upper": 0.18224032957110647,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.148468872742789,
+        "lower": 0.14717704132988965,
+        "upper": 0.14975388194687944,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.0030116080779336585,
+        "lower": -0.0030483797194520434,
+        "upper": -0.002982279579054392,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.033044403182099724,
+        "lower": -0.03506328824121682,
+        "upper": -0.031267128133948,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 56.727435877066924,
+      "normalized_reduction_percent": 18.204951133036516,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -0.8376513748305027,
+        "background": -0.6366979033205267,
+        "relative": -0.2009534715099758,
+        "error": 1.942890293094024e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.007303320388913903,
+        "lower": 0.007292396278891999,
+        "upper": 0.007317142038790081,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.00336985965073211,
+        "lower": 0.0033519460272586343,
+        "upper": 0.0033878970406675535,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.24970282068412558,
+        "lower": 0.249165845313875,
+        "upper": 0.25028840697283855,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.21778566719013237,
+        "lower": 0.2164307268034853,
+        "upper": 0.21909121216280322,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.003933460738181793,
+        "lower": -0.003965196011531447,
+        "upper": -0.003904499238224446,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.03191715349399321,
+        "lower": -0.033857680169353255,
+        "upper": -0.030074633151071783,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 53.85852637866746,
+      "normalized_reduction_percent": 12.782055647808821,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -0.7734579957088741,
+        "background": -0.6366979033205267,
+        "relative": -0.13676009238834724,
+        "error": 1.6653345369377348e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.005969198038680901,
+        "lower": 0.005958273928658997,
+        "upper": 0.005980144023823186,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.0027399041430555826,
+        "lower": 0.002721990519582107,
+        "upper": 0.0027556350720630007,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.20408875800427964,
+        "lower": 0.2035816901973833,
+        "upper": 0.20455537329412582,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.17707320591311004,
+        "lower": 0.17575533189213122,
+        "upper": 0.17820359384288018,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.003229293895625318,
+        "lower": -0.003258153504241079,
+        "upper": -0.0032026388565959962,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.027015552091169598,
+        "lower": -0.028800041401994603,
+        "upper": -0.025378096354503138,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 54.09929231195254,
+      "normalized_reduction_percent": 13.23715835960112,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -0.7786896510001988,
+        "background": -0.6366979033205267,
+        "relative": -0.14199174767967207,
+        "error": 8.326672684688674e-17
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "contiguous",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.00616429868763646,
+        "lower": 0.0061533745776145565,
+        "upper": 0.006181069582559928,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.0028201534608065515,
+        "lower": 0.002802239837333076,
+        "upper": 0.002835522587627537,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.21075931054302038,
+        "lower": 0.21024786908552293,
+        "upper": 0.21142818480301137,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.18225952018710384,
+        "lower": 0.18093692432383593,
+        "upper": 0.1833698230439483,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.0033441452268299088,
+        "lower": -0.0033788297452268523,
+        "upper": -0.0033178519899870196,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.028499790355916543,
+        "lower": -0.03049126047917544,
+        "upper": -0.02687804604157462,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 54.25021395438148,
+      "normalized_reduction_percent": 13.522434801331896,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -0.7819830708759985,
+        "background": -0.6366979033205267,
+        "relative": -0.14528516755547163,
+        "error": 1.942890293094024e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 42,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.005779094368822513,
+        "lower": 0.005768170258800609,
+        "upper": 0.0057932750889690965,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.0017275685494126947,
+        "lower": 0.001709654925939219,
+        "upper": 0.0017449617540030715,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.197589053752211,
+        "lower": 0.19708624757660298,
+        "upper": 0.1981633792929987,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.11164846852562359,
+        "lower": 0.11039015998321543,
+        "upper": 0.11284457032582501,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.004051525819409818,
+        "lower": -0.004083620163029877,
+        "upper": -0.0040232085047975374,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.08594058522658742,
+        "lower": -0.08777321930978328,
+        "upper": -0.08424167725077797,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 70.1065869639937,
+      "normalized_reduction_percent": 43.49460842823928,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -1.2075320296601364,
+        "background": -0.6366979033205267,
+        "relative": -0.5708341263396095,
+        "error": 2.220446049250313e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 137,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.003495559984294516,
+        "lower": 0.0034846358742726125,
+        "upper": 0.0035122677593264484,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.000534965817855948,
+        "lower": 0.0005170521943824724,
+        "upper": 0.0005474812101518012,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.11951429506965701,
+        "lower": 0.11906267981313144,
+        "upper": 0.12013978923514751,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.034573513333221714,
+        "lower": 0.03338537712585336,
+        "upper": 0.035404949007801556,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.002960594166438568,
+        "lower": -0.002995215564943976,
+        "upper": -0.0029371546641208113,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.0849407817364353,
+        "lower": -0.08675441210929415,
+        "upper": -0.08365773080532989,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 84.69584786816593,
+      "normalized_reduction_percent": 71.07165020462942,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -1.8770460132412836,
+        "background": -0.6366979033205267,
+        "relative": -1.2403481099207567,
+        "error": 2.220446049250313e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 271,
+      "absolute_classification": "negative",
+      "normalized_classification": "positive",
+      "initial_compression": {
+        "estimate": 0.0050139612343294004,
+        "lower": 0.005003037124307497,
+        "upper": 0.005030268282176564,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.002728239610785721,
+        "lower": 0.0027103259873122454,
+        "upper": 0.0027430415735381075,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.17142891128169438,
+        "lower": 0.17094325740676575,
+        "upper": 0.17206415131995348,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.17631935613711097,
+        "lower": 0.1750021684532039,
+        "upper": 0.17738918749461474,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.0022857216235436795,
+        "lower": -0.002319942294864319,
+        "upper": -0.002259995550769389,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": 0.0048904448554165925,
+        "lower": 0.0029380171332504257,
+        "upper": 0.0064459300878489945,
+        "classification": "positive"
+      },
+      "absolute_reduction_percent": 45.587141916732165,
+      "normalized_reduction_percent": -2.8527538434754085,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -0.6085696982304734,
+        "background": -0.6366979033205267,
+        "relative": 0.028128205090053437,
+        "error": 1.214306433183765e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 577,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.0037619140622737746,
+        "lower": 0.003750989952251871,
+        "upper": 0.003775128024649632,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.001317103337669323,
+        "lower": 0.0012991897141958475,
+        "upper": 0.0013340547491687005,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.12862102475292525,
+        "lower": 0.12816343852869913,
+        "upper": 0.12913112447442845,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.08512112042718031,
+        "lower": 0.08388696351682741,
+        "upper": 0.08627171032013535,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.0024448107246044515,
+        "lower": -0.0024759383104537847,
+        "upper": -0.0024169352030831703,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.04349990432574494,
+        "lower": -0.045244160957601046,
+        "upper": -0.04189172820856378,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 64.98847884703565,
+      "normalized_reduction_percent": 33.820212837913665,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -1.0494930028661629,
+        "background": -0.6366979033205267,
+        "relative": -0.41279509954563637,
+        "error": 1.6653345369377348e-16
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "family": "distributed",
+      "seed": 997,
+      "absolute_classification": "negative",
+      "normalized_classification": "negative",
+      "initial_compression": {
+        "estimate": 0.005636087062551809,
+        "lower": 0.005625162952529905,
+        "upper": 0.005647492953976041,
+        "classification": "positive"
+      },
+      "final_compression": {
+        "estimate": 0.0018656930240368297,
+        "lower": 0.001847779400563354,
+        "upper": 0.0018833556433186516,
+        "classification": "positive"
+      },
+      "initial_normalized_compression": {
+        "estimate": 0.19269958898103123,
+        "lower": 0.1921999886583734,
+        "upper": 0.19317679052116934,
+        "classification": "positive"
+      },
+      "final_normalized_compression": {
+        "estimate": 0.12057511057576609,
+        "lower": 0.1193086748367198,
+        "upper": 0.1217943360955961,
+        "classification": "positive"
+      },
+      "absolute_change": {
+        "estimate": -0.0037703940385149792,
+        "lower": -0.003799713553412687,
+        "upper": -0.0037418073092112536,
+        "classification": "negative"
+      },
+      "normalized_change": {
+        "estimate": -0.07212447840526515,
+        "lower": -0.07386811568444955,
+        "upper": -0.0704056525627773,
+        "classification": "negative"
+      },
+      "absolute_reduction_percent": 66.89737040378306,
+      "normalized_reduction_percent": 37.42845471889661,
+      "complete_enrichment_reduction_percent": 47.096352747078555,
+      "log_decomposition": {
+        "absolute": -1.1055574627661113,
+        "background": -0.6366979033205267,
+        "relative": -0.4688595594455845,
+        "error": 1.6653345369377348e-16
+      }
+    }
+  ],
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json": "56dac94b769a7914f0115a72bb2dc752f84f17b1946a39da3a0eb818083f7962",
+    "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/contextual-comparisons.json": "b28cdec508e8aab328f1cbdcfa67634ef64d8b8dcc29b5198536e397fa220fe0",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/audit_programme_length_context.py": "928b3577b73c2c2a0a2faf769d11ea8df14a05c7872e4af4ff36ed591211750e"
+  }
+}
