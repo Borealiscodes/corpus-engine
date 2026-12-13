@@ -1,6 +1,10 @@
+import {renderAutomap} from "./js/automap.js";
+import {Raycaster} from "./js/raycaster.js";
+
 const $ = id => document.getElementById(id);
 const canvas = $("screen");
 const ctx = canvas.getContext("2d");
+const renderer = new Raycaster(canvas);
 
 const base = "../shared/";
 
@@ -22,6 +26,7 @@ let grid;
 let objects;
 let size;
 let target = null;
+let mapMode = false;
 let generation = 0;
 
 const FOV = Math.PI/3;
@@ -132,153 +137,81 @@ function move(dx,dy) {
         player.y += dy;
 }
 
-function cast(angle) {
-    const dx = Math.cos(angle);
-    const dy = Math.sin(angle);
-
-    let mx = Math.floor(player.x);
-    let my = Math.floor(player.y);
-
-    const deltaX = Math.abs(1/(dx || 1e-10));
-    const deltaY = Math.abs(1/(dy || 1e-10));
-
-    const sx = dx<0 ? -1:1;
-    const sy = dy<0 ? -1:1;
-
-    let sideX = (
-        dx<0 ? player.x-mx : mx+1-player.x
-    )*deltaX;
-
-    let sideY = (
-        dy<0 ? player.y-my : my+1-player.y
-    )*deltaY;
-
-    let distance = 0;
-    let side = 0;
-    let cell = 0;
-
-    for (let i=0;i<256;i++) {
-        if (sideX<sideY) {
-            distance=sideX;
-            sideX+=deltaX;
-            mx+=sx;
-            side=0;
-        } else {
-            distance=sideY;
-            sideY+=deltaY;
-            my+=sy;
-            side=1;
-        }
-
-        cell=grid[my]?.[mx] ?? 1;
-
-        if (cell) break;
-    }
-
-    return {distance,side,cell};
-}
-
-function angleDifference(a,b) {
-    return Math.atan2(
-        Math.sin(a-b),
-        Math.cos(a-b)
-    );
-}
 
 function render() {
-    const W=canvas.width;
-    const H=canvas.height;
+    const W = canvas.width;
+    const H = canvas.height;
 
-    ctx.fillStyle="#111a15";
-    ctx.fillRect(0,0,W,H/2);
+    const depth = renderer.render(grid, player);
 
-    ctx.fillStyle="#171914";
-    ctx.fillRect(0,H/2,W,H/2);
+    target = null;
+    let best = Infinity;
 
-    const depth = new Float32Array(W);
+    ctx.textAlign = "center";
+    ctx.font = "12px monospace";
 
-    for (let x=0;x<W;x++) {
-        const offset = (x/W-0.5)*FOV;
-        const hit = cast(player.angle+offset);
-
-        const d=Math.max(
-            0.01,
-            hit.distance*Math.cos(offset)
-        );
-
-        depth[x]=d;
-
-        const h=Math.min(H*3,H/d);
-        const shade=Math.max(
-            0.18,
-            1/(1+d*0.16)
-        )*(hit.side ? 0.72:1);
-
-        const colour =
-            hit.cell===2 ? [90,155,125]:
-            hit.cell===3 ? [145,120,76]:
-                           [83,103,89];
-
-        ctx.fillStyle=`rgb(${
-            colour.map(c=>Math.floor(c*shade)).join(",")
-        })`;
-
-        ctx.fillRect(x,(H-h)/2,1,h);
-    }
-
-    target=null;
-    let best=Infinity;
-
-    ctx.textAlign="center";
-    ctx.font="12px monospace";
+    const visible = [];
 
     for (const obj of objects) {
-        const dx=obj.x-player.x;
-        const dy=obj.y-player.y;
-        const distance=Math.hypot(dx,dy);
+        const projection = renderer.project(player, obj);
 
-        const angle=angleDifference(
-            Math.atan2(dy,dx),
-            player.angle
-        );
+        if (!projection) continue;
 
-        if (Math.abs(angle)>FOV/2) continue;
+        const column = Math.floor(projection.x);
 
-        const x=Math.round(W*(0.5+angle/FOV));
-        const corrected=distance*Math.cos(angle);
+        if (
+            projection.depth >
+            depth[column] + 0.85
+        ) continue;
 
-        if (corrected>depth[x]+0.85) continue;
+        visible.push({obj, projection});
 
-        const label=obj.label.length>55
+        if (
+            projection.distance < 2.5 &&
+            Math.abs(projection.angle) < 0.35 &&
+            projection.distance < best
+        ) {
+            best = projection.distance;
+            target = obj;
+        }
+    }
+
+    // Draw distant labels before nearer labels.
+    visible.sort(
+        (a,b) => b.projection.depth-a.projection.depth
+    );
+
+    for (const {obj, projection:p} of visible) {
+        const label = obj.label.length > 55
             ? obj.label.slice(0,52)+"..."
             : obj.label;
 
-        const y=Math.max(
+        const y = Math.max(
             24,
-            H/2-H/(corrected+0.1)*0.35
+            H/2-p.scale*0.65-8
         );
 
-        const width=ctx.measureText(label).width+12;
+        const width = ctx.measureText(label).width+12;
 
-        ctx.fillStyle="#080c09dd";
-        ctx.fillRect(x-width/2,y-14,width,20);
+        ctx.fillStyle = "#080c09e8";
+        ctx.fillRect(p.x-width/2,y-14,width,20);
 
-        ctx.fillStyle=obj.type==="door"
-            ? "#a7d9b7":"#e1c795";
+        ctx.strokeStyle = obj === target
+            ? "#e5d7a3"
+            : "#62796a";
 
-        ctx.fillText(label,x,y);
+        ctx.strokeRect(p.x-width/2,y-14,width,20);
 
-        if (distance<2.5 &&
-            Math.abs(angle)<0.35 &&
-            distance<best) {
-            best=distance;
-            target=obj;
-        }
+        ctx.fillStyle = obj.type === "door"
+            ? "#b7d9c2"
+            : "#e1c795";
+
+        ctx.fillText(label,p.x,y);
     }
 
-    $("hint").textContent=target
+    $("hint").textContent = target
         ? "Enter — "+target.label
-        : "WASD / arrows: move and turn · Enter: inspect · Backspace: return";
+        : "WASD / arrows · Q/E strafe · Enter inspect · M map";
 }
 
 async function inspect(obj) {
@@ -367,6 +300,14 @@ window.addEventListener("keydown",e=>{
 
     keys.add(key);
 
+    if (!e.repeat && key === "m") {
+        mapMode = !mapMode;
+
+        if (document.pointerLockElement)
+            document.exitPointerLock();
+    }
+
+
     if (!e.repeat && key==="enter")
         inspect(target);
 
@@ -449,7 +390,7 @@ function loop(now) {
     last=now;
 
     if (!$("reader").open) {
-        const speed=3*dt;
+        const speed=(keys.has("shift") ? 5 : 3)*dt;
         const turn=1.8*dt;
 
         if (keys.has("a") || keys.has("arrowleft"))
@@ -466,13 +407,36 @@ function loop(now) {
         if (keys.has("s") || keys.has("arrowdown"))
             forward-=speed;
 
+        let lateral=0;
+
+        if (keys.has("q")) lateral-=speed;
+        if (keys.has("e")) lateral+=speed;
+
+        if (forward && lateral) {
+            forward *= Math.SQRT1_2;
+            lateral *= Math.SQRT1_2;
+        }
+
         move(
-            Math.cos(player.angle)*forward,
+            Math.cos(player.angle)*forward
+                - Math.sin(player.angle)*lateral,
+
             Math.sin(player.angle)*forward
+                + Math.cos(player.angle)*lateral
         );
     }
 
     render();
+
+    if (mapMode) {
+        renderAutomap(
+            ctx,grid,player,objects,target
+        );
+
+        $("hint").textContent =
+            "Automap · M first-person · Directory lists objects";
+    }
+
     requestAnimationFrame(loop);
 }
 
