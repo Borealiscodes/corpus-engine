@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+
+<title>Conceptual Bibliography — Flyxion</title>
+
+<style>
+:root {
+    color-scheme: dark;
+    --background: #101214;
+    --surface: #181b1e;
+    --text: #d8dcdf;
+    --muted: #929ba3;
+    --border: #30363b;
+    --accent: #9ebbd0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0 auto;
+    max-width: 1100px;
+    padding: 1.5rem;
+    background: var(--background);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    line-height: 1.65;
+}
+
+h1, h2, h3 {
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+h1 {
+    margin-bottom: .3rem;
+}
+
+a {
+    color: var(--accent);
+}
+
+button, input, select {
+    font: inherit;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: .5rem .7rem;
+}
+
+button, select, summary {
+    cursor: pointer;
+}
+
+input, select {
+    width: 100%;
+    min-width: 0;
+}
+
+input:focus, select:focus, button:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: .86rem;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(210px, 1fr));
+    gap: .8rem;
+    margin: 1rem 0;
+}
+
+label {
+    display: block;
+    font-size: .8rem;
+    color: var(--muted);
+}
+
+.search {
+    margin: 1.4rem 0 .7rem;
+}
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .7rem;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+.toolbar select {
+    width: auto;
+    max-width: 100%;
+}
+
+.record {
+    border-top: 1px solid var(--border);
+    padding: 1rem 0;
+}
+
+.record h2 {
+    font-size: 1.12rem;
+    margin: .2rem 0 .4rem;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .3rem;
+    margin: .5rem 0;
+}
+
+.tag {
+    font-size: .76rem;
+    padding: .1rem .45rem;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    color: var(--accent);
+}
+
+details {
+    margin: .6rem 0;
+}
+
+summary {
+    color: var(--accent);
+}
+
+.detail-body {
+    padding: .7rem 0;
+}
+
+.field {
+    margin: .7rem 0;
+}
+
+.field-name {
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--muted);
+}
+
+.passage {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.pagination {
+    display: flex;
+    gap: .7rem;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: .8rem;
+    }
+
+    .filters {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Conceptual Bibliography</h1>
+    <div>Flyxion</div>
+    <p class="muted" id="population">
+        Loading manuscript catalogue…
+    </p>
+</header>
+
+<main>
+
+<div class="search">
+    <label for="query">Search the corpus</label>
+    <input id="query"
+           type="search"
+           placeholder="Title, concept, framework, claim…"
+           autocomplete="off">
+</div>
+
+<details id="filter-panel" open>
+    <summary>Conceptual and bibliographic filters</summary>
+    <div class="filters" id="filters"></div>
+</details>
+
+<div class="toolbar">
+    <select id="sort" aria-label="Sort manuscripts">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="title">Alphabetical</option>
+    </select>
+
+    <button id="reset">Clear filters</button>
+
+    <button id="export">Export results as TSV</button>
+</div>
+
+<p id="result-count"
+   class="muted"
+   aria-live="polite"></p>
+
+<section id="results"></section>
+
+<nav class="pagination" aria-label="Results pages">
+    <button id="previous">Previous</button>
+    <span id="page-number"></span>
+    <button id="next">Next</button>
+</nav>
+
+</main>
+
+<footer class="muted">
+    Bibliographic dates are not necessarily composition
+    dates. Semantic classifications are machine-generated
+    descriptions of available manuscript evidence.
+    Multiple representations of an intellectual work
+    may remain in the catalogue.
+</footer>
+
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+
+const PAGE_SIZE = 40;
+
+const FILTERS = [
+    ["programmes", "Research programme"],
+    ["structural_concepts", "Structural concept"],
+    ["domains", "Discipline"],
+    ["formal_frameworks", "Formal framework"],
+    ["conceptual_families", "Conceptual family"],
+    ["methodologies", "Methodology"],
+    ["document_type", "Document type"],
+    ["epistemic_status", "Epistemic status"],
+    ["year", "Bibliographic year"],
+    ["source_type", "Classification evidence"],
+    ["classified", "Classification availability"]
+];
+
+const FIELD_NAMES = {
+    domains: "Domains",
+    conceptual_families: "Conceptual families",
+    formal_frameworks: "Formal frameworks",
+    methodologies: "Methodologies",
+    distinctive_terminology: "Distinctive terminology",
+    document_type: "Document type",
+    epistemic_status: "Epistemic status"
+};
+
+let dataset;
+let records = [];
+let filtered = [];
+let page = 0;
+
+function element(tag, text, className) {
+    const node = document.createElement(tag);
+
+    if (text !== undefined && text !== null) {
+        node.textContent = text;
+    }
+
+    if (className) {
+        node.className = className;
+    }
+
+    return node;
+}
+
+function values(record, field) {
+    if (field === "year") {
+        return [record.date.slice(0, 4) || "unknown"];
+    }
+
+    if (field === "source_type") {
+        return [record.source_type || "unknown"];
+    }
+
+    if (field === "classified") {
+        return [
+            record.classified
+                ? "classified"
+                : "unclassified"
+        ];
+    }
+
+    return record[field] || record.labels[field] || [];
+}
+
+function buildFilters() {
+    for (const [field, label] of FILTERS) {
+        const wrapper = element("div");
+        const caption = element("label", label);
+
+        caption.htmlFor = "filter-" + field;
+
+        const select = element("select");
+        select.id = "filter-" + field;
+
+        const all = element("option", "All");
+        all.value = "";
+        select.append(all);
+
+        let options = dataset.facets[field] || [];
+
+        if (field === "classified") {
+            options = [
+                {
+                    label: "classified",
+                    count: dataset.classified
+                },
+                {
+                    label: "unclassified",
+                    count: dataset.unclassified
+                }
+            ];
+        }
+
+        for (const item of options) {
+            const option = element(
+                "option",
+                `${item.label} (${item.count})`
+            );
+
+            option.value = item.label;
+            select.append(option);
+        }
+
+        select.addEventListener("change", applyFilters);
+
+        wrapper.append(caption, select);
+        $("filters").append(wrapper);
+    }
+}
+
+function searchable(record) {
+    return [
+        record.title,
+        record.original_title,
+        record.date,
+        record.summary,
+        record.passage,
+        ...record.programmes,
+        ...record.structural_concepts,
+        ...record.research_questions,
+        ...record.central_claims,
+        ...Object.values(record.labels).flat()
+    ].join(" ").normalize("NFC").toLowerCase();
+}
+
+function applyFilters() {
+    const terms = $("query").value
+        .normalize("NFC")
+        .toLowerCase()
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean);
+
+    const active = FILTERS.map(([field]) => [
+        field,
+        $("filter-" + field).value
+    ]).filter(([, value]) => value);
+
+    filtered = records.filter(record => {
+        if (!terms.every(
+            term => record.searchText.includes(term)
+        )) {
+            return false;
+        }
+
+        return active.every(([field, value]) =>
+            values(record, field).includes(value)
+        );
+    });
+
+    const order = $("sort").value;
+
+    filtered.sort((a, b) => {
+        if (order === "title") {
+            return a.title.localeCompare(b.title);
+        }
+
+        // Unknown dates always follow known dates.
+        if (!a.date && b.date) return 1;
+        if (a.date && !b.date) return -1;
+
+        const difference = order === "oldest"
+            ? a.date.localeCompare(b.date)
+            : b.date.localeCompare(a.date);
+
+        return difference ||
+            a.title.localeCompare(b.title);
+    });
+
+    page = 0;
+    render();
+}
+
+function addField(parent, name, entries) {
+    if (!entries || !entries.length) return;
+
+    const wrapper = element("div", null, "field");
+
+    wrapper.append(
+        element("div", name, "field-name")
+    );
+
+    for (const entry of entries) {
+        wrapper.append(element("div", entry));
+    }
+
+    parent.append(wrapper);
+}
+
+function safePublicationLink(url) {
+    if (!url) return null;
+
+    try {
+        const parsed = new URL(url);
+
+        if (!["https:", "http:"].includes(
+            parsed.protocol
+        )) return null;
+
+        const link = element("a", "Read publication");
+        link.href = parsed.href;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        return link;
+    } catch {
+        return null;
+    }
+}
+
+function renderRecord(record) {
+    const article = element("article", null, "record");
+
+    article.id = record.id;
+
+    article.append(element(
+        "div",
+        [
+            record.date || "Undated",
+            record.classified
+                ? record.source_type
+                : "Classification unavailable"
+        ].filter(Boolean).join(" · "),
+        "muted"
+    ));
+
+    article.append(element("h2", record.title));
+
+    const tags = element("div", null, "tags");
+
+    for (const [field, entries] of [
+        ["programmes", record.programmes],
+        ["structural_concepts", record.structural_concepts],
+        ["domains", record.labels.domains.slice(0, 5)]
+    ]) {
+        for (const value of entries) {
+            const button = element(
+                "button", value, "tag"
+            );
+
+            button.title = "Filter by " + value;
+
+            button.addEventListener("click", () => {
+                $("filter-" + field).value = value;
+                applyFilters();
+                window.scrollTo(0, 0);
+            });
+
+            tags.append(button);
+        }
+    }
+
+    if (tags.children.length) {
+        article.append(tags);
+    }
+
+    if (record.summary) {
+        article.append(element("p", record.summary));
+    }
+
+    const publication = safePublicationLink(
+        record.publication_url
+    );
+
+    if (publication) article.append(publication);
+
+    const details = element("details");
+
+    details.append(element(
+        "summary",
+        "Manuscript details and classification"
+    ));
+
+    const body = element("div", null, "detail-body");
+
+    if (record.original_title !== record.title) {
+        addField(body, "Original extracted title", [
+            record.original_title
+        ]);
+    }
+
+    for (const [field, name] of Object.entries(
+        FIELD_NAMES
+    )) {
+        addField(body, name, record.labels[field]);
+    }
+
+    addField(
+        body,
+        "Extracted research questions",
+        record.research_questions
+    );
+
+    addField(
+        body,
+        "Extracted central claims",
+        record.central_claims
+    );
+
+    for (const [programme, evidence] of Object.entries(
+        record.programme_evidence
+    )) {
+        addField(
+            body,
+            programme + " membership evidence",
+            evidence.map(e =>
+                `${e.field}: ${e.label}`
+            )
+        );
+    }
+
+    addField(body, "Classification provenance", [
+        record.classification_origin || "Unavailable",
+        record.identity_status || "Unknown identity status",
+        record.representation || "Unknown representation"
+    ]);
+
+    if (record.passage) {
+        const passage = element("details");
+
+        passage.append(element(
+            "summary",
+            "Read classification evidence"
+        ));
+
+        passage.append(element(
+            "p",
+            record.passage,
+            "passage"
+        ));
+
+        body.append(passage);
+    }
+
+    addField(body, "Manuscript identifier", [record.id]);
+
+    details.append(body);
+    article.append(details);
+
+    return article;
+}
+
+function render() {
+    const total = filtered.length;
+    const pages = Math.max(
+        1, Math.ceil(total / PAGE_SIZE)
+    );
+
+    page = Math.min(page, pages - 1);
+
+    const start = page * PAGE_SIZE;
+    const end = Math.min(start + PAGE_SIZE, total);
+
+    $("result-count").textContent = total
+        ? `${total.toLocaleString()} manuscripts · ` +
+          `Showing ${start + 1}–${end}`
+        : "No matching manuscripts";
+
+    $("results").replaceChildren();
+
+    const fragment = document.createDocumentFragment();
+
+    for (const record of filtered.slice(start, end)) {
+        fragment.append(renderRecord(record));
+    }
+
+    $("results").append(fragment);
+
+    $("page-number").textContent =
+        `${page + 1} / ${pages}`;
+
+    $("previous").disabled = page === 0;
+    $("next").disabled = page >= pages - 1;
+}
+
+function exportResults() {
+    const clean = value => {
+        let text = String(value ?? "")
+            .replace(/[\t\r\n]+/g, " ");
+
+        // Prevent spreadsheet formula interpretation.
+        if (/^[=+\-@]/.test(text)) text = "'" + text;
+
+        return text;
+    };
+
+    const rows = [[
+        "title",
+        "date",
+        "programmes",
+        "structural_concepts",
+        "domains",
+        "publication_url",
+        "manuscript_id"
+    ]];
+
+    for (const r of filtered) {
+        rows.push([
+            r.title,
+            r.date,
+            r.programmes.join("; "),
+            r.structural_concepts.join("; "),
+            r.labels.domains.join("; "),
+            r.publication_url,
+            r.id
+        ]);
+    }
+
+    const text = rows.map(
+        row => row.map(clean).join("\t")
+    ).join("\n");
+
+    const url = URL.createObjectURL(
+        new Blob([text], {
+            type: "text/tab-separated-values;charset=utf-8"
+        })
+    );
+
+    const link = element("a");
+    link.href = url;
+    link.download = "conceptual-bibliography-results.tsv";
+    link.click();
+
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+async function initialize() {
+    const response = await fetch("catalogue-data.json");
+
+    if (!response.ok) {
+        throw new Error(
+            "Catalogue request failed: " + response.status
+        );
+    }
+
+    dataset = await response.json();
+
+    records = dataset.records.map(record => ({
+        ...record,
+        searchText: searchable(record)
+    }));
+
+    $("population").textContent =
+        `${dataset.manuscripts.toLocaleString()} manuscripts · ` +
+        `${dataset.classified.toLocaleString()} classified · ` +
+        `${dataset.unclassified} awaiting classification evidence`;
+
+    buildFilters();
+
+    $("query").addEventListener("input", applyFilters);
+    $("sort").addEventListener("change", applyFilters);
+
+    $("reset").addEventListener("click", () => {
+        $("query").value = "";
+
+        for (const [field] of FILTERS) {
+            $("filter-" + field).value = "";
+        }
+
+        applyFilters();
+    });
+
+    $("export").addEventListener("click", exportResults);
+
+    $("previous").addEventListener("click", () => {
+        page--;
+        render();
+        window.scrollTo(0, 0);
+    });
+
+    $("next").addEventListener("click", () => {
+        page++;
+        render();
+        window.scrollTo(0, 0);
+    });
+
+    applyFilters();
+}
+
+initialize().catch(error => {
+    $("population").textContent =
+        "Unable to load catalogue: " + error.message;
+
+    console.error(error);
+});
+</script>
+
+</body>
+</html>
