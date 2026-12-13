@@ -1,0 +1,56 @@
+{
+  "id": "49d05c39ebfa83e652bb627a1c082543eff5f9ce4d6e961b8f1598476b104021",
+  "manuscript_id": "49d05c39ebfa83e652bb627a1c082543eff5f9ce4d6e961b8f1598476b104021",
+  "title": "Admissibility Distortion in Latent State Encoders: A Reachability-Geometric Framework for Fault-Critical Mechatronic Systems",
+  "date": "2026-06-14",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/b330607a593fee3f7eb04724b3da93ebbbdf24ebb20a33139b010c5a645cfd62.txt",
+  "text_sha256": "740a1f319d5ed838326ca59ac01385028f555786d58258df553d49bff6adfc66",
+  "passage_sha256": "df15238bfa89c05e144ab3d0086ac3fff7a1c27394cc5bd12e8fac865f051856",
+  "source_sha256": "5e4510e3a8b7a393d852dfbc0dfa586b85242f45071871b5499234519c54f224",
+  "original_abstract_id": "79a0e572869f484e357dd7bfc1fdf73fd43b84b3848bc4c1cfe9afbceed0e1ed",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/79a0e572869f484e357dd7bfc1fdf73fd43b84b3848bc4c1cfe9afbceed0e1ed.json",
+  "historical_category_sha256": "df93fc153f47c8bbc4590c1c960fbd338d76433a2a4839795759d39df9dd2289",
+  "domains": [
+    "Control Systems Engineering",
+    "Mechatronics",
+    "Fault Diagnosis and Detection"
+  ],
+  "conceptual_families": [
+    "Model-Based Control Theory",
+    "Reconstruction Error Analysis",
+    "Reachability Geometry in Dynamical Systems"
+  ],
+  "formal_frameworks": [
+    "Observational-Interventional Separation Theorem",
+    "Hausdorff Distance Decomposition",
+    "Bisimulation-based Abstractions"
+  ],
+  "methodologies": [
+    "Theoretical Analysis",
+    "Mathematical Proofs",
+    "Simulation (Trajectory-Rollout Auditing)"
+  ],
+  "distinctive_terminology": [
+    "Admissibility Distortion ($\text{DA}$)",
+    "Reachability Sets",
+    "Quotient Map"
+  ],
+  "research_questions": [
+    "How do predictive fidelity metrics fail to capture fault-relevant properties of latent state encoders?",
+    "What is the impact of admissibility distortion on fault diagnosis performance in mechatronic systems?"
+  ],
+  "central_claims": [
+    "Admissibility distortion $\text{DA}$ is a fundamental limitation not captured by current predictive fidelity metrics.",
+    "The paper establishes that observational equivalence does not guarantee interventional equivalence, revealing a structural property of encoder-induced quotient maps."
+  ],
+  "document_type": "Research Article",
+  "epistemic_status": "Theoretical Proposal"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "fa6a533423da658a294e54b223e18063733bc1047281fa317370fd06062fc5a1",
+  "manuscript_id": "fa6a533423da658a294e54b223e18063733bc1047281fa317370fd06062fc5a1",
+  "title": "Retraction Is an Operation",
+  "date": "2026-10-10",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/dfd2482e921511e0f814dfd3d3a1868d3ddd587f41b22ae28a6e782e62b9c4ad.txt",
+  "text_sha256": "74a2525e417002490dd74d5cf9eee094240a2d5a10537f19dbd7d41d0788445e",
+  "passage_sha256": "5527db3046b08f8da9f7a3e63c26731e5ecaa33f06323c35560188351db4337b",
+  "source_sha256": "efa9b024650f2296ac70b2146719da20c27d919efd673f3d1eaa967d44dd5865",
+  "original_abstract_id": "423c92851d631d67ec44bd7000911126e58a75015847b0a241ae20cf5f71c4ef",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/423c92851d631d67ec44bd7000911126e58a75015847b0a241ae20cf5f71c4ef.json",
+  "historical_category_sha256": "5a6be91c60ea00f6125c359ff688feb78e2c78e091923b81d83070740f330440",
+  "domains": [
+    "Computer Science",
+    "Information Systems",
+    "Software Engineering"
+  ],
+  "conceptual_families": [
+    "Version Control and Revision History",
+    "Digital Preservation and Archiving",
+    "Ethics of Information Management"
+  ],
+  "formal_frameworks": [],
+  "methodologies": [],
+  "distinctive_terminology": [
+    "Retraction (operation)",
+    "Append-only semantics",
+    "Authority rule",
+    "Replayability"
+  ],
+  "research_questions": [
+    "How do different operations on historical entries affect authority, recoverability, and auditability?",
+    "Under what conditions does a retraction leave the authoritative set while preserving earlier states?"
+  ],
+  "central_claims": [
+    "Correction, deletion, withdrawal, and revocation should be treated as distinct operations affecting three properties: authority, recoverability, and auditability.",
+    "If history is append-only, then a retracted claim leaves the authoritative set while every earlier state remains replayable."
+  ],
+  "document_type": "Research Article",
+  "epistemic_status": "Theoretical Proposal"
+}

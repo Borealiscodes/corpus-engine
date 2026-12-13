@@ -1,0 +1,58 @@
+{
+  "id": "4a517210be03895e77ff1b90c83c8f44d099e6857611a036238baf166e9dd478",
+  "manuscript_id": "4a517210be03895e77ff1b90c83c8f44d099e6857611a036238baf166e9dd478",
+  "title": "What the Metric Can See Positive Controls, Dynamic Range, and the Interpretation of Null Benchmarks",
+  "date": "2026-10-04",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/3537874b8a9e14c742688b4588dde3d49f0cb60aacb6d93ded563e27dd4fda44.txt",
+  "text_sha256": "0eafc7a51c19d5cd78e04a7a7cecb3c2688c2fb21ed9cd6297e735bd0af3cb06",
+  "passage_sha256": "891263b8fefdd9acd0fc228022563c51867ebce1bc7b90df9e14ad0ffaff523c",
+  "source_sha256": "ce751a2252f6487d955f42db63aa5e14c62216f83f84cb191c716e5a2cc8bae2",
+  "original_abstract_id": "fe20b63ad752571f7eda1eacf192a3c48b5fd4dcedb6732eed379a5a534e9ed1",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/fe20b63ad752571f7eda1eacf192a3c48b5fd4dcedb6732eed379a5a534e9ed1.json",
+  "historical_category_sha256": "cff3a74c374645137a1788520c78b117974fa22c992cdb3c7ab135202156d609",
+  "domains": [
+    "Machine Learning",
+    "Statistical Analysis",
+    "Genetics"
+  ],
+  "conceptual_families": [
+    "Model Evaluation and Benchmarking",
+    "Metric Interpretation and Calibration",
+    "Signal Detection Theory"
+  ],
+  "formal_frameworks": [
+    "Dynamic Range Fraction (DRF)",
+    "Weighted Metrics",
+    "Affine Rescalings"
+  ],
+  "methodologies": [
+    "Simulation Studies",
+    "Toy Model Analysis",
+    "Statistical Resolution Analysis"
+  ],
+  "distinctive_terminology": [
+    "Metric",
+    "Null Benchmark",
+    "Positive Control",
+    "Signal-Dilution Effect",
+    "DRF"
+  ],
+  "research_questions": [
+    "How do common metric interpretations in benchmarking sophisticated models mislead about model capability?",
+    "What is the impact of using trivial predictors as baselines on perceived model performance?"
+  ],
+  "central_claims": [
+    "A model's failure to outperform a trivial predictor may be due to metric inadequacies rather than true lack of capability.",
+    "The 'signal-dilution effect' can cause technical-duplicate positive controls to lose to mean baseline, indicating metric limitations."
+  ],
+  "document_type": "Research Article",
+  "epistemic_status": "Conceptual Analysis"
+}

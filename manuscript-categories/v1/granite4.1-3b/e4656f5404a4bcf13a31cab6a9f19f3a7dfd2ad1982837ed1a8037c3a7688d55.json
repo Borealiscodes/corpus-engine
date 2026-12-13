@@ -1,0 +1,57 @@
+{
+  "id": "e4656f5404a4bcf13a31cab6a9f19f3a7dfd2ad1982837ed1a8037c3a7688d55",
+  "manuscript_id": "e4656f5404a4bcf13a31cab6a9f19f3a7dfd2ad1982837ed1a8037c3a7688d55",
+  "title": "Replay and Anchors",
+  "date": "2026-09-30",
+  "source_type": "original_abstract",
+  "identity_status": "probable_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/8111450b7078f5e2d5b2598269ee7e12d32120af496de7995d578c56c03d8e35.txt",
+  "text_sha256": "48835a7af07f119a59baf621f538f11a5fe99cea33fba5850eb390de2dea081b",
+  "passage_sha256": "c7e266011c28c53e3c8d47e0db0df703d171c4a89d60816122bbae50857807ef",
+  "source_sha256": "da6601e1684d60d62a8e88d0cc224b7d2ad4a5b267a377c44e847859a31b07b5",
+  "original_abstract_id": "436ca27f66348c819c98cad41709010ac98a1de53ba578a09630bebc12a6eed1",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/436ca27f66348c819c98cad41709010ac98a1de53ba578a09630bebc12a6eed1.json",
+  "historical_category_sha256": "95f9b941af5951700a03eb22a9400d136a241a20a573db247f234227220fc400",
+  "domains": [
+    "Distributed Systems",
+    "Cryptography",
+    "Information Security"
+  ],
+  "conceptual_families": [
+    "Protocol Design for Decentralized Trust",
+    "Time and State Management in Distributed Networks",
+    "Anti-Censorship and Anti-Capture Mechanisms"
+  ],
+  "formal_frameworks": [
+    "Half-open Intervals",
+    "Anchored Ledger Time Model",
+    "Closure Certificates"
+  ],
+  "methodologies": [
+    "Formal Protocol Specification",
+    "Security Analysis via Threat Modeling"
+  ],
+  "distinctive_terminology": [
+    "Replay",
+    "Anchors",
+    "Adversaria",
+    "Claim Graph",
+    "Anti-capture Invariants"
+  ],
+  "research_questions": [
+    "How can a public record of argued claims be maintained securely in a distributed system with out-of-order delivery and manipulative relays?",
+    "What role do anchors play in establishing ledger time and ensuring the validity of records?"
+  ],
+  "central_claims": [
+    "The proposed protocol ensures security through time-based anchoring mechanisms.",
+    "Closure certificates allow for verifiable completeness of displayed proof objects."
+  ],
+  "document_type": "Protocol Specification",
+  "epistemic_status": "Formal Result"
+}

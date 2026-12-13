@@ -1,0 +1,57 @@
+{
+  "id": "49e6d984a50b2656000f20426950d214f8b8a5e8073a1466dbfdadcc69752bbf",
+  "manuscript_id": "49e6d984a50b2656000f20426950d214f8b8a5e8073a1466dbfdadcc69752bbf",
+  "title": "physiome: An Admissibility- and Repair-Driven Architecture for Whole-Body Physiological Simulation",
+  "date": "2026-08-09",
+  "source_type": "original_abstract",
+  "identity_status": "equivalent_abstract_matches",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/719a82bb14005b99f5c04114dafa79b2c629b321fd6b9bd83627e1b6aad95bf6.txt",
+  "text_sha256": "4953d9d39c85a3f1a8dff168b5ee3cc4f374e379f4f8bc5ad09949c25f09256e",
+  "passage_sha256": "cec93e56ec3c878e3b064e30299f6e2e10c9ce4182118956b286f995e93ebf1f",
+  "source_sha256": "7433eb758505d77d6fdd7125965e3b484b09adb5be69677a1b2e109cfeb723df",
+  "original_abstract_id": "91398ddcbd3cb2c3ee3c6cd392de334786d3bcf123dcb013307359c3daf917f0",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/91398ddcbd3cb2c3ee3c6cd392de334786d3bcf123dcb013307359c3daf917f0.json",
+  "historical_category_sha256": "1e7c10c14794573a2cbf2649e464285e9a837bc4a552166c1bc61070aaf92248",
+  "domains": [
+    "Biomedical Engineering",
+    "Systems Biology",
+    "Computational Physiology"
+  ],
+  "conceptual_families": [
+    "Physiological Modeling",
+    "Adaptive Control Theory",
+    "Multi-Scale Simulation"
+  ],
+  "formal_frameworks": [
+    "Functional Programming (Rust)",
+    "Rewrite Systems for Admissibility and Repair Dispatch",
+    "Complexity Analysis of Simulation Algorithms"
+  ],
+  "methodologies": [
+    "Simulation Development",
+    "Software Architecture Design",
+    "Empirical Testing through Scenarios (Infection, Renal Perfusion)"
+  ],
+  "distinctive_terminology": [
+    "Physiome",
+    "Admissibility Boundary",
+    "Repair Operators",
+    "Detect-Rank-Dispatch-Reassess Loop"
+  ],
+  "research_questions": [
+    "How can physiological variables be modeled using admissibility boundaries rather than fixed differential equations?",
+    "What are the implications of using independent clocks for subsystems in reflecting physiological timescales?"
+  ],
+  "central_claims": [
+    "Separating a domain-independent repair engine from subsystem-specific operators and boundaries allows additive growth in simulation models.",
+    "The detect-rank-dispatch-reassess loop provides a generalizable description of physiological regulation."
+  ],
+  "document_type": "Research Proposal / Architectural Design Document",
+  "epistemic_status": "Theoretical Proposal"
+}

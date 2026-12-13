@@ -1,0 +1,58 @@
+{
+  "id": "64d5eef05dd71e67ee231ad522201a7dfe2555ec808266a1f3173960c2e60ef3",
+  "manuscript_id": "64d5eef05dd71e67ee231ad522201a7dfe2555ec808266a1f3173960c2e60ef3",
+  "title": "What Memory Cannot Supply: Budgeted Repair and Convention Inheritance in Small Systems",
+  "date": "2026-11-01",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/4f164900ac4b36034aae6a4c28ca517b532d90be9594681d086f8ad1a64976f3.txt",
+  "text_sha256": "9c220c2a9459206735b857f899890358ed050b3c25e0d322d317a6b13eccd7c2",
+  "passage_sha256": "15c4d243ed74c001cd0660d562817225cb692ac444818e30d09ac139b40dad4a",
+  "source_sha256": "35e0feb2abf4561ffe88847a6ad34b7357494cd032f76593818f0467b8ebca07",
+  "original_abstract_id": "4586e8517e61f411d2b4c41f08b49c2d1c4e1a2748fd7e1bdec5f8e06eac57d9",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/4586e8517e61f411d2b4c41f08b49c2d1c4e1a2748fd7e1bdec5f8e06eac57d9.json",
+  "historical_category_sha256": "eee15cc063f2bd6b13a3e0c24110b59adddcd4ad73fea2d1aa40841b5ddfe5c8",
+  "domains": [
+    "Artificial Intelligence",
+    "Cognitive Science",
+    "Computer Science - Machine Learning"
+  ],
+  "conceptual_families": [
+    "Self-organization in complex systems",
+    "Error correction and fault tolerance",
+    "Evolutionary computation and population dynamics"
+  ],
+  "formal_frameworks": [],
+  "methodologies": [
+    "Experimental design (small experiments in plain Python)",
+    "Beam-search algorithm for repair",
+    "Simulation of populations with weighted-lexicon agents"
+  ],
+  "distinctive_terminology": [
+    "beam-search",
+    "repairer",
+    "dependency graphs",
+    "boolean circuits",
+    "convention inheritance",
+    "donor population",
+    "matched-state design"
+  ],
+  "research_questions": [
+    "How do bounded search retention, lexicon size, and output constraints affect self-correcting systems?",
+    "What is the impact of beam-search repair on repairing damaged arithmetic expressions, dependency graphs, and boolean circuits?",
+    "How does convention inheritance influence shared naming among weighted-lexicon agents across population turnover?"
+  ],
+  "central_claims": [
+    "Search retention matters significantly when damage exceeds the beam capacity in self-correcting systems.",
+    "Increasing the beam size beyond a modest level improves search effort but does not further enhance correctness for circuit repairs.",
+    "A design where each inheritance rule shapes its own donor population provides a significant advantage by inheriting strong lexicon entries, with cumulative effects on donors and spread of meanings across newcomers being crucial factors."
+  ],
+  "document_type": "Empirical Study",
+  "epistemic_status": "Empirical Result"
+}

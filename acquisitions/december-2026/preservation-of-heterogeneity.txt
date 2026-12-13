@@ -1,0 +1,1963 @@
+The Preservation of Heterogeneity
+Flyxion
+Independent Researcher
+December 2026
+
+Abstract
+Adaptive organisation depends not merely upon the multiplicity of its constituents but upon
+the preservation of consequential differences among them. Combining similarity-sensitive
+diversity theory with accounts of mitochondrial heterogeneity, a framework is developed
+that separates numerical proliferation, functional differentiation, redundancy, degeneracy
+and persistence. Degeneracy is characterised as the coexistence of functional similarity with
+implementation dissimilarity, and an index of it is shown to be a difference of two Leinster
+and Cobbold concentrations. The index is then limited. Families of implementations that
+agree on every pairwise support similarity, and in one case on support counts and degree
+sequences, differ in minimum disabling support number and hence in the leading order of
+failure probability, so that recovery does not factor through pairwise similarity, the relative
+discrepancy is unbounded as failure becomes rare, and any predictor restricted to the
+representation incurs an irreducible error that diverges logarithmically. Realised diversity
+is distinguished from accessible and recruitable diversity, persistence is defined through
+recovery equivalence over perturbations and perturbation sequences, and adaptation is
+described as the regulated retention of the distinctions that recovery requires, subject to
+cost, and not as the maximisation of diversity.
+
+Keywords: similarity-sensitive diversity, degeneracy, mitochondrial heterogeneity, support
+hypergraph, viability, organisational persistence
+
+1
+
+Numerical Multiplicity and Functional Difference
+
+A population of components can be large without being varied in any way that matters, and it
+can be small while containing every distinction needed to survive a disturbance. The count
+of distinguishable parts is therefore a poor guide to what a system can do or to what it can
+recover from. Two populations with the same number of parts may differ entirely in how many
+of those parts are interchangeable, in how many depend upon the same upstream supply, and
+in how many could take over from another if it failed. A tally of parts records none of this.
+The difficulty is acute in biological systems whose constituents are continually divided,
+merged, relocated and replaced. Mitochondria are a clear case. Desmaison and Bertolin describe
+the mitochondria of a cell as a heterogeneous population, an ecosystem of organelles that differ
+in morphology, composition and activity, and they note the unresolved problem of telling stable
+subclasses apart from transient functional states of a single class [11]. The question of how
+many kinds of mitochondria a cell contains has no obvious answer, because the answer depends
+on which differences are held to count and on how long a difference must last to count as a
+kind.
+What is wanted is a way of measuring heterogeneity that does not presuppose a settled
+taxonomy, that treats near-identical components as nearly the same, and that can be made
+sensitive to the particular respects in which components differ. Such a measure exists in ecology.
+Its extension to organisational questions, in particular to the relation between diversity and
+recovery, requires additional structure that diversity measurement alone does not supply, and
+the limits of what diversity measurement can say are as important to the argument as its uses.
+
+2
+
+Mitochondrial Organisation
+
+Mitochondrial heterogeneity is not a static catalogue of types. It is produced, maintained,
+positioned and removed by processes that act on the population continuously. Within a single
+organelle, the cristae differ in curvature, packing and local protein composition, so that energetic
+function is differentiated at a scale below that of the organelle [25, 8]. Individual cristae within
+a single mitochondrion can maintain different membrane potentials and show partial functional
+independence [38], so that heterogeneity extends below the conventional boundary of organelle
+individuation. Fission can divide an organelle asymmetrically, so that one daughter inherits a
+disproportionate share of damaged or aged material and the other a healthier complement, and
+distinct modes of fission are associated with mitochondrial degradation and with biogenesis [20].
+Subsequent selective fusion can segregate the damaged daughter for elimination [32]. Fusion
+mixes the contents of organelles and allows partial complementation, so that a component
+deficient in one respect can borrow from another [28], and the balance of fission and fusion
+responds to cellular stress [40]. Selective mitophagy removes organelles that have been marked
+
+2
+
+as dysfunctional [27], and transport along the cytoskeleton positions organelles where energy
+supply or calcium buffering is locally required [29]. Metabolic specialisation differentiates
+organelles by the substrates they use and the outputs they favour, and in some tissues organelles
+are exchanged between cells [15].
+These processes do not merely generate heterogeneity. They regulate its production, its
+spatial arrangement, its accessibility and its elimination. Fusion and fission act in opposite
+directions on the individuation of components, since one reduces the number of distinguishable
+organelles and the other increases it, and yet both can contribute to the preservation of collective
+function. A theory of heterogeneity that took only the instantaneous distribution of types as
+its object would omit the regulatory machinery on which the distribution depends.
+Care is also required about which differences are useful. Observed heterogeneity includes
+differences that arise from damage, from environmental fluctuation or from stochastic variation,
+and these need not support function in any way. A framework that treated every measured
+difference as a resource would count accumulated damage as diversity. The formal development
+below therefore takes similarity spaces as inputs that must be justified by their relation to
+function and to perturbation, and does not assume that more measured difference is better.
+
+3
+
+Similarity-Sensitive Diversity
+
+Leinster and Cobbold address a defect shared by the classical diversity indices: each treats
+distinct categories as having nothing in common, so that two species of the same genus contribute
+as much to diversity as two species from different kingdoms [22]. The measures they introduce
+build on the effective-number interpretation of diversity indices clarified by Jost [17] and have
+since been placed on an axiomatic footing by Leinster [21]. The framework takes two inputs.
+The first is a relative abundance vector
+pi ≥ 0,
+
+p = (p1 , . . . , pn ),
+
+n
+X
+
+pi = 1,
+
+(1)
+
+Zii = 1.
+
+(2)
+
+i=1
+
+and the second is a similarity matrix
+Z = (Zij )ni,j=1 ,
+
+0 ≤ Zij ≤ 1,
+
+Symmetry of Z is not required. The ordinariness of an entity of type i is
+(Zp)i =
+
+X
+j
+
+3
+
+Zij pj ,
+
+(3)
+
+which is the expected similarity of that entity to a randomly selected member of the population.
+For q ∈ [0, ∞) with q 6= 1, the similarity-sensitive diversity of order q is
+ 1
+
+
+q
+
+DZ (p) = 
+
+1−q
+
+pi (Zp)iq−1 
+
+X
+
+,
+
+(4)
+
+i: pi >0
+
+and the cases q = 1 and q = ∞ are defined by limits. The order q sets the weight given to
+rare types: small q lets rare types contribute heavily, and large q lets the measure be governed
+by the commonest types. The value is an effective number, the number of equally abundant,
+completely dissimilar types that would give the same diversity.
+Order q
+
+Similarity-sensitive diversity
+X
+pi
+(Zp)i
+i: p >0
+
+0
+
+i
+Y
+
+1
+
+i
+(Zp)−p
+i
+
+i: pi >0
+
+1
+
+2
+
+p> Zp
+
+∞
+
+1
+
+maxi: pi >0 (Zp)i
+
+Table 1: Special and limiting cases of similarity-sensitive diversity. When Z is the identity
+matrix these reduce to species richness, the exponential of Shannon entropy, inverse Simpson
+concentration and the inverse of the largest relative abundance.
+Two properties are used repeatedly. The first is monotonicity: if Z ≤ Z 0 entrywise, then
+qD Z (p) ≥ qD Z 0 (p) for every q, since lowering a similarity lowers an ordinariness, and each term
+
+of the defining sum moves in the direction that raises the diversity whether q < 1 or q > 1.
+The second is that the number of distinguishable components and the number of meaningfully
+distinct capabilities are different quantities, and the second is only recovered once a notion of
+similarity has been fixed.
+The order q is often described as setting the weight given to rare types, but with similarity
+the operative quantity is ordinariness and not abundance. The diversity is a weighted power
+mean of inverse ordinariness,
+q
+
+Z
+
+
+
+D (p) = M1−q p,
+
+
+
+
+
+1
+(Zp)i i
+
+,
+
+Mr (p, x) =
+
+X
+
+pi xir
+
+1/r
+
+,
+
+(5)
+
+i
+
+with the geometric mean at r = 0. A type can be numerically rare while resembling an abundant
+population, in which case its ordinariness is high, and a type of moderate abundance can be
+extraordinary if it resembles few others. Numerical rarity and similarity-sensitive rarity are
+therefore different, and preserving the rare in the second sense is not the same as preserving
+
+4
+
+low-frequency categories. A rare morphological configuration may be functionally ordinary, and
+a relatively abundant one may carry unusual metabolic dependencies.
+
+4
+
+Diversity Without a Fixed Taxonomy
+
+Leinster and Cobbold discuss microbial communities in which the definition of a species is
+itself in doubt, and they show that diversity can be estimated from pairwise similarities among
+sampled individuals without first assigning those individuals to named categories [22]. This
+answers the difficulty that Desmaison and Bertolin raise for mitochondria. A researcher need not
+decide in advance how many subclasses exist. Diversity can be computed directly over observed
+organelle states, with similarity taken from measured properties, and persistent subclasses can
+then be sought as structures that emerge within the similarity space. Classification follows
+measurement and does not precede it.
+A related property bears on systems that undergo continual fusion and fission. Splitting
+one type into two nearly identical types changes the similarity-sensitive diversity only slightly,
+whereas an index that treats categories as wholly distinct can change greatly. In the limiting
+case the change vanishes, and this can be stated precisely.
+Proposition 1 (Representational subdivision). Let a type i with abundance pi be replaced
+by two types i0 and i00 with abundances αpi and (1 − α)pi , where 0 < α < 1. Suppose that
+Zi0 i00 = Zi00 i0 = 1 and that, for every other type k, Zki0 = Zki00 = Zki and Zi0 k = Zi00 k = Zik .
+Then, for every order q, the diversity of the new population equals that of the old.
+Proof. Write the new abundance vector as p0 and the new similarity matrix as Z 0 . For any type
+k 6= i, the ordinariness is
+(Z 0 p0 )k =
+
+X
+
+Zkj pj + Zki0 αpi + Zki00 (1 − α)pi =
+
+X
+
+Zkj pj = (Zp)k .
+
+(6)
+
+j
+
+j6=i
+
+For either daughter, say i0 , the unit similarity between the daughters and the self-similarity
+Zi0 i0 = 1 give
+(Z 0 p0 )i0 =
+
+X
+
+Zij pj + αpi + (1 − α)pi =
+
+X
+
+Zij pj = (Zp)i ,
+
+(7)
+
+j
+
+j6=i
+
+0
+
+and the same holds for i00 . The two daughter terms in the sum defining qDZ (p0 ) therefore
+contribute αpi (Zp)q−1
++ (1 − α)pi (Zp)q−1
+= pi (Zp)q−1
+, which is the contribution of the parent.
+i
+i
+i
+All other terms are unchanged, and the limiting cases q = 1 and q = ∞ follow in the same
+way.
+The number of components has risen, yet the effective diversity is unchanged. If the daughters
+instead differ in metabolic capacity, molecular composition or sensitivity to perturbation, the unit
+
+5
+
+similarities fail and the profile can move. The proposition is a theorem about representational
+subdivision: it states what the measure does when one type is relabelled as two indistinguishable
+types, and it says nothing about whether two physical components that happen to be identical
+in the recorded properties are interchangeable in every respect that bears on survival. It also
+assumes a conserved abundance measure, such as an appropriate measure of organelle mass,
+and would not hold if every newly individuated organelle were assigned equal weight regardless
+of size.
+
+5
+
+Several Similarity Spaces
+
+A single similarity matrix cannot represent every respect in which mitochondria may resemble
+one another. Two organelles may share cristae geometry and differ in the substrates they
+oxidise, and two with unlike membrane architecture may support the same physiological output.
+Leinster and Cobbold themselves observe that genetic diversity and functional diversity can
+rank the same communities differently without contradiction, and that diversity is meaningful
+only once the characteristics with respect to which similarity is judged have been specified [22].
+A family of similarity matrices is therefore introduced,
+Z = {Z morph , Z met , Z gen , Z func , Z sup , Z resp },
+
+(8)
+
+whose members compare components by morphology (cristae geometry, size, membrane organisation), by metabolic pathway and substrate use, by genetic and molecular composition, by
+physiological capability, by shared functional dependencies, and by response to perturbation.
+The population is then described by a diversity profile instead of a single number,
+qD Z morph (p)
+
+
+
+
+
+ q Z met
+
+ D
+(p) 
+
+
+ q Z gen
+
+ D
+
+(p)
+
+.
+D(q, p) =  q Z func
+
+(p) 
+ D
+
+
+ qD Z sup (p) 
+
+
+
+(9)
+
+qD Z resp (p)
+
+No scalar summary of this vector is privileged, which is the appropriate consequence of the view,
+developed in earlier work on structural compression [14], that a single scalar cannot register
+the structural differences that determine recovery. The profile permits systems to be compared
+that are highly varied in one respect and nearly uniform in another, and it makes explicit that
+an assertion of diversity is incomplete until the respect of comparison is stated. The functional
+and support coordinates of the profile are the ones used below, where degeneracy is defined
+through the relation between them.
+
+6
+
+6
+
+Redundancy and Degeneracy
+
+Redundancy and degeneracy are usually treated as properties a system possesses to some
+degree. They can instead be understood as relations between similarity spaces. Edelman and
+Gally define degeneracy as the capacity of structurally different elements to perform the same
+function or yield the same output, and distinguish it from redundancy, in which identical
+elements perform identical functions [12]. In the present notation, two components i and j with
+func ≈ 1 and Z sup ≈ 1 are redundant, since they perform the same function through the same
+Zij
+ij
+
+supports and are exposed to the same common-mode failures, although each remains separately
+func ≈ 1 and Z sup ≈ 0 are
+vulnerable to independent physical damage. Two components with Zij
+ij
+
+degenerate, since they perform the same function through distinct implementations that need
+not fail together.
+Functional similarity
+
+Support similarity
+
+Interpretation
+
+High
+High
+Low
+Low
+
+High
+Low
+High
+Low
+
+Redundancy
+Degeneracy
+Shared infrastructure with specialised outputs
+Differentiated specialisation
+
+Table 2: Four regimes defined by the relation between functional and support similarity.
+The mathematical measurement of degeneracy has an antecedent in the information-theoretic
+framework of Tononi, Sporns and Edelman [31], which distinguishes redundancy from degeneracy
+through the relationships between subsets of a system and their outputs, and later computational
+work has examined degeneracy as a mechanism by which robustness can coexist with evolvability
+[35, 36]. The index below differs in taking functional and support similarities as explicit inputs,
+which places degeneracy within the framework of similarity-sensitive diversity. Its novelty lies
+in that formulation as a contrast between similarity spaces and not in the measurement of
+degeneracy as such.
+A population-level index of degeneracy follows directly:
+D(p) =
+
+X
+
+
+
+
+
+sup
+func
+pi pj Zij
+1 − Zij
+.
+
+(10)
+
+i,j
+
+It is the expected functional similarity of two randomly chosen components weighted by their
+support dissimilarity, and it is large when functional similarity is high and support similarity
+is low, so that, unlike an ordinary diversity measure, it registers similar functions performed
+through different mechanisms. The index is a proposal of the present account and not a result
+of Leinster and Cobbold, and several of its properties can be established.
+Proposition 2 (Properties of the degeneracy index). Let Z func and Z sup be similarity matrices
+in the sense of the preceding sections.
+7
+
+(a) Boundedness. 0 ≤ D(p) ≤ 1 −
+
+1
+2
+i pi . For n equally abundant components, D(p) ≤ 1 − n ,
+
+P
+
+with equality when all components are functionally equivalent and pairwise supportdissimilar.
+(b) Monotonicity. For fixed abundances, D does not decrease when functional similarity is
+raised and does not increase when support similarity is raised.
+(c) Subdivision invariance. If a component is replaced by two daughters that are mutually
+sup
+sup
+func
+identical in function and support in both directions (Zifunc
+0 i00 = Zi00 i0 = Zi0 i00 = Zi00 i0 = 1)
+
+and that relate to every other component k as the parent did in both directions (for each
+of the two matrices, Zki0 = Zki00 = Zki and Zi0 k = Zi00 k = Zik ), then D is unchanged.
+Proof. (a) Each diagonal term vanishes because Ziisup = 1, and each off-diagonal term is at most
+P 2
+func
+i6=j pi pj = 1 −
+i pi . (b) Each summand is non-decreasing in Zij
+sup
+and non-increasing in Zij
+, since pi pj ≥ 0. (c) Both ordered pairs of daughters contribute
+2
+α(1 − α)pi · 1 · (1 − 1) = 0, as does each daughter with itself. For any other component k, the
+func (1 − Z sup ), as do the ordered pairs
+ordered pairs (i0 , k) and (i00 , k) together contribute pi pk Zik
+ik
+(k, i0 ) and (k, i00 ) for the reverse direction, so every term of the parent is reproduced.
+
+pi pj , so that D(p) ≤
+
+P
+
+It would be natural to divide D by 1 −
+normalisation is not adopted, because
+
+2
+i pi in order to obtain a unit upper bound. This
+
+P
+
+2
+i pi changes under subdivision of identical components,
+
+P
+
+and the normalised index would then lose the invariance that (c) establishes. A different
+normalisation, by the functional concentration, does preserve it and is given below.
+
+Degeneracy as a difference of concentrations
+Since Z func ◦ (11> − Z sup ) = Z func − Z func ◦ Z sup , where ◦ is the entrywise Hadamard product
+and 1 is the all-ones vector, the index can be written
+D(p) = p> Z func p − p> Z joint p,
+
+Z joint = Z func ◦ Z sup .
+
+(11)
+
+The matrix Z joint has entries in [0, 1] and a unit diagonal, so it is itself an admissible similarity
+matrix, and it satisfies Z joint ≤ Z func entrywise. Because 2DZ (p) = 1/(p> Zp),
+1
+1
+D(p) = 2 Z func
+− 2 Z joint .
+D
+(p)
+D
+(p)
+
+(12)
+
+Degeneracy is therefore the gap between functional concentration and joint functional-support
+concentration. The Hadamard product expresses the conjunction of similarities and not of
+dissimilarities, and the index vanishes precisely when every positively weighted pair with nonzero
+func > 0 implies Z sup = 1
+functional similarity has complete support similarity, that is, when Zij
+ij
+
+8
+
+for all i, j with pi pj > 0. This identification suggests an order-dependent degeneracy profile,
+Dq (p) = log qDZ
+
+joint
+
+(p) − log qDZ
+
+func
+
+(p),
+
+(13)
+
+which is non-negative for every q by monotonicity. Although each constituent diversity profile
+is non-increasing in q, their logarithmic contrast need not be monotone, so that degeneracy
+profiles can have crossings and extrema just as conventional diversity profiles can, and lowering
+q does not by itself raise the measured degeneracy. It changes the sensitivity of the two profiles
+to their respective ordinariness distributions, and the profile describes degeneracy at several
+sensitivities, which the abundance-weighted index D cannot do.
+
+Relative degeneracy
+Write Kfunc = p> Z func p and Kjoint = p> Z joint p, so that D = Kfunc − Kjoint and D2 =
+log(Kfunc /Kjoint ). The relative degeneracy index is
+b
+D(p)
+=
+
+D(p)
+Kjoint
+=1−
+= 1 − exp(−D2 ).
+Kfunc
+Kfunc
+
+(14)
+
+2
+b
+i pi > 0, so the quotient is defined and 0 ≤ D < 1. Subdivision
+invariance holds, because the Proposition on representational subdivision applies to Z func and
+
+Both concentrations are at least
+
+P
+
+to Z joint separately and leaves each concentration unchanged, whereas the normalisation by
+1−
+
+2
+i pi does not. If I and J are drawn independently from p,
+
+P
+
+ func
+sup 
+E ZIJ
+(1 − ZIJ
+)
+b
+
+
+D(p) =
+,
+func
+E ZIJ
+
+(15)
+
+which is the expected support dissimilarity of a pair sampled with weight proportional to its
+functional similarity.
+Quantity
+D
+b
+D
+Dq
+
+Interpretation
+Absolute abundance-weighted degeneracy
+Relative support differentiation among functionally similar pairs
+Order-dependent logarithmic contrast between functional and joint diversity
+
+b = 1 − exp(−D2 ).
+Table 3: The three degeneracy quantities, related at order two by D
+
+Idealised organisations
+The behaviour of the index is shown by three organisations, each of four equally abundant
+components, with binary similarity matrices. In the first, all four components are identical
+in function and in support. In the second, all four perform the same function through four
+9
+
+mutually distinct supports. In the third, all four perform different functions through different
+supports. The order-2 diversities of the function and support matrices and the index D are given
+in Table 4. For the degenerate organisation the twelve ordered pairs of distinct components
+1
+each contribute 16
+, giving D = 12
+16 = 0.75. In the other two cases every term vanishes, because
+
+in the first Z sup ≡ 1 and in the third Z func is the identity and its diagonal is cancelled by
+1 − Ziisup = 0.
+Organisation
+
+Components
+
+Functional diversity
+
+Support diversity
+
+D
+
+Redundant
+Degenerate
+Specialised
+
+4
+4
+4
+
+1
+1
+4
+
+1
+4
+4
+
+0
+0.75
+0
+
+Table 4: Idealised organisations with equally abundant components and binary similarity
+matrices. These are mathematical constructions and not measurements of mitochondrial
+populations.
+Maximal functional diversity and maximal degeneracy are evidently different things. A
+population with minimal functional diversity can possess considerable resilience through diversity
+of implementation, and a highly specialised population can be fragile because each function has
+exactly one implementation. Diversity cannot be equated with resilience, and the equation fails
+in both directions.
+
+7
+
+Function-Conditioned Degeneracy
+
+A high value of D indicates substantial abundance-weighted degeneracy. It is neither necessary
+nor sufficient for recovery. It is not necessary, because a rare alternative may preserve an
+indispensable function while contributing negligibly to the aggregate: with a primary implementation at abundance 0.99 and a fully independent, functionally equivalent reserve at 0.01,
+the index is 2(0.99)(0.01) = 0.0198, yet the reserve may supply complete recovery if its capacity
+is sufficient and it can be recruited quickly. It is not sufficient, because an abundant alternative
+may remain inaccessible under the conditions in which it is required. The index can also report
+extensive degeneracy across many unimportant functions while a single indispensable function
+retains a single point of failure.
+Function-conditioned quantities address this. Let cif ≥ 0 denote the capacity per unit
+abundance of component i to perform function f , read under the operating regime relevant to
+the perturbation considered, so that for a total amount M of material the absolute contribution
+of component i is Cif = M pi cif . Define the function-conditioned abundance distribution
+(f )
+
+wi
+
+pi cif
+=P
+,
+j pj cjf
+
+10
+
+(16)
+
+(f )
+
+whenever the denominator is positive, so that wi
+
+P
+
+= Cif /
+
+j Cjf . Multiplying by abundance
+
+counts prevalence once, and would count it twice if cif were already a total capacity. Nominal
+capacity would overweight a reserve whose capacity is high in ordinary conditions and low in
+the perturbed ones. The effective diversity of supports contributing to the function is then
+Df (q) = qDZ
+
+sup
+
+
+
+
+
+w(f ) ,
+
+1
+
+Df (2) = P
+
+(f ) sup (f )
+i,j wi Zij wj
+
+,
+
+(17)
+
+and for a set Fcritical of indispensable functions the family
+
+
+Dcritical (q) = Df (q) f ∈F
+
+(18)
+
+critical
+
+reveals differences in effective support diversity among the critical functions, although distinct
+implementations may receive unit support similarity, so that a low effective diversity does not
+imply that only one implementation exists. Because w(f ) is weighted by capacity and not by
+raw abundance, a rare component with large capacity for a critical function is represented
+in proportion to what it can contribute. Normalisation also discards absolute capacity: two
+independent implementations each supplying one unit of output and two each supplying
+one thousand have the same function-conditioned support diversity. The distribution is
+therefore accompanied by the total capacity Cf =
+
+P
+
+i Cif , and a function is described by the
+
+profile Qf = (Cf , Df (q), κf ), with κf defined below, which records capacity, diversity of
+implementation and collective vulnerability as separate quantities and so avoids reintroducing
+the scalar summary that the multidimensional profile was designed to avoid. Capacity weighting
+still does not establish that the alternative is independent of the failure in question or that it
+can be recruited, and those conditions are treated below.
+A closely related distinction in ecology is response diversity, the differences in response
+to environmental change among organisms that contribute to the same ecosystem function
+[13], and the insurance hypothesis associates biodiversity with the maintenance of aggregate
+functioning under fluctuating conditions [39]. The framework separates this phenomenon
+into functional equivalence, support differentiation, perturbational response and recruitment,
+and these need not coincide, since components that respond differently to a disturbance may
+nevertheless depend on a common indispensable resource. The separation motivates an index
+of response degeneracy that parallels the support index,
+Dresp (p) =
+
+X
+
+
+
+
+
+resp
+func
+pi pj Zij
+1 − Zij
+,
+
+(19)
+
+i,j
+
+and the two indices can differ, because different supports need not produce different responses
+to every perturbation and similar supports need not produce identical responses.
+
+11
+
+8
+
+Collective Failure Structure
+
+Pairwise support similarity does not determine whether an entire collection of implementations
+can survive a disturbance. Consider three implementations of one function with support sets
+S1 = {a, b}, S2 = {b, c}, S3 = {a, c}, and a second organisation with S10 = {a, b}, S20 = {a, c},
+S30 = {a, d}. With Jaccard similarity
+|Si ∩ Sj |
+,
+|Si ∪ Sj |
+
+sup
+Zij
+=
+
+(20)
+
+both organisations have the same pairwise support similarity matrix, with unit diagonal and
+all off-diagonal entries equal to 13 :
+1
+
+1
+3
+
+1
+Z sup = 
+3
+
+1
+
+
+
+
+1
+3
+
+1
+3
+
+1
+3
+
+1 .
+3
+
+
+
+(21)
+
+1
+
+Their failure structures nevertheless differ. In the first organisation no single support is common
+to all implementations, so that no single support failure disables the function. In the second
+organisation the support a is common to all three, and its failure disables every implementation.
+Property
+Implementations
+Pairwise support similarity
+Order-two support diversity
+Degeneracy index (equal abundance, equal function)
+Support common to all implementations
+Minimum support failures disabling all implementations
+
+First organisation
+
+Second organisation
+
+3
+
+3
+
+1
+3
+9
+5
+4
+9
+
+1
+3
+9
+5
+4
+9
+
+None
+2
+
+a
+1
+
+Table 5: Two organisations indistinguishable under pairwise support similarity and the proposed
+index, with different vulnerability to a single support failure. The final row assumes that every
+member of an implementation’s support set is necessary for that implementation to function.
+The two systems agree on every quantity computed from Z sup and differ in their vulnerability
+to a single failure. This is a counterexample to the sufficiency, for resilience assessment, of
+similarity-sensitive diversity computed from pairwise support similarities, and it motivates
+a support hypergraph in place of exclusive reliance on pairwise similarity. The distinction
+between pairwise similarity and collective failure structure has an antecedent in combinatorial
+reliability theory, where system failure is characterised through collections of components whose
+simultaneous removal prevents operation [9]. The support hypergraph is a representation of
+
+12
+
+this kind. It does not replace similarity-sensitive diversity but retains higher-order dependency
+information that the pairwise similarity matrix discards. The failure model is stated explicitly:
+a single support may fail, supports fail independently of one another, and an implementation
+functions if and only if every member of its support set is intact. For each critical function f ,
+let
+Sf = {Si : i ∈ If }
+
+(22)
+
+be the family of support sets of its implementations, and define the minimum disabling support
+number
+
+
+κf = min |H| : H ∩ Si 6= ∅ for every i ∈ If ,
+
+(23)
+
+the minimum hitting-set cardinality of the family, known in hypergraph theory as its transversal
+number [5]. Failure is monotone in the set of failed supports, so the structure is coherent in the
+sense of reliability theory [3]. Under this failure model, κf is the smallest number of support
+failures capable of disabling every implementation of f . Greater support diversity does not
+guarantee a larger κf , and an account of resilience that rests on κf marks the boundary of
+what the ecological diversity framework can supply.
+
+Threshold-sensitive disabling number
+The hitting-set number describes the elimination of every implementation, whereas function
+can fail while implementations survive. Suppose three implementations each supply four units
+of capacity and the organisation requires ten to remain viable: disabling one implementation
+leaves eight, and the function fails although two implementations remain. Under an additive
+capacity model, let the surviving capacity after the failure of a set H of supports be
+Cf (H) =
+
+X
+
+Cif 1{Si ∩H=∅} ,
+
+(24)
+
+i∈If
+
+and for a required capacity θf > 0 define
+
+
+κf (θf ) = min |H| : Cf (H) < θf .
+H
+
+(25)
+
+When θf ≤ mini Cif any surviving implementation suffices and κf (θf ) reduces to the hittingset number κf , and as θf rises the number can only fall. The map θ 7→ κf (θ) is itself a
+robustness profile. It is particularly relevant to mitochondrial biology, since physiological
+failure need not require the destruction of every organelle that performs a function and a
+sufficient reduction in energetic or regulatory capacity may be enough. The additive model is
+an assumption, and cooperative, competitive or nonlinear interactions would require a more
+general surviving-capacity function.
+
+13
+
+Worst-case vulnerability and failure probability
+The minimum disabling number measures worst-case vulnerability, and the counterexample can
+be strengthened by computing failure probability. Suppose each support fails independently
+with probability  and the function fails when every implementation is disabled. In the first
+organisation, with supports {a, b}, {b, c}, {a, c}, the function fails exactly when at least two of
+the three supports fail, so
+Pr(failure) = 32 − 23 .
+
+(26)
+
+In the second, with {a, b}, {a, c}, {a, d}, it fails when a fails, or when a survives and b, c and d
+all fail, so
+Pr(failure) =  + (1 − )3 .
+Support failure probability
+1%
+5%
+10%
+20%
+
+(27)
+
+First organisation
+
+Second organisation
+
+0.0298%
+0.725%
+2.8%
+10.4%
+
+1.000099%
+5.011875%
+10.09%
+20.64%
+
+Table 6: Exact failure probabilities of the two organisations with identical pairwise support
+similarities, under independent support failure.
+The first probability is of order 2 and the second of order . The organisations agree on
+every pairwise support similarity and every diversity computed from those similarities, yet they
+differ in the leading order of their failure probability. The general relation is as follows.
+Proposition 3 (Disabling sets and failure order). Let a finite family of N supports fail
+independently, each with probability , and let a function fail exactly when the set of failed
+supports lies in a family D of disabling sets, with minimum cardinality κ. If mκ is the number
+of disabling sets of cardinality κ, then
+Pr(failure) = mκ κ + O(κ+1 )
+
+( → 0).
+
+(28)
+
+Proof. The probability is the sum of |F | (1 − )N −|F | over F ∈ D. No set of cardinality below κ
+belongs to D, the mκ sets of cardinality κ contribute mκ κ (1 − )N −κ = mκ κ + O(κ+1 ), and
+the finitely many remaining terms are each O(κ+1 ).
+In the two organisations κ = 2 with mκ = 3 and κ = 1 with mκ = 1, which recovers the
+leading terms above. The proposition also shows that κf is itself incomplete, since organisations
+with the same minimum disabling number can differ in the multiplicity of their minimum
+disabling sets.
+
+14
+
+Proposition 4 (Unbounded relative discrepancy). There exist organisations with identical
+pairwise support similarity matrices whose failure probabilities differ by an arbitrarily large
+multiplicative factor as the individual support failure probability tends to zero.
+Proof. For the two organisations above, with failure probabilities P1 () = 32 − 23 and
+P2 () =  + 3 − 4 ,
+P2 ()
+1 + 2 − 3
+1
+=
+∼
+P1 ()
+ (3 − 2)
+3
+
+( → 0),
+
+(29)
+
+which diverges although the pairwise support similarity matrices coincide.
+The error introduced by the pairwise representation is therefore not bounded by any fixed
+multiplicative factor, and the distinctions it discards can determine the asymptotic order of
+collective failure.
+
+Matching further invariants
+The first pair differs in its total number of supports, three against four, so a pairwise matrix
+supplemented by the support count would separate those two organisations. Stronger pairs
+exist. Four implementations with support sets {a, b, c}, {a, d, e}, {b, d, f }, {c, e, f } and four
+with {a, b, c}, {a, d, e}, {a, f, g}, {a, h, i} all have support sets of cardinality three and every
+pairwise Jaccard similarity equal to 15 . The first has minimum disabling number two, since
+each support belongs to exactly two implementations, and the second has minimum disabling
+number one, since a belongs to all four. The supports number six and nine, respectively, and
+so the counts still differ.
+A search over small families found a pair that agrees on the pairwise similarity matrix up to
+relabelling, on the multiset of support-set cardinalities, on the total number of supports, and on
+the support-degree sequence, and that nevertheless differs in minimum disabling number. The
+first has implementations with supports {b, e, f }, {a, b, c, d}, {a, b, e, g}, {a, f } and {d, g}, and
+the second has {b, d, e, g}, {a, e}, {c, g}, {b, f, g} and {a, b, c, d}. Both have five implementations
+and seven supports, cardinalities 2, 2, 3, 4, 4 and degree sequence 1, 2, 2, 2, 2, 3, 3. By direct
+enumeration the first has κ = 3 with mκ = 11 and the second has κ = 2 with mκ = 1, and
+at  = 0.01 their failure probabilities are 1.08 × 10−5 and 1.06 × 10−4 , a ratio of about 9.8.
+The disabling-set counts nk of the two families, for k = 0, . . . , 7, are (0, 0, 0, 11, 24, 19, 7, 1) and
+(0, 0, 1, 11, 24, 19, 7, 1), so they differ only at cardinality two, where the second has the single
+disabling pair {a, g}, and their reliability polynomials differ by exactly 2 (1 − )5 . The pair
+settles that matching these invariants does not fix collective failure, and it leaves open how
+much higher-order dependency information must be retained in general.
+
+15
+
+Weighted failure exponents and correlated failure
+Mitochondrial systems are exposed to common-mode disturbances, such as changes in oxygen or
+substrate availability, calcium concentration or oxidative stress, that act on many components
+together. An economical extension keeps independence but drops identical distribution, with
+Pr(s fails) = as ws and as , ws > 0. The leading exponent is then a weighted disabling number,
+κ(w) = min
+
+H∈D
+
+X
+
+ws ,
+
+(w)
+
+Pr(failure) = C (w) κ
+
+(w)
+
++ o κ
+
+
+
+,
+
+X
+
+C (w) =
+
+s∈H
+
+Y
+
+as , (30)
+
+H∈D
+s∈H
+w =κ(w)
+s∈H s
+
+P
+
+by the argument used for the cardinality case, since every set strictly larger than a disabling set
+carries strictly larger weight. The result separates the number of supports that must fail from
+the likelihood of their collective failure. For genuinely correlated failures even this representation
+is insufficient, and the probabilities of joint failure events must be retained or modelled directly.
+
+9
+
+Representational Insufficiency
+
+The progression from a support hypergraph to a pairwise similarity matrix to a diversity profile
+is a sequence of coarsening maps,
+π
+
+π
+
+π
+
+X −−1→ H −−2→ Z sup −−3→ D,
+
+(31)
+
+where H retains collective dependencies, Z sup retains pairwise relations among supports, and
+D retains selected aggregates of those relations. Each map can discard information needed
+to predict recovery, and the condition under which it does not is elementary. It parallels the
+condition for lumpability of a Markov chain, under which an aggregation preserves the dynamics
+[18].
+Proposition 5 (Factorisation). Let π map organisational states to a representation and let R
+be a recovery quantity defined on states. There is a function r with R = r ◦ π if and only if
+π(X) = π(Y ) implies R(X) = R(Y ) for all states X and Y .
+Proof. If R = r ◦ π and π(X) = π(Y ) then R(X) = r(π(X)) = r(π(Y )) = R(Y ). Conversely, if
+R is constant on the fibres of π, define r on the image of π by r(π(X)) = R(X), which is well
+defined by constancy and may be extended arbitrarily elsewhere.
+The two organisations above have the same Z sup and different failure probabilities, so failure
+probability does not factor through the pairwise support similarity representation, and by
+the same argument it does not factor through D. The loss is an instance of the information
+discarded when higher-order interactions are represented by pairwise ones [4]. The result gives a
+precise meaning to the preservation of consequential distinctions: a distinction is consequential
+16
+
+relative to a recovery quantity when identifying the states on either side of it would prevent
+that quantity from being recovered from the representation. The question about a compression
+is accordingly not only whether it compresses but whether the quantities relevant to later
+operations remain well defined on the equivalence classes it creates.
+
+Approximate sufficiency and irreducible error
+Exact factorisation is a demanding condition, and a representation that fails it may still
+preserve substantial predictive information. For a real-valued recovery quantity R, the recovery
+oscillation of a representation π is
+∆R (π) =
+
+R(X) − R(Y ) .
+
+sup
+
+(32)
+
+X, Y
+π(X)=π(Y )
+
+By the Factorisation proposition the representation is exactly sufficient for R if and only if
+∆R (π) = 0, and positive values measure how far states identified by the representation can differ
+in recovery. If π 0 = ρ ◦ π is a coarsening of π, then π(X) = π(Y ) implies π 0 (X) = π 0 (Y ), and
+therefore ∆R (π 0 ) ≥ ∆R (π). Coarsening cannot reduce the worst-case ambiguity of a recovery
+quantity, in the manner of the data-processing inequality of information theory [10], although it
+may improve statistical estimation by reducing complexity or suppressing irrelevant variation.
+Proposition 6 (Irreducible representational error). Let R be a bounded real-valued recovery
+quantity and π a representation of organisational states. Then
+inf sup R(X) − r(π(X)) = 12 ∆R (π),
+r
+
+(33)
+
+X
+
+where the infimum is over all functions r on the image of π.
+Proof. Let X and Y lie in one fibre of π, so that r(π(X)) = r(π(Y )). The triangle inequality
+gives |R(X) − R(Y )| ≤ |R(X) − r(π(X))| + |R(Y ) − r(π(Y ))|, so one of the two errors is at least
+1
+2 |R(X) − R(Y )|, and taking the supremum over such pairs shows that every r has worst-case
+error at least 12 ∆R (π). Conversely, let r assign to each nonempty fibre the midpoint of the
+
+supremum and infimum of R on it. The error on a fibre is at most half the width of R on that
+fibre, which is at most 12 ∆R (π), and the supremum over fibres of the widths equals ∆R (π).
+The error is attributable to the representation itself and is independent of the sophistication
+of the prediction method. No improvement in regression or statistical inference can remove
+it without adding information to the representation or restricting the admissible class of
+organisations. For the failure probabilities considered here the natural recovery quantity is
+R = log10 Pr(failure). It is bounded on any class of organisations whose failure probabilities at
+
+17
+
+a fixed regime lie in a closed subinterval of (0, 1), as for the finite ensembles below, and it is
+unbounded as  → 0, so the proposition is applied to such a class at a fixed regime.
+Proposition 7 (Divergent logarithmic error). Let X and Y be organisations with π(X) = π(Y )
+and failure probabilities PX () = ak + O(k+1 ) and PY () = b` + O(`+1 ), with a, b > 0 and
+k 6= `. For R = log P on the class {X, Y },
+∆R (π) ≥ |k − `| log 1 − O(1),
+
+inf
+
+sup
+
+r Z∈{X,Y }
+
+log PZ () − r(π(Z)) ≥ 12 |k − `| log 1 − O(1) (34)
+
+as  → 0.
+
+
+Proof. Taking logarithms, log PX /PY = (k − `) log  + log(a/b) + O(), whose absolute value
+is at least |k − `| log(1/) − | log(a/b)| − O(). This bounds the oscillation from below, since X
+and Y lie in one fibre, and the second inequality follows from the Irreducible representational
+error proposition applied to the two-element class.
+When a representation identifies organisations with different minimum disabling numbers,
+the Disabling sets and failure order proposition supplies k and `, so the irreducible logarithmic
+error diverges at a rate set by the difference of those numbers. The rarer the underlying failures,
+the more the discarded collective structure matters for relative risk.
+
+Intermediate representations
+The hypergraph admits compressions other than the pairwise similarity matrix. Let nk be
+the number of disabling sets of cardinality k among N supports and B(z) =
+
+PN
+
+k=0 nk z
+
+k the
+
+disabling-set enumerator. Under independent identically distributed support failures,
+Pr(failure) =
+
+X
+
+k
+
+nk  (1 − )
+
+N −k
+
+k
+
+
+= (1 − ) B
+,
+1−
+N
+
+
+
+
+
+(35)
+
+so the whole failure curve is recovered from the enumerator and N , without the identities of the
+supports or the hypergraph. A representation can therefore discard a great deal of structure
+and retain everything needed for a specified prediction, and the aim is not to preserve the whole
+hypergraph but the sufficient statistic for the anticipated operation. The enumerator and the
+pairwise matrix are not successive levels of one hierarchy: they are different projections of the
+same organisation that preserve different information.
+
+10
+
+Scale and Sensitivity
+
+Leinster and Cobbold construct similarity matrices from distances by the transformation
+Zij = exp(−u dij ),
+18
+
+(36)
+
+Representation
+
+What it preserves
+
+Diversity profile
+Pairwise similarity matrix
+Minimum disabling number and multiplicity
+Disabling-set enumerator and support
+count
+Labelled disabling-set family
+
+Aggregate similarity-sensitive differentiation
+Pairwise support relationships
+Leading-order failure behaviour
+
+Support hypergraph
+Dynamical organisational state
+
+Complete failure curve under uniform independent failure
+Failure events under heterogeneous or correlated
+failure
+Explicit implementation dependencies
+Recruitment and viable recovery trajectories
+
+Table 7: Representations of one organisation and the information each preserves. The rows are
+projections of differing content and not a single chain.
+where the parameter u ≥ 0 sets the scale at which differences become consequential, and they
+recommend examining diversity as a function of both q and u instead of selecting one value of
+either [22]. For a mitochondrial population that evolves in time the result is a surface
+D(q, u, t) = qDZ(u,t) p(t) ,
+
+
+(37)
+
+in which q governs sensitivity to rare configurations, u governs the resolution at which components are distinguished, and t carries temporal change.
+The interpretation is that distinctions depend on the resolution of observation, a theme
+that Levin made central to ecological pattern [24]. At a coarse scale two organelles are
+indistinguishable, and at a finer scale their cristae architecture, molecular composition or
+metabolic activity may differ considerably. A distinction is then not an absolute partition of the
+system but becomes consequential relative to particular operations, perturbations and scales,
+so that the resolution appropriate to a question is fixed by the functions and perturbations
+that the question concerns.
+The parameter q carries a further implication. At low q, rare and unusual configurations
+contribute substantially, and at high q the measure is determined by the common ones. Diversity
+profiles of different populations can cross as q varies, so that no unconditional ranking of the
+populations exists [22]. For adaptive systems this has more than a technical meaning. A
+metabolically unusual subpopulation may add little to baseline performance and yet become
+indispensable after a disturbance disables the dominant configuration. The present abundance
+of a configuration is a poor guide to its value as a reserve.
+
+19
+
+11
+
+Spatial Arrangement
+
+The Leinster and Cobbold measures are invariant under any consistent permutation of the
+abundance vector and similarity matrix, so that where components are located does not enter
+unless it is built into the similarity matrix. Consider two cells with identical mitochondrial
+populations, the same abundance distribution and the same intrinsic similarity matrices. In
+one, calcium-buffering organelles are concentrated near synaptic terminals, and in the other the
+same organelles are scattered at random. Their intrinsic diversity profiles coincide although
+their physiological capabilities differ greatly. The limitation lies in the data, since intrinsic
+abundance and similarity do not by themselves determine spatial organisation, and not in any
+impossibility of encoding space within a similarity matrix.
+An additional relational structure is therefore taken as part of the state, giving the triple
+Ω = (p, Z, G),
+
+(38)
+
+in which G records spatial organisation, interaction topology and accessibility. One way for
+G to act on the measures is to attenuate similarity by an accessibility factor Aij ∈ [0, 1] with
+acc = Z A . The result again has entries in [0, 1] and a unit diagonal, so
+Aii = 1, giving Zij
+ij ij
+
+the construction is admissible. Its interpretation requires care. By monotonicity, lowering
+accessibility lowers similarity and therefore raises measured diversity. Four identical components
+that are mutually accessible have Z acc = 11> and effective diversity one, whereas if they become
+wholly inaccessible to one another Z acc = I and, at equal abundance, the effective diversity is
+four. The system has lost its capacity for substitution while the measure registers a gain in
+diversity.
+This is not a mathematical contradiction, since the quantity is measuring effective separation
+and not available alternative capacity, but it would mislead if read as recruitable diversity.
+The construction is accordingly named accessibility-conditioned differentiation, and it is kept
+distinct from recruitability, which is treated next.
+Remark 1. The matrix Z acc satisfies the formal conditions on a similarity matrix, so the paradox
+is not a violation of the axioms. It is a mismatch of meaning. The measures treat Zij as
+the degree to which a component of type i counts as a repeat of one of type j, that is, as
+resemblance. Accessibility is a relational resource that governs whether one component can
+stand in for another, and it can be low between components that resemble each other exactly.
+Folding it into the similarity input converts a failure of substitution into an apparent gain
+in distinctness, which is why accessibility is held apart from resemblance and recruitment is
+represented by its own relation.
+The framework supplies no principled way of deciding which relations belong in the similarity
+input or how recruitment should enter, and mitochondrial biology supplies what is needed
+
+20
+
+to motivate those decisions, namely an explicit description of the mechanisms by which
+heterogeneous components are positioned, exchanged, maintained and selectively removed [11].
+
+12
+
+Nested Individuation and Scale-Dependent Dependency
+
+The support hypergraph depends on what is counted as a component. A mitochondrion may be
+an individual at the cellular scale while its cristae form partially independent energetic domains
+at a finer scale [38], and several mitochondria may take part in a shared metabolic or regulatory
+organisation whose dependencies extend beyond any one organelle. No level is privileged for the
+construction of the hypergraph, and a change of level can change the support structure itself.
+A support at one scale can be an organisation of alternative implementations at another.
+If a support s has an internal family of implementations with minimum disabling number κs ,
+its effective failure probability is O(κs ) by the Disabling sets and failure order proposition,
+and it enters the coarser hypergraph with weight ws = κs in the weighted exponent above.
+The reliability of an implementation at one scale then depends on the internal recoverability
+of its supports at the next, and the structure is recursive. This distinguishes mitochondrial
+heterogeneity from the heterogeneity of independently assembled circuits, whose components
+have no internal organisation of this kind, and it means that an analysis fixed at one scale can
+misjudge both the dependency and the redundancy it reports.
+
+13
+
+Recruitment and Viable Continuations
+
+Rare configurations are valuable only if they can be brought into play. The diversity of the
+population as it stands does not determine the diversity of the configurations the population
+could reach after a perturbation and a recovery interval T . Three notions must be kept apart:
+intrinsic similarity, physical accessibility, and actual functional substitution. The last is a
+directional, perturbation-dependent relation,
+Ai→j (P, T ) ∈ {0, 1} or [0, 1],
+
+(39)
+
+indicating whether component i can substitute for component j following perturbation P within
+time T . Latent diversity is not accessible diversity, and accessible diversity is not recruitable
+diversity. A reserve implementation contributes to resilience only if a recruitment mechanism
+can invoke it and only if the failure it is meant to cover does not also disable its own support.
+The earlier work on structural compression bears on this point: reserves help when recruitment
+is possible and when failures can be avoided at the level of shared support, and not merely by
+existing [14]. The importance of recruitment is consistent with networked buffering [37], in
+which distributed robustness arises through partially overlapping functional capabilities, so
+
+21
+
+that compensatory responses can propagate beyond a fixed collection of dedicated reserves.
+The account given here adds a distinction between the existence of overlapping capabilities and
+their accessibility through dynamically admissible continuations.
+The reachability of continuations must also respect viability, in the sense of Aubin [2]. A
+system could reach an excellent final configuration by passing through an intermediate state in
+which an indispensable function fails catastrophically. Let
+V = {X : F(X)  Fmin }
+
+(40)
+
+be the viability region. The viable reachable set from a state X is
+ReachVT (X) =
+
+n
+
+o
+
+Y : ∃ γ : [0, T ] → V, γ(0) = X, γ(T ) = Y, γ dynamically admissible , (41)
+
+where admissibility is left unspecified. The construction is a conceptual schema and not a
+technical result: it states what a theory of recoverable organisation must supply, namely a
+dynamics, a perturbation class and a viability region, and each of these would have to be given
+for a particular system before the set could be computed. For perturbations that temporarily
+violate ordinary performance requirements, the region V would have to be replaced by survival
+constraints or by a time-dependent recovery envelope. The attainable profiles are
+RVT (X) = D(q, pY , ZY ) : Y ∈ ReachVT (X) ,
+
+
+(42)
+
+in which transitions may change the similarity matrices ZY as well as the abundances, as
+fusion, fission, metabolic differentiation and changes in support dependencies do, and which
+shifts attention from the configurations that exist to the configurations that remain accessible
+through admissible transitions. In this setting a high D computed from the current similarity
+structure says nothing about whether the alternatives lie within ReachVT (X).
+
+14
+
+Organisational Persistence
+
+Material turnover can replace nearly every component of a mitochondrial population while
+leaving much about it unchanged, and the question is what the persistence of an organisation
+consists in. Let the population at time t be represented by the empirical measure
+N (t)
+
+µt =
+
+X
+
+pi (t) δxi (t) ,
+
+(43)
+
+i=1
+
+where xi (t) records the measured characteristics of component i. Endpoint persistence over
+an interval T is the statement that Wr (µt , µt+T ) ≤ ε for a suitable Wasserstein distance Wr
+on the space of measured component characteristics [34], and uniform persistence requires
+22
+
+sup0≤s≤T Wr (µt , µt+s ) ≤ ε. The first permits temporary departures, since a population may
+leave its initial distribution and return, and the second constrains the whole trajectory. Neither
+is preferable in general, because a successful adaptive response may require considerable
+distributional change, and uniform persistence could prohibit the reorganisation that makes
+recovery possible. Neither suffices on its own, and the counterexamples above show that
+distributional persistence in either form is insufficient, since two populations can share a
+distribution while differing in spatial arrangement and in support dependencies. A more
+complete organisational state is
+Ωt = (µt , Zt , Gt , Ht , Ft ),
+
+(44)
+
+in which Gt is the spatial and interaction structure, Ht is the support hypergraph and Ft is
+the vector of functional capacities. Persistence is then the preservation of selected invariants of
+Ωt under transformation, and there is no requirement that every feature remain unchanged:
+the relevant invariants depend on which functions and continuations must be preserved.
+Form of persistence
+
+Preserved object
+
+Material
+Distributional
+Diversity
+Relational
+Functional
+Corrective
+Continuational
+
+Particular constituents
+Relative prevalence of component states
+Similarity-sensitive diversity profiles
+Spatial and interaction structure
+Collective capabilities
+Mechanisms of repair and replacement
+Access to viable future configurations
+
+Table 8: Kinds of persistence, distinguished by the object that is preserved.
+Persistence of an organisation consists in the preservation of an appropriate family of
+functional and continuational invariants and not in the numerical identity of its constituents.
+This is close in spirit to the treatment of ecological organisation in terms of constraint and
+developmental capacity by Ulanowicz [33], and it refines Ashby’s requisite variety [1], the
+principle that regulation requires a variety of responses matching the variety of disturbances.
+In the present setting the variety of regulatory responses is weighed by functional equivalence,
+by shared vulnerability, and by accessibility under disturbance, and not merely counted.
+The distinction between preservation of a configuration and preservation of its capacity
+for reorganisation recalls Holling’s distinction between ecological stability and resilience [16].
+An organisation may undergo considerable changes in the distribution of its components while
+retaining the relationships and processes necessary for continued function, and conversely it
+may exhibit little variation under ordinary conditions while possessing few viable responses to
+an unfamiliar disturbance.
+
+23
+
+Recovery equivalence
+Continuational persistence can be given a criterion comparable to the Wasserstein criterion
+for distributions. Let P be a class of perturbations, G a recovery target region, and T a time
+horizon. The set of perturbations from which an organisation X can recover is
+Prec (X, T ) = P ∈ P : ReachVT P (X) ∩ G 6= ∅ ,
+
+
+
+
+(45)
+
+which orders organisations by recoverability,
+X rec Y ⇐⇒ Prec (X, T ) ⊆ Prec (Y, T ),
+
+(46)
+
+and defines recovery equivalence X ∼rec Y when the two sets coincide. The relation rec is
+reflexive and transitive, so it is a preorder. A transformation of an organisation preserves
+recoverability when the image is at least as recoverable as the original. The construction inherits
+the schematic status of the reachable set: the viability region must be chosen so that admissible
+post-perturbation states can enter it, or be replaced by a survival envelope, and P, G and T
+must be specified for the system in question.
+Recoverability from individual perturbations does not settle recoverability from sequences.
+Two organisations may survive either of two disturbances taken singly while differing in their
+response to one followed by the other, since recovery from the first may exhaust a reserve
+that the second requires. For a word w = P1 P2 · · · Pk over P, say that w ∈ Lrec (X) when
+there are states X0 = X, X1 , . . . , Xk with Xj ∈ ReachVT Pj (Xj−1 ) ∩ G for each j. The set
+
+
+Lrec (X) ⊆ P ∗ is the language of finite perturbation sequences the organisation can survive
+through dynamically admissible responses, and the corresponding equivalence is
+X ∼seq Y ⇐⇒ Lrec (X) = Lrec (Y ).
+
+(47)
+
+Since words of length one recover Prec , sequential equivalence refines ∼rec , and it distinguishes
+immediate recovery from the preservation of subsequent recoverability. The construction is
+a form of behavioural equivalence, and it is biologically meaningful because a mitochondrial
+population can compensate for an acute disturbance by consuming resources, exhausting
+reserves or sacrificing damaged components, maintaining immediate function at the expense of
+its capacity to withstand another.
+The language records the existence of a successful response to each complete sequence,
+which differs from the existence of a response that does not depend on foreknowledge of what
+follows. Suppose that after P1 an organisation can recover by a route consuming reserve A or
+by a route consuming reserve B, that P2 requires A and that P3 requires B. Then P1 P2 and
+P1 P3 both belong to Lrec (X), yet no response to P1 guarantees survival of either continuation.
+The distinction is between ∀w ∃γw , a response for each complete sequence, and ∃σ ∀w, a
+24
+
+non-anticipating strategy, and it matters for adaptive biological systems that cannot know
+which disturbance occurs next. It connects the construction to viability games, supervisory
+control and alternating behavioural equivalence.
+Given a history w, the residual language w−1 Lrec (X) = {v : wv ∈ Lrec (X)} collects the
+continuations that remain survivable, and it formalises the depletion or preservation of future
+recoverability: two responses can restore identical current functional capacities while leaving
+different residual languages. Because the existential definition lets the intermediate states differ
+from one continuation to another, the residual language of the state actually reached, Lrec (Xw ),
+is the appropriate object for a particular history.
+An organisation may change its components, its spatial arrangement, its abundance distribution and even its diversity profile while retaining recovery equivalence relative to a specified
+perturbation class, horizon and viability criterion, and conversely it may preserve its diversity
+profile while losing recovery equivalence, as the support counterexample shows. The preservation
+of heterogeneity is therefore not the preservation of a diversity measure. It is the preservation
+of those distinctions on which the relevant recovery equivalence depends.
+
+15
+
+Preservation Under Compression and Cost
+
+It would be a mistake to frame the matter as the maximisation of diversity. Leinster and
+Meckes study how to choose abundances that maximise diversity for a fixed similarity matrix
+[23], and the problem here is different in kind. Maximal diversity may be metabolically
+expensive, organisationally incoherent, or incompatible with reliable coordination, while extreme
+homogenisation removes the distinctions on which recovery depends. The problem is closer to
+min A(X) subject to
+X
+
+F(X)  Fmin
+
+and
+
+Crec (X, P ) ≥ cP for all P ∈ P.
+
+(48)
+
+Here A(X) is the cost of constructing and maintaining the organisation X, Fmin is the minimum
+required functional vector, P is a class of perturbations, and Crec (X, P ) ≥ cP states that recovery
+from perturbation P meets an acceptable standard. Diversity enters as a resource whose value
+is fixed by the capabilities and continuations it makes possible. The distinction between
+performance and robustness emphasised by Kitano [19] applies: an organisation can perform
+well at its nominal operating point and fail under the perturbations in P, and the constraint
+on Crec is what separates the two.
+Structural compression reduces construction cost by reuse, and the question becomes which
+differences must survive that reduction. Formally, a compression is acceptable for a recovery
+quantity only if that quantity is constant on the classes of states that the compression identifies,
+which is the factorisation condition above. Judging a compression relative to a target quantity
+is also the premise of the information bottleneck method [30]. The dependence of robustness
+
+25
+
+on the perturbation class is also central to the theory of highly optimised tolerance [6, 7]: an
+organisation can acquire considerable robustness to anticipated disturbances through specialised
+allocation of its resources while becoming vulnerable to disturbances outside the conditions for
+which it was constructed. Compression must therefore be evaluated relative to the distribution
+and structure of possible failures and not through nominal performance alone. A compression
+that merges components alike in function and support preserves similarity-sensitive diversity
+when the combined abundance and the similarity relationships are retained. Whether it
+also preserves organisational capability depends on throughput, spatial accessibility, physical
+redundancy and the perturbations to which the resulting organisation is exposed. Two identical
+components can provide twice the throughput of one, can occupy different locations, and
+can protect against independent physical damage, and removing one may reduce resilience
+even though the diversity profile is unchanged. Duplication addresses independent damage
+to a component and does not address the loss of an implementation shared by all duplicates.
+A compression that merges components alike in function and unlike in support removes a
+degeneracy, and the loss appears only under a perturbation that the surviving support cannot
+withstand.
+
+16
+
+Computational Illustration
+
+The extent to which the descriptors are useful despite their insufficiency can be examined directly.
+The sampling procedure uses a fixed seed. Each family has three, four or five implementations
+with equal probability, and each implementation draws independently a support set of two
+or three members, equally likely, uniformly from eight available supports, so that identical
+support sets are permitted within a family. For each of 30 000 families the failure probability
+under independent support failure with probability , and failure of the function when every
+implementation is disabled, is computed exactly as
+
+P
+
+k
+8−k , where n is the number
+k
+k nk  (1 − )
+
+of disabling sets of cardinality k, for  ∈ {0.001, 0.01, 0.05, 0.1, 0.2, 0.4}. The descriptors are
+the implementation count, the order-two support diversity computed from Jaccard similarities
+at equal abundance, summary statistics of the pairwise similarities (mean, minimum and
+maximum), the minimum disabling number κf , and the multiplicity mκ . Prediction is by
+ordinary least squares with an intercept on log10 of the failure probability, evaluated in sample
+over all sampled families and, separately, on a held-out half of the hypergraph classes, each class
+being assigned at random to training or test. Jaccard similarities are held as exact rationals, a
+pairwise class is the minimum over relabellings of the implementations of the flattened matrix,
+and a hypergraph class is the implementation-by-support incidence matrix up to row and
+column permutation, so that repeated draws of isomorphic hypergraphs count once in the
+statistics on ambiguity. The positive control is the pair of organisations above, which any
+procedure restricted to the identical pairwise matrices cannot separate.
+
+26
+
+
+0.001
+0.01
+0.05
+0.1
+0.2
+0.4
+
+Count and support diversity
+
+κf
+
+κf and log mκ
+
+Unfitted leading term
+
+0.684
+0.740
+0.800
+0.822
+0.818
+0.718
+
+0.973
+0.936
+0.861
+0.797
+0.696
+0.522
+
+1.000
+1.000
+0.998
+0.992
+0.965
+0.861
+
+1.000
+1.000
+0.992
+0.956
+0.716
+−2.012
+
+Table 9: Variance of log10 failure probability explained, in sample, by descriptors of increasing
+information over 30 000 random families. The last column is the parameter-free predictor
+κf log10  + log10 mκ . The implementation count alone explains between 0.20 and 0.34.
+At every failure probability the pairwise descriptors explain a substantial share of the
+variance, between 0.68 and 0.82, but their explanatory power does not improve as failures
+become rarer, whereas that of the collective descriptors does. The parameter-free leadingorder predictor explains more than 0.9998 of the variance at  ≤ 0.01, in agreement with the
+asymptotic proposition, and it degrades as higher-order terms of the reliability polynomial
+become important, falling below the mean at  = 0.4. The crossover between the usefulness of
+the minimum disabling number and that of the pairwise descriptors shows that the adequacy
+of a representation depends on the operating regime as well as on the target quantity. On
+held-out hypergraph classes the explained variance differs from the in-sample figures by less
+than 0.03 in every case: at  = 0.05 it is 0.848 for the count, support diversity and pairwise
+summaries, 0.866 for κf and 0.998 for κf with log mκ .
+The ambiguity is measured on distinct hypergraphs. The 30 000 sampled families comprise
+2 751 distinct hypergraphs. Of the 501 pairwise classes that contain two or more distinct
+hypergraphs, 173, about 35 percent, contain hypergraphs with different minimum disabling
+numbers. At  = 0.05 the largest ratio of failure probabilities within a pairwise class is 10.1,
+an oscillation of log10 failure probability of 1.005 in the notation of the previous section, so
+that over this ensemble any predictor of log failure probability that uses only the pairwise class
+incurs a worst-case error of at least 0.50 in log10 units, a factor of about 3.2. Of the sampled
+families, 3 222 have a single point of failure.
+The average-case counterpart of the minimax bound is the expected conditional variance
+E[Var(R | π(X))], the squared-error floor for any predictor restricted to the representation. The
+pairwise classes in this sample are mostly small: the 2 751 distinct hypergraphs fall into 2 168
+classes, so most classes contain one hypergraph and the plug-in estimate of the floor is biased
+downward. It nevertheless accounts for 8.8 percent of the variance of log10 failure probability
+at  = 0.001 and 5.9 percent at  = 0.05. Predicting each test family by the mean of its
+training class is possible for only 27 percent of test families, since the rest lie in classes unseen
+in training, and where possible it is less accurate than the descriptors, with explained variance
+
+27
+
+between 0.17 and 0.66 across failure probabilities. The sample is therefore too sparse to estimate
+class-conditional behaviour directly, and matched ensembles sampled on implementation count,
+support count, degree sequence and pairwise similarity would be needed for that purpose. The
+finding is of the kind anticipated: richer descriptors do not outperform coarser ones in every
+setting, and particular failure regimes expose the information that particular representations
+discard.
+The study is limited to independent support failures, equal abundances and a single function.
+It does not exercise correlated failures, capacity thresholds, recruitment relations or viable
+reachability, and it does not sample conditionally on the full set of matched invariants.
+
+17
+
+Tests and Limits
+
+The framework distinguishes mathematical statements from empirical ones. The subdivision
+proposition is an identity under its assumptions, and the empirical question is whether biological
+fission satisfies those assumptions. A measured shift in diversity following fission indicates
+that at least one assumption of subdivision invariance has failed, whether through altered
+abundance weights, changed similarity relationships, differentiation of the daughter components,
+or measurement error. A difference that is not registered in the abundance or similarity inputs
+cannot by itself alter the computed diversity.
+The comparative predictions concern failure distributions, support dependencies and recruitment mechanisms. Populations matched in functional diversity but differing in support diversity
+should differ in recovery after a perturbation that disables the dominant support, provided their
+alternatives are recruitable, and the hypergraph counterexample shows that support diversity
+alone does not guarantee better recovery: populations matched in every pairwise measure but
+differing in κf should differ in their tolerance of a single support failure. Populations matched
+in D but differing in recruitment relations Ai→j (P, T ) should differ in recovery from P even
+though their intrinsic profiles agree. Each prediction is conditional on the choice of similarity
+spaces and on the validity of the failure model, and each can be contradicted by observation.
+The limits are equally definite. The index D, its relative form and its order-dependent
+profile are proposals examined here on idealised matrices, by elementary properties and on
+random support families, and they have not been validated against data. The failure-order
+proposition and the hitting-set number are classical reliability constructions, and what is new is
+their placement against similarity-sensitive diversity and the representational question, so the
+novelty claimed is limited to that integration. The computational illustration covers independent
+support failures with equal abundances and a single function, and does not exercise correlated
+failures, capacity thresholds, recruitment relations or viable reachability. The accessibility
+construction is one among several possible. Mapping the similarity spaces onto measurable
+mitochondrial quantities is a research programme and not a completed procedure, and it must
+
+28
+
+separate adaptive heterogeneity from variation caused by damage or noise. Protocols that
+quantify three-dimensional network connectivity, area and fragmentation in intact muscle and
+in terminal Schwann cells, using a membrane-potential-sensitive dye and standard confocal
+microscopy [26], retain the position of each measurement within the tissue, and so are candidate
+sources of inputs for the morphological similarity matrix and for the spatial structure G,
+which isolated-organelle preparations cannot supply. The examples given are mathematical
+constructions and not measurements. The Edelman and Gally definition of degeneracy is
+adopted as a conceptual anchor, and its formal expression here is new.
+
+18
+
+Differences That Must Survive
+
+The accounts reviewed above converge on a single question: which differences among components
+must be preserved through compression, exchange and turnover for an organisation to retain
+its capacity to adapt. Biodiversity measurement does not by itself answer it, since a diversity
+profile does not identify which of the distinctions it registers are necessary for recovery. The
+classification of mitochondria does not ask it either, since it seeks stable kinds and not the
+differences that support recovery. The progression developed above runs from multiplicity to
+similarity-sensitive differentiation, from differentiation to degeneracy as a relation between
+similarity spaces, from pairwise relations to collective support dependencies, from latent
+alternatives to recruitable ones, and from recruitable alternatives to continuations that remain
+viable throughout the transition. At each step the quantity of interest moves further from what
+is currently present and closer to what remains possible.
+Three kinds of structure can accordingly be distinguished. Diversity measures distinguish
+populations according to the similarities among their constituents. Dependency structures
+distinguish populations according to the failures they can collectively withstand. Continuational
+structures distinguish populations according to the viable futures they can still attain. The
+first does not determine the second, as populations with identical pairwise support similarities
+and different failure probabilities show, and the second does not determine the third, since
+organisations with identical dependency structures differ in recovery whenever their recruitment
+relations differ. The preservation of heterogeneity is therefore the problem of determining which
+distinctions must remain available under organisational transformation, and not the problem
+of determining how much heterogeneity a system should contain. A representation preserves
+an organisation only to the extent that it preserves the distinctions necessary to determine its
+relevant continuations, and for that reason neither maximal diversity nor maximal compression
+is an adequate objective. The objective is economical organisation subject to the preservation of
+consequential distinctions, including distinctions whose importance appears only under future
+perturbations.
+Heterogeneity is not intrinsically valuable. Its value derives from the differences it preserves
+
+29
+
+between the possible futures of a system. Two organisations may share the same current
+capabilities, the same diversity profiles and even the same pairwise support similarities, yet
+differ fundamentally in which failures they can survive. A system whose material constituents
+are continually replaced persists through the maintenance of a relational organisation, the
+pattern of functions, supports, positions and recruitable alternatives, and not through the
+persistence of any particular part. The preservation of heterogeneity is the regulated retention
+of those distinctions whose loss would close off a path to recovery.
+
+References
+[1] Ashby, W. R. (1956). An Introduction to Cybernetics. London: Chapman and Hall.
+[2] Aubin, J.-P. (1991). Viability Theory. Boston: Birkhäuser.
+[3] Barlow, R. E., and Proschan, F. (1975). Statistical Theory of Reliability and Life Testing:
+Probability Models. New York: Holt, Rinehart and Winston.
+[4] Battiston, F., et al. (2020). Networks Beyond Pairwise Interactions: Structure and Dynamics. Physics Reports, 874, 1–92. https://doi.org/10.1016/j.physrep.2020.05.004.
+[5] Berge, C. (1989). Hypergraphs: Combinatorics of Finite Sets. Amsterdam: North-Holland.
+[6] Carlson, J. M., and Doyle, J. (1999). Highly Optimized Tolerance: A Mechanism for Power
+Laws in Designed Systems. Physical Review E, 60(2), 1412–1427. https://doi.org/10.
+1103/PhysRevE.60.1412.
+[7] Carlson, J. M., and Doyle, J. (2002). Complexity and Robustness. Proceedings of the
+National Academy of Sciences, 99(Suppl. 1), 2538–2545. https://doi.org/10.1073/pnas.
+012582499.
+[8] Cogliati, S., et al. (2013). Mitochondrial Cristae Shape Determines Respiratory Chain
+Supercomplexes Assembly and Respiratory Efficiency. Cell, 155(1), 160–171.
+[9] Colbourn, C. J. (1987). The Combinatorics of Network Reliability. Oxford: Oxford University Press.
+[10] Cover, T. M., and Thomas, J. A. (2006). Elements of Information Theory, 2nd ed. Hoboken:
+Wiley.
+[11] Desmaison, P.-J., and Bertolin, G. (2026). How Mitochondrial Heterogeneity Fuels a
+Dynamic Organelle Ecosystem. Communications Biology, 9, 1248. https://doi.org/10.
+1038/s42003-026-11029-7.
+
+30
+
+[12] Edelman, G. M., and Gally, J. A. (2001). Degeneracy and Complexity in Biological
+Systems. Proceedings of the National Academy of Sciences, 98(24), 13763–13768. https:
+//doi.org/10.1073/pnas.231499798.
+[13] Elmqvist, T., Folke, C., Nyström, M., Peterson, G., Bengtsson, J., Walker, B., and Norberg,
+J. (2003). Response Diversity, Ecosystem Change, and Resilience. Frontiers in Ecology and
+the Environment, 1(9), 488–494.
+[14] Flyxion (2026). Intelligence as Structural Compression: Construction Cost, Reuse, and Recovery in Generated Systems. https://standardgalactic.github.io/alphabet/essay/
+intelligence-as-structural-compression.pdf.
+[15] Hayakawa, K., et al. (2016). Transfer of Mitochondria from Astrocytes to Neurons After
+Stroke. Nature, 535, 551–555.
+[16] Holling, C. S. (1973). Resilience and Stability of Ecological Systems. Annual Review of
+Ecology and Systematics, 4, 1–23. https://doi.org/10.1146/annurev.es.04.110173.
+000245.
+[17] Jost, L. (2006). Entropy and Diversity. Oikos, 113(2), 363–375.
+[18] Kemeny, J. G., and Snell, J. L. (1960). Finite Markov Chains. Princeton: D. Van Nostrand.
+[19] Kitano, H. (2004). Biological Robustness. Nature Reviews Genetics, 5(11), 826–837.
+[20] Kleele, T., et al. (2021). Distinct Fission Signatures Predict Mitochondrial Degradation or
+Biogenesis. Nature, 593, 435–439. https://doi.org/10.1038/s41586-021-03510-6.
+[21] Leinster, T. (2021). Entropy and Diversity: The Axiomatic Approach. Cambridge: Cambridge University Press.
+[22] Leinster, T., and Cobbold, C. A. (2012). Measuring Diversity: The Importance of Species
+Similarity. Ecology, 93(3), 477–489. https://doi.org/10.1890/10-2402.1.
+[23] Leinster, T., and Meckes, M. W. (2016). Maximizing Diversity in Biology and Beyond.
+Entropy, 18(3), 88.
+[24] Levin, S. A. (1992). The Problem of Pattern and Scale in Ecology. Ecology, 73(6), 1943–1967.
+[25] Mannella, C. A. (2006). Structure and Dynamics of the Mitochondrial Inner Membrane
+Cristae. Biochimica et Biophysica Acta, 1763(5–6), 542–548.
+[26] Morton, A. B., et al. (2026). Methods for In Situ Quantification of Mitochondrial Morphology in Muscle and Terminal Schwann Cells of Mice. Journal of Visualized Experiments.
+https://www.jove.com/v/69732.
+31
+
+[27] Narendra, D., Tanaka, A., Suen, D.-F., and Youle, R. J. (2008). Parkin Is Recruited
+Selectively to Impaired Mitochondria and Promotes Their Autophagy. Journal of Cell
+Biology, 183(5), 795–803.
+[28] Ono, T., Isobe, K., Nakada, K., and Hayashi, J.-I. (2001). Human Cells Are Protected from
+Mitochondrial Dysfunction by Complementation of DNA Products in Fused Mitochondria.
+Nature Genetics, 28(3), 272–275.
+[29] Sheng, Z.-H., and Cai, Q. (2012). Mitochondrial Transport in Neurons: Impact on Synaptic
+Homeostasis and Neurodegeneration. Nature Reviews Neuroscience, 13(2), 77–93.
+[30] Tishby, N., Pereira, F. C., and Bialek, W. (1999). The Information Bottleneck Method.
+In Proceedings of the 37th Annual Allerton Conference on Communication, Control, and
+Computing, 368–377. https://arxiv.org/abs/physics/0004057.
+[31] Tononi, G., Sporns, O., and Edelman, G. M. (1999). Measures of Degeneracy and Redundancy in Biological Networks. Proceedings of the National Academy of Sciences, 96(6),
+3257–3262. https://doi.org/10.1073/pnas.96.6.3257.
+[32] Twig, G., et al. (2008). Fission and Selective Fusion Govern Mitochondrial Segregation
+and Elimination by Autophagy. The EMBO Journal, 27(2), 433–446. https://doi.org/
+10.1038/sj.emboj.7601963.
+[33] Ulanowicz, R. E. (1997). Ecology, the Ascendent Perspective. New York: Columbia University Press.
+[34] Villani, C. (2009). Optimal Transport: Old and New. Grundlehren der mathematischen Wissenschaften, Vol. 338. Berlin: Springer. https://doi.org/10.1007/978-3-540-71050-9.
+[35] Whitacre, J. M. (2010). Degeneracy: A Link Between Evolvability, Robustness and
+Complexity in Biological Systems. Theoretical Biology and Medical Modelling, 7, 6. https:
+//doi.org/10.1186/1742-4682-7-6.
+[36] Whitacre, J., and Bender, A. (2010). Degeneracy: A Design Principle for Achieving
+Robustness and Evolvability. Journal of Theoretical Biology, 263(1), 143–153. https:
+//doi.org/10.1016/j.jtbi.2009.11.008.
+[37] Whitacre, J. M., and Bender, A. (2010). Networked Buffering: A Basic Mechanism for
+Distributed Robustness in Complex Adaptive Systems. Theoretical Biology and Medical
+Modelling, 7, 20. https://doi.org/10.1186/1742-4682-7-20.
+[38] Wolf, D. M., et al. (2019). Individual Cristae Within the Same Mitochondrion Display
+Different Membrane Potentials and Are Functionally Independent. The EMBO Journal,
+38, e101056. https://doi.org/10.15252/embj.2018101056.
+32
+
+[39] Yachi, S., and Loreau, M. (1999). Biodiversity and Ecosystem Productivity in a Fluctuating
+Environment: The Insurance Hypothesis. Proceedings of the National Academy of Sciences,
+96(4), 1463–1468. https://doi.org/10.1073/pnas.96.4.1463.
+[40] Youle, R. J., and van der Bliek, A. M. (2012). Mitochondrial Fission, Fusion, and Stress.
+Science, 337(6098), 1062–1065.
+
+33
+
+

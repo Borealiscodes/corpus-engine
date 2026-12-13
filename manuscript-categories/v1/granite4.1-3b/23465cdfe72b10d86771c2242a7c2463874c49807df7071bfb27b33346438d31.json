@@ -1,0 +1,53 @@
+{
+  "id": "23465cdfe72b10d86771c2242a7c2463874c49807df7071bfb27b33346438d31",
+  "manuscript_id": "23465cdfe72b10d86771c2242a7c2463874c49807df7071bfb27b33346438d31",
+  "title": "A Manifest Protocol for Verification Inheritance Locators, Claim Graphs, and Policy-Qualified Trust for Transformed Scholarly Artifacts",
+  "date": "2026-08-18",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/14c53904215aaedc8ada2d038b2e6acab42f5c9f1dfaccfe4254b9d23aeb66b5.txt",
+  "text_sha256": "b85281f926b818158ceeb58fbf368f41a9b20ced586ec63cc9d7ac701a11691f",
+  "passage_sha256": "be6483b3c0b7d73225d9cd0d2ea067f2a16cc73cfaef98de1216645e082a5e5a",
+  "source_sha256": "fcfa14c1869dfacfc3c402f6e2ff75853687a8f2a9e125f87139b41c1f63bf93",
+  "original_abstract_id": "e87b59ee3daad891d3efd12366659cd652b1b2e40b6ba14aed65a1ac5f547135",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/e87b59ee3daad891d3efd12366659cd652b1b2e40b6ba14aed65a1ac5f547135.json",
+  "historical_category_sha256": "d8df8545a13cde1470d4cddbefce1c326f78c4e12dc3b061eb7abbc1241b017d",
+  "domains": [
+    "Computer Science",
+    "Formal Methods",
+    "Information Security"
+  ],
+  "conceptual_families": [
+    "Verification and Validation in Software Engineering",
+    "Digital Provenance and Trust Management",
+    "Cryptography and Secure Protocols"
+  ],
+  "formal_frameworks": [
+    "Cryptographic Signatures",
+    "Append-Only Data Structures (Claim Manifests)",
+    "PROV-O Ontology for Provenance"
+  ],
+  "methodologies": [
+    "Protocol Design",
+    "Formal Verification Analysis"
+  ],
+  "distinctive_terminology": [
+    "OUTSIDE_CERTIFIED_FRAGMENT"
+  ],
+  "research_questions": [
+    "How can verification results be inherited across transformations of scholarly artifacts?",
+    "What are the boundaries within which verification inheritance is decidable?"
+  ],
+  "central_claims": [
+    "Verification inheritance for transformed scholarly artifacts is undecidable in general but decidable within a bounded fragment.",
+    "The protocol ensures that any transformation outside the certifiable boundary is reported honestly, avoiding implicit judgments."
+  ],
+  "document_type": "Theory Paper / Protocol Specification",
+  "epistemic_status": "Theoretical Proposal"
+}

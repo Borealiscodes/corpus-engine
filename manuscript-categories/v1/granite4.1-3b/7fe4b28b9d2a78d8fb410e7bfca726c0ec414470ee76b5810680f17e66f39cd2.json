@@ -1,0 +1,59 @@
+{
+  "id": "7fe4b28b9d2a78d8fb410e7bfca726c0ec414470ee76b5810680f17e66f39cd2",
+  "manuscript_id": "7fe4b28b9d2a78d8fb410e7bfca726c0ec414470ee76b5810680f17e66f39cd2",
+  "title": "Privileged Teachers What an Oracle Label Teaches a Selector Under Partial Observation",
+  "date": "2026-10-04",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/87e90f45f13e01620c3be6d5c29b12caab278d8f0674a9c5ad74ab411cf73b88.txt",
+  "text_sha256": "9c4bad9caa8fda8ca326e6bace589a42fa7beccdc9e51380a6accd48089242d7",
+  "passage_sha256": "3f251bc14f20447a105ef9d9793c9909a5ce382c9ea6cd0ff257a3446c9137fd",
+  "source_sha256": "dd4dd3151e2ef40852c50023e4536ac538d243db47569e06d71952420066cb9f",
+  "original_abstract_id": "643679cb733fb850d39af89acccee8c0cf2b146d0a85fa4dcb32f6085f0a7561",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/643679cb733fb850d39af89acccee8c0cf2b146d0a85fa4dcb32f6085f0a7561.json",
+  "historical_category_sha256": "6086da7628acde7b744fbb050664008468ef63df2f4223aa3cfe2c7105877a72",
+  "domains": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Decision Theory"
+  ],
+  "conceptual_families": [
+    "Algorithmic Decision Making",
+    "Reinforcement Learning",
+    "Statistical Estimation"
+  ],
+  "formal_frameworks": [
+    "Cross-Entropy Method",
+    "Regression Analysis",
+    "Gaussian Distribution Models"
+  ],
+  "methodologies": [
+    "Training via Cross-Entropy",
+    "Regression Head for Expected Group Maximum",
+    "Simulation Studies"
+  ],
+  "distinctive_terminology": [
+    "Oracle Label",
+    "Selector",
+    "Partial Observation",
+    "Cross-Entropy Classifier",
+    "Expected Group Maximum"
+  ],
+  "research_questions": [
+    "How do labels obtained from an oracle differ from optimal labels for agents with partial observation?",
+    "What impact does this difference have on decision-making outcomes?"
+  ],
+  "central_claims": [
+    "Oracle labels, while correct for the oracle's full view, are not necessarily optimal for agents operating under partial observation.",
+    "A cross-entropy classifier trained on these labels learns probabilities that rank options differently from their expected value when payoffs are unequal.",
+    "Training a regression head on the oracle's best-in-group outcome yields an estimate of the expected maximum of a group, which can outperform actual execution by factors influenced by within-group spread, group size, and chooser resolution."
+  ],
+  "document_type": "Research Article",
+  "epistemic_status": "Theoretical Proposal"
+}

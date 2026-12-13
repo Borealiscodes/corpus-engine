@@ -1,0 +1,54 @@
+{
+  "id": "ade31a63ac50596a0776c17f6c93c13b9a223f1d338b8b4507617395682b645e",
+  "manuscript_id": "ade31a63ac50596a0776c17f6c93c13b9a223f1d338b8b4507617395682b645e",
+  "title": "Increments Are Not Contributions: Sequential Ablation, Interaction, and What a Table Can Establish",
+  "date": "2026-10-04",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/777b5e1c8d8b0e7a526a2140ebb2eef9e8ab8d5537394ce9fba01c1e18f50204.txt",
+  "text_sha256": "ae713901995e9bed30af03f330ec8d09b7fe6f4be3bc4b28706043fbe982d2cc",
+  "passage_sha256": "348fa6f99e66df0227a1a7cb6be54ade404c1cf3ff87e9255a79b9073976f566",
+  "source_sha256": "a647cb5e695082a9fe9d403a9d9ad8e8f9b0370b5eb1ffd564d76ce6fc10152a",
+  "original_abstract_id": "6c403f28fb2cb4e014bed717eb13ac416c2a719c2e1e85c0fcadcb380cd118e4",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/6c403f28fb2cb4e014bed717eb13ac416c2a719c2e1e85c0fcadcb380cd118e4.json",
+  "historical_category_sha256": "ce0ada2b3b8269129feae73cea30a8074b5cb8cceab936230b6b86cc2d6f29ba",
+  "domains": [
+    "Machine Learning",
+    "Cognitive Science",
+    "Computer Science - Artificial Intelligence"
+  ],
+  "conceptual_families": [
+    "Model Interpretability",
+    "Experimental Design in ML",
+    "Interaction Effects Analysis",
+    "Performance Attribution in Multi-Component Systems"
+  ],
+  "formal_frameworks": [],
+  "methodologies": [
+    "Sequential Ablation",
+    "Shapley Value Allocation"
+  ],
+  "distinctive_terminology": [
+    "Sequential Ablation Table",
+    "Standalone Gain",
+    "Leave-One-Out Loss",
+    "Shapley Allocation",
+    "Component Interactions"
+  ],
+  "research_questions": [
+    "How do incremental changes reported in sequential ablation tables correspond to intrinsic contributions of individual components?",
+    "What are the distinct measures (sequential increment, standalone gain, leave-one-out loss, Shapley allocation) and how can they differ when component interactions exist?"
+  ],
+  "central_claims": [
+    "Sequential ablation tables misinterpret incremental changes as intrinsic contributions due to potential interaction among components.",
+    "Four distinct measures—sequential increment, standalone gain, leave-one-out loss, and Shapley allocation averaged over insertion orders—can provide different insights when component interactions are present."
+  ],
+  "document_type": "Research Article (Theoretical Analysis)",
+  "epistemic_status": "Conceptual Analysis"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "27670058635ee80e71ea0942e15577c08aa1ff852c0d5583ec657b19f5ab2b04",
+  "manuscript_id": "27670058635ee80e71ea0942e15577c08aa1ff852c0d5583ec657b19f5ab2b04",
+  "title": "What a Network Edit Licenses Reading, Constructing, and Repairing Trained Networks Through Their Parameters",
+  "date": "2026-11-02",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/775d904ffc0dc13dfbacf6176970a31eee36fd2cc049aa258840f67a0a087b6d.txt",
+  "text_sha256": "4faea41b872d93f058e0cc3c0de12beeec78d4f578510665c2dc8dd8cadc14f9",
+  "passage_sha256": "540d9d7f35126d42f226388830f0c268290263f39db1a9d351136fc5003662f7",
+  "source_sha256": "871dceebdd813a742ea1d84cd26de44a710707c24a003a56017da93aff4df772",
+  "original_abstract_id": "82896e5e8573b20853b8915726f2f745b2318ececeb95ffa7c8b2cbd3fafbe01",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/82896e5e8573b20853b8915726f2f745b2318ececeb95ffa7c8b2cbd3fafbe01.json",
+  "historical_category_sha256": "db78f700e44b50db86b9905c23ca104de3a03b9d7d3009a0da9dd5a9203d4891",
+  "domains": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning"
+  ],
+  "conceptual_families": [
+    "Neural Network Architecture",
+    "Model Interpretability",
+    "Optimization Techniques (Alternative to Gradient Descent)"
+  ],
+  "formal_frameworks": [],
+  "methodologies": [
+    "Empirical Experimentation"
+  ],
+  "distinctive_terminology": [
+    "Weight-space programming",
+    "Disposition space",
+    "Realized trajectories",
+    "Parameter-access ablation"
+  ],
+  "research_questions": [
+    "Can language models effectively read and edit neural network weights without using gradient descent or environmental feedback?",
+    "What are the distinct claims supported by weight-space programming: structural recognition, specification-based construction, and repair of existing networks?",
+    "How do reading results support structural recognition versus inferring contextual behavior from weights alone?"
+  ],
+  "central_claims": [
+    "Language models can read neural network weights supplied as text.",
+    "Weight-space programming allows for the translation of specifications into parameters without isolating parameters as a medium.",
+    "Repairing existing networks demonstrates removal of specific pathologies, though attributing success to parameter interpretation versus evaluation-guided search remains uncertain."
+  ],
+  "document_type": "Empirical Study",
+  "epistemic_status": "Empirical Result"
+}

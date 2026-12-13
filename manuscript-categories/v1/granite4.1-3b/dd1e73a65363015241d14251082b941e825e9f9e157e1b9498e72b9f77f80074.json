@@ -1,0 +1,56 @@
+{
+  "id": "dd1e73a65363015241d14251082b941e825e9f9e157e1b9498e72b9f77f80074",
+  "manuscript_id": "dd1e73a65363015241d14251082b941e825e9f9e157e1b9498e72b9f77f80074",
+  "title": "Ensemble Before Selection Redundancy, Random Sampling, and the Limits of Recoverability",
+  "date": "2026-09-06",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/a3a1444a96254556da49333a5576d43bb9bb23cec6d3025daeb973b17d0dd728.txt",
+  "text_sha256": "4491aeed65cbbbf1c7824d9cb1277e3cfb5aa36235d9fbf152cc11737d16edd8",
+  "passage_sha256": "6aa428d9595273356ab1de564702acb119ee23449c804aee64d0773e3aa993af",
+  "source_sha256": "27153a11c3d61f554a41c068d93d5a15058237d20ba5ddf2bffbf94c03bc9f77",
+  "original_abstract_id": "03ddc66c8ae8fdf0943d1e57209f32771c620cc07d60d36e8c1d265b096bbabd",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/03ddc66c8ae8fdf0943d1e57209f32771c620cc07d60d36e8c1d265b096bbabd.json",
+  "historical_category_sha256": "94188fbd482c913dc82ee79d5e514114c8fa5a425006d44f7c5b5069ba091f7c",
+  "domains": [
+    "Statistical Mechanics",
+    "Machine Learning",
+    "Bioinformatics"
+  ],
+  "conceptual_families": [
+    "Random Sampling Theory",
+    "Redundancy and Interchangeability in Estimation",
+    "Epistemic Work by Selection Mechanisms"
+  ],
+  "formal_frameworks": [
+    "Thermodynamic Ensembles",
+    "Probability Theory"
+  ],
+  "methodologies": [
+    "Theoretical Analysis",
+    "Empirical Study (Random Attention, RNA Model)"
+  ],
+  "distinctive_terminology": [
+    "Random Sampling",
+    "Redundancy",
+    "Epistemic Work",
+    "Thermodynamic Ensembles",
+    "Random Attention"
+  ],
+  "research_questions": [
+    "Under what conditions does random sampling reliably estimate target quantities distributed redundantly across many carriers?",
+    "How do selection mechanisms (e.g., importance scorers) differ from tasks solvable by uniform sampling?"
+  ],
+  "central_claims": [
+    "Random sampling is a reliable method for estimating target quantities when those quantities are redundantly distributed across sufficiently exchangeable carriers, whether live or learned.",
+    "Selection mechanisms become unreliable and unnecessary when recovery depends on preserving a single non-interchangeable carrier."
+  ],
+  "document_type": "Theoretical Essay",
+  "epistemic_status": "Conceptual Analysis"
+}

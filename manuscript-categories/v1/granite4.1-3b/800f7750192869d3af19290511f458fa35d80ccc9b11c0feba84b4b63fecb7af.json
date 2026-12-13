@@ -1,0 +1,59 @@
+{
+  "id": "800f7750192869d3af19290511f458fa35d80ccc9b11c0feba84b4b63fecb7af",
+  "manuscript_id": "800f7750192869d3af19290511f458fa35d80ccc9b11c0feba84b4b63fecb7af",
+  "title": "Hierarchical Synchronization Local Training, Global State, and the Composition of Updates",
+  "date": "2026-11-13",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/25d4bc25b2cbaacf24b21fabe15296b0dff34b7c41ef47344b9275196ef68247.txt",
+  "text_sha256": "576dd6187068cbbef5efb993f81886d9ec1a110a5e639451ca4de49f2aa60955",
+  "passage_sha256": "e0c985e3016965bf5eb83e4e4f60d90af53e31849a5ddb43af62c5b7d4d64183",
+  "source_sha256": "3947a065518e06b93406f2281491ec41b9b7ba399fc166bf801f4d491e5746e6",
+  "original_abstract_id": "e49b4a6a07f86dc38a5e7b84f40107648da9303c25c1cd1bf79fecf8b9807ca6",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/e49b4a6a07f86dc38a5e7b84f40107648da9303c25c1cd1bf79fecf8b9807ca6.json",
+  "historical_category_sha256": "e9c13cf52548a42cdd18404b1f47c5d91b06c8b4d3c87d746e903ab0c1b41d22",
+  "domains": [
+    "Machine Learning",
+    "Distributed Systems"
+  ],
+  "conceptual_families": [
+    "Communication-Efficient Training Algorithms",
+    "State Synchronization in Distributed Environments",
+    "Error Correction and Merging Strategies for Divergent Updates"
+  ],
+  "formal_frameworks": [
+    "Sheaf Theory",
+    "Null Convention Logic (NCL)",
+    "Control-Variate Methodology"
+  ],
+  "methodologies": [
+    "Theoretical Analysis",
+    "Mathematical Modeling",
+    "Simulation Studies"
+  ],
+  "distinctive_terminology": [
+    "Hierarchical Synchronization",
+    "Local Training",
+    "Global State",
+    "Sheaf",
+    "Null Convention Logic (NCL)",
+    "Control-Variate Correction"
+  ],
+  "research_questions": [
+    "Under what conditions can independently produced changes be composed into an authorized transition of a shared state?",
+    "How do synchronization frequency and network heterogeneity affect convergence properties in distributed training systems?"
+  ],
+  "central_claims": [
+    "Numerical summaries (e.g., weighted sums) cannot be directly glued due to double counting issues; requires disjoint contributor sets for valid merging.",
+    "Null Convention Logic separates received zero shifts from absent contributions, improving synchronization reliability.",
+    "A control-variate correction using the exact global gradient removes bias introduced by local divergence, diagnosable via mean local shift at a reference solution."
+  ],
+  "document_type": "Research Article",
+  "epistemic_status": "Theoretical Proposal"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "de0b3eb82c86a110d72695d71b1d191badfff882ee3d9c3b7b3297dc433ead0c",
+  "manuscript_id": "de0b3eb82c86a110d72695d71b1d191badfff882ee3d9c3b7b3297dc433ead0c",
+  "title": "Executable Diagnostic Coordinates: A Reference Implementation of the Repair-Warrant Objective",
+  "date": "2026-08-01",
+  "source_type": "original_abstract",
+  "identity_status": "probable_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/4345933eb6cdbcc703672002b7ea04436293cbdb6143523ba2c64da0b7d423ed.txt",
+  "text_sha256": "09521150d177358a9aef38e71d3365dd0913433ff66a2ce1230f060e4d9b7ddd",
+  "passage_sha256": "b042249cf6d685e888a3f9a358d0c5f33b89c7623d12c9bef67c0980348346bc",
+  "source_sha256": "a73226c940a40959513e23f953b0db2d55531300a3f9a757c73da203cb25cda7",
+  "original_abstract_id": "02dde717cf455373cc6d18a1bce69ca6748487586e18d7f74b3b37d12cd6bd0d",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/02dde717cf455373cc6d18a1bce69ca6748487586e18d7f74b3b37d12cd6bd0d.json",
+  "historical_category_sha256": "9ff1046bfd49784bc5b88a42edb68e1cb01232947223980ec9833c8899addf1e",
+  "domains": [
+    "Computer Science",
+    "Artificial Intelligence",
+    "Systems Engineering"
+  ],
+  "conceptual_families": [
+    "Fault Diagnosis and Recovery",
+    "Decision Theory in Systems",
+    "Algorithmic Implementation of Theoretical Models"
+  ],
+  "formal_frameworks": [
+    "Repair-Warrant Objective Function",
+    "Three-Way Refusal and Escalation Taxonomy"
+  ],
+  "methodologies": [
+    "Implementation (Rust Programming Language)"
+  ],
+  "distinctive_terminology": [
+    "Diagnostic Coordinates",
+    "Repair-Warrant Objective",
+    "E(a|h)",
+    "R(a|h)",
+    "M(a|h)",
+    "Δ_{\text{dep}}(a|h,R(h))",
+    "λ, μ, ν"
+  ],
+  "research_questions": [
+    "How can a repair-warrant objective function be practically implemented to diagnose system failures?",
+    "What are the implications of underdetermined cases in the structural-distance term for real-world application?"
+  ],
+  "central_claims": [
+    "The proposed repair-warrant objective and taxonomy provide a structured approach to deciding when interventions are warranted in diagnosing system failures.",
+    "Implementing the model in Rust reveals practical challenges, particularly regarding degenerate cases and sensitivity to weighting parameters."
+  ],
+  "document_type": "Research Article",
+  "epistemic_status": "Theoretical Proposal"
+}

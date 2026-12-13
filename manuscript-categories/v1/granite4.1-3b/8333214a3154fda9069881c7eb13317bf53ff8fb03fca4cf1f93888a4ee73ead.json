@@ -1,0 +1,54 @@
+{
+  "id": "8333214a3154fda9069881c7eb13317bf53ff8fb03fca4cf1f93888a4ee73ead",
+  "manuscript_id": "8333214a3154fda9069881c7eb13317bf53ff8fb03fca4cf1f93888a4ee73ead",
+  "title": "Deployment-Native Ternary Learning Reproducible Training, Executable Model Streams, and Continuously Curated Synthetic Corpora",
+  "date": "2026-08-20",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/9ee418c46c99cdc131132bdf7c40c82b5b9aa7cac6df30e5db3095cd17cd0568.txt",
+  "text_sha256": "d0cd45b336cfdd9af425d06dc7e9af666e29632ad541872e2fe5b0b53be4c375",
+  "passage_sha256": "81b78eb34af067be60312ca7e26a08db2065647bbcdeeb0f7d7a34f1e40fd83c",
+  "source_sha256": "6c105391793ff3595f63a5b3dca0cc4330d79a2e69df05182c41511b955f4916",
+  "original_abstract_id": "3a891192c5375b10dec43433a7d16f27704b3be39cedb9a19bad3c29d64e1a81",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/3a891192c5375b10dec43433a7d16f27704b3be39cedb9a19bad3c29d64e1a81.json",
+  "historical_category_sha256": "49810269edfd35f61fe5da50689852a79ac70a244652b379ac5a08cad07963c1",
+  "domains": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Neural Networks"
+  ],
+  "conceptual_families": [
+    "Quantization in Machine Learning",
+    "Model Efficiency and Deployment",
+    "Representation Drift Analysis"
+  ],
+  "formal_frameworks": [],
+  "methodologies": [
+    "Quantization-aware learning",
+    "Executable model streams",
+    "Continuous data loop for synthetic corpora generation"
+  ],
+  "distinctive_terminology": [
+    "ternary neural models",
+    "quantization-aware",
+    "model capsules",
+    "executable model streams",
+    "representation drift",
+    "validation rules"
+  ],
+  "research_questions": [
+    "How does treating the deployed forward operator as part of the training specification affect representation drift between optimization and execution?",
+    "What are the implications of using quantization-aware learning over {-1,0,+1} values for model efficiency?"
+  ],
+  "central_claims": [
+    "The proposed systems architecture enables measurable reduction of representation drift when the deployed forward operator is included in the training specification."
+  ],
+  "document_type": "Monograph",
+  "epistemic_status": "Empirical result"
+}

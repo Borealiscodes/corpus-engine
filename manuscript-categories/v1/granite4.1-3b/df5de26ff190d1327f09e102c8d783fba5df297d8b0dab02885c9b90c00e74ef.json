@@ -1,0 +1,51 @@
+{
+  "id": "df5de26ff190d1327f09e102c8d783fba5df297d8b0dab02885c9b90c00e74ef",
+  "manuscript_id": "df5de26ff190d1327f09e102c8d783fba5df297d8b0dab02885c9b90c00e74ef",
+  "title": "Building Forth from Spherepop Primitives: Stacks, Continuations, and Recursive Control",
+  "date": "2026-08-04",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/6c3f55bd9c7f58ad8d4e75d3a87c1f699415a1b60da676d552710c3110a030c9.txt",
+  "text_sha256": "968b3b07381d8a59ce3377331077aa25fbd6695f546cb887f6bf4702e26d752f",
+  "passage_sha256": "b942523977e9ce7959ff2f398a7059cd98dc1d0a08464350742e6369ddd57f8c",
+  "source_sha256": "8be037e2b86d6fe5f833d9984f302b62afbe817b8e6e921b0a8c393880fc8190",
+  "original_abstract_id": "84e92eab3fbafe9bdf23d1deae771b09dfb9a4a4c82f0d68d82d6442dea4be31",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/84e92eab3fbafe9bdf23d1deae771b09dfb9a4a4c82f0d68d82d6442dea4be31.json",
+  "historical_category_sha256": "85acb108677a74f065befc31563b46591a1aa9e7defbaf332e97be5bac374065",
+  "domains": [
+    "Computer Science",
+    "Programming Languages"
+  ],
+  "conceptual_families": [
+    "Formal Language Theory",
+    "Compiled Interpreters",
+    "Stack-Based Architectures"
+  ],
+  "formal_frameworks": [
+    "Lambda Calculus",
+    "Continuation Passing Style (CPS)"
+  ],
+  "methodologies": [],
+  "distinctive_terminology": [
+    "Forth",
+    "Spherepop",
+    "stack positions",
+    "continuations",
+    "reverse Polish notation"
+  ],
+  "research_questions": [
+    "Can a Forth compiler be derived directly from Spherepop primitives without additional parsing or runtime mechanisms?",
+    "How do the primitive operations of Spherepop correspond to the data stack, return stack, and dictionary in Forth?"
+  ],
+  "central_claims": [
+    "Forth exposes the exact machinery that Spherepop is designed to make explicit through its use of stacks, continuations, and recursive control structures."
+  ],
+  "document_type": "Theoretical Essay",
+  "epistemic_status": "Theoretical Proposal"
+}

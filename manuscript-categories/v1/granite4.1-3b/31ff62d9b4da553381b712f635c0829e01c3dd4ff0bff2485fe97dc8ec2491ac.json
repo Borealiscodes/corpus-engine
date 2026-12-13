@@ -1,0 +1,59 @@
+{
+  "id": "31ff62d9b4da553381b712f635c0829e01c3dd4ff0bff2485fe97dc8ec2491ac",
+  "manuscript_id": "31ff62d9b4da553381b712f635c0829e01c3dd4ff0bff2485fe97dc8ec2491ac",
+  "title": "Repair, Not Reconstruction: On the Structure of Reinforcement-Learning Adaptation in Transformers",
+  "date": "2026-07-20",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/b2615e2e99e3211751d33c396b5f3f94f7109e08985f17399459535eb4fe9ecb.txt",
+  "text_sha256": "af682b2908b29ff4189157ed8ca593b7e678b774697c5652550c712c46c00757",
+  "passage_sha256": "11a78d43e717af0751fd23329631a10ee0e4dea59dc7a1c3a8d8da5824d1b0e5",
+  "source_sha256": "a66b9d267907ed9f8de9a3c53303131b4437fbbcbbf4c7e6f811ceb6220d90cf",
+  "original_abstract_id": "4e2557ee2cf639df38000b068784ed6c3f8198a78ef7d38152487eea2e35277b",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/4e2557ee2cf639df38000b068784ed6c3f8198a78ef7d38152487eea2e35277b.json",
+  "historical_category_sha256": "d7160993474135682e668aed926f90ce8e8bf339a01315fb89fe856ab158d205",
+  "domains": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "Natural Language Processing"
+  ],
+  "conceptual_families": [
+    "Adaptation and Optimization in Machine Learning Models",
+    "Theoretical Analysis of Neural Network Training Dynamics",
+    "Transformer Architecture and Behavior"
+  ],
+  "formal_frameworks": [
+    "Repair-set formalism",
+    "Three-level interaction hierarchy"
+  ],
+  "methodologies": [
+    "Empirical study via reinforcement learning adaptation",
+    "Mathematical modeling"
+  ],
+  "distinctive_terminology": [
+    "Reinforcement-Learning Adaptation",
+    "Transformers",
+    "Nominal freedom",
+    "Effective freedom",
+    "Repair-set formalism",
+    "Interaction hierarchy"
+  ],
+  "research_questions": [
+    "How does the nominal freedom to modify a transformer layer differ from its effective freedom to improve performance?",
+    "What mechanisms allow intermediate layers in transformers to achieve improvements that full-parameter training cannot?"
+  ],
+  "central_claims": [
+    "Training individual transformer layers under reinforcement learning can recover most of the gains achieved by fully training all parameters.",
+    "Nominal freedom (the ability to modify) is distinct from effective freedom (actual capacity for improvement).",
+    "A repair-set formalism and three-level interaction hierarchy provide a mathematical framework to analyze these distinctions."
+  ],
+  "document_type": "Research Article / Empirical Study",
+  "epistemic_status": "Empirical result with identified limitations; proposes theoretical distinction but does not claim definitive proof of the proposed mechanisms."
+}

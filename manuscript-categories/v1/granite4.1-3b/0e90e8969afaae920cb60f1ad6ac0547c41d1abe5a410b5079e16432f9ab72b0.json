@@ -1,0 +1,54 @@
+{
+  "id": "0e90e8969afaae920cb60f1ad6ac0547c41d1abe5a410b5079e16432f9ab72b0",
+  "manuscript_id": "0e90e8969afaae920cb60f1ad6ac0547c41d1abe5a410b5079e16432f9ab72b0",
+  "title": "Local Transitions and Global Admissibility: Composing Learned Atmospheric Update Operators",
+  "date": "2026-11-06",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/4f5af0590a8f1a396d8f570d1673de7a0f56f4539ae1a4910c62bce48e3dd33e.txt",
+  "text_sha256": "fbfaf02cdc1d3562d70bff83ca04a73a3fd0f60bd16bea00a02841ed4ae370a3",
+  "passage_sha256": "fdf3f577fbe1460989ec9c80362c8d676192b9a5bc5feb0adf3acfc8db453802",
+  "source_sha256": "1a88553ea1dc8df36ed68b9b88256f08d860c6e5cf4c7453c314ad4041a6328e",
+  "original_abstract_id": "c1d98d481ae93170b67dda98241e88afddbd4bca5ac34cc2cd7b40600640fd9d",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/c1d98d481ae93170b67dda98241e88afddbd4bca5ac34cc2cd7b40600640fd9d.json",
+  "historical_category_sha256": "1a6eccdb8528da8cc42b2e69e8fbfb98e51cae7aa0dc5fc467cc9a4e5a41a000",
+  "domains": [
+    "Atmospheric Science",
+    "Computational Fluid Dynamics",
+    "Machine Learning for Scientific Applications"
+  ],
+  "conceptual_families": [
+    "Modeling and Simulation in Earth Sciences",
+    "Constraint Satisfaction in Dynamical Systems",
+    "Energy Efficiency of Computational Models"
+  ],
+  "formal_frameworks": [
+    "Partition-of-Unity Blending",
+    "Conservative Flux Form Updates"
+  ],
+  "methodologies": [
+    "Empirical Evaluation via Experimentation (Conservative-Advection Experiment)"
+  ],
+  "distinctive_terminology": [
+    "STRATA",
+    "Local Transition Rule",
+    "Global Admissibility",
+    "Trajectory-Level Admissibility Criterion"
+  ],
+  "research_questions": [
+    "How do local transition rules composed globally maintain constraint satisfaction and physical fidelity in atmospheric models?",
+    "What is the impact of blending weights on the residual introduced by disagreements among predicted fluxes?"
+  ],
+  "central_claims": [
+    "A learned local transition rule, when extended globally via STRATA, preserves constraint satisfaction but does not guarantee physical fidelity.",
+    "Partition-of-unity blending reveals an explicit residual due to spatial variations in blending weights and prediction discrepancies."
+  ],
+  "document_type": "Empirical Study / Research Proposal",
+  "epistemic_status": "Theoretical Proposal"
+}

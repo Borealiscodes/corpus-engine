@@ -1,0 +1,56 @@
+{
+  "id": "c818076338285be8f1529194c8756a69b6257f14cf427efeb15a0082b27b65eb",
+  "manuscript_id": "c818076338285be8f1529194c8756a69b6257f14cf427efeb15a0082b27b65eb",
+  "title": "Exact Integer Execution of a Small Transformer: Specification, Conformance, and Number Formats",
+  "date": "2026-11-08",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/7fe63dc4851131a14191bb4880f176a1026fcc5a32e10a61bad89c2d7d34db67.txt",
+  "text_sha256": "7162003bd62bba812c9321b0ce1dfbc9ce9a05ef0f2db254e7cbf5c0e36b3d3f",
+  "passage_sha256": "58021c31cabedd3e823bf187c2b8e1fb5dec316b8f73940690c9ab1cfa122a83",
+  "source_sha256": "fea36ff087ecdbf16d80de1cf80da40694ebaa2b2df47dd5d3615a5527a6622b",
+  "original_abstract_id": "7f76d8136e236c009866448968b4da9856e41c77427104ed8a8cee3ed5e37775",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/7f76d8136e236c009866448968b4da9856e41c77427104ed8a8cee3ed5e37775.json",
+  "historical_category_sha256": "6a8cbded3b5a171ec1fe93a9f23f71f3e850cefb0582a07c186352fa946d7d5e",
+  "domains": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Natural Language Processing"
+  ],
+  "conceptual_families": [
+    "Quantization in Neural Networks",
+    "Exact Arithmetic and Numerical Stability",
+    "Hardware-Agnostic Model Execution"
+  ],
+  "formal_frameworks": [
+    "64-bit Integer Linear Algebra",
+    "Activation Profile Analysis"
+  ],
+  "methodologies": [
+    "Specification-Based Implementation",
+    "Empirical Testing on Multiple Hardware Platforms"
+  ],
+  "distinctive_terminology": [
+    "SmolLM2-135M",
+    "HuggingFaceTB",
+    "Exact Integer Execution",
+    "Residual Stream",
+    "Flagged Sites"
+  ],
+  "research_questions": [
+    "Can a pretrained transformer model be executed exactly using integer arithmetic without loss of accuracy?",
+    "What is the impact of reducing precision in residual streams and flagged sites on model performance?"
+  ],
+  "central_claims": [
+    "Independent implementations on different hardware must agree on every intermediate integer value when executing HuggingFaceTB/SmolLM2-135M exactly using integer arithmetic.",
+    "Reducing precision in specific parts (residual stream, flagged sites) of the transformer does not significantly degrade model performance."
+  ],
+  "document_type": "Empirical Study",
+  "epistemic_status": "Empirical Result"
+}

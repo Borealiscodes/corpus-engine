@@ -1,0 +1,60 @@
+{
+  "id": "785b9d2ac52e77d3aebe089832c9ef20bb04120234516b5ec7594dd87a383309",
+  "manuscript_id": "785b9d2ac52e77d3aebe089832c9ef20bb04120234516b5ec7594dd87a383309",
+  "title": "Coordination After Storage: Git, Agent Concurrency, and the Boundary of Admissibility",
+  "date": "2026-11-06",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/e5d8339c24f93e16fca2fb0b38554663eb6ba99d42835e7caef28cbba6df2635.txt",
+  "text_sha256": "58371d01ae8c7405f66f6104c28d849b10f3f53b9b217433547269cbf3712e7b",
+  "passage_sha256": "c6e26e07e0694fe751eff4c4c7386e3a42391e7a0c2ed3fafbf03b1ddba584f8",
+  "source_sha256": "ad3c5002d25fda705f8e0573ed8a24f60acffa52b07a42bf3b3d767c06d31423",
+  "original_abstract_id": "a59366e6c2ff63aa5b35a21bb35fccb21e5ae5dfbf5b9ebc17a60cf090cd4fdf",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/a59366e6c2ff63aa5b35a21bb35fccb21e5ae5dfbf5b9ebc17a60cf090cd4fdf.json",
+  "historical_category_sha256": "e76bb4b9fa5aa600157c55e59a0ede1195ea5f87235273a41896c65fb8959e52",
+  "domains": [
+    "Software Engineering",
+    "Distributed Systems",
+    "Version Control Systems"
+  ],
+  "conceptual_families": [
+    "Concurrency and Consistency in Distributed Computing",
+    "Change Management and Versioning",
+    "Scalable Architectures for Large-Scale Collaboration"
+  ],
+  "formal_frameworks": [
+    "Formal Verification of System Properties",
+    "Proof Theory (for demonstrating non-composability)"
+  ],
+  "methodologies": [
+    "Mathematical Proof",
+    "Theoretical Analysis"
+  ],
+  "distinctive_terminology": [
+    "Rubicon",
+    "Durability",
+    "Connectivity",
+    "Commitment",
+    "Validation",
+    "Admissibility",
+    "Contestation Migration"
+  ],
+  "research_questions": [
+    "How does the GitHub Rubicon architecture address durability, connectivity, and commitment?",
+    "What are the limitations of the architecture regarding admissibility of changes?",
+    "How do contention patterns for admissible changes evolve as production costs decrease?"
+  ],
+  "central_claims": [
+    "The architecture secures only durability, connectivity, and commitment aspects of change management.",
+    "Admissibility is not addressed by the GitHub Rubicon design.",
+    "As the cost of producing changes falls, contention for admissible changes migrates, and independent admissible changes may not compose."
+  ],
+  "document_type": "Theoretical Analysis",
+  "epistemic_status": "Formal Result"
+}

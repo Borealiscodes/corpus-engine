@@ -1,0 +1,55 @@
+{
+  "id": "bd7972bdb3fe7f5688925b37e4cbeadf8d4977983f28e203e0c09c63a5601ab4",
+  "manuscript_id": "bd7972bdb3fe7f5688925b37e4cbeadf8d4977983f28e203e0c09c63a5601ab4",
+  "title": "Implementation Plan for Corrective Navigation: Ledger, Projection Key, and Audit First",
+  "date": "2026-10-14",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/038d73b4ebcf78823b97b442a2c8d53b466a138fce52da75fc7a556154ed819a.txt",
+  "text_sha256": "9dd0bb941e929842ba7c3e93f243e377958be65a32d4f49f6e7c94324cdc6959",
+  "passage_sha256": "899e646e1c2c0289d3e879e1e2155547866792c06d835e20385575ffc9bbc8e3",
+  "source_sha256": "d1b470e759517b09c9f2cecfda3ddcfb3c0b8bdb131624f9ad92cc2d1af442ee",
+  "original_abstract_id": "6b9db7e0c572916ad3ef3a3ebee58aa22683e0d8b6524d2a4b00f1584b4c3d79",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/6b9db7e0c572916ad3ef3a3ebee58aa22683e0d8b6524d2a4b00f1584b4c3d79.json",
+  "historical_category_sha256": "d3cd0f3da3f9b114a09607798307dd85a92749d9469e96600c21882fe4598701",
+  "domains": [
+    "Computer Science",
+    "Software Engineering"
+  ],
+  "conceptual_families": [
+    "Formal Verification",
+    "Layered System Design",
+    "Semantic Geometry"
+  ],
+  "formal_frameworks": [
+    "Semantic Geometry",
+    "Graph Theory (for derived graph)"
+  ],
+  "methodologies": [
+    "Specification-driven development",
+    "Incremental construction"
+  ],
+  "distinctive_terminology": [
+    "Ledger",
+    "Derived Graph",
+    "Audit Suite",
+    "Corrective Navigation",
+    "Semantic Geometry"
+  ],
+  "research_questions": [
+    "How can invariants be made testable as early as possible in system development?",
+    "What is the optimal order for constructing components to ensure dependency correctness?"
+  ],
+  "central_claims": [
+    "By prioritizing the construction of a ledger, derived graph, and audit suite first, all invariants become testable.",
+    "Layered approach ensures that rendering work follows dependent layers only."
+  ],
+  "document_type": "Implementation Plan / Methodology Specification",
+  "epistemic_status": "Specification"
+}

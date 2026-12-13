@@ -1,0 +1,56 @@
+{
+  "id": "2d0ff6ce304043b3e8db891ae4f40a368a81f805ff1d002b957e98bc1f0b3082",
+  "manuscript_id": "2d0ff6ce304043b3e8db891ae4f40a368a81f805ff1d002b957e98bc1f0b3082",
+  "title": "Availability Before Residency: A Free-Theorem Reading of Agent Skill Delivery",
+  "date": "2026-08-19",
+  "source_type": "original_abstract",
+  "identity_status": "strong_text_match",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/9a31982da96b7390b8556acc255f73fad19eeba5f88c6b4eac9660905bfb1dc8.txt",
+  "text_sha256": "777e6e2cf5a8fc5119e118b597da93c003ebcc54e262b53e2beab3010a4486b3",
+  "passage_sha256": "8a30b057e2fdff412928198a7fef7cd64943e892b7b82973b3b7972eabc1f16d",
+  "source_sha256": "ffe5f1703762b8a4dd8f96716cbc0c7dfe455ad403ec741ecf7b400bb10c6a17",
+  "original_abstract_id": "e16128b5c05ef04051984dd637e578048cca78945a7003f936f1eab50ab6d4b4",
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "classification_origin": "historical_abstract_cache",
+  "prompt_version": "v1",
+  "historical_category_path": "categories/v1/granite4.1-3b/e16128b5c05ef04051984dd637e578048cca78945a7003f936f1eab50ab6d4b4.json",
+  "historical_category_sha256": "dd5b5dd0ab575f214753a656cc20fdbf9d5305ecd2e4ab19f218652ae09ee1de",
+  "domains": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Natural Language Processing"
+  ],
+  "conceptual_families": [
+    "Formal Methods in AI",
+    "Representation Theory for Knowledge Transfer",
+    "Cost Analysis of Computational Operations"
+  ],
+  "formal_frameworks": [
+    "Relational Parametricity (Reynolds)",
+    "Curry-Howard Correspondence",
+    "Computational Cost Analysis"
+  ],
+  "methodologies": [
+    "Formal Theorem Proving",
+    "Empirical Evaluation via Experimental Protocols"
+  ],
+  "distinctive_terminology": [
+    "@skills",
+    "Free-Theorem Reasoning",
+    "Relational Parametricity",
+    "Wadler's Popularization"
+  ],
+  "research_questions": [
+    "How can procedural knowledge be efficiently delivered to AI agents without permanent occupancy of the model's prompt?",
+    "What architectural separation does the @skills protocol enable, and how does it relate to formal reasoning about representation independence?"
+  ],
+  "central_claims": [
+    "The @skills protocol separates skill delivery into three functions, where only auto-triggering requires permanent prompt occupancy.",
+    "Free-theorem reasoning provides a rigorous framework to understand this separation without asserting the protocol is an exact instance of Wadler's theorem."
+  ],
+  "document_type": "Empirical Study",
+  "epistemic_status": "Empirical Result"
+}
