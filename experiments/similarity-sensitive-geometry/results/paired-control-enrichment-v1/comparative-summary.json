@@ -1,0 +1,3305 @@
+{
+  "experiment": "paired-control-comparative-summary-v1",
+  "groups": [
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "condition": "cardinality",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.0933076825306628,
+          "q25": 0.09355782525195255,
+          "median": 0.09375953171748552,
+          "q75": 0.09395404947708796,
+          "q95": 0.09425864956902785
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 4.957971255878498,
+          "q25": 5.7766389417901856,
+          "median": 6.588780159679808,
+          "q75": 8.274620219462461,
+          "q95": 9.81655584715775
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -9.722836748929618,
+          "q25": -8.181116412618817,
+          "median": -6.495176608685132,
+          "q75": -5.682758175680977,
+          "q95": -4.864366625795572
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 26.993557261809933,
+          "q25": 29.93464841754121,
+          "median": 31.14042793944253,
+          "q75": 32.81068199969377,
+          "q95": 35.21597847270044
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 28.8951568654278,
+          "q25": 31.632013476238512,
+          "median": 33.001916097651076,
+          "q75": 34.58981900871839,
+          "q95": 37.447391571388465
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 1.379656900340268,
+          "q25": 1.5910362840212429,
+          "median": 1.883093356447887,
+          "q75": 2.1691155926120587,
+          "q95": 2.457623005192408
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 70.88129945393199,
+          "q25": 70.98046755275956,
+          "median": 71.063812050489,
+          "q75": 71.09825244260881,
+          "q95": 71.14493346813602
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 35.36427094376563,
+          "q25": 39.121958900615944,
+          "median": 39.95948051177356,
+          "q75": 42.64441506125567,
+          "q95": 44.39608822810043
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 30,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "condition": "length_tight",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.09298096240198672,
+          "q25": 0.09298120975681778,
+          "median": 0.09298246291246093,
+          "q75": 0.09298405936846443,
+          "q95": 0.09298560960231295
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.2691579822201817,
+          "q25": 0.2723103092980378,
+          "median": 0.2853992495343294,
+          "q75": 0.3043819981400214,
+          "q95": 0.3083484765109934
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.2153644516143305,
+          "q25": -0.21139812755178455,
+          "median": -0.1923619399252785,
+          "q75": -0.17932899744676767,
+          "q95": -0.17617663743094536
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 14.433933068793658,
+          "q25": 14.8926642041327,
+          "median": 14.955581758851167,
+          "q75": 15.032240329586244,
+          "q95": 15.083523137736677
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 14.510501716384521,
+          "q25": 14.966351775366945,
+          "median": 15.03121181766187,
+          "q75": 15.097018096229533,
+          "q95": 15.156201939566426
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.06428836503666276,
+          "q25": 0.0656413034942318,
+          "median": 0.07176773063594055,
+          "q75": 0.08024243706947232,
+          "q95": 0.08308708534991069
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 71.12673087917125,
+          "q25": 71.12717168160935,
+          "median": 71.12900640797625,
+          "q75": 71.12931225810252,
+          "q95": 71.12952698787457
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 34.1998585112207,
+          "q25": 34.51321288265144,
+          "median": 37.2310694035652,
+          "q75": 37.428952962724566,
+          "q95": 37.646532290034585
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 30,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "condition": "length_relaxed",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.09298236681596073,
+          "q25": 0.09298312891627136,
+          "median": 0.09298437042761232,
+          "q75": 0.09298585623031541,
+          "q95": 0.09298754608512705
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.2659397147221443,
+          "q25": 0.26918942048050065,
+          "median": 0.2834758625642697,
+          "q75": 0.29943271632024704,
+          "q95": 0.32257644901608923
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.2295890527917649,
+          "q25": -0.2064470400199303,
+          "median": -0.19049114044855653,
+          "q75": -0.17620736438088425,
+          "q95": -0.17295658725788698
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 14.132762376497208,
+          "q25": 14.579811378561203,
+          "median": 14.932489372351881,
+          "q75": 15.020572949382398,
+          "q95": 15.092822985576998
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 14.204865152954511,
+          "q25": 14.658506049939234,
+          "median": 15.003790766810027,
+          "q75": 15.08707994143316,
+          "q95": 15.16506162172264
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.06326411191989792,
+          "q25": 0.06442311776385168,
+          "median": 0.07041928383540608,
+          "q75": 0.07901604210104551,
+          "q95": 0.08889041031557096
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 71.12678769077975,
+          "q25": 71.12805853916817,
+          "median": 71.12901338279346,
+          "q75": 71.129958918837,
+          "q95": 71.13018967350365
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 33.129809122760214,
+          "q25": 35.06109404239437,
+          "median": 36.20833891886282,
+          "q75": 37.612983527377004,
+          "q95": 37.95089741460396
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 30,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "condition": "geometry_length",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.09318459511645505,
+          "q25": 0.09324538040157704,
+          "median": 0.09324789176293757,
+          "q75": 0.09325111552545284,
+          "q95": 0.09325234096516644
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.2135863948083483,
+          "q25": 0.2154865763613928,
+          "median": 0.2228932522654825,
+          "q75": 0.22812510763886296,
+          "q95": 0.5421808715185106
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.4490041859195708,
+          "q25": -0.13487480763204884,
+          "median": -0.12964114174449648,
+          "q75": -0.12223532502901313,
+          "q95": -0.12033412543590138
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 18.076800874274102,
+          "q25": 18.63855088306275,
+          "median": 18.920421676191154,
+          "q75": 19.402752449539832,
+          "q95": 19.700023650676393
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 18.16749392907942,
+          "q25": 18.671071800165777,
+          "median": 18.954177643418177,
+          "q75": 19.438387824251038,
+          "q95": 19.733130821363112
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.030847368831643962,
+          "q25": 0.031595385343962334,
+          "median": 0.034810749315909106,
+          "q75": 0.036693002455081114,
+          "q95": 0.16819324489827
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 71.15994375274869,
+          "q25": 71.22412741591413,
+          "median": 71.2248270165348,
+          "q75": 71.22486123168328,
+          "q95": 71.22573655878651
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 46.78752914970048,
+          "q25": 55.44171898880876,
+          "median": 55.90415553616825,
+          "q75": 56.43038616507989,
+          "q95": 57.16271763236546
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 30,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "condition": "cardinality",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 19.66415429053955,
+          "q25": 19.78245493111765,
+          "median": 19.846624669350618,
+          "q75": 20.013119978475444,
+          "q95": 20.06608765740518
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 19.325007892212113,
+          "q25": 26.159976920112477,
+          "median": 30.772978843773323,
+          "q75": 37.54847780351585,
+          "q95": 48.652146877144276
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -28.71020131769602,
+          "q25": -17.544386292249847,
+          "median": -10.98546827047492,
+          "q75": -6.154292711570543,
+          "q95": 0.39925321501739924
+        },
+        "certified_positive": 3,
+        "certified_negative": 27,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 11.684881510347575,
+          "q25": 12.30307074009287,
+          "median": 12.830318957375546,
+          "q75": 13.110374203741031,
+          "q95": 13.413667574506631
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 9.371895065924775,
+          "q25": 10.014085739264914,
+          "median": 10.420401713803834,
+          "q75": 10.702716701336584,
+          "q95": 10.961700291797516
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -2.5352118306767992,
+          "q25": -2.46672824108542,
+          "median": -2.3992928288808315,
+          "q75": -2.2634039405124895,
+          "q95": -2.1656879161016276
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 73.97094424095583,
+          "q25": 74.9056423702652,
+          "median": 75.20056402979814,
+          "q75": 75.37861783460963,
+          "q95": 75.54291011955395
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 36.04504429545447,
+          "q25": 54.18982238314786,
+          "median": 60.22968004197787,
+          "q75": 67.65706342330158,
+          "q95": 73.5464077270726
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 30,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "condition": "length_tight",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 19.75020283816052,
+          "q25": 19.752207459111787,
+          "median": 19.765449457588822,
+          "q75": 19.769388838470668,
+          "q95": 19.786282701279273
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 12.079140229802334,
+          "q25": 12.183215445414891,
+          "median": 12.544126040195797,
+          "q75": 12.762210251469533,
+          "q95": 13.029289818960223
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 6.758486546581094,
+          "q25": 7.005400023924116,
+          "median": 7.216325455714516,
+          "q75": 7.567494258971408,
+          "q95": 7.671678132297207
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 7.309650390292989,
+          "q25": 7.322795801775683,
+          "median": 7.397465239075842,
+          "q75": 7.443660880544833,
+          "q95": 7.481989334960888
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 5.354728951937066,
+          "q25": 5.3770916394724075,
+          "median": 5.426046307817494,
+          "q75": 5.498296500841342,
+          "q95": 5.5293088188814075
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -1.9847022840201525,
+          "q25": -1.9792150735340748,
+          "median": -1.9589148873362348,
+          "q75": -1.9468946935958584,
+          "q95": -1.915924624249802
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 75.11348592542944,
+          "q25": 75.15664579546845,
+          "median": 75.20172770629384,
+          "q75": 75.24186622753543,
+          "q95": 75.24938042702111
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 50.508155011675036,
+          "q25": 50.94720930376221,
+          "median": 51.915905222956525,
+          "q75": 52.437999697592765,
+          "q95": 52.507011663257394
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 30,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "condition": "length_relaxed",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 19.74201351789723,
+          "q25": 19.744384628728838,
+          "median": 19.752211762639618,
+          "q75": 19.761138996372875,
+          "q95": 19.77351951104433
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 11.928631798789846,
+          "q25": 12.07362304204933,
+          "median": 12.437140097865996,
+          "q75": 12.69467394909979,
+          "q95": 12.79376253834708
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 6.976042560179603,
+          "q25": 7.072849382312835,
+          "median": 7.309056864802095,
+          "q75": 7.669985327336539,
+          "q95": 7.821316263974558
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 7.289194168172678,
+          "q25": 7.386775144246577,
+          "median": 7.433518840274431,
+          "q75": 7.45959998729824,
+          "q95": 7.58800967668248
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 5.313973937114034,
+          "q25": 5.401019003484791,
+          "median": 5.450942042418134,
+          "q75": 5.507961491856012,
+          "q95": 5.612464084090518
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -2.002417131641817,
+          "q25": -1.9871661524895998,
+          "median": -1.968444435176778,
+          "q75": -1.9517345002348137,
+          "q95": -1.9339040808817274
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 75.14356794763243,
+          "q25": 75.16362916554363,
+          "median": 75.22761418601084,
+          "q75": 75.2542262420931,
+          "q95": 75.26190937036867
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 50.5975429265804,
+          "q25": 51.33429775904456,
+          "median": 52.2784038021483,
+          "q75": 52.812413593194975,
+          "q95": 53.324742477956065
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 30,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "condition": "geometry_length",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 19.45248262523395,
+          "q25": 19.45448706772866,
+          "median": 19.455924966036036,
+          "q75": 19.45701330112729,
+          "q95": 19.76418510926323
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 3.806046267840555,
+          "q25": 3.881300924219841,
+          "median": 4.207299701634193,
+          "q75": 4.5452275096724835,
+          "q95": 10.956323994025942
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 8.807861115237262,
+          "q25": 14.908136089341701,
+          "median": 15.248845972823307,
+          "q75": 15.573186143509178,
+          "q95": 15.650884118358812
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 9.752092695497254,
+          "q25": 11.31043118904666,
+          "median": 11.469782224426098,
+          "q75": 11.532002877890786,
+          "q95": 11.6129315556265
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 7.49139286489126,
+          "q25": 8.66411851030443,
+          "median": 8.814444886607788,
+          "q75": 8.888129045583575,
+          "q95": 8.963040894442722
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -2.65533733781844,
+          "q25": -2.6524542186929345,
+          "median": -2.6475661206772045,
+          "q75": -2.639833425087062,
+          "q95": -2.253872702318123
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 75.47595768417642,
+          "q25": 75.48757495039017,
+          "median": 75.49136711528291,
+          "q75": 75.49453042270122,
+          "q95": 75.53359760613215
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 30.252693280980633,
+          "q25": 35.8282947843794,
+          "median": 36.396659849734775,
+          "q75": 38.26579859640505,
+          "q95": 54.66368236654288
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 30,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "condition": "cardinality",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 13.85126425065964,
+          "q25": 13.888448829892194,
+          "median": 13.909977204544072,
+          "q75": 13.920728204195411,
+          "q95": 13.956477946127583
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 9.780499220611162,
+          "q25": 10.632144632374105,
+          "median": 11.832316181813352,
+          "q75": 12.861987697591786,
+          "q95": 14.645059338263597
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.6909030173094673,
+          "q25": 1.043743580502452,
+          "median": 2.0892314552097,
+          "q75": 3.2461409443309055,
+          "q95": 4.093956930837885
+        },
+        "certified_positive": 27,
+        "certified_negative": 3,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.9426718778322083,
+          "q25": 0.9311088416599773,
+          "median": 1.8573694257356692,
+          "q75": 2.7818996475325832,
+          "q95": 3.554381039754149
+        },
+        "certified_positive": 25,
+        "certified_negative": 5,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -1.9684085217227163,
+          "q25": 0.04882811845169499,
+          "median": 0.9564987780449314,
+          "q75": 1.77670255807908,
+          "q95": 2.9777166435757634
+        },
+        "certified_positive": 22,
+        "certified_negative": 8,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -1.5196764343748328,
+          "q25": -1.0975431029435185,
+          "median": -0.8823847263469702,
+          "q75": -0.6630035478542027,
+          "q95": -0.26940330507137006
+        },
+        "certified_positive": 1,
+        "certified_negative": 29,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 61.553577951209334,
+          "q25": 61.812029705634956,
+          "median": 61.863708518965346,
+          "q75": 61.89559491144649,
+          "q95": 61.9245043812537
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 41.47601785382593,
+          "q25": 45.41594351980414,
+          "median": 46.097457974965074,
+          "q75": 47.367091889268295,
+          "q95": 49.85287200614042
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 22,
+        "positive_to_negative": 3,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 5,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "condition": "length_tight",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 13.800133399570994,
+          "q25": 13.800654450352562,
+          "median": 13.801811953588334,
+          "q75": 13.80275576138899,
+          "q95": 13.80414531543459
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 4.542573686915927,
+          "q25": 4.600003152645741,
+          "median": 4.715950967816407,
+          "q75": 4.825584917404358,
+          "q95": 5.000617885935012
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 8.80351945097634,
+          "q25": 8.977045799074752,
+          "median": 9.085714999285255,
+          "q75": 9.200575764499735,
+          "q95": 9.257474348812233
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 1.0326949299202397,
+          "q25": 1.5495649488455001,
+          "median": 1.7061899085729237,
+          "q75": 1.939752232180325,
+          "q95": 2.0929615779200277
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -2.0396189885700378,
+          "q25": -1.5137090112468172,
+          "median": -1.3023112696184285,
+          "q75": -1.090724341777701,
+          "q95": -0.8782276295201313
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -3.084905624921828,
+          "q25": -3.0643051502885896,
+          "median": -3.0465167524029084,
+          "q75": -3.017617123489316,
+          "q95": -2.9766487293126715
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 61.86625264830631,
+          "q25": 61.87239880420333,
+          "median": 61.87823766989483,
+          "q75": 61.882965335235234,
+          "q95": 61.88402141936571
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 42.01366172606709,
+          "q25": 42.482892800220725,
+          "median": 43.614930429812375,
+          "q75": 43.769756976567336,
+          "q95": 44.0656342148971
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 30,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "condition": "length_relaxed",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 13.79968405651569,
+          "q25": 13.800039669345951,
+          "median": 13.800879770936525,
+          "q75": 13.802102612136295,
+          "q95": 13.803160940504275
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 4.4739360084050155,
+          "q25": 4.545839336088956,
+          "median": 4.616944313346499,
+          "q75": 4.733207133813411,
+          "q95": 4.887479523752104
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 8.915417017342739,
+          "q25": 9.068650126608752,
+          "median": 9.183392697127317,
+          "q75": 9.254224096776255,
+          "q95": 9.326007122378403
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.7927794712784418,
+          "q25": 1.2095315011131618,
+          "median": 1.5213889090230168,
+          "q75": 1.7267459957199947,
+          "q95": 1.9192458660352143
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -2.2782218533376577,
+          "q25": -1.8810520818844054,
+          "median": -1.5624846766554583,
+          "q75": -1.3019959682764863,
+          "q95": -1.1140461375931183
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -3.096233974018196,
+          "q25": -3.083750962188361,
+          "median": -3.0575272052892615,
+          "q75": -3.026520311479345,
+          "q95": -2.9903909364394794
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 61.87164026937717,
+          "q25": 61.87314252662242,
+          "median": 61.88203227650106,
+          "q75": 61.88407155778891,
+          "q95": 61.88494841874817
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 42.05364998736027,
+          "q25": 42.540010588686386,
+          "median": 43.7297044468835,
+          "q75": 44.02733295503989,
+          "q95": 44.2556512561498
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 30,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "condition": "geometry_length",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 13.782934278840136,
+          "q25": 13.783054925830102,
+          "median": 13.783135434967203,
+          "q75": 13.783276473482372,
+          "q95": 13.824105191887782
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 1.948947903978473,
+          "q25": 1.9529901265169651,
+          "median": 1.9630104997194198,
+          "q75": 1.9717702786625102,
+          "q95": 4.664362765357293
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 9.159610783132027,
+          "q25": 11.81128723720548,
+          "median": 11.820100912059974,
+          "q75": 11.830077598564174,
+          "q95": 11.834216848064187
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.4980899685388067,
+          "q25": 0.7297719678143721,
+          "median": 0.9459662313634567,
+          "q75": 1.2433313959787426,
+          "q95": 1.4750494124435192
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -3.3667908671477336,
+          "q25": -3.1426389337290175,
+          "median": -2.861428459980516,
+          "q75": -2.6252984301788445,
+          "q95": -1.7242012095620374
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -3.8856409656755715,
+          "q25": -3.8819560410318275,
+          "median": -3.8748886009040007,
+          "q75": -3.868121418691345,
+          "q95": -3.0852453992097804
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 61.936493464718495,
+          "q25": 61.94776478287498,
+          "median": 61.947942354480645,
+          "q75": 61.94819025468375,
+          "q95": 61.94835360945773
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 46.48881477896357,
+          "q25": 46.723473950046184,
+          "median": 46.88198587578262,
+          "q75": 47.02288058526529,
+          "q95": 48.641175606879756
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 30,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 0,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "condition": "cardinality",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 52.66243793095586,
+          "q25": 53.338688227305646,
+          "median": 53.78580276264083,
+          "q75": 54.08846926380709,
+          "q95": 54.84117735667014
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 15.996363536261017,
+          "q25": 19.42532170372935,
+          "median": 25.953919521843282,
+          "q75": 28.613854282782945,
+          "q95": 38.68233280695373
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 15.576744172228027,
+          "q25": 25.115006196043595,
+          "median": 27.68183573561104,
+          "q75": 34.16974482105192,
+          "q95": 36.67646947724771
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.01581112726974876,
+          "q25": -0.006216403827551176,
+          "median": -0.002085445751490056,
+          "q75": 0.004950965467055646,
+          "q95": 0.009447658662032765
+        },
+        "certified_positive": 13,
+        "certified_negative": 17,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.023872909055930158,
+          "q25": -0.01995882565525342,
+          "median": -0.01455642613297492,
+          "q75": -0.009110418197812997,
+          "q95": -0.004400938753358301
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.01745561877198707,
+          "q25": -0.015238443762195963,
+          "median": -0.013641339827181298,
+          "q75": -0.010760471383472137,
+          "q95": -0.006206285297402482
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 86.12116221377862,
+          "q25": 87.5744627449238,
+          "median": 88.24459708305871,
+          "q75": 88.50859582194146,
+          "q95": 88.99784603759822
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 49.13081858308058,
+          "q25": 60.51025019165105,
+          "median": 65.97418334967475,
+          "q75": 69.78179471550155,
+          "q95": 76.71203665988105
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 13,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 17,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "condition": "length_tight",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 53.335405730741364,
+          "q25": 53.3652531213713,
+          "median": 53.395013179179166,
+          "q75": 53.4253472500928,
+          "q95": 53.44619315950118
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 20.182338738964262,
+          "q25": 20.333458939036646,
+          "median": 20.475089066843033,
+          "q75": 20.926533708130094,
+          "q95": 21.182056612283688
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 32.27205116253067,
+          "q25": 32.49934007349311,
+          "median": 32.89689187330099,
+          "q75": 33.04401640296131,
+          "q95": 33.231139069917695
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.06289778997396347,
+          "q25": -0.061899267536068336,
+          "median": -0.060573603524918695,
+          "q75": -0.059585054906152735,
+          "q95": -0.05526950257621213
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.066846888949358,
+          "q25": -0.06612036130506738,
+          "median": -0.0648007744965291,
+          "q75": -0.06414334665810095,
+          "q95": -0.06007128575895209
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.004852473397005142,
+          "q25": -0.004626508693430509,
+          "median": -0.0044013354951975,
+          "q75": -0.004217614796679037,
+          "q95": -0.003785815176209262
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 86.3995321664397,
+          "q25": 86.43150198378557,
+          "median": 86.45951485764408,
+          "q75": 86.47504302077256,
+          "q95": 86.57412545074385
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 64.09962767534337,
+          "q25": 64.39521352005995,
+          "median": 64.65493165099292,
+          "q75": 64.87585156843204,
+          "q95": 66.53241467932591
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "condition": "length_relaxed",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 53.079101747863206,
+          "q25": 53.313164540866026,
+          "median": 53.343228875432125,
+          "q75": 53.37026913671532,
+          "q95": 53.4186071790799
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 19.800335580319715,
+          "q25": 19.976624309210763,
+          "median": 20.16484132763121,
+          "q75": 20.619473520713154,
+          "q95": 21.092111236043774
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 32.31423710187014,
+          "q25": 32.72812265959126,
+          "median": 33.1662181063667,
+          "q75": 33.3849082070389,
+          "q95": 33.54909680981565
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.06719981880504289,
+          "q25": -0.06544038565968613,
+          "median": -0.06347523495809959,
+          "q75": -0.06215327053026698,
+          "q95": -0.05910309310665962
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.0710042229095734,
+          "q25": -0.06947759544383292,
+          "median": -0.06779785217736212,
+          "q75": -0.06645443588489997,
+          "q95": -0.06328009820539968
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.004655678923021078,
+          "q25": -0.004396651873966206,
+          "median": -0.004166021927236585,
+          "q75": -0.0039010422129850397,
+          "q95": -0.0037008017779024626
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 86.41782393072859,
+          "q25": 86.46998153442183,
+          "median": 86.50354329218925,
+          "q75": 86.52670310915062,
+          "q95": 86.65048924618226
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 64.35668805294942,
+          "q25": 65.24928702251074,
+          "median": 65.63760338437783,
+          "q75": 65.93062478912303,
+          "q95": 68.39720852684745
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "condition": "geometry_length",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 51.25555452253895,
+          "q25": 51.28328646024379,
+          "median": 51.31487085358605,
+          "q75": 51.36829126340774,
+          "q95": 53.373502488606796
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 1.951206346122802,
+          "q25": 2.361186262012796,
+          "median": 2.5832657417017737,
+          "q75": 2.927274067600591,
+          "q95": 14.746372296621667
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 38.62713019198509,
+          "q25": 48.38915444117343,
+          "median": 48.77562188456772,
+          "q75": 48.93750526339237,
+          "q95": 49.41911199335506
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.04150535775633077,
+          "q25": -0.019715948654102533,
+          "median": -0.016185954302121885,
+          "q75": -0.015364692965305515,
+          "q95": -0.013678726176626911
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.053623875295783024,
+          "q25": -0.04147655771278913,
+          "median": -0.03820819494049488,
+          "q75": -0.037594941995536146,
+          "q95": -0.03607493608670414
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.02243135866900623,
+          "q25": -0.02214450174360305,
+          "median": -0.022016655331629664,
+          "q75": -0.021773674913609042,
+          "q95": -0.011902174806627964
+        },
+        "certified_positive": 1,
+        "certified_negative": 29,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 88.23637466839118,
+          "q25": 88.70926650684882,
+          "median": 88.77140209113495,
+          "q75": 88.78610249076337,
+          "q95": 88.83570409871813
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 75.87039527020536,
+          "q25": 99.89365377736202,
+          "median": 115.39279548064252,
+          "q75": 127.98563194637292,
+          "q95": 151.94336480669315
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "condition": "cardinality",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 17.440876784591488,
+          "q25": 17.499809237154313,
+          "median": 17.52843260300901,
+          "q75": 17.566561423687137,
+          "q95": 17.603416619262525
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 10.093881247894695,
+          "q25": 11.343335236035964,
+          "median": 12.428730370117163,
+          "q75": 13.30207589966998,
+          "q95": 15.52358984311413
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 2.0672953610696787,
+          "q25": 4.23870278303877,
+          "median": 5.086180752204889,
+          "q75": 6.168608383370394,
+          "q95": 7.386709675848888
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -5.972916948229198,
+          "q25": -4.086671546257293,
+          "median": -3.190955542252084,
+          "q75": -2.1666252383069207,
+          "q95": -1.2603709557717147
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -6.9362708800740505,
+          "q25": -4.99432060797011,
+          "median": -4.006024111958936,
+          "q75": -3.1642279490272642,
+          "q95": -2.01772675076864
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -1.510944999117794,
+          "q25": -1.1021705565109414,
+          "median": -0.8612166526918941,
+          "q75": -0.7135106557151687,
+          "q95": -0.250268561970961
+        },
+        "certified_positive": 1,
+        "certified_negative": 29,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 65.10592407223058,
+          "q25": 65.4292516739751,
+          "median": 65.50639860677843,
+          "q75": 65.54262397078054,
+          "q95": 65.60165786414153
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 42.735147028425814,
+          "q25": 47.87406914606754,
+          "median": 48.87431119728021,
+          "q75": 50.10627293285916,
+          "q95": 52.834025809731905
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "condition": "length_tight",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 17.375808577372794,
+          "q25": 17.376473504016253,
+          "median": 17.37780229340521,
+          "q75": 17.37947994208568,
+          "q95": 17.381025076868045
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 4.404844893752449,
+          "q25": 4.467265768176091,
+          "median": 4.5972476860231986,
+          "q75": 4.7354638232486,
+          "q95": 4.937286133898964
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 12.443754829572619,
+          "q25": 12.643960590260436,
+          "median": 12.780331591149398,
+          "q75": 12.90907446890151,
+          "q95": 12.970826211845468
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -3.9060815084069986,
+          "q25": -3.4013707818961905,
+          "median": -3.2320368228300254,
+          "q75": -3.001934746342073,
+          "q95": -2.8424457011583284
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -7.027637972165024,
+          "q25": -6.494315276523082,
+          "median": -6.280708600957041,
+          "q75": -6.063552866837028,
+          "q95": -5.859269355527346
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -3.133047816971964,
+          "q25": -3.1127758103119163,
+          "median": -3.093846150763511,
+          "q75": -3.0594786461055037,
+          "q95": -3.014577745554584
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 65.47033801739889,
+          "q25": 65.47740707502464,
+          "median": 65.48543662985091,
+          "q75": 65.49099332986005,
+          "q95": 65.49216028423689
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 42.586343605854864,
+          "q25": 43.17023800989421,
+          "median": 44.67754625618325,
+          "q75": 44.883111955986244,
+          "q95": 45.220178181643924
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "condition": "length_relaxed",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 17.375212260370045,
+          "q25": 17.37571399198773,
+          "median": 17.37666449401935,
+          "q75": 17.378592134120268,
+          "q95": 17.37977950598379
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 4.3361167015472954,
+          "q25": 4.40905755975318,
+          "median": 4.484913209977131,
+          "q75": 4.609124773368153,
+          "q95": 4.810553377114482
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 12.569035628089107,
+          "q25": 12.768740123162539,
+          "median": 12.891158352143185,
+          "q75": 12.966711157809604,
+          "q95": 13.03947981968588
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -4.11196911184839,
+          "q25": -3.7415385616571655,
+          "median": -3.4022596221894332,
+          "q75": -3.2073281344041504,
+          "q95": -3.017272271036518
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -7.238802274059549,
+          "q25": -6.878739621257807,
+          "median": -6.53585923717975,
+          "q75": -6.282505386909634,
+          "q95": -6.096289225936869
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -3.1449688890578726,
+          "q25": -3.1317887504968667,
+          "median": -3.105822381679502,
+          "q75": -3.068561783183185,
+          "q95": -3.0296795669448615
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 65.47660347889052,
+          "q25": 65.47806790233547,
+          "median": 65.49015410952654,
+          "q75": 65.49232010809504,
+          "q95": 65.49297337723736
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 42.666525132576844,
+          "q25": 43.240699761188026,
+          "median": 44.80316725221428,
+          "q75": 45.19770211231307,
+          "q95": 45.406693825290894
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "condition": "geometry_length",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 17.36026091234112,
+          "q25": 17.36042645425341,
+          "median": 17.360538219458647,
+          "q75": 17.360665023756724,
+          "q95": 17.410620094093417
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 1.875474402285977,
+          "q25": 1.8809371905078724,
+          "median": 1.888588601674157,
+          "q75": 1.8968563169350388,
+          "q95": 4.651261017255865
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 12.759308523914234,
+          "q25": 15.46380791131076,
+          "median": 15.471864546899955,
+          "q75": 15.479613821464097,
+          "q95": 15.485134871271018
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -4.465941513748476,
+          "q25": -4.18516335154888,
+          "median": -3.9135718636499064,
+          "q75": -3.591212854009882,
+          "q95": -3.335684323616664
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -8.241913570212239,
+          "q25": -7.99501137624236,
+          "median": -7.680863626785538,
+          "q75": -7.441118614966541,
+          "q95": -6.822989981614019
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -3.8596602701954623,
+          "q25": -3.8561277399829237,
+          "median": -3.8519391501849327,
+          "q75": -3.844079641240768,
+          "q95": -3.0965839491547267
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 65.570555508042,
+          "q25": 65.57393373705571,
+          "median": 65.57417228171747,
+          "q75": 65.57441809031323,
+          "q95": 65.5745846560987
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 47.48204545773758,
+          "q25": 47.85765104072777,
+          "median": 48.00862261720114,
+          "q75": 48.12648542248904,
+          "q95": 50.99422351714412
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "condition": "cardinality",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 49.91215420287932,
+          "q25": 50.87361759848203,
+          "median": 51.47385311297387,
+          "q75": 51.88855036884051,
+          "q95": 52.965425781739874
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 12.755185575825173,
+          "q25": 15.34305094006019,
+          "median": 21.497582057811904,
+          "q75": 24.687783152709276,
+          "q95": 32.54907774960983
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 19.254630734615063,
+          "q25": 27.26216456516581,
+          "median": 30.119885756783948,
+          "q75": 35.11220439150917,
+          "q95": 38.17835744256436
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.034590557869399775,
+          "q25": -0.022303369265543438,
+          "median": -0.01869400048057024,
+          "q75": -0.012079657784150655,
+          "q95": -0.007262228981492492
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.03535559015007994,
+          "q25": -0.02913373914274242,
+          "median": -0.02316916356990184,
+          "q75": -0.017896592334759376,
+          "q95": -0.012733874256697683
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.009377678330099393,
+          "q25": -0.0075189277750142836,
+          "median": -0.005833022314531533,
+          "q75": -0.003134584858451639,
+          "q95": 0.00037135446506972834
+        },
+        "certified_positive": 3,
+        "certified_negative": 27,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 89.07572421216247,
+          "q25": 91.5818197500592,
+          "median": 92.46918831167511,
+          "q75": 92.81064322383673,
+          "q95": 93.51769645013981
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 43.39113517410479,
+          "q25": 57.98689234632307,
+          "median": 66.27489766044155,
+          "q75": 70.84702178975317,
+          "q95": 75.11311138638055
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "condition": "length_tight",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 50.69600170147162,
+          "q25": 50.71149998765396,
+          "median": 50.74883159428111,
+          "q75": 50.79724432893822,
+          "q95": 50.8536962967255
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 15.422141490601241,
+          "q25": 15.497625624426757,
+          "median": 15.591461417836927,
+          "q75": 16.05057651537781,
+          "q95": 16.33726166971982
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 34.51761332993972,
+          "q25": 34.71661184084215,
+          "median": 35.12649875488603,
+          "q75": 35.223059581617946,
+          "q95": 35.38766065847507
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.08601430310860625,
+          "q25": -0.08505090249444525,
+          "median": -0.08372816560168062,
+          "q75": -0.08258723389916334,
+          "q95": -0.07782113229033155
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.08424182234886804,
+          "q25": -0.08350323900803325,
+          "median": -0.08220326533081312,
+          "q75": -0.08139047205566996,
+          "q95": -0.07664538659184271
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.0010005240467622302,
+          "q25": 0.0011464767804136855,
+          "median": 0.001381178514337833,
+          "q75": 0.0015656807385262539,
+          "q95": 0.0019641739427356695
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 89.77349635286176,
+          "q25": 89.80895555829866,
+          "median": 89.85476793493692,
+          "q75": 89.8919476639594,
+          "q95": 89.93296588288027
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 66.53582165357676,
+          "q25": 66.8532563274315,
+          "median": 67.24232382392674,
+          "q75": 67.53897933294829,
+          "q95": 69.51478260124632
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "condition": "length_relaxed",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 50.4597547751773,
+          "q25": 50.65388319511206,
+          "median": 50.700329668294216,
+          "q75": 50.73813505431734,
+          "q95": 50.775346434756976
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 15.113565706652723,
+          "q25": 15.266087049611274,
+          "median": 15.349290620440259,
+          "q75": 15.76201112942763,
+          "q95": 16.243215117544562
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 34.523236304648556,
+          "q25": 34.922738982942995,
+          "median": 35.3057472197887,
+          "q75": 35.45298575050241,
+          "q95": 35.61291392285711
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.09051600203559965,
+          "q25": -0.0887311583290451,
+          "median": -0.08712118161092697,
+          "q75": -0.08543777092691052,
+          "q95": -0.08206135689685592
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.08868720283080105,
+          "q25": -0.08707766085611457,
+          "median": -0.08555782047449512,
+          "q75": -0.08395169036515782,
+          "q95": -0.08058578592023355
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.0011418868441833041,
+          "q25": 0.0013678870580378089,
+          "median": 0.001596209020339856,
+          "q75": 0.0018359111506898174,
+          "q95": 0.0020414241452224144
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 89.80196762006112,
+          "q25": 89.89135598278261,
+          "median": 89.92043832963809,
+          "q75": 89.95570079681531,
+          "q95": 90.13941201907933
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 66.75755784267251,
+          "q25": 67.96515895178501,
+          "median": 68.28479512990019,
+          "q75": 68.76497483939998,
+          "q95": 71.8775763379282
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "condition": "geometry_length",
+      "families": 30,
+      "programme_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 48.43275841770609,
+          "q25": 48.4575288866039,
+          "median": 48.50111010656469,
+          "q75": 48.575448597190196,
+          "q95": 51.441874957176694
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_absorption": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 0.9032699898936736,
+          "q25": 1.2013466043595877,
+          "median": 1.473809578134666,
+          "q75": 1.6899302943338468,
+          "q95": 11.706918383987762
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "absorption_difference_pp": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 39.7349565731889,
+          "q25": 46.77865500964159,
+          "median": 47.07321225304,
+          "q75": 47.31094692440208,
+          "q95": 47.58722263993533
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "initial_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.06157638464127721,
+          "q25": -0.0368653328383326,
+          "median": -0.033018229412700606,
+          "q75": -0.032075601206530635,
+          "q95": -0.030231870647415705
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "final_absolute_advantage": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.06626623768682638,
+          "q25": -0.04995411166804686,
+          "median": -0.046251073043135804,
+          "q75": -0.045581788740290285,
+          "q95": -0.04376676543284468
+        },
+        "certified_positive": 0,
+        "certified_negative": 30,
+        "unresolved": 0
+      },
+      "advantage_change": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": -0.013589061431507154,
+          "q25": -0.013375410911240948,
+          "median": -0.01320593236249934,
+          "q75": -0.01309272891368174,
+          "q95": -0.004523295909243825
+        },
+        "certified_positive": 2,
+        "certified_negative": 28,
+        "unresolved": 0
+      },
+      "programme_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 92.0461739750772,
+          "q25": 92.76098616145953,
+          "median": 92.82336174871722,
+          "q75": 92.86326264645375,
+          "q95": 92.90763150260611
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "control_september_share": {
+        "population": 30,
+        "valid": 30,
+        "missing": 0,
+        "estimate_quantiles": {
+          "q05": 78.12739517815454,
+          "q25": 113.6145387487658,
+          "median": 144.57987745651337,
+          "q75": 170.29872834078097,
+          "q95": 230.68894603014863
+        },
+        "certified_positive": 30,
+        "certified_negative": 0,
+        "unresolved": 0
+      },
+      "endpoint_sign_transitions": {
+        "positive_to_positive": 0,
+        "positive_to_negative": 0,
+        "positive_to_unresolved": 0,
+        "negative_to_positive": 0,
+        "negative_to_negative": 30,
+        "negative_to_unresolved": 0,
+        "unresolved_to_positive": 0,
+        "unresolved_to_negative": 0,
+        "unresolved_to_unresolved": 0
+      }
+    }
+  ],
+  "total_trajectories": 720,
+  "absorption_sign_counts": {
+    "positive": 570,
+    "negative": 150,
+    "unresolved": 0
+  },
+  "execution_summary_sha256": "616a41dc4d4c9dd45f74969108cfe80a51bb2bc2b296577c638e0b565f07abf7",
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/paired-control-enrichment-v1/R1-original.json": "5450d76854e974975500da2729e2dc38404b333350e49acfbc380731bd32a5d2",
+    "experiments/similarity-sensitive-geometry/results/paired-control-enrichment-v1/R2-centred.json": "52f49ef82511ad1342962ff7d81c5535a0b965017d1c8439db0539ad293a966f",
+    "experiments/similarity-sensitive-geometry/results/paired-control-enrichment-v1/R3-pca200.json": "484311df4a2c04a4062ec8cac3d852aad71f98d37afa16794810a618440b0177"
+  }
+}

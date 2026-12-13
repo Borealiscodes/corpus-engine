@@ -1,0 +1,57 @@
+{
+  "experiment": "paired-control-enrichment-v1",
+  "geometry_policy": "preceding_calibrated",
+  "bandwidth_policy": "preceding_pairwise_median",
+  "families": 120,
+  "cutoffs": [
+    "2026-08-29",
+    "2026-09-01",
+    "2026-10-01",
+    "2026-12-13"
+  ],
+  "scales": [
+    0.1,
+    0.31622776601683794
+  ],
+  "representations": [
+    "R1-original",
+    "R2-centred",
+    "R3-pca200"
+  ],
+  "optimization_solves": 5808,
+  "uncertified": 0,
+  "bound_violations": 0,
+  "outputs": [
+    {
+      "representation": "R1-original",
+      "records": 240,
+      "preceding_median_distance": 0.16644961342152031,
+      "geometry_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+      "output_sha256": "5450d76854e974975500da2729e2dc38404b333350e49acfbc380731bd32a5d2",
+      "ordinary_sha256": "ff3837ad1d0d95f78f29d5522bf850a9f44df59dc48e98b6cdc3b6c8c7aed123"
+    },
+    {
+      "representation": "R2-centred",
+      "records": 240,
+      "preceding_median_distance": 1.0159319887781793,
+      "geometry_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+      "output_sha256": "52f49ef82511ad1342962ff7d81c5535a0b965017d1c8439db0539ad293a966f",
+      "ordinary_sha256": "c5f63a998dd30f9b8b74b967869e5a394a3c4edf5cbe26de9302506416820494"
+    },
+    {
+      "representation": "R3-pca200",
+      "records": 240,
+      "preceding_median_distance": 1.0166278432621592,
+      "geometry_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34",
+      "output_sha256": "484311df4a2c04a4062ec8cac3d852aad71f98d37afa16794810a618440b0177",
+      "ordinary_sha256": "ff2c81aaefa32685c8d97641af4b46286f2389b6fb266b414b930c6f5a6c2de4"
+    }
+  ],
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+    "experiments/similarity-sensitive-geometry/results/complete-historical-enrichment-v1/membership-manifest.json": "95cfd966135afa8a0d0496fb035fc3f6271cad83b037abd99d4b0348f563141b",
+    "experiments/similarity-sensitive-geometry/results/matched-population-controls-v1/control-populations.json": "ddc62dc6c7c2fc0f3e6e421a90b1131fe3d01674a12b121788fc2b01bd604f5d",
+    "experiments/similarity-sensitive-geometry/results/matched-population-controls-v1/geometry-matched-controls.json": "0d8b1928a3e80c07f109f63bad7dedefe58397a2c8c0a9d1b61ca1745546b8c2"
+  },
+  "elapsed_seconds": 459.12424229699536
+}

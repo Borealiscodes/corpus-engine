@@ -1,0 +1,386 @@
+[
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10166278432621592,
+    "trajectory": [
+      {
+        "cutoff": "2026-08-29",
+        "gain": {
+          "estimate": 25.21140391996221,
+          "lower": 25.2113016871607,
+          "upper": 25.21185084843171,
+          "monotonicity_violation": false
+        },
+        "B": {
+          "population": 863,
+          "estimate": 578.931497651433,
+          "lower": 578.931497651433,
+          "upper": 578.9315998842345,
+          "energy": 0.0017273200785528633,
+          "energy_lower": 0.0017273197735275878,
+          "frank_wolfe_gap": 3.050252754370486e-10,
+          "relative_width": 1.7658877073436563e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 855,
+          "effective_support": 794.9725476084276
+        },
+        "BA": {
+          "population": 923,
+          "estimate": 604.1429015713952,
+          "lower": 604.1429015713952,
+          "upper": 604.1433484998647,
+          "energy": 0.0016552375231074761,
+          "energy_lower": 0.0016552362986087298,
+          "frank_wolfe_gap": 1.2244987463230772e-09,
+          "relative_width": 7.397727728623266e-07,
+          "iterations": 140,
+          "status": "certified",
+          "certified": true,
+          "support": 915,
+          "effective_support": 843.3680069750924
+        }
+      },
+      {
+        "cutoff": "2026-09-01",
+        "gain": {
+          "estimate": 25.15464386583392,
+          "lower": 25.15449912948884,
+          "upper": 25.154827487951934,
+          "monotonicity_violation": false
+        },
+        "B": {
+          "population": 879,
+          "estimate": 588.2944748052041,
+          "lower": 588.2944748052041,
+          "upper": 588.2946195415492,
+          "energy": 0.0016998289850182933,
+          "energy_lower": 0.0016998285668145118,
+          "frank_wolfe_gap": 4.1820378150064785e-10,
+          "relative_width": 2.4602703454910046e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 871,
+          "effective_support": 809.8785576510688
+        },
+        "BA": {
+          "population": 939,
+          "estimate": 613.449118671038,
+          "lower": 613.449118671038,
+          "upper": 613.449302293156,
+          "energy": 0.0016301270465044872,
+          "energy_lower": 0.001630126558562974,
+          "frank_wolfe_gap": 4.879415131490983e-10,
+          "relative_width": 2.993273809136549e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 931,
+          "effective_support": 858.3074803145126
+        }
+      },
+      {
+        "cutoff": "2026-10-01",
+        "gain": {
+          "estimate": 22.28789785609729,
+          "lower": 22.287791148218275,
+          "upper": 22.288054489131696,
+          "monotonicity_violation": false
+        },
+        "B": {
+          "population": 1045,
+          "estimate": 671.4726384745834,
+          "lower": 671.4726384745834,
+          "upper": 671.4727451824624,
+          "energy": 0.0014892639590970496,
+          "energy_lower": 0.0014892637224289205,
+          "frank_wolfe_gap": 2.366681291048056e-10,
+          "relative_width": 1.5891619836560295e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1034,
+          "effective_support": 954.6658146286478
+        },
+        "BA": {
+          "population": 1105,
+          "estimate": 693.7605363306807,
+          "lower": 693.7605363306807,
+          "upper": 693.7606929637151,
+          "energy": 0.0014414195498767177,
+          "energy_lower": 0.001441419224441852,
+          "frank_wolfe_gap": 3.25434865687535e-10,
+          "relative_width": 2.2577391795163446e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 1094,
+          "effective_support": 1002.0799697311521
+        }
+      },
+      {
+        "cutoff": "2026-12-13",
+        "gain": {
+          "estimate": 20.835247121830434,
+          "lower": 20.834781058083536,
+          "upper": 20.83539950189447,
+          "monotonicity_violation": false
+        },
+        "B": {
+          "population": 1299,
+          "estimate": 744.8839052114619,
+          "lower": 744.8839052114619,
+          "upper": 744.8843712752088,
+          "energy": 0.0013424910821722136,
+          "energy_lower": 0.0013424902421942948,
+          "frank_wolfe_gap": 8.399779188178469e-10,
+          "relative_width": 6.256864239353074e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 1268,
+          "effective_support": 1127.6907826232618
+        },
+        "BA": {
+          "population": 1359,
+          "estimate": 765.7191523332923,
+          "lower": 765.7191523332923,
+          "upper": 765.7193047133563,
+          "energy": 0.0013059618490053556,
+          "energy_lower": 0.001305961589115669,
+          "frank_wolfe_gap": 2.598896865942113e-10,
+          "relative_width": 1.990025501813946e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 1329,
+          "effective_support": 1175.109287525022
+        }
+      }
+    ],
+    "summary": {
+      "initial": {
+        "estimate": 25.21140391996221,
+        "lower": 25.2113016871607,
+        "upper": 25.21185084843171,
+        "monotonicity_violation": false
+      },
+      "final": {
+        "estimate": 20.835247121830434,
+        "lower": 20.834781058083536,
+        "upper": 20.83539950189447,
+        "monotonicity_violation": false
+      },
+      "total_change": {
+        "estimate": -4.376156798131774,
+        "lower": -4.377069790348173,
+        "upper": -4.375902185266227
+      },
+      "absorption_percent": {
+        "estimate": 17.357846520664268,
+        "lower": 17.356906991814437,
+        "upper": 17.361160101502215
+      },
+      "september_share_percent": {
+        "estimate": 65.50830196396238,
+        "lower": 65.48775271250892,
+        "upper": 65.5187483254777
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.32148595174530864,
+    "trajectory": [
+      {
+        "cutoff": "2026-08-29",
+        "gain": {
+          "estimate": 0.028416851056384473,
+          "lower": 0.02840364386570471,
+          "upper": 0.028434761108275808,
+          "monotonicity_violation": false
+        },
+        "B": {
+          "population": 863,
+          "estimate": 19.195495888189352,
+          "lower": 19.195495888189352,
+          "upper": 19.195509095380032,
+          "energy": 0.0520955543855099,
+          "energy_lower": 0.052095518541921855,
+          "frank_wolfe_gap": 3.5843588042094865e-08,
+          "relative_width": 6.880359203374884e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 554,
+          "effective_support": 394.3821133937569
+        },
+        "BA": {
+          "population": 923,
+          "estimate": 19.223912739245737,
+          "lower": 19.223912739245737,
+          "upper": 19.22393064929763,
+          "energy": 0.052018546565626766,
+          "energy_lower": 0.05201849810233977,
+          "frank_wolfe_gap": 4.8463286994593346e-08,
+          "relative_width": 9.31654868302172e-07,
+          "iterations": 320,
+          "status": "certified",
+          "certified": true,
+          "support": 587,
+          "effective_support": 409.0336233411437
+        }
+      },
+      {
+        "cutoff": "2026-09-01",
+        "gain": {
+          "estimate": 0.028030981537394695,
+          "lower": 0.028020945384767515,
+          "upper": 0.028039740832188187,
+          "monotonicity_violation": false
+        },
+        "B": {
+          "population": 879,
+          "estimate": 19.200440793503397,
+          "lower": 19.200440793503397,
+          "upper": 19.200450829656024,
+          "energy": 0.052082137631879626,
+          "energy_lower": 0.05208211040833748,
+          "frank_wolfe_gap": 2.7223542142795765e-08,
+          "relative_width": 5.227042824233244e-07,
+          "iterations": 440,
+          "status": "certified",
+          "certified": true,
+          "support": 556,
+          "effective_support": 398.6116385603563
+        },
+        "BA": {
+          "population": 939,
+          "estimate": 19.22847177504079,
+          "lower": 19.22847177504079,
+          "upper": 19.228480534335585,
+          "energy": 0.05200621306254998,
+          "energy_lower": 0.052006189371767424,
+          "frank_wolfe_gap": 2.3690782557928003e-08,
+          "relative_width": 4.5553775130804244e-07,
+          "iterations": 320,
+          "status": "certified",
+          "certified": true,
+          "support": 589,
+          "effective_support": 413.12237829396486
+        }
+      },
+      {
+        "cutoff": "2026-10-01",
+        "gain": {
+          "estimate": 0.014891764452801937,
+          "lower": 0.014877279472990779,
+          "upper": 0.014910721847474662,
+          "monotonicity_violation": false
+        },
+        "B": {
+          "population": 1045,
+          "estimate": 19.28253412670514,
+          "lower": 19.28253412670514,
+          "upper": 19.282548611684952,
+          "energy": 0.05186040348374442,
+          "energy_lower": 0.051860364526399486,
+          "frank_wolfe_gap": 3.895734493331027e-08,
+          "relative_width": 7.511968974605423e-07,
+          "iterations": 440,
+          "status": "certified",
+          "certified": true,
+          "support": 620,
+          "effective_support": 433.05334844049725
+        },
+        "BA": {
+          "population": 1105,
+          "estimate": 19.297425891157943,
+          "lower": 19.297425891157943,
+          "upper": 19.297444848552615,
+          "energy": 0.05182038296922279,
+          "energy_lower": 0.05182033206199337,
+          "frank_wolfe_gap": 5.0907229418029054e-08,
+          "relative_width": 9.823794520393164e-07,
+          "iterations": 340,
+          "status": "certified",
+          "certified": true,
+          "support": 641,
+          "effective_support": 440.8630645759323
+        }
+      },
+      {
+        "cutoff": "2026-12-13",
+        "gain": {
+          "estimate": 0.01425050924827076,
+          "lower": 0.014239522883276123,
+          "upper": 0.014266592824991875,
+          "monotonicity_violation": false
+        },
+        "B": {
+          "population": 1299,
+          "estimate": 19.31620426544979,
+          "lower": 19.31620426544979,
+          "upper": 19.316215251814786,
+          "energy": 0.051770005445048256,
+          "energy_lower": 0.051769976000140536,
+          "frank_wolfe_gap": 2.9444907720388436e-08,
+          "relative_width": 5.687641755936054e-07,
+          "iterations": 480,
+          "status": "certified",
+          "certified": true,
+          "support": 662,
+          "effective_support": 449.66378177024177
+        },
+        "BA": {
+          "population": 1359,
+          "estimate": 19.33045477469806,
+          "lower": 19.33045477469806,
+          "upper": 19.330470858274783,
+          "energy": 0.05173184033460588,
+          "energy_lower": 0.0517317972920422,
+          "frank_wolfe_gap": 4.30425636799292e-08,
+          "relative_width": 8.320330229461247e-07,
+          "iterations": 420,
+          "status": "certified",
+          "certified": true,
+          "support": 682,
+          "effective_support": 456.63667254075597
+        }
+      }
+    ],
+    "summary": {
+      "initial": {
+        "estimate": 0.028416851056384473,
+        "lower": 0.02840364386570471,
+        "upper": 0.028434761108275808,
+        "monotonicity_violation": false
+      },
+      "final": {
+        "estimate": 0.01425050924827076,
+        "lower": 0.014239522883276123,
+        "upper": 0.014266592824991875,
+        "monotonicity_violation": false
+      },
+      "total_change": {
+        "estimate": -0.014166341808113714,
+        "lower": -0.014195238224999684,
+        "upper": -0.014137051040712834
+      },
+      "absorption_percent": {
+        "estimate": 49.85190575832973,
+        "lower": 49.771962736732775,
+        "upper": 49.92212936463962
+      },
+      "september_share_percent": {
+        "estimate": 92.74954157231562,
+        "lower": 92.35648834835348,
+        "upper": 93.10613169105257
+      }
+    }
+  }
+]
