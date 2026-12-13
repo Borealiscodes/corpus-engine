@@ -1,0 +1,1479 @@
+{
+  "experiment": "programme-exclusion-v1",
+  "geometry_policy": "preceding_calibrated",
+  "tolerances": [
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "optimization_solves": 0,
+  "records": [
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.016644961342152032,
+      "cutoff": "2026-08-29",
+      "background_population": 863,
+      "full_population": 923,
+      "background_diversity": {
+        "population": 863,
+        "estimate": 535.782277083559,
+        "lower": 535.782277083559,
+        "upper": 535.7824099826788,
+        "energy": 0.0018664297845821481,
+        "energy_lower": 0.0018664293216201868,
+        "frank_wolfe_gap": 4.6296196130196643e-10,
+        "relative_width": 2.4804687546937144e-07,
+        "iterations": 180,
+        "status": "certified",
+        "certified": true,
+        "support": 788,
+        "effective_support": 694.5969385986002
+      },
+      "full_diversity": {
+        "population": 923,
+        "estimate": 595.2050288710267,
+        "lower": 595.2050288710267,
+        "upper": 595.2052336185604,
+        "energy": 0.0016800933316991299,
+        "energy_lower": 0.0016800927537556798,
+        "frank_wolfe_gap": 5.779434500419178e-10,
+        "relative_width": 3.4399496614807747e-07,
+        "iterations": 140,
+        "status": "certified",
+        "certified": true,
+        "support": 848,
+        "effective_support": 750.323581437938
+      },
+      "contextual_enrichment": {
+        "estimate": 59.42275178746763,
+        "lower": 59.42261888834787,
+        "upper": 59.42295653500139,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.11090839381796158,
+        "lower": 0.11090811826067393,
+        "upper": 0.11090877596485704
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_infeasible"
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.016644961342152032,
+      "cutoff": "2026-09-01",
+      "background_population": 879,
+      "full_population": 939,
+      "background_diversity": {
+        "population": 879,
+        "estimate": 546.7823119663402,
+        "lower": 546.7823119663402,
+        "upper": 546.7826202852302,
+        "energy": 0.0018288813996264746,
+        "energy_lower": 0.001828880368359821,
+        "frank_wolfe_gap": 1.0312666536699266e-09,
+        "relative_width": 5.638786830861421e-07,
+        "iterations": 140,
+        "status": "certified",
+        "certified": true,
+        "support": 803,
+        "effective_support": 707.5983793904688
+      },
+      "full_diversity": {
+        "population": 939,
+        "estimate": 606.2049525703269,
+        "lower": 606.2049525703269,
+        "upper": 606.2052598393539,
+        "energy": 0.0016496071102025322,
+        "energy_lower": 0.001649606274061368,
+        "frank_wolfe_gap": 8.361411641191752e-10,
+        "relative_width": 5.068731716213243e-07,
+        "iterations": 140,
+        "status": "certified",
+        "certified": true,
+        "support": 863,
+        "effective_support": 763.3815097264869
+      },
+      "contextual_enrichment": {
+        "estimate": 59.42264060398668,
+        "lower": 59.42233228509667,
+        "upper": 59.42294787301364,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.10867696211732003,
+        "lower": 0.1086763369583672,
+        "upper": 0.10867752407592812
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_infeasible"
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.016644961342152032,
+      "cutoff": "2026-10-01",
+      "background_population": 1045,
+      "full_population": 1105,
+      "background_diversity": {
+        "population": 1045,
+        "estimate": 673.6668266851776,
+        "lower": 673.6668266851776,
+        "upper": 673.6670478482188,
+        "energy": 0.0014844133040075112,
+        "energy_lower": 0.0014844128166787015,
+        "frank_wolfe_gap": 4.87328809684745e-10,
+        "relative_width": 3.2829736063278904e-07,
+        "iterations": 160,
+        "status": "certified",
+        "certified": true,
+        "support": 959,
+        "effective_support": 851.2030897212277
+      },
+      "full_diversity": {
+        "population": 1105,
+        "estimate": 733.0501710933147,
+        "lower": 733.0501710933147,
+        "upper": 733.0508994580329,
+        "energy": 0.001364163108383892,
+        "energy_lower": 0.0013641617529414818,
+        "frank_wolfe_gap": 1.3554424102210638e-09,
+        "relative_width": 9.936082779577011e-07,
+        "iterations": 140,
+        "status": "certified",
+        "certified": true,
+        "support": 1019,
+        "effective_support": 907.7664288715902
+      },
+      "contextual_enrichment": {
+        "estimate": 59.38334440813708,
+        "lower": 59.38312324509593,
+        "upper": 59.384072772855234,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.08814942647589863,
+        "lower": 0.08814906923943133,
+        "upper": 0.08815050767017651
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.016644961342152032,
+      "cutoff": "2026-12-13",
+      "background_population": 1299,
+      "full_population": 1359,
+      "background_diversity": {
+        "population": 1299,
+        "estimate": 822.3077621418122,
+        "lower": 822.3077621418122,
+        "upper": 822.3081652246661,
+        "energy": 0.00121608970027884,
+        "energy_lower": 0.0012160891041703154,
+        "frank_wolfe_gap": 5.961085245212439e-10,
+        "relative_width": 4.901849070474177e-07,
+        "iterations": 220,
+        "status": "certified",
+        "certified": true,
+        "support": 1181,
+        "effective_support": 1050.627335648674
+      },
+      "full_diversity": {
+        "population": 1359,
+        "estimate": 881.6752726909843,
+        "lower": 881.6752726909843,
+        "upper": 881.6757471986406,
+        "energy": 0.0011342044298779908,
+        "energy_lower": 0.001134203819462328,
+        "frank_wolfe_gap": 6.104156628945756e-10,
+        "relative_width": 5.381886857136682e-07,
+        "iterations": 180,
+        "status": "certified",
+        "certified": true,
+        "support": 1241,
+        "effective_support": 1106.7328728739035
+      },
+      "contextual_enrichment": {
+        "estimate": 59.36751054917215,
+        "lower": 59.3671074663182,
+        "upper": 59.36798505682839,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.07219621811004373,
+        "lower": 0.07219569253589775,
+        "upper": 0.07219679515391708
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.052635989406653656,
+      "cutoff": "2026-08-29",
+      "background_population": 863,
+      "full_population": 923,
+      "background_diversity": {
+        "population": 863,
+        "estimate": 64.23597069791522,
+        "lower": 64.23597069791522,
+        "upper": 64.23599252624408,
+        "energy": 0.015567601596662026,
+        "energy_lower": 0.015567596306563534,
+        "frank_wolfe_gap": 5.290098491206319e-09,
+        "relative_width": 3.3981472713038136e-07,
+        "iterations": 680,
+        "status": "certified",
+        "certified": true,
+        "support": 241,
+        "effective_support": 157.19621954252136
+      },
+      "full_diversity": {
+        "population": 923,
+        "estimate": 78.33592477220719,
+        "lower": 78.33592477220719,
+        "upper": 78.33598527458724,
+        "energy": 0.01276553513484263,
+        "energy_lower": 0.012765525275449713,
+        "frank_wolfe_gap": 9.859392916672371e-09,
+        "relative_width": 7.723452582919629e-07,
+        "iterations": 620,
+        "status": "certified",
+        "certified": true,
+        "support": 287,
+        "effective_support": 195.53370115072252
+      },
+      "contextual_enrichment": {
+        "estimate": 14.099954074291972,
+        "lower": 14.099932245963117,
+        "upper": 14.100014576672024,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.21950246755980896,
+        "lower": 0.21950205315505156,
+        "upper": 0.21950340943675717
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_infeasible"
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.052635989406653656,
+      "cutoff": "2026-09-01",
+      "background_population": 879,
+      "full_population": 939,
+      "background_diversity": {
+        "population": 879,
+        "estimate": 65.64758958840741,
+        "lower": 65.64758958840741,
+        "upper": 65.64762613087312,
+        "energy": 0.015232851750836988,
+        "energy_lower": 0.015232843271536282,
+        "frank_wolfe_gap": 8.47930070602132e-09,
+        "relative_width": 5.566459627340963e-07,
+        "iterations": 520,
+        "status": "certified",
+        "certified": true,
+        "support": 244,
+        "effective_support": 159.58867197835443
+      },
+      "full_diversity": {
+        "population": 939,
+        "estimate": 79.70794876680179,
+        "lower": 79.70794876680179,
+        "upper": 79.70801764391435,
+        "energy": 0.012545800205267583,
+        "energy_lower": 0.012545789364218986,
+        "frank_wolfe_gap": 1.0841048597026726e-08,
+        "relative_width": 8.641184928166793e-07,
+        "iterations": 500,
+        "status": "certified",
+        "certified": true,
+        "support": 290,
+        "effective_support": 197.75716530379663
+      },
+      "contextual_enrichment": {
+        "estimate": 14.060359178394378,
+        "lower": 14.06032263592867,
+        "upper": 14.060428055506932,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.21417936692800166,
+        "lower": 0.21417869106033538,
+        "upper": 0.21418041612284622
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_infeasible"
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.052635989406653656,
+      "cutoff": "2026-10-01",
+      "background_population": 1045,
+      "full_population": 1105,
+      "background_diversity": {
+        "population": 1045,
+        "estimate": 88.15623606602247,
+        "lower": 88.15623606602247,
+        "upper": 88.1563029917973,
+        "energy": 0.011343497007416178,
+        "energy_lower": 0.011343488395753701,
+        "frank_wolfe_gap": 8.611662476870618e-09,
+        "relative_width": 7.591723265185547e-07,
+        "iterations": 680,
+        "status": "certified",
+        "certified": true,
+        "support": 291,
+        "effective_support": 192.19814060508324
+      },
+      "full_diversity": {
+        "population": 1105,
+        "estimate": 100.13588062188389,
+        "lower": 100.13588062188389,
+        "upper": 100.13596632940514,
+        "energy": 0.00998643037630068,
+        "energy_lower": 0.009986421828800466,
+        "frank_wolfe_gap": 8.547500214561854e-09,
+        "relative_width": 8.559121936965322e-07,
+        "iterations": 660,
+        "status": "certified",
+        "certified": true,
+        "support": 336,
+        "effective_support": 228.37766322199474
+      },
+      "contextual_enrichment": {
+        "estimate": 11.979644555861412,
+        "lower": 11.979577630086581,
+        "upper": 11.979730263382663,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.13589106216932345,
+        "lower": 0.13589019983291784,
+        "upper": 0.13589203439233422
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_infeasible"
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.052635989406653656,
+      "cutoff": "2026-12-13",
+      "background_population": 1299,
+      "full_population": 1359,
+      "background_diversity": {
+        "population": 1299,
+        "estimate": 95.5542010753362,
+        "lower": 95.5542010753362,
+        "upper": 95.55428607066364,
+        "energy": 0.010465264622029406,
+        "energy_lower": 0.010465255313199525,
+        "frank_wolfe_gap": 9.308829880538827e-09,
+        "relative_width": 8.894985933072157e-07,
+        "iterations": 740,
+        "status": "certified",
+        "certified": true,
+        "support": 330,
+        "effective_support": 215.23641568062644
+      },
+      "full_diversity": {
+        "population": 1359,
+        "estimate": 106.89712080427496,
+        "lower": 106.89712080427496,
+        "upper": 106.89720731076984,
+        "energy": 0.009354788908028369,
+        "energy_lower": 0.009354781337671583,
+        "frank_wolfe_gap": 7.570356785890908e-09,
+        "relative_width": 8.092499987868549e-07,
+        "iterations": 760,
+        "status": "certified",
+        "certified": true,
+        "support": 373,
+        "effective_support": 249.59159763196746
+      },
+      "contextual_enrichment": {
+        "estimate": 11.342919728938767,
+        "lower": 11.342834733611326,
+        "upper": 11.343006235433648,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.1187066565497823,
+        "lower": 0.11870566146267003,
+        "upper": 0.1187075618631428
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_infeasible"
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.10159319887781793,
+      "cutoff": "2026-08-29",
+      "background_population": 863,
+      "full_population": 923,
+      "background_diversity": {
+        "population": 863,
+        "estimate": 604.2500918392668,
+        "lower": 604.2500918392668,
+        "upper": 604.2503117107173,
+        "energy": 0.001654943894102054,
+        "energy_lower": 0.0016549432919097055,
+        "frank_wolfe_gap": 6.021923485040326e-10,
+        "relative_width": 3.638749143934099e-07,
+        "iterations": 160,
+        "status": "certified",
+        "certified": true,
+        "support": 859,
+        "effective_support": 806.8305713886446
+      },
+      "full_diversity": {
+        "population": 923,
+        "estimate": 636.7004351129128,
+        "lower": 636.7004351129128,
+        "upper": 636.7005691086925,
+        "energy": 0.001570597324662829,
+        "energy_lower": 0.001570596994125331,
+        "frank_wolfe_gap": 3.3053749797992693e-10,
+        "relative_width": 2.1045341314426814e-07,
+        "iterations": 120,
+        "status": "certified",
+        "certified": true,
+        "support": 919,
+        "effective_support": 861.7394002161018
+      },
+      "contextual_enrichment": {
+        "estimate": 32.45034327364601,
+        "lower": 32.45012340219557,
+        "upper": 32.45047726942573,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.05370349746223613,
+        "lower": 0.05370311404610573,
+        "upper": 0.05370371921773365
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.10159319887781793,
+      "cutoff": "2026-09-01",
+      "background_population": 879,
+      "full_population": 939,
+      "background_diversity": {
+        "population": 879,
+        "estimate": 614.5366506755676,
+        "lower": 614.5366506755676,
+        "upper": 614.5369307224537,
+        "energy": 0.0016272422464969143,
+        "energy_lower": 0.0016272415049562495,
+        "frank_wolfe_gap": 7.415406648100809e-10,
+        "relative_width": 4.5570412411449997e-07,
+        "iterations": 100,
+        "status": "certified",
+        "certified": true,
+        "support": 875,
+        "effective_support": 822.0611462401566
+      },
+      "full_diversity": {
+        "population": 939,
+        "estimate": 646.9190143637605,
+        "lower": 646.9190143637605,
+        "upper": 646.9193134686695,
+        "energy": 0.0015457885419915994,
+        "energy_lower": 0.0015457878272920511,
+        "frank_wolfe_gap": 7.146995482411322e-10,
+        "relative_width": 4.6235294119213194e-07,
+        "iterations": 100,
+        "status": "certified",
+        "certified": true,
+        "support": 935,
+        "effective_support": 876.9856108140465
+      },
+      "contextual_enrichment": {
+        "estimate": 32.38236368819298,
+        "lower": 32.38208364130685,
+        "upper": 32.382662793101986,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.05269395023485535,
+        "lower": 0.05269347051809925,
+        "upper": 0.0526944369509994
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.10159319887781793,
+      "cutoff": "2026-10-01",
+      "background_population": 1045,
+      "full_population": 1105,
+      "background_diversity": {
+        "population": 1045,
+        "estimate": 709.9995099836376,
+        "lower": 709.9995099836376,
+        "upper": 709.9998495464463,
+        "energy": 0.0014084516762878408,
+        "energy_lower": 0.001408451002685153,
+        "frank_wolfe_gap": 6.736026879512746e-10,
+        "relative_width": 4.782578070853099e-07,
+        "iterations": 160,
+        "status": "certified",
+        "certified": true,
+        "support": 1039,
+        "effective_support": 973.1625827131272
+      },
+      "full_diversity": {
+        "population": 1105,
+        "estimate": 739.6134427028724,
+        "lower": 739.6134427028724,
+        "upper": 739.6135297015105,
+        "energy": 0.0013520576320862434,
+        "energy_lower": 0.0013520574730475454,
+        "frank_wolfe_gap": 1.5903869800965031e-10,
+        "relative_width": 1.1762717269599575e-07,
+        "iterations": 120,
+        "status": "certified",
+        "certified": true,
+        "support": 1099,
+        "effective_support": 1027.5788266010259
+      },
+      "contextual_enrichment": {
+        "estimate": 29.613932719234754,
+        "lower": 29.613593156426077,
+        "upper": 29.614019717872907,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.04170979317988155,
+        "lower": 0.041709294974278555,
+        "upper": 0.041709915713259216
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.10159319887781793,
+      "cutoff": "2026-12-13",
+      "background_population": 1299,
+      "full_population": 1359,
+      "background_diversity": {
+        "population": 1299,
+        "estimate": 800.6423839245208,
+        "lower": 800.6423839245208,
+        "upper": 800.6428500294742,
+        "energy": 0.0012489970804421882,
+        "energy_lower": 0.0012489963533218174,
+        "frank_wolfe_gap": 7.27120370858092e-10,
+        "relative_width": 5.821637259452412e-07,
+        "iterations": 160,
+        "status": "certified",
+        "certified": true,
+        "support": 1284,
+        "effective_support": 1166.5306632501117
+      },
+      "full_diversity": {
+        "population": 1359,
+        "estimate": 828.6205490907139,
+        "lower": 828.6205490907139,
+        "upper": 828.6207606560055,
+        "energy": 0.0012068250070522016,
+        "energy_lower": 0.0012068246989229625,
+        "frank_wolfe_gap": 3.0812923913769996e-10,
+        "relative_width": 2.553222845019042e-07,
+        "iterations": 140,
+        "status": "certified",
+        "certified": true,
+        "support": 1344,
+        "effective_support": 1220.9442260955311
+      },
+      "contextual_enrichment": {
+        "estimate": 27.978165166193094,
+        "lower": 27.97769906123972,
+        "upper": 27.978376731484673,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.034944646608704444,
+        "lower": 0.03494404410182361,
+        "upper": 0.03494491085313611
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.3212659032363669,
+      "cutoff": "2026-08-29",
+      "background_population": 863,
+      "full_population": 923,
+      "background_diversity": {
+        "population": 863,
+        "estimate": 19.41687239935168,
+        "lower": 19.41687239935168,
+        "upper": 19.416886371617675,
+        "energy": 0.0515016002285409,
+        "energy_lower": 0.05150156316832209,
+        "frank_wolfe_gap": 3.706021881044741e-08,
+        "relative_width": 7.195940576459107e-07,
+        "iterations": 420,
+        "status": "certified",
+        "certified": true,
+        "support": 582,
+        "effective_support": 416.4314890554739
+      },
+      "full_diversity": {
+        "population": 923,
+        "estimate": 19.461527583058235,
+        "lower": 19.461527583058235,
+        "upper": 19.46153369624683,
+        "energy": 0.051383427931450044,
+        "energy_lower": 0.05138341179106818,
+        "frank_wolfe_gap": 1.6140381864371278e-08,
+        "relative_width": 3.1411658552852554e-07,
+        "iterations": 400,
+        "status": "certified",
+        "certified": true,
+        "support": 618,
+        "effective_support": 437.15146696269363
+      },
+      "contextual_enrichment": {
+        "estimate": 0.0446551837065563,
+        "lower": 0.04464121144055966,
+        "upper": 0.04466129689514986,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.002299813419387009,
+        "lower": 0.0022990921709165058,
+        "upper": 0.002300128258382106
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_feasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.3212659032363669,
+      "cutoff": "2026-09-01",
+      "background_population": 879,
+      "full_population": 939,
+      "background_diversity": {
+        "population": 879,
+        "estimate": 19.426607052170198,
+        "lower": 19.426607052170198,
+        "upper": 19.426614162237655,
+        "energy": 0.051475792829622675,
+        "energy_lower": 0.051475773989676794,
+        "frank_wolfe_gap": 1.8839945881143905e-08,
+        "relative_width": 3.6599635944489934e-07,
+        "iterations": 380,
+        "status": "certified",
+        "certified": true,
+        "support": 591,
+        "effective_support": 421.7917478300658
+      },
+      "full_diversity": {
+        "population": 939,
+        "estimate": 19.470513343831986,
+        "lower": 19.470513343831986,
+        "upper": 19.470530519233545,
+        "energy": 0.0513597141657689,
+        "energy_lower": 0.051359668860187016,
+        "frank_wolfe_gap": 4.5305581883314794e-08,
+        "relative_width": 8.82123714786172e-07,
+        "iterations": 400,
+        "status": "certified",
+        "certified": true,
+        "support": 625,
+        "effective_support": 442.44693329894045
+      },
+      "contextual_enrichment": {
+        "estimate": 0.04390629166178783,
+        "lower": 0.04389918159433037,
+        "upper": 0.04392346706334749,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.002260111173499224,
+        "lower": 0.002259744350081583,
+        "upper": 0.002260995290911616
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_feasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.3212659032363669,
+      "cutoff": "2026-10-01",
+      "background_population": 1045,
+      "full_population": 1105,
+      "background_diversity": {
+        "population": 1045,
+        "estimate": 19.54767213227061,
+        "lower": 19.54767213227061,
+        "upper": 19.547686412323156,
+        "energy": 0.051156986531871125,
+        "energy_lower": 0.05115694916046868,
+        "frank_wolfe_gap": 3.737140244486348e-08,
+        "relative_width": 7.305244558042488e-07,
+        "iterations": 380,
+        "status": "certified",
+        "certified": true,
+        "support": 657,
+        "effective_support": 462.851330925967
+      },
+      "full_diversity": {
+        "population": 1105,
+        "estimate": 19.57087228629384,
+        "lower": 19.57087228629384,
+        "upper": 19.570890249989905,
+        "energy": 0.05109634283906367,
+        "energy_lower": 0.05109629593883783,
+        "frank_wolfe_gap": 4.69002258418616e-08,
+        "relative_width": 9.178791726971909e-07,
+        "iterations": 340,
+        "status": "certified",
+        "certified": true,
+        "support": 690,
+        "effective_support": 475.0574154596618
+      },
+      "contextual_enrichment": {
+        "estimate": 0.0232001540232325,
+        "lower": 0.023185873970685833,
+        "upper": 0.023218117719295606,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.0011868499669038801,
+        "lower": 0.001186118575959405,
+        "upper": 0.001187768935461353
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_feasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.3212659032363669,
+      "cutoff": "2026-12-13",
+      "background_population": 1299,
+      "full_population": 1359,
+      "background_diversity": {
+        "population": 1299,
+        "estimate": 19.59415938511411,
+        "lower": 19.59415938511411,
+        "upper": 19.594172114351665,
+        "energy": 0.05103561629491034,
+        "energy_lower": 0.05103558313992529,
+        "frank_wolfe_gap": 3.3154985049077546e-08,
+        "relative_width": 6.496444835224522e-07,
+        "iterations": 440,
+        "status": "certified",
+        "certified": true,
+        "support": 707,
+        "effective_support": 484.6113181253933
+      },
+      "full_diversity": {
+        "population": 1359,
+        "estimate": 19.615381013978872,
+        "lower": 19.615381013978872,
+        "upper": 19.615395253273242,
+        "energy": 0.05098040151691937,
+        "energy_lower": 0.05098036450900111,
+        "frank_wolfe_gap": 3.7007918257669914e-08,
+        "relative_width": 7.259249442690707e-07,
+        "iterations": 420,
+        "status": "certified",
+        "certified": true,
+        "support": 735,
+        "effective_support": 495.5674896856407
+      },
+      "contextual_enrichment": {
+        "estimate": 0.021221628864761755,
+        "lower": 0.021208899627207956,
+        "upper": 0.021235868159131144,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.0010830589078949515,
+        "lower": 0.0010824085602307854,
+        "upper": 0.0010837856190586415
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_feasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.10166278432621592,
+      "cutoff": "2026-08-29",
+      "background_population": 863,
+      "full_population": 923,
+      "background_diversity": {
+        "population": 863,
+        "estimate": 578.931497651433,
+        "lower": 578.931497651433,
+        "upper": 578.9315998842345,
+        "energy": 0.0017273200785528633,
+        "energy_lower": 0.0017273197735275878,
+        "frank_wolfe_gap": 3.050252754370486e-10,
+        "relative_width": 1.7658877073436563e-07,
+        "iterations": 200,
+        "status": "certified",
+        "certified": true,
+        "support": 855,
+        "effective_support": 794.9725476084276
+      },
+      "full_diversity": {
+        "population": 923,
+        "estimate": 604.1429015713952,
+        "lower": 604.1429015713952,
+        "upper": 604.1433484998647,
+        "energy": 0.0016552375231074761,
+        "energy_lower": 0.0016552362986087298,
+        "frank_wolfe_gap": 1.2244987463230772e-09,
+        "relative_width": 7.397727728623266e-07,
+        "iterations": 140,
+        "status": "certified",
+        "certified": true,
+        "support": 915,
+        "effective_support": 843.3680069750924
+      },
+      "contextual_enrichment": {
+        "estimate": 25.21140391996221,
+        "lower": 25.2113016871607,
+        "upper": 25.21185084843171,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.04354816419945706,
+        "lower": 0.043547979920602,
+        "upper": 0.04354893618797617
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.10166278432621592,
+      "cutoff": "2026-09-01",
+      "background_population": 879,
+      "full_population": 939,
+      "background_diversity": {
+        "population": 879,
+        "estimate": 588.2944748052041,
+        "lower": 588.2944748052041,
+        "upper": 588.2946195415492,
+        "energy": 0.0016998289850182933,
+        "energy_lower": 0.0016998285668145118,
+        "frank_wolfe_gap": 4.1820378150064785e-10,
+        "relative_width": 2.4602703454910046e-07,
+        "iterations": 160,
+        "status": "certified",
+        "certified": true,
+        "support": 871,
+        "effective_support": 809.8785576510688
+      },
+      "full_diversity": {
+        "population": 939,
+        "estimate": 613.449118671038,
+        "lower": 613.449118671038,
+        "upper": 613.449302293156,
+        "energy": 0.0016301270465044872,
+        "energy_lower": 0.001630126558562974,
+        "frank_wolfe_gap": 4.879415131490983e-10,
+        "relative_width": 2.993273809136549e-07,
+        "iterations": 160,
+        "status": "certified",
+        "certified": true,
+        "support": 931,
+        "effective_support": 858.3074803145126
+      },
+      "contextual_enrichment": {
+        "estimate": 25.15464386583392,
+        "lower": 25.15449912948884,
+        "upper": 25.154827487951934,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.04275859275095706,
+        "lower": 0.042758336204215874,
+        "upper": 0.0427589048771555
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.10166278432621592,
+      "cutoff": "2026-10-01",
+      "background_population": 1045,
+      "full_population": 1105,
+      "background_diversity": {
+        "population": 1045,
+        "estimate": 671.4726384745834,
+        "lower": 671.4726384745834,
+        "upper": 671.4727451824624,
+        "energy": 0.0014892639590970496,
+        "energy_lower": 0.0014892637224289205,
+        "frank_wolfe_gap": 2.366681291048056e-10,
+        "relative_width": 1.5891619836560295e-07,
+        "iterations": 200,
+        "status": "certified",
+        "certified": true,
+        "support": 1034,
+        "effective_support": 954.6658146286478
+      },
+      "full_diversity": {
+        "population": 1105,
+        "estimate": 693.7605363306807,
+        "lower": 693.7605363306807,
+        "upper": 693.7606929637151,
+        "energy": 0.0014414195498767177,
+        "energy_lower": 0.001441419224441852,
+        "frank_wolfe_gap": 3.25434865687535e-10,
+        "relative_width": 2.2577391795163446e-07,
+        "iterations": 160,
+        "status": "certified",
+        "certified": true,
+        "support": 1094,
+        "effective_support": 1002.0799697311521
+      },
+      "contextual_enrichment": {
+        "estimate": 22.28789785609729,
+        "lower": 22.287791148218275,
+        "upper": 22.288054489131696,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.033192563001122055,
+        "lower": 0.03319239881011393,
+        "upper": 0.033192796269055025
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "absolute_bandwidth": 0.10166278432621592,
+      "cutoff": "2026-12-13",
+      "background_population": 1299,
+      "full_population": 1359,
+      "background_diversity": {
+        "population": 1299,
+        "estimate": 744.8839052114619,
+        "lower": 744.8839052114619,
+        "upper": 744.8843712752088,
+        "energy": 0.0013424910821722136,
+        "energy_lower": 0.0013424902421942948,
+        "frank_wolfe_gap": 8.399779188178469e-10,
+        "relative_width": 6.256864239353074e-07,
+        "iterations": 180,
+        "status": "certified",
+        "certified": true,
+        "support": 1268,
+        "effective_support": 1127.6907826232618
+      },
+      "full_diversity": {
+        "population": 1359,
+        "estimate": 765.7191523332923,
+        "lower": 765.7191523332923,
+        "upper": 765.7193047133563,
+        "energy": 0.0013059618490053556,
+        "energy_lower": 0.001305961589115669,
+        "frank_wolfe_gap": 2.598896865942113e-10,
+        "relative_width": 1.990025501813946e-07,
+        "iterations": 160,
+        "status": "certified",
+        "certified": true,
+        "support": 1329,
+        "effective_support": 1175.109287525022
+      },
+      "contextual_enrichment": {
+        "estimate": 20.835247121830434,
+        "lower": 20.834781058083536,
+        "upper": 20.83539950189447,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.027971133455911623,
+        "lower": 0.027970490268731663,
+        "upper": 0.027971338024788794
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_infeasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.32148595174530864,
+      "cutoff": "2026-08-29",
+      "background_population": 863,
+      "full_population": 923,
+      "background_diversity": {
+        "population": 863,
+        "estimate": 19.195495888189352,
+        "lower": 19.195495888189352,
+        "upper": 19.195509095380032,
+        "energy": 0.0520955543855099,
+        "energy_lower": 0.052095518541921855,
+        "frank_wolfe_gap": 3.5843588042094865e-08,
+        "relative_width": 6.880359203374884e-07,
+        "iterations": 500,
+        "status": "certified",
+        "certified": true,
+        "support": 554,
+        "effective_support": 394.3821133937569
+      },
+      "full_diversity": {
+        "population": 923,
+        "estimate": 19.223912739245737,
+        "lower": 19.223912739245737,
+        "upper": 19.22393064929763,
+        "energy": 0.052018546565626766,
+        "energy_lower": 0.05201849810233977,
+        "frank_wolfe_gap": 4.8463286994593346e-08,
+        "relative_width": 9.31654868302172e-07,
+        "iterations": 320,
+        "status": "certified",
+        "certified": true,
+        "support": 587,
+        "effective_support": 409.0336233411437
+      },
+      "contextual_enrichment": {
+        "estimate": 0.028416851056384473,
+        "lower": 0.02840364386570471,
+        "upper": 0.028434761108275808,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.0014803916096728376,
+        "lower": 0.0014797025556638754,
+        "upper": 0.0014813246437550553
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_feasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.32148595174530864,
+      "cutoff": "2026-09-01",
+      "background_population": 879,
+      "full_population": 939,
+      "background_diversity": {
+        "population": 879,
+        "estimate": 19.200440793503397,
+        "lower": 19.200440793503397,
+        "upper": 19.200450829656024,
+        "energy": 0.052082137631879626,
+        "energy_lower": 0.05208211040833748,
+        "frank_wolfe_gap": 2.7223542142795765e-08,
+        "relative_width": 5.227042824233244e-07,
+        "iterations": 440,
+        "status": "certified",
+        "certified": true,
+        "support": 556,
+        "effective_support": 398.6116385603563
+      },
+      "full_diversity": {
+        "population": 939,
+        "estimate": 19.22847177504079,
+        "lower": 19.22847177504079,
+        "upper": 19.228480534335585,
+        "energy": 0.05200621306254998,
+        "energy_lower": 0.052006189371767424,
+        "frank_wolfe_gap": 2.3690782557928003e-08,
+        "relative_width": 4.5553775130804244e-07,
+        "iterations": 320,
+        "status": "certified",
+        "certified": true,
+        "support": 589,
+        "effective_support": 413.12237829396486
+      },
+      "contextual_enrichment": {
+        "estimate": 0.028030981537394695,
+        "lower": 0.028020945384767515,
+        "upper": 0.028039740832188187,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.0014599134383872503,
+        "lower": 0.001459389971275371,
+        "upper": 0.0014603696411843448
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_infeasible",
+        "0.01": "exclusion_feasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.32148595174530864,
+      "cutoff": "2026-10-01",
+      "background_population": 1045,
+      "full_population": 1105,
+      "background_diversity": {
+        "population": 1045,
+        "estimate": 19.28253412670514,
+        "lower": 19.28253412670514,
+        "upper": 19.282548611684952,
+        "energy": 0.05186040348374442,
+        "energy_lower": 0.051860364526399486,
+        "frank_wolfe_gap": 3.895734493331027e-08,
+        "relative_width": 7.511968974605423e-07,
+        "iterations": 440,
+        "status": "certified",
+        "certified": true,
+        "support": 620,
+        "effective_support": 433.05334844049725
+      },
+      "full_diversity": {
+        "population": 1105,
+        "estimate": 19.297425891157943,
+        "lower": 19.297425891157943,
+        "upper": 19.297444848552615,
+        "energy": 0.05182038296922279,
+        "energy_lower": 0.05182033206199337,
+        "frank_wolfe_gap": 5.0907229418029054e-08,
+        "relative_width": 9.823794520393164e-07,
+        "iterations": 340,
+        "status": "certified",
+        "certified": true,
+        "support": 641,
+        "effective_support": 440.8630645759323
+      },
+      "contextual_enrichment": {
+        "estimate": 0.014891764452801937,
+        "lower": 0.014877279472990779,
+        "upper": 0.014910721847474662,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.0007722929131070977,
+        "lower": 0.0007715411366304714,
+        "upper": 0.0007732760512439985
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_feasible",
+        "0.01": "exclusion_feasible",
+        "0.1": "exclusion_feasible"
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "absolute_bandwidth": 0.32148595174530864,
+      "cutoff": "2026-12-13",
+      "background_population": 1299,
+      "full_population": 1359,
+      "background_diversity": {
+        "population": 1299,
+        "estimate": 19.31620426544979,
+        "lower": 19.31620426544979,
+        "upper": 19.316215251814786,
+        "energy": 0.051770005445048256,
+        "energy_lower": 0.051769976000140536,
+        "frank_wolfe_gap": 2.9444907720388436e-08,
+        "relative_width": 5.687641755936054e-07,
+        "iterations": 480,
+        "status": "certified",
+        "certified": true,
+        "support": 662,
+        "effective_support": 449.66378177024177
+      },
+      "full_diversity": {
+        "population": 1359,
+        "estimate": 19.33045477469806,
+        "lower": 19.33045477469806,
+        "upper": 19.330470858274783,
+        "energy": 0.05173184033460588,
+        "energy_lower": 0.0517317972920422,
+        "frank_wolfe_gap": 4.30425636799292e-08,
+        "relative_width": 8.320330229461247e-07,
+        "iterations": 420,
+        "status": "certified",
+        "certified": true,
+        "support": 682,
+        "effective_support": 456.63667254075597
+      },
+      "contextual_enrichment": {
+        "estimate": 0.01425050924827076,
+        "lower": 0.014239522883276123,
+        "upper": 0.014266592824991875,
+        "monotonicity_violation": false
+      },
+      "exclusion_threshold": {
+        "estimate": 0.0007377489413777916,
+        "lower": 0.0007371797579207584,
+        "upper": 0.0007385815882321456
+      },
+      "tolerance_classification": {
+        "1e-05": "exclusion_infeasible",
+        "0.0001": "exclusion_infeasible",
+        "0.001": "exclusion_feasible",
+        "0.01": "exclusion_feasible",
+        "0.1": "exclusion_feasible"
+      }
+    }
+  ],
+  "chronological_reductions": [
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "initial_threshold": {
+        "estimate": 0.11090839381796158,
+        "lower": 0.11090811826067393,
+        "upper": 0.11090877596485704
+      },
+      "final_threshold": {
+        "estimate": 0.07219621811004373,
+        "lower": 0.07219569253589775,
+        "upper": 0.07219679515391708
+      },
+      "reduction_percent": {
+        "estimate": 34.904640104569275,
+        "lower": 34.903958081563815,
+        "upper": 34.905338276590534
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "initial_threshold": {
+        "estimate": 0.21950246755980896,
+        "lower": 0.21950205315505156,
+        "upper": 0.21950340943675717
+      },
+      "final_threshold": {
+        "estimate": 0.1187066565497823,
+        "lower": 0.11870566146267003,
+        "upper": 0.1187075618631428
+      },
+      "reduction_percent": {
+        "estimate": 45.92012660748897,
+        "lower": 45.91961206882639,
+        "upper": 45.92081199683086
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "initial_threshold": {
+        "estimate": 0.05370349746223613,
+        "lower": 0.05370311404610573,
+        "upper": 0.05370371921773365
+      },
+      "final_threshold": {
+        "estimate": 0.034944646608704444,
+        "lower": 0.03494404410182361,
+        "upper": 0.03494491085313611
+      },
+      "reduction_percent": {
+        "estimate": 34.93040814841297,
+        "lower": 34.92945153397462,
+        "upper": 34.93179874535646
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "initial_threshold": {
+        "estimate": 0.002299813419387009,
+        "lower": 0.0022990921709165058,
+        "upper": 0.002300128258382106
+      },
+      "final_threshold": {
+        "estimate": 0.0010830589078949515,
+        "lower": 0.0010824085602307854,
+        "upper": 0.0010837856190586415
+      },
+      "reduction_percent": {
+        "estimate": 52.90666195940237,
+        "lower": 52.86027968915212,
+        "upper": 52.94138245177058
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "initial_threshold": {
+        "estimate": 0.04354816419945706,
+        "lower": 0.043547979920602,
+        "upper": 0.04354893618797617
+      },
+      "final_threshold": {
+        "estimate": 0.027971133455911623,
+        "lower": 0.027970490268731663,
+        "upper": 0.027971338024788794
+      },
+      "reduction_percent": {
+        "estimate": 35.76966108651636,
+        "lower": 35.76891953246284,
+        "upper": 35.772276622329315
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "initial_threshold": {
+        "estimate": 0.0014803916096728376,
+        "lower": 0.0014797025556638754,
+        "upper": 0.0014813246437550553
+      },
+      "final_threshold": {
+        "estimate": 0.0007377489413777916,
+        "lower": 0.0007371797579207584,
+        "upper": 0.0007385815882321456
+      },
+      "reduction_percent": {
+        "estimate": 50.165284877504,
+        "lower": 50.08580708297976,
+        "upper": 50.23509795583643
+      }
+    }
+  ],
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/paired-control-enrichment-v1/R1-original-ordinary.json": "ff3837ad1d0d95f78f29d5522bf850a9f44df59dc48e98b6cdc3b6c8c7aed123",
+    "experiments/similarity-sensitive-geometry/results/paired-control-enrichment-v1/R2-centred-ordinary.json": "c5f63a998dd30f9b8b74b967869e5a394a3c4edf5cbe26de9302506416820494",
+    "experiments/similarity-sensitive-geometry/results/paired-control-enrichment-v1/R3-pca200-ordinary.json": "ff2c81aaefa32685c8d97641af4b46286f2389b6fb266b414b930c6f5a6c2de4"
+  }
+}
