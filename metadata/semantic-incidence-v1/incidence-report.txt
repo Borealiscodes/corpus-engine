@@ -1,0 +1,217 @@
+SEMANTIC INCIDENCE ANALYSIS
+========================================================================
+version: semantic-incidence-v1
+classified_manuscripts: 1422
+named_programmes: 11
+programme_associated_manuscripts: 409
+programme_membership_assignments: 567
+programme_membership_multiplicity: {0: 1013, 1: 296, 2: 77, 3: 28, 4: 7, 5: 1}
+structural_concepts: 19
+typed_semantic_labels: 15687
+observed_cooccurrence_edges: 210583
+recurrent_edges_at_least_3: 2413
+work_level_deduplication: False
+
+PROGRAMME INTERSECTIONS
+========================================================================
+RSVP                     CLIO                     n=  47 J=0.165 lift=3.94
+RSVP                     TARTAN                   n=  38 J=0.137 lift=4.27
+RSVP                     Spherepop                n=  34 J=0.095 lift=1.46
+CLIO                     TARTAN                   n=  28 J=0.341 lift=13.45
+Spherepop                CLIO                     n=  12 J=0.069 lift=2.20
+Spherepop                Playcosm                 n=  11 J=0.089 lift=11.56
+Spherepop                TARTAN                   n=  11 J=0.069 lift=2.71
+RSVP                     Polyxan                  n=   6 J=0.022 lift=3.52
+CLIO                     MEM|8                    n=   4 J=0.061 lift=12.90
+RSVP                     MEM|8                    n=   4 J=0.015 lift=3.02
+RSVP                     Xylomorphic computation  n=   4 J=0.015 lift=2.64
+TARTAN                   MEM|8                    n=   3 J=0.059 lift=12.97
+Spherepop                PlenumHub                n=   3 J=0.024 lift=5.78
+Polyxan                  PlenumHub                n=   2 J=0.154 lift=52.67
+CLIO                     Xylomorphic computation  n=   2 J=0.029 lift=5.64
+Spherepop                Polyxan                  n=   2 J=0.015 lift=2.57
+Spherepop                MEM|8                    n=   1 J=0.008 lift=1.65
+Spherepop                Xylomorphic computation  n=   1 J=0.008 lift=1.45
+
+STRUCTURAL CONCEPT FREQUENCIES
+========================================================================
+Admissibility                  207  14.56%
+Repair                          91   6.40%
+Projection                      86   6.05%
+Continuation                    81   5.70%
+Compression                     77   5.41%
+Category theory                 72   5.06%
+Distinction                     69   4.85%
+Verification                    65   4.57%
+Reachability                    55   3.87%
+Irreversibility                 54   3.80%
+Sheaf theory                    47   3.31%
+Persistence                     39   2.74%
+Provenance                      27   1.90%
+Constraint closure              13   0.91%
+Retention                       11   0.77%
+Degeneracy                       6   0.42%
+Semantic geometry                4   0.28%
+Heterogeneity                    2   0.14%
+Structural compression           2   0.14%
+
+PROGRAMME DISCIPLINARY PROFILES
+========================================================================
+
+RSVP (269 manuscripts)
+   131  48.70% cognitive science
+    72  26.77% theoretical physics
+    64  23.79% artificial intelligence
+    44  16.36% cosmology
+    38  14.13% computer science
+    34  12.64% neuroscience
+    31  11.52% mathematical physics
+    31  11.52% philosophy of mind
+    25   9.29% information theory
+    16   5.95% machine learning
+
+Spherepop (123 manuscripts)
+    58  47.15% computer science
+    43  34.96% cognitive science
+    25  20.33% artificial intelligence
+    13  10.57% formal methods
+    13  10.57% information theory
+    12   9.76% philosophy of mind
+    11   8.94% theoretical computer science
+    10   8.13% theoretical physics
+     9   7.32% philosophy of science
+     7   5.69% mathematical physics
+
+CLIO (63 manuscripts)
+    33  52.38% cognitive science
+    16  25.40% artificial intelligence
+    12  19.05% computer science
+     9  14.29% cosmology
+     8  12.70% theoretical physics
+     7  11.11% information theory
+     7  11.11% philosophy of mind
+     6   9.52% neuroscience
+     6   9.52% philosophy of science
+     5   7.94% philosophy of technology
+
+TARTAN (47 manuscripts)
+    24  51.06% cognitive science
+    15  31.91% artificial intelligence
+    10  21.28% cosmology
+    10  21.28% theoretical physics
+     9  19.15% mathematical physics
+     7  14.89% computer science
+     6  12.77% neuroscience
+     6  12.77% philosophy of mind
+     4   8.51% economics
+     4   8.51% information theory
+
+Adversaria (22 manuscripts)
+     5  22.73% computer science
+     4  18.18% cognitive science
+     4  18.18% information science
+     4  18.18% philosophy of language
+     4  18.18% philosophy of science
+     3  13.64% argumentation theory
+     3  13.64% information retrieval
+     2   9.09% artificial intelligence
+     2   9.09% cryptography
+     1   4.55% cognitive psychology
+
+Playcosm (11 manuscripts)
+     4  36.36% cognitive science
+     3  27.27% philosophy of science
+     3  27.27% philosophy of technology
+     2  18.18% computer science
+     2  18.18% economics
+     2  18.18% information theory
+     2  18.18% media studies
+     2  18.18% political science
+     2  18.18% sociology
+     1   9.09% artificial intelligence
+
+Polyxan (9 manuscripts)
+     5  55.56% computer science
+     2  22.22% artificial intelligence
+     2  22.22% cognitive science
+     2  22.22% information theory
+     2  22.22% mathematics
+     2  22.22% theoretical physics
+     1  11.11% computer science (theory)
+     1  11.11% cryptography
+     1  11.11% digital publishing
+     1  11.11% formal methods
+
+Xylomorphic computation (8 manuscripts)
+     3  37.50% thermodynamics
+     2  25.00% artificial intelligence
+     2  25.00% computer architecture
+     2  25.00% computer science
+     2  25.00% cultural studies
+     2  25.00% energy systems engineering
+     2  25.00% materials science
+     1  12.50% cognitive science
+     1  12.50% ecological systems
+     1  12.50% environmental design
+
+MEM|8 (7 manuscripts)
+     5  71.43% cognitive science
+     3  42.86% artificial intelligence
+     2  28.57% computer science
+     2  28.57% philosophy of science
+     1  14.29% computational memory
+     1  14.29% computer science (operating systems & calculus)
+     1  14.29% distributed systems
+     1  14.29% ecology
+     1  14.29% environmental philosophy
+     1  14.29% information theory
+
+PlenumHub (6 manuscripts)
+     3  50.00% cognitive science
+     2  33.33% artificial intelligence
+     2  33.33% computer science
+     1  16.67% computer science (theory)
+     1  16.67% computer science - machine learning
+     1  16.67% digital publishing
+     1  16.67% formal methods
+     1  16.67% information architecture
+     1  16.67% information theory
+     1  16.67% interpretation of quantum mechanics
+
+Praxicon (2 manuscripts)
+     2 100.00% cognitive science
+     2 100.00% neuroscience
+     1  50.00% artificial intelligence
+     1  50.00% artificial intelligence (ai)
+     1  50.00% ecological cognition
+     1  50.00% ecological psychology
+
+CHRONOLOGICAL DISTRIBUTION
+========================================================================
+
+2023: 7 manuscripts
+  Spherepop                    1
+
+2024: 1 manuscripts
+
+2025: 333 manuscripts
+  RSVP                       164
+  Spherepop                   51
+  CLIO                        18
+  TARTAN                      22
+  Playcosm                    11
+  Polyxan                      6
+  Xylomorphic computation      3
+  PlenumHub                    3
+  Praxicon                     2
+
+2026: 1081 manuscripts
+  RSVP                       105
+  Spherepop                   71
+  CLIO                        45
+  TARTAN                      25
+  Adversaria                  22
+  Polyxan                      3
+  Xylomorphic computation      5
+  MEM|8                        7
+  PlenumHub                    3

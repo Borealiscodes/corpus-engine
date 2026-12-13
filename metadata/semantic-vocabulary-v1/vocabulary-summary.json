@@ -1,0 +1,87 @@
+{
+  "version": "semantic-vocabulary-v1",
+  "inventory_records": 1473,
+  "classified_manuscripts": 1422,
+  "insufficient_text": 51,
+  "classification_origins": {
+    "manuscript_passage": 556,
+    "historical_abstract_cache": 866
+  },
+  "source_types": {
+    "dialogue_excerpt": 3,
+    "opening_excerpt": 195,
+    "introduction_excerpt": 54,
+    "original_abstract": 867,
+    "outline_excerpt": 127,
+    "recovered_abstract": 166,
+    "preface_excerpt": 10
+  },
+  "normalization": "NFC, whitespace, casefold",
+  "synonym_consolidation": false,
+  "work_level_deduplication": false,
+  "fields": {
+    "domains": {
+      "unique_labels": 883,
+      "total_assignments": 4554,
+      "singleton_labels": 540,
+      "labels_at_least_5": 125,
+      "labels_at_least_10": 71,
+      "mean_labels_per_manuscript": 3.2025316455696204,
+      "manuscripts_without_labels": 0
+    },
+    "conceptual_families": {
+      "unique_labels": 3896,
+      "total_assignments": 4615,
+      "singleton_labels": 3562,
+      "labels_at_least_5": 49,
+      "labels_at_least_10": 9,
+      "mean_labels_per_manuscript": 3.2454289732770745,
+      "manuscripts_without_labels": 0
+    },
+    "formal_frameworks": {
+      "unique_labels": 2698,
+      "total_assignments": 3176,
+      "singleton_labels": 2506,
+      "labels_at_least_5": 24,
+      "labels_at_least_10": 8,
+      "mean_labels_per_manuscript": 2.2334739803094235,
+      "manuscripts_without_labels": 372
+    },
+    "methodologies": {
+      "unique_labels": 2024,
+      "total_assignments": 3120,
+      "singleton_labels": 1833,
+      "labels_at_least_5": 52,
+      "labels_at_least_10": 21,
+      "mean_labels_per_manuscript": 2.1940928270042193,
+      "manuscripts_without_labels": 286
+    },
+    "distinctive_terminology": {
+      "unique_labels": 5923,
+      "total_assignments": 7251,
+      "singleton_labels": 5345,
+      "labels_at_least_5": 70,
+      "labels_at_least_10": 20,
+      "mean_labels_per_manuscript": 5.09915611814346,
+      "manuscripts_without_labels": 6
+    },
+    "document_type": {
+      "unique_labels": 237,
+      "total_assignments": 1422,
+      "singleton_labels": 153,
+      "labels_at_least_5": 39,
+      "labels_at_least_10": 25,
+      "mean_labels_per_manuscript": 1.0,
+      "manuscripts_without_labels": 0
+    },
+    "epistemic_status": {
+      "unique_labels": 59,
+      "total_assignments": 1422,
+      "singleton_labels": 40,
+      "labels_at_least_5": 9,
+      "labels_at_least_10": 6,
+      "mean_labels_per_manuscript": 1.0,
+      "manuscripts_without_labels": 0
+    }
+  }
+}
