@@ -1,0 +1,31 @@
+Manuscripts: 60
+Total words: 55697
+
+=== Component inventory ===
+abstract                                   docs=60 words=  8789 share= 15.780%
+heading:conclusion                         docs=60 words=    60 share=  0.108%
+heading:individual_investigation           docs=60 words=  1378 share=  2.474%
+heading:introduction                       docs=60 words=    60 share=  0.108%
+heading:objections                         docs=56 words=    56 share=  0.101%
+heading:theoretical_framing                docs=53 words=   212 share=  0.381%
+section_body:conclusion                    docs=60 words=  4397 share=  7.895%
+section_body:individual_investigation      docs=60 words= 23007 share= 41.307%
+section_body:introduction                  docs=60 words=  6555 share= 11.769%
+section_body:objections                    docs=56 words=  5830 share= 10.467%
+section_body:theoretical_framing           docs=53 words=  4534 share=  8.140%
+title                                      docs=60 words=   819 share=  1.470%
+
+=== Extraction fidelity ===
+{
+  "minimum_word_multiset_jaccard": 1.0,
+  "mean_word_multiset_jaccard": 1.0
+}
+
+=== Largest extraction discrepancies ===
+adamski-contactee {"independent_body_words": 916, "component_body_words": 916, "word_multiset_jaccard": 1.0, "independent_only_words": {}, "component_only_words": {}}
+alcubierre {"independent_body_words": 807, "component_body_words": 807, "word_multiset_jaccard": 1.0, "independent_only_words": {}, "component_only_words": {}}
+bearden-scalar {"independent_body_words": 1008, "component_body_words": 1008, "word_multiset_jaccard": 1.0, "independent_only_words": {}, "component_only_words": {}}
+bedini-motor {"independent_body_words": 877, "component_body_words": 877, "word_multiset_jaccard": 1.0, "independent_only_words": {}, "component_only_words": {}}
+biefeld-brown {"independent_body_words": 873, "component_body_words": 873, "word_multiset_jaccard": 1.0, "independent_only_words": {}, "component_only_words": {}}
+
+Saved: experiments/similarity-sensitive-geometry/results/programme-text-components-v1

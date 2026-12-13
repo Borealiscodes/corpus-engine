@@ -1,0 +1,100 @@
+{
+  "experiment": "programme-text-components-v1",
+  "population": 60,
+  "total_words": 55697,
+  "embedding_calls": 0,
+  "categories": [
+    {
+      "category": "abstract",
+      "documents": 60,
+      "components": 60,
+      "words": 8789,
+      "word_fraction": 0.1578002405874643
+    },
+    {
+      "category": "heading:conclusion",
+      "documents": 60,
+      "components": 60,
+      "words": 60,
+      "word_fraction": 0.0010772573029067993
+    },
+    {
+      "category": "heading:individual_investigation",
+      "documents": 60,
+      "components": 180,
+      "words": 1378,
+      "word_fraction": 0.024741009390092824
+    },
+    {
+      "category": "heading:introduction",
+      "documents": 60,
+      "components": 60,
+      "words": 60,
+      "word_fraction": 0.0010772573029067993
+    },
+    {
+      "category": "heading:objections",
+      "documents": 56,
+      "components": 56,
+      "words": 56,
+      "word_fraction": 0.0010054401493796794
+    },
+    {
+      "category": "heading:theoretical_framing",
+      "documents": 53,
+      "components": 53,
+      "words": 212,
+      "word_fraction": 0.0038063091369373576
+    },
+    {
+      "category": "section_body:conclusion",
+      "documents": 60,
+      "components": 60,
+      "words": 4397,
+      "word_fraction": 0.07894500601468661
+    },
+    {
+      "category": "section_body:individual_investigation",
+      "documents": 60,
+      "components": 180,
+      "words": 23007,
+      "word_fraction": 0.4130743127996122
+    },
+    {
+      "category": "section_body:introduction",
+      "documents": 60,
+      "components": 60,
+      "words": 6555,
+      "word_fraction": 0.11769036034256783
+    },
+    {
+      "category": "section_body:objections",
+      "documents": 56,
+      "components": 56,
+      "words": 5830,
+      "word_fraction": 0.10467350126577733
+    },
+    {
+      "category": "section_body:theoretical_framing",
+      "documents": 53,
+      "components": 53,
+      "words": 4534,
+      "word_fraction": 0.08140474352299047
+    },
+    {
+      "category": "title",
+      "documents": 60,
+      "components": 60,
+      "words": 819,
+      "word_fraction": 0.01470456218467781
+    }
+  ],
+  "extraction_audit": {
+    "minimum_word_multiset_jaccard": 1.0,
+    "mean_word_multiset_jaccard": 1.0
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-structure-v1/manuscript-structure.json": "abf8da65198c0eb7cf6507b1a2d3f7fdad8bf4018d6d4b959c7dec5e5c73c95e",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/build_programme_text_components.py": "7026cd25221d644a69f65ddf44c1445c44c863b3114e3b5fc08b0bce6c56fca2"
+  }
+}
