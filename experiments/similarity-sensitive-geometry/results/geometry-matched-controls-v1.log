@@ -1,0 +1,65 @@
+=== Preceding-calibrated reference profiles ===
+R1-original
+  Target: [0.19546616 0.04087896 0.11013979]
+  Reference median: [0.17238329 0.05974038 0.07539022]
+  Reference SD: [0.00890194 0.00473028 0.00562308]
+R2-centred
+  Target: [0.51150244 0.10038419 0.27892238]
+  Reference median: [1.00060631 0.18806506 0.55005898]
+  Reference SD: [0.00476802 0.01055537 0.0265549 ]
+R3-pca200
+  Target: [0.45422036 0.10492122 0.22441484]
+  Reference median: [1.00048091 0.19609364 0.5300406 ]
+  Reference SD: [0.00498983 0.01092025 0.02738689]
+
+=== Joint subset optimization ===
+01/30 geometry=851.564327 length=0.465864 tokens=2.0794 accepted=95
+02/30 geometry=855.121000 length=0.471962 tokens=2.0908 accepted=178
+03/30 geometry=845.195369 length=0.480916 tokens=2.1070 accepted=121
+04/30 geometry=851.114316 length=0.468520 tokens=2.0852 accepted=107
+05/30 geometry=1468.582816 length=0.368476 tokens=1.9395 accepted=123
+06/30 geometry=848.480753 length=0.467971 tokens=2.0810 accepted=99
+07/30 geometry=846.657725 length=0.464238 tokens=2.0744 accepted=95
+08/30 geometry=1455.144562 length=0.376256 tokens=1.9613 accepted=92
+09/30 geometry=858.239988 length=0.466490 tokens=2.0792 accepted=99
+10/30 geometry=850.361188 length=0.470336 tokens=2.0858 accepted=95
+11/30 geometry=853.975199 length=0.453044 tokens=2.0534 accepted=109
+12/30 geometry=855.315892 length=0.453769 tokens=2.0553 accepted=112
+13/30 geometry=852.998077 length=0.472254 tokens=2.0918 accepted=95
+14/30 geometry=854.915332 length=0.474619 tokens=2.0966 accepted=104
+15/30 geometry=853.539787 length=0.466278 tokens=2.0795 accepted=121
+16/30 geometry=854.961996 length=0.480126 tokens=2.1048 accepted=114
+17/30 geometry=904.172197 length=0.441527 tokens=2.0229 accepted=168
+18/30 geometry=854.166391 length=0.465691 tokens=2.0640 accepted=146
+19/30 geometry=854.175467 length=0.454264 tokens=2.0547 accepted=96
+20/30 geometry=848.066815 length=0.466770 tokens=2.0678 accepted=116
+21/30 geometry=853.938833 length=0.455117 tokens=2.0445 accepted=116
+22/30 geometry=847.548815 length=0.482596 tokens=2.1106 accepted=115
+23/30 geometry=850.561215 length=0.472869 tokens=2.0792 accepted=91
+24/30 geometry=851.191666 length=0.454079 tokens=2.0418 accepted=94
+25/30 geometry=847.990547 length=0.468656 tokens=2.0822 accepted=118
+26/30 geometry=861.456023 length=0.466728 tokens=2.0815 accepted=107
+27/30 geometry=849.486504 length=0.454760 tokens=2.0430 accepted=106
+28/30 geometry=850.278066 length=0.479767 tokens=2.1033 accepted=113
+29/30 geometry=852.534545 length=0.472939 tokens=2.0930 accepted=112
+30/30 geometry=849.817124 length=0.468450 tokens=2.0714 accepted=95
+
+=== Ensemble summary ===
+{
+  "families": 30,
+  "candidate_pool": 168,
+  "unique_manuscripts": 117,
+  "effective_participating_pool": 69.73140495867769,
+  "mean_pairwise_overlap": 51.33793103448276,
+  "minimum_pairwise_overlap": 6,
+  "maximum_pairwise_overlap": 59,
+  "mean_jaccard": 0.8156368225742403,
+  "mean_token_ratio": 2.0674998138218643,
+  "mean_geometry_loss": 894.3850844280954,
+  "minimum_geometry_loss": 845.1953685769563,
+  "maximum_geometry_loss": 1468.582815628586,
+  "elapsed_seconds": 61.53875991899986
+}
+
+Saved: experiments/similarity-sensitive-geometry/results/matched-population-controls-v1/geometry-matched-controls.json
+SHA256: 0d8b1928a3e80c07f109f63bad7dedefe58397a2c8c0a9d1b61ca1745546b8c2
