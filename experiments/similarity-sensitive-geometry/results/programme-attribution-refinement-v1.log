@@ -1,0 +1,39 @@
+
+R1-original 2026-08-29 baseline gap=7.215e-10 status=certified
+  lower penalties=15 adaptive=2 total_solves=16
+  upper penalties=15 adaptive=2 total_solves=31
+
+R1-original 2026-12-13 baseline gap=6.529e-10 status=certified
+  lower penalties=15 adaptive=2 total_solves=47
+  upper penalties=15 adaptive=2 total_solves=62
+
+R2-centred 2026-08-29 baseline gap=9.735e-10 status=certified
+  lower penalties=13 adaptive=0 total_solves=76
+  upper penalties=13 adaptive=0 total_solves=89
+
+R2-centred 2026-12-13 baseline gap=6.834e-10 status=certified
+  lower penalties=16 adaptive=3 total_solves=106
+  upper penalties=15 adaptive=2 total_solves=121
+
+R3-pca200 2026-08-29 baseline gap=5.417e-10 status=certified
+  lower penalties=13 adaptive=0 total_solves=135
+  upper penalties=17 adaptive=4 total_solves=152
+
+R3-pca200 2026-12-13 baseline gap=6.146e-10 status=certified
+  lower penalties=13 adaptive=0 total_solves=166
+  upper penalties=21 adaptive=8 total_solves=187
+R1-original h=0.316228 eps=1e-05 [-0.000316525, -0.000307857] narrowing
+R2-centred h=0.316228 eps=1e-05 [+0.000158830, +0.000209793] widening
+R3-pca200 h=0.316228 eps=1e-05 [-0.000032326, -0.000022995] narrowing
+R3-pca200 h=0.316228 eps=0.0001 [+0.000026498, +0.000062568] widening
+R3-pca200 h=0.316228 eps=0.1 [-0.003311525, -0.003273010] narrowing
+
+=== Refined classification counts ===
+{
+  "widening": 4,
+  "narrowing": 26,
+  "unresolved": 0
+}
+Solves: 187
+Iteration limits: 0
+Seconds: 53.92960364099417

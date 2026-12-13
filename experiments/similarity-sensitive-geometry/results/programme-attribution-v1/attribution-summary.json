@@ -1,0 +1,70 @@
+{
+  "experiment": "programme-attribution-v1",
+  "geometry_policy": "preceding_calibrated",
+  "scales": [
+    0.1,
+    0.31622776601683794
+  ],
+  "cutoffs": [
+    "2026-08-29",
+    "2026-09-01",
+    "2026-10-01",
+    "2026-12-13"
+  ],
+  "relative_energy_tolerances": [
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "penalty_multipliers": [
+    1e-05,
+    3.1622776601683795e-05,
+    0.0001,
+    0.00031622776601683794,
+    0.001,
+    0.0031622776601683794,
+    0.01,
+    0.03162277660168379,
+    0.1,
+    0.31622776601683794,
+    1.0,
+    3.1622776601683795,
+    10.0
+  ],
+  "optimization_solves": 672,
+  "uncertified_baseline_solves": 0,
+  "bound_violations": 0,
+  "records": 120,
+  "outputs": [
+    {
+      "representation": "R1-original",
+      "records": 40,
+      "geometry_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+      "output_sha256": "7e541af6f26a3b9cdbf63f99cdd018f209eb961942570d499ffeed5f3700e8af"
+    },
+    {
+      "representation": "R2-centred",
+      "records": 40,
+      "geometry_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+      "output_sha256": "4f1a5cb433e890ecbfccd4a31e8d75ea9870cc43b4b4216fffaa7457a5b1e700"
+    },
+    {
+      "representation": "R3-pca200",
+      "records": 40,
+      "geometry_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34",
+      "output_sha256": "126d542e329f395f5b593363c2a1de15ad20dd9dabce2fcebac9b8a46742e047"
+    }
+  ],
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+    "experiments/similarity-sensitive-geometry/results/complete-historical-enrichment-v1/membership-manifest.json": "95cfd966135afa8a0d0496fb035fc3f6271cad83b037abd99d4b0348f563141b",
+    "experiments/similarity-sensitive-geometry/results/programme-attribution-v1/exclusion-thresholds.json": "202d7dda6324c784a8903b70aa6cca3e892a751f764a3680905050ca4fd9031c",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_attribution.py": "c88f3f231dc75eb24f36eeecb1b06130e3f98612661051b3f91abb65868a8301",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_weight_identifiability.py": "d1c870e45912e8a8d25c3d6142096d41e970fea9036d654ccb7a7d5ae1ea6225",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_chronological_enrichment.py": "34c8df47e4830af863fc80d34a2d8680056d382c70e464e9805a68f42227e800",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_optimized_diversity.py": "b5652d5f90df16d41f98c0bec641c29d82e111e9f426205d465e53230ef1543e"
+  },
+  "elapsed_seconds": 48.79245954999351
+}
