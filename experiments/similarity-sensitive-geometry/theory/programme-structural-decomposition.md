@@ -109,3 +109,89 @@ the corrected source-derived representation.
 
 The historical PDF-derived representation remains an
 independent extraction-medium reference.
+
+## Geometric component signatures
+
+Controlled textual interventions distinguish three
+properties of representational organization:
+
+    S: Excess individual displacement (salience).
+    H: Excess pairwise expansion (cohesion contribution).
+    K: Excess collective translation fraction (coordination).
+
+Each contrast is evaluated against five contiguous and
+five distributed token-matched deletion controls in
+three frozen semantic representations.
+
+Three interventions exhibit invariant signatures:
+
+    Recurrent headings:       (+,+,+)
+    Objections:                (-,-,+)
+    Explicit theoretical framing: (-,+,+)
+
+All 54 constituent aggregate metric comparisons for
+these three interventions lie outside the corresponding
+observed control ranges.
+
+Theoretical framing exhibits below-control individual
+displacement but above-control collective expansion
+and displacement alignment.
+
+Objections exhibit below-control individual displacement
+and below-control collective expansion, while retaining
+above-control displacement alignment.
+
+These results distinguish individual representational
+salience from collective cohesion and coordination.
+
+The theoretical framing accounts for 8.521 percent of
+the complete corrected corpus, including its headings.
+
+Its removal produces collective translation fractions
+of 0.289193, 0.296895, and 0.346939 in the three
+representations.
+
+The corresponding control fractions range from
+approximately 0.030 to 0.051.
+
+All thirty leave-one-manuscript-out mean salience
+intervals preserve the original contrast sign.
+
+Titles and headings exhibit positive individual excess
+in 359 of 360 manuscript-representation-family
+comparisons.
+
+Objections exhibit positive individual excess in only
+9 of 336 corresponding comparisons.
+
+## Matching precision
+
+All 2890 control variants satisfy their frozen token
+matching tolerances.
+
+Of these, 2328 are exact token-count matches.
+
+The maximum absolute matching error is two tokens.
+The mean absolute matching error is approximately
+0.198 tokens.
+
+These results constrain deletion quantity as an
+explanation of the observed geometric differences.
+
+They do not eliminate positional, grammatical,
+chunk-boundary, or semantic differences.
+
+## Interpretation
+
+A textual component can exert substantial influence
+over collective intellectual organization without
+exhibiting exceptional individual representational
+salience.
+
+Consequently, the geometric contribution of a component
+cannot generally be characterized by a single
+displacement magnitude.
+
+The observed signatures are descriptive properties of
+the tested programme and embedding pipeline, not
+universal classifications of textual components.

@@ -1,0 +1,43 @@
+{
+  "experiment": "programme-ablation-geometry-v1",
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "representations": [
+    "R1-original",
+    "R2-centred",
+    "R3-pca200"
+  ],
+  "conditions": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "T1"
+  ],
+  "targeted_configurations": 15,
+  "control_configurations": 150,
+  "individual_comparisons": 1734,
+  "control_realization_comparisons": 8670,
+  "extraction_medium_comparisons": 180,
+  "preprocessing_refitted": false,
+  "training_population": 863,
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_ablations.py": "fe5147d8a44c4671d5f9120f41fddae99d1562f9ade905cfeef11881621cbe5b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/control-realization-comparisons.json": "baa1116becc74d355433219051bdd7e376b90626b5bb7a2bc7d9bbfe9007f03c",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/extraction-medium-comparisons.json": "1f23f694c7fc9f0a770585012fce1308604799d0d1be2b266c7ea200ed3378db",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/extraction-medium-summary.json": "15da5944d6069588bf14473218d2ea7dda513aebc7e2dff5136189db9274b351",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/geometric-comparisons.json": "245d82fd365ff5e7622d4497906fcabb2fa951c742b2f39df928a6c4478cf069",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/individual-comparisons.json": "32bd65922aab8cd2ef009f40a68761711e68396956f9a7ae712166c10e11075e",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/transformed-ablation-vectors.npz": "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4"
+  },
+  "elapsed_seconds": 3.669566668002517
+}

@@ -1,0 +1,59 @@
+=== Robustness of geometric signatures ===
+R1-original    S1  contiguous   signature=+++ positive=60/60 range=above/within/above LOO=[+0.0048748,+0.0050338]
+R1-original    S1  distributed  signature=+++ positive=60/60 range=above/above/above  LOO=[+0.0037230,+0.0038474]
+R1-original    S2  contiguous   signature=+-+ positive=54/60 range=above/below/within LOO=[+0.0038672,+0.0041630]
+R1-original    S2  distributed  signature=-+- positive=15/60 range=below/above/below  LOO=[-0.0019762,-0.0016866]
+R1-original    S3  contiguous   signature=+++ positive=44/60 range=above/above/above  LOO=[+0.0006958,+0.0008242]
+R1-original    S3  distributed  signature=+++ positive=39/60 range=above/above/above  LOO=[+0.0001461,+0.0002758]
+R1-original    S5  contiguous   signature=--+ positive= 2/56 range=below/below/above  LOO=[-0.0072949,-0.0069058]
+R1-original    S5  distributed  signature=--+ positive= 1/56 range=below/below/above  LOO=[-0.0102993,-0.0098817]
+R1-original    T1  contiguous   signature=-++ positive=20/53 range=below/above/above  LOO=[-0.0017685,-0.0013489]
+R1-original    T1  distributed  signature=-++ positive=13/53 range=below/above/above  LOO=[-0.0040122,-0.0035417]
+R2-centred     S1  contiguous   signature=+-+ positive=60/60 range=above/below/above  LOO=[+0.0124070,+0.0128248]
+R2-centred     S1  distributed  signature=+++ positive=60/60 range=above/above/above  LOO=[+0.0093045,+0.0096472]
+R2-centred     S2  contiguous   signature=+-+ positive=55/60 range=above/below/within LOO=[+0.0102843,+0.0109580]
+R2-centred     S2  distributed  signature=--- positive=14/60 range=below/within/below LOO=[-0.0053201,-0.0046519]
+R2-centred     S3  contiguous   signature=+++ positive=44/60 range=above/above/above  LOO=[+0.0017894,+0.0021222]
+R2-centred     S3  distributed  signature=+++ positive=38/60 range=above/above/above  LOO=[+0.0003723,+0.0006937]
+R2-centred     S5  contiguous   signature=--+ positive= 2/56 range=below/below/above  LOO=[-0.0185338,-0.0174975]
+R2-centred     S5  distributed  signature=--+ positive= 1/56 range=below/below/above  LOO=[-0.0265124,-0.0254478]
+R2-centred     T1  contiguous   signature=-++ positive=19/53 range=below/above/above  LOO=[-0.0050661,-0.0039817]
+R2-centred     T1  distributed  signature=-++ positive=12/53 range=below/above/above  LOO=[-0.0112701,-0.0101573]
+R3-pca200      S1  contiguous   signature=+-+ positive=59/60 range=above/below/above  LOO=[+0.0100107,+0.0103783]
+R3-pca200      S1  distributed  signature=+-+ positive=60/60 range=above/below/above  LOO=[+0.0077304,+0.0080325]
+R3-pca200      S2  contiguous   signature=+-+ positive=54/60 range=above/below/within LOO=[+0.0083448,+0.0089467]
+R3-pca200      S2  distributed  signature=--- positive=20/60 range=below/within/below LOO=[-0.0036834,-0.0030463]
+R3-pca200      S3  contiguous   signature=+++ positive=45/60 range=above/above/above  LOO=[+0.0014945,+0.0017937]
+R3-pca200      S3  distributed  signature=+++ positive=41/60 range=above/above/above  LOO=[+0.0005042,+0.0007894]
+R3-pca200      S5  contiguous   signature=--+ positive= 2/56 range=below/below/above  LOO=[-0.0157751,-0.0148378]
+R3-pca200      S5  distributed  signature=--+ positive= 1/56 range=below/below/above  LOO=[-0.0219578,-0.0210415]
+R3-pca200      T1  contiguous   signature=-++ positive=22/53 range=below/above/above  LOO=[-0.0027190,-0.0016965]
+R3-pca200      T1  distributed  signature=-++ positive=16/53 range=below/above/above  LOO=[-0.0075187,-0.0065174]
+
+=== Signature consistency ===
+S1 {'+++': 3, '+-+': 3}
+S2 {'+-+': 3, '-+-': 1, '---': 2}
+S3 {'+++': 6}
+S5 {'--+': 6}
+T1 {'-++': 6}
+
+=== Aggregate control-range positions ===
+S1 {'salience': {'above': 6}, 'cohesion': {'within': 1, 'above': 2, 'below': 3}, 'coordination': {'above': 6}}
+S2 {'salience': {'above': 3, 'below': 3}, 'cohesion': {'below': 3, 'above': 1, 'within': 2}, 'coordination': {'within': 3, 'below': 3}}
+S3 {'salience': {'above': 6}, 'cohesion': {'above': 6}, 'coordination': {'above': 6}}
+S5 {'salience': {'below': 6}, 'cohesion': {'below': 6}, 'coordination': {'above': 6}}
+T1 {'salience': {'below': 6}, 'cohesion': {'above': 6}, 'coordination': {'above': 6}}
+
+=== Token matching ===
+S1 contiguous exact= 247 / 300 mean_abs= 0.17666666666666667 mean_signed= -0.023333333333333334 max= 1
+S1 distributed exact= 234 / 300 mean_abs= 0.22 mean_signed= 0.0 max= 1
+S2 contiguous exact= 241 / 300 mean_abs= 0.21666666666666667 mean_signed= -0.043333333333333335 max= 2
+S2 distributed exact= 243 / 300 mean_abs= 0.20333333333333334 mean_signed= -0.03 max= 2
+S3 contiguous exact= 237 / 300 mean_abs= 0.21 mean_signed= 0.01 max= 1
+S3 distributed exact= 239 / 300 mean_abs= 0.20333333333333334 mean_signed= 0.016666666666666666 max= 1
+S5 contiguous exact= 230 / 280 mean_abs= 0.17857142857142858 mean_signed= 0.0 max= 1
+S5 distributed exact= 219 / 280 mean_abs= 0.21785714285714286 mean_signed= -0.010714285714285714 max= 1
+T1 contiguous exact= 225 / 265 mean_abs= 0.1509433962264151 mean_signed= -0.07547169811320754 max= 1
+T1 distributed exact= 213 / 265 mean_abs= 0.19622641509433963 mean_signed= -0.03018867924528302 max= 1
+
+Saved: experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/effect-audit.json
