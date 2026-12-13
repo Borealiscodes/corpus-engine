@@ -1,0 +1,4244 @@
+[
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.016644961342152032,
+    "combination": "I",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 52.90128945982327,
+      "lower": 52.90128945982327,
+      "upper": 52.90128945982328,
+      "energy": 0.018903130910626783,
+      "energy_lower": 0.018903130910626776,
+      "frank_wolfe_gap": 6.938893903907228e-18,
+      "relative_width": 2.6862964703336136e-16,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 52.99957644711433
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 535.7822770835584,
+          "lower": 535.7822770835584,
+          "upper": 535.7824099826787,
+          "energy": 0.0018664297845821505,
+          "energy_lower": 0.001866429321620187,
+          "frank_wolfe_gap": 4.629619634703708e-10,
+          "relative_width": 2.4804687653031425e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 788,
+          "effective_support": 694.5969385985995
+        },
+        "union": {
+          "population": 916,
+          "estimate": 588.6541717447783,
+          "lower": 588.6541717447783,
+          "upper": 588.6543333569167,
+          "energy": 0.0016987903050716307,
+          "energy_lower": 0.0016987898386771469,
+          "frank_wolfe_gap": 4.663944837973721e-10,
+          "relative_width": 2.745451339181494e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 841,
+          "effective_support": 743.5382328700393
+        },
+        "enrichment": {
+          "estimate": 52.871894661219926,
+          "lower": 52.871761762099595,
+          "upper": 52.87205627335834,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 822.3077621418097,
+          "lower": 822.3077621418097,
+          "upper": 822.3083564630042,
+          "energy": 0.0012160897002788437,
+          "energy_lower": 0.0012160888213532221,
+          "frank_wolfe_gap": 8.789256215196994e-10,
+          "relative_width": 7.22747883303832e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1181,
+          "effective_support": 1050.6273410103033
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 875.1461641732591,
+          "lower": 875.1461641732591,
+          "upper": 875.1467969020337,
+          "energy": 0.0011426662664341207,
+          "energy_lower": 0.001142665440289491,
+          "frank_wolfe_gap": 8.261446297029573e-10,
+          "relative_width": 7.229978265104317e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1234,
+          "effective_support": 1099.9230166985765
+        },
+        "enrichment": {
+          "estimate": 52.83840203144939,
+          "lower": 52.83780771025488,
+          "upper": 52.83903476022397,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.016644961342152032,
+    "combination": "T",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 52.192435458556375,
+      "lower": 52.192435458556375,
+      "upper": 52.192435458556375,
+      "energy": 0.0191598646664813,
+      "energy_lower": 0.0191598646664813,
+      "frank_wolfe_gap": 0.0,
+      "relative_width": 0.0,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 52.99254646913122
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 535.7822770835584,
+          "lower": 535.7822770835584,
+          "upper": 535.7824099826787,
+          "energy": 0.0018664297845821505,
+          "energy_lower": 0.001866429321620187,
+          "frank_wolfe_gap": 4.629619634703708e-10,
+          "relative_width": 2.4804687653031425e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 788,
+          "effective_support": 694.5969385985995
+        },
+        "union": {
+          "population": 916,
+          "estimate": 587.9493522773324,
+          "lower": 587.9493522773324,
+          "upper": 587.9495137348601,
+          "energy": 0.0017008267738141934,
+          "energy_lower": 0.001700826306748094,
+          "frank_wolfe_gap": 4.670660993383313e-10,
+          "relative_width": 2.7461128598759404e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 841,
+          "effective_support": 743.9808091583591
+        },
+        "enrichment": {
+          "estimate": 52.16707519377405,
+          "lower": 52.16694229465372,
+          "upper": 52.16723665130178,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 822.3077621418097,
+          "lower": 822.3077621418097,
+          "upper": 822.3083564630042,
+          "energy": 0.0012160897002788437,
+          "energy_lower": 0.0012160888213532221,
+          "frank_wolfe_gap": 8.789256215196994e-10,
+          "relative_width": 7.22747883303832e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1181,
+          "effective_support": 1050.6273410103033
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 874.4628549174711,
+          "lower": 874.4628549174711,
+          "upper": 874.4634870684557,
+          "energy": 0.0011435591510566526,
+          "energy_lower": 0.0011435583243760033,
+          "frank_wolfe_gap": 8.266806492823742e-10,
+          "relative_width": 7.22902043337949e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1234,
+          "effective_support": 1100.350758810244
+        },
+        "enrichment": {
+          "estimate": 52.15509277566139,
+          "lower": 52.154498454466875,
+          "upper": 52.15572492664603,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.016644961342152032,
+    "combination": "O",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 52.939024748733864,
+      "lower": 52.939024748733864,
+      "upper": 52.939024748733885,
+      "energy": 0.018889656633198873,
+      "energy_lower": 0.018889656633198866,
+      "frank_wolfe_gap": 6.938893903907228e-18,
+      "relative_width": 4.0265724905166157e-16,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 52.999887207632895
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 535.7822770835584,
+          "lower": 535.7822770835584,
+          "upper": 535.7824099826787,
+          "energy": 0.0018664297845821505,
+          "energy_lower": 0.001866429321620187,
+          "frank_wolfe_gap": 4.629619634703708e-10,
+          "relative_width": 2.4804687653031425e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 788,
+          "effective_support": 694.5969385985995
+        },
+        "union": {
+          "population": 916,
+          "estimate": 588.7034990441405,
+          "lower": 588.7034990441405,
+          "upper": 588.7036606635997,
+          "energy": 0.0016986479639133601,
+          "energy_lower": 0.0016986474975759075,
+          "frank_wolfe_gap": 4.663374525946951e-10,
+          "relative_width": 2.7453456542976054e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 841,
+          "effective_support": 743.5125569848012
+        },
+        "enrichment": {
+          "estimate": 52.9212219605821,
+          "lower": 52.92108906146177,
+          "upper": 52.92138358004138,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 822.3077621418097,
+          "lower": 822.3077621418097,
+          "upper": 822.3083564630042,
+          "energy": 0.0012160897002788437,
+          "energy_lower": 0.0012160888213532221,
+          "frank_wolfe_gap": 8.789256215196994e-10,
+          "relative_width": 7.22747883303832e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1181,
+          "effective_support": 1050.6273410103033
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 875.2121482520789,
+          "lower": 875.2121482520789,
+          "upper": 875.2127808392266,
+          "energy": 0.0011425801184285888,
+          "energy_lower": 0.001142579292593416,
+          "frank_wolfe_gap": 8.258351728157587e-10,
+          "relative_width": 7.227814981585347e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1234,
+          "effective_support": 1099.8982997934302
+        },
+        "enrichment": {
+          "estimate": 52.90438611026923,
+          "lower": 52.90379178907472,
+          "upper": 52.90501869741695,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.016644961342152032,
+    "combination": "IT",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 52.67420981410988,
+      "lower": 52.67420981410988,
+      "upper": 52.6742098141099,
+      "energy": 0.018984622712501124,
+      "energy_lower": 0.018984622712501117,
+      "frank_wolfe_gap": 6.938893903907228e-18,
+      "relative_width": 4.0468157278541645e-16,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 52.99760446675572
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 535.7822770835584,
+          "lower": 535.7822770835584,
+          "upper": 535.7824099826787,
+          "energy": 0.0018664297845821505,
+          "energy_lower": 0.001866429321620187,
+          "frank_wolfe_gap": 4.629619634703708e-10,
+          "relative_width": 2.4804687653031425e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 788,
+          "effective_support": 694.5969385985995
+        },
+        "union": {
+          "population": 916,
+          "estimate": 588.4129964474417,
+          "lower": 588.4129964474417,
+          "upper": 588.413158006013,
+          "energy": 0.0016994865953633336,
+          "energy_lower": 0.0016994861287411608,
+          "frank_wolfe_gap": 4.666221727588071e-10,
+          "relative_width": 2.7456662615712106e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 841,
+          "effective_support": 743.6838362135537
+        },
+        "enrichment": {
+          "estimate": 52.63071936388337,
+          "lower": 52.63058646476304,
+          "upper": 52.630880922454594,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 822.3077621418097,
+          "lower": 822.3077621418097,
+          "upper": 822.3083564630042,
+          "energy": 0.0012160897002788437,
+          "energy_lower": 0.0012160888213532221,
+          "frank_wolfe_gap": 8.789256215196994e-10,
+          "relative_width": 7.22747883303832e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1181,
+          "effective_support": 1050.6273410103033
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 874.8986753383563,
+          "lower": 874.8986753383563,
+          "upper": 874.8993078260302,
+          "energy": 0.0011429895005993264,
+          "energy_lower": 0.0011429886743022154,
+          "frank_wolfe_gap": 8.262971110291339e-10,
+          "relative_width": 7.229267705230253e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1234,
+          "effective_support": 1100.070405915626
+        },
+        "enrichment": {
+          "estimate": 52.59091319654658,
+          "lower": 52.59031887535207,
+          "upper": 52.59154568422048,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.016644961342152032,
+    "combination": "IO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 52.84252416800119,
+      "lower": 52.84252416800119,
+      "upper": 52.84252416800119,
+      "energy": 0.018924152767962405,
+      "energy_lower": 0.018924152767962405,
+      "frank_wolfe_gap": 0.0,
+      "relative_width": 0.0,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 52.999363877795346
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 535.7822770835584,
+          "lower": 535.7822770835584,
+          "upper": 535.7824099826787,
+          "energy": 0.0018664297845821505,
+          "energy_lower": 0.001866429321620187,
+          "frank_wolfe_gap": 4.629619634703708e-10,
+          "relative_width": 2.4804687653031425e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 788,
+          "effective_support": 694.5969385985995
+        },
+        "union": {
+          "population": 916,
+          "estimate": 588.5916358448637,
+          "lower": 588.5916358448637,
+          "upper": 588.5918164181877,
+          "energy": 0.0016989707958805788,
+          "energy_lower": 0.0016989702746555205,
+          "frank_wolfe_gap": 5.212250583398748e-10,
+          "relative_width": 3.0678880394601876e-07,
+          "iterations": 140,
+          "status": "certified",
+          "certified": true,
+          "support": 841,
+          "effective_support": 743.5762197552682
+        },
+        "enrichment": {
+          "estimate": 52.80935876130536,
+          "lower": 52.80922586218503,
+          "upper": 52.809539334629335,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 822.3077621418097,
+          "lower": 822.3077621418097,
+          "upper": 822.3083564630042,
+          "energy": 0.0012160897002788437,
+          "energy_lower": 0.0012160888213532221,
+          "frank_wolfe_gap": 8.789256215196994e-10,
+          "relative_width": 7.22747883303832e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1181,
+          "effective_support": 1050.6273410103033
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 875.0892622521277,
+          "lower": 875.0892622521277,
+          "upper": 875.089680319726,
+          "energy": 0.0011427405673181297,
+          "energy_lower": 0.0011427400213823071,
+          "frank_wolfe_gap": 5.459358225906596e-10,
+          "relative_width": 4.777428044303633e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 1234,
+          "effective_support": 1099.9626076690636
+        },
+        "enrichment": {
+          "estimate": 52.78150011031801,
+          "lower": 52.780905789123494,
+          "upper": 52.78191817791628,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.016644961342152032,
+    "combination": "TO",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 52.866281773991105,
+      "lower": 52.866281773991105,
+      "upper": 52.866281773991105,
+      "energy": 0.01891564843306183,
+      "energy_lower": 0.01891564843306183,
+      "frank_wolfe_gap": 0.0,
+      "relative_width": 0.0,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 52.9997202824868
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 535.7822770835584,
+          "lower": 535.7822770835584,
+          "upper": 535.7824099826787,
+          "energy": 0.0018664297845821505,
+          "energy_lower": 0.001866429321620187,
+          "frank_wolfe_gap": 4.629619634703708e-10,
+          "relative_width": 2.4804687653031425e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 788,
+          "effective_support": 694.5969385985995
+        },
+        "union": {
+          "population": 916,
+          "estimate": 588.6222485783613,
+          "lower": 588.6222485783613,
+          "upper": 588.622410178342,
+          "energy": 0.0016988824367668686,
+          "energy_lower": 0.0016988819703568846,
+          "frank_wolfe_gap": 4.664099839853109e-10,
+          "relative_width": 2.7453936887253325e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 841,
+          "effective_support": 743.5607866699643
+        },
+        "enrichment": {
+          "estimate": 52.83997149480297,
+          "lower": 52.839838595682636,
+          "upper": 52.840133094783596,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 822.3077621418097,
+          "lower": 822.3077621418097,
+          "upper": 822.3083564630042,
+          "energy": 0.0012160897002788437,
+          "energy_lower": 0.0012160888213532221,
+          "frank_wolfe_gap": 8.789256215196994e-10,
+          "relative_width": 7.22747883303832e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1181,
+          "effective_support": 1050.6273410103033
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 875.1259769677897,
+          "lower": 875.1259769677897,
+          "upper": 875.1266095114461,
+          "energy": 0.0011426926251976708,
+          "energy_lower": 0.001142691799256643,
+          "frank_wolfe_gap": 8.259410278106671e-10,
+          "relative_width": 7.228029712446202e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1234,
+          "effective_support": 1099.9467629418634
+        },
+        "enrichment": {
+          "estimate": 52.81821482598002,
+          "lower": 52.81762050478551,
+          "upper": 52.81884736963639,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.016644961342152032,
+    "combination": "ITO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 52.70753406935824,
+      "lower": 52.70753406935824,
+      "upper": 52.707534069358275,
+      "energy": 0.0189726197147469,
+      "energy_lower": 0.018972619714746886,
+      "frank_wolfe_gap": 1.3877787807814457e-17,
+      "relative_width": 6.740428558326137e-16,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 52.99782922432548
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 535.7822770835584,
+          "lower": 535.7822770835584,
+          "upper": 535.7824099826787,
+          "energy": 0.0018664297845821505,
+          "energy_lower": 0.001866429321620187,
+          "frank_wolfe_gap": 4.629619634703708e-10,
+          "relative_width": 2.4804687653031425e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 788,
+          "effective_support": 694.5969385985995
+        },
+        "union": {
+          "population": 916,
+          "estimate": 588.4476739793632,
+          "lower": 588.4476739793632,
+          "upper": 588.4478538103826,
+          "energy": 0.001699386443721536,
+          "energy_lower": 0.001699385924385125,
+          "frank_wolfe_gap": 5.193364111151511e-10,
+          "relative_width": 3.0560239654426816e-07,
+          "iterations": 140,
+          "status": "certified",
+          "certified": true,
+          "support": 841,
+          "effective_support": 743.6625937339473
+        },
+        "enrichment": {
+          "estimate": 52.66539689580486,
+          "lower": 52.66526399668453,
+          "upper": 52.66557672682427,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 822.3077621418097,
+          "lower": 822.3077621418097,
+          "upper": 822.3083564630042,
+          "energy": 0.0012160897002788437,
+          "energy_lower": 0.0012160888213532221,
+          "frank_wolfe_gap": 8.789256215196994e-10,
+          "relative_width": 7.22747883303832e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1181,
+          "effective_support": 1050.6273410103033
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 874.9357406856805,
+          "lower": 874.9357406856805,
+          "upper": 874.9361574284223,
+          "energy": 0.001142941079554377,
+          "energy_lower": 0.0011429405351576283,
+          "frank_wolfe_gap": 5.443967486008783e-10,
+          "relative_width": 4.7631239931292767e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 1234,
+          "effective_support": 1100.0504902419323
+        },
+        "enrichment": {
+          "estimate": 52.62797854387077,
+          "lower": 52.627384222676255,
+          "upper": 52.62839528661266,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.052635989406653656,
+    "combination": "I",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 29.229108752013822,
+      "lower": 29.229108752013822,
+      "upper": 29.229129809932836,
+      "energy": 0.034212469784290024,
+      "energy_lower": 0.03421244513615911,
+      "frank_wolfe_gap": 2.4648130911297805e-08,
+      "relative_width": 7.204434179815751e-07,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 47.89311764625335
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 64.23597069791522,
+          "lower": 64.23597069791522,
+          "upper": 64.23599252624554,
+          "energy": 0.015567601596662026,
+          "energy_lower": 0.015567596306563177,
+          "frank_wolfe_gap": 5.290098848559355e-09,
+          "relative_width": 3.398147499169606e-07,
+          "iterations": 680,
+          "status": "certified",
+          "certified": true,
+          "support": 241,
+          "effective_support": 157.1962195425189
+        },
+        "union": {
+          "population": 916,
+          "estimate": 84.12567953330375,
+          "lower": 84.12567953330375,
+          "upper": 84.12574638975019,
+          "energy": 0.01188697678934194,
+          "energy_lower": 0.011886967342519046,
+          "frank_wolfe_gap": 9.446822893388607e-09,
+          "relative_width": 7.947210270224497e-07,
+          "iterations": 820,
+          "status": "certified",
+          "certified": true,
+          "support": 282,
+          "effective_support": 191.19511674499404
+        },
+        "enrichment": {
+          "estimate": 19.889708835388532,
+          "lower": 19.889687007058214,
+          "upper": 19.88977569183497,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 95.55420107534295,
+          "lower": 95.55420107534295,
+          "upper": 95.55425722412583,
+          "energy": 0.010465264622028665,
+          "energy_lower": 0.010465258472518552,
+          "frank_wolfe_gap": 6.149510112934964e-09,
+          "relative_width": 5.876118711377385e-07,
+          "iterations": 860,
+          "status": "certified",
+          "certified": true,
+          "support": 330,
+          "effective_support": 215.2364051622717
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 112.12833221775732,
+          "lower": 112.12833221775732,
+          "upper": 112.12842535150429,
+          "energy": 0.008918352571747553,
+          "energy_lower": 0.0089183451641737,
+          "frank_wolfe_gap": 7.407573852924454e-09,
+          "relative_width": 8.305995918267622e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 369,
+          "effective_support": 248.4531193808758
+        },
+        "enrichment": {
+          "estimate": 16.574131142414373,
+          "lower": 16.574074993631484,
+          "upper": 16.574224276161345,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.052635989406653656,
+    "combination": "T",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 15.086065959235976,
+      "lower": 15.086065959235976,
+      "upper": 15.086070378862486,
+      "energy": 0.06628633354130213,
+      "energy_lower": 0.06628631412200807,
+      "frank_wolfe_gap": 1.941929406168441e-08,
+      "relative_width": 2.929608369764237e-07,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 48,
+      "effective_support": 39.076283093760125
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 64.23597069791522,
+          "lower": 64.23597069791522,
+          "upper": 64.23599252624554,
+          "energy": 0.015567601596662026,
+          "energy_lower": 0.015567596306563177,
+          "frank_wolfe_gap": 5.290098848559355e-09,
+          "relative_width": 3.398147499169606e-07,
+          "iterations": 680,
+          "status": "certified",
+          "certified": true,
+          "support": 241,
+          "effective_support": 157.1962195425189
+        },
+        "union": {
+          "population": 916,
+          "estimate": 75.19996788971832,
+          "lower": 75.19996788971832,
+          "upper": 75.20003461348064,
+          "energy": 0.013297878018598523,
+          "energy_lower": 0.013297866219608578,
+          "frank_wolfe_gap": 1.1798989944800109e-08,
+          "relative_width": 8.872844522228006e-07,
+          "iterations": 620,
+          "status": "certified",
+          "certified": true,
+          "support": 285,
+          "effective_support": 190.4515446533203
+        },
+        "enrichment": {
+          "estimate": 10.963997191803102,
+          "lower": 10.963975363472784,
+          "upper": 10.964063915565418,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 95.55420107534295,
+          "lower": 95.55420107534295,
+          "upper": 95.55425722412583,
+          "energy": 0.010465264622028665,
+          "energy_lower": 0.010465258472518552,
+          "frank_wolfe_gap": 6.149510112934964e-09,
+          "relative_width": 5.876118711377385e-07,
+          "iterations": 860,
+          "status": "certified",
+          "certified": true,
+          "support": 330,
+          "effective_support": 215.2364051622717
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 105.80627580104031,
+          "lower": 105.80627580104031,
+          "upper": 105.80636134520176,
+          "energy": 0.009451235216712615,
+          "energy_lower": 0.009451227575414105,
+          "frank_wolfe_gap": 7.641298510607797e-09,
+          "relative_width": 8.084979912847096e-07,
+          "iterations": 960,
+          "status": "certified",
+          "certified": true,
+          "support": 372,
+          "effective_support": 246.38582499212166
+        },
+        "enrichment": {
+          "estimate": 10.25207472569737,
+          "lower": 10.25201857691448,
+          "upper": 10.25216026985882,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.052635989406653656,
+    "combination": "O",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 29.524522817668114,
+      "lower": 29.524522817668114,
+      "upper": 29.524543183301034,
+      "energy": 0.033870149440707584,
+      "energy_lower": 0.033870126077533896,
+      "frank_wolfe_gap": 2.3363173687340755e-08,
+      "relative_width": 6.897870304724698e-07,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 49.21392360141828
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 64.23597069791522,
+          "lower": 64.23597069791522,
+          "upper": 64.23599252624554,
+          "energy": 0.015567601596662026,
+          "energy_lower": 0.015567596306563177,
+          "frank_wolfe_gap": 5.290098848559355e-09,
+          "relative_width": 3.398147499169606e-07,
+          "iterations": 680,
+          "status": "certified",
+          "certified": true,
+          "support": 241,
+          "effective_support": 157.1962195425189
+        },
+        "union": {
+          "population": 916,
+          "estimate": 85.19876076270776,
+          "lower": 85.19876076270776,
+          "upper": 85.19882587448019,
+          "energy": 0.011737259920777024,
+          "energy_lower": 0.011737250950773166,
+          "frank_wolfe_gap": 8.97000385774449e-09,
+          "relative_width": 7.642337968998919e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 285,
+          "effective_support": 195.06374498451308
+        },
+        "enrichment": {
+          "estimate": 20.962790064792543,
+          "lower": 20.962768236462225,
+          "upper": 20.96285517656497,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 95.55420107534295,
+          "lower": 95.55420107534295,
+          "upper": 95.55425722412583,
+          "energy": 0.010465264622028665,
+          "energy_lower": 0.010465258472518552,
+          "frank_wolfe_gap": 6.149510112934964e-09,
+          "relative_width": 5.876118711377385e-07,
+          "iterations": 860,
+          "status": "certified",
+          "certified": true,
+          "support": 330,
+          "effective_support": 215.2364051622717
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 113.37498366125128,
+          "lower": 113.37498366125128,
+          "upper": 113.37507804340198,
+          "energy": 0.008820287930429709,
+          "energy_lower": 0.008820280587742417,
+          "frank_wolfe_gap": 7.342687291522765e-09,
+          "relative_width": 8.3247774472411e-07,
+          "iterations": 760,
+          "status": "certified",
+          "certified": true,
+          "support": 371,
+          "effective_support": 252.8010788140159
+        },
+        "enrichment": {
+          "estimate": 17.820782585908333,
+          "lower": 17.820726437125444,
+          "upper": 17.82087696805904,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.052635989406653656,
+    "combination": "IT",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 21.492155165395,
+      "lower": 21.492155165395,
+      "upper": 21.492155200776377,
+      "energy": 0.046528605079593055,
+      "energy_lower": 0.04652860500299552,
+      "frank_wolfe_gap": 7.659753387123658e-11,
+      "relative_width": 1.6462460734584461e-09,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 43.83724460301852
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 64.23597069791522,
+          "lower": 64.23597069791522,
+          "upper": 64.23599252624554,
+          "energy": 0.015567601596662026,
+          "energy_lower": 0.015567596306563177,
+          "frank_wolfe_gap": 5.290098848559355e-09,
+          "relative_width": 3.398147499169606e-07,
+          "iterations": 680,
+          "status": "certified",
+          "certified": true,
+          "support": 241,
+          "effective_support": 157.1962195425189
+        },
+        "union": {
+          "population": 916,
+          "estimate": 77.53304109501337,
+          "lower": 77.53304109501337,
+          "upper": 77.53311498435218,
+          "energy": 0.01289772703194427,
+          "energy_lower": 0.012897714740363794,
+          "frank_wolfe_gap": 1.2291580475665143e-08,
+          "relative_width": 9.530045225096685e-07,
+          "iterations": 680,
+          "status": "certified",
+          "certified": true,
+          "support": 281,
+          "effective_support": 191.19589062042348
+        },
+        "enrichment": {
+          "estimate": 13.297070397098153,
+          "lower": 13.297048568767835,
+          "upper": 13.29714428643696,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 95.55420107534295,
+          "lower": 95.55420107534295,
+          "upper": 95.55425722412583,
+          "energy": 0.010465264622028665,
+          "energy_lower": 0.010465258472518552,
+          "frank_wolfe_gap": 6.149510112934964e-09,
+          "relative_width": 5.876118711377385e-07,
+          "iterations": 860,
+          "status": "certified",
+          "certified": true,
+          "support": 330,
+          "effective_support": 215.2364051622717
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 106.55774487881908,
+          "lower": 106.55774487881908,
+          "upper": 106.55784840559532,
+          "energy": 0.00938458298960092,
+          "energy_lower": 0.009384573871965401,
+          "frank_wolfe_gap": 9.117635518113287e-09,
+          "relative_width": 9.715556233006882e-07,
+          "iterations": 900,
+          "status": "certified",
+          "certified": true,
+          "support": 369,
+          "effective_support": 246.31466577390782
+        },
+        "enrichment": {
+          "estimate": 11.003543803476134,
+          "lower": 11.003487654693245,
+          "upper": 11.003647330252377,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.052635989406653656,
+    "combination": "IO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 25.90309265635501,
+      "lower": 25.90309265635501,
+      "upper": 25.903092657390534,
+      "energy": 0.03860542882915805,
+      "energy_lower": 0.03860542882761473,
+      "frank_wolfe_gap": 1.5433210265314301e-12,
+      "relative_width": 3.997683522012357e-11,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 47.46011454854642
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 64.23597069791522,
+          "lower": 64.23597069791522,
+          "upper": 64.23599252624554,
+          "energy": 0.015567601596662026,
+          "energy_lower": 0.015567596306563177,
+          "frank_wolfe_gap": 5.290098848559355e-09,
+          "relative_width": 3.398147499169606e-07,
+          "iterations": 680,
+          "status": "certified",
+          "certified": true,
+          "support": 241,
+          "effective_support": 157.1962195425189
+        },
+        "union": {
+          "population": 916,
+          "estimate": 81.43272973048671,
+          "lower": 81.43272973048671,
+          "upper": 81.43280507780575,
+          "energy": 0.01228007464946396,
+          "energy_lower": 0.012280063287081176,
+          "frank_wolfe_gap": 1.136238278465207e-08,
+          "relative_width": 9.252707024484229e-07,
+          "iterations": 660,
+          "status": "certified",
+          "certified": true,
+          "support": 284,
+          "effective_support": 194.56197381649753
+        },
+        "enrichment": {
+          "estimate": 17.196759032571492,
+          "lower": 17.196737204241174,
+          "upper": 17.196834379890532,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 95.55420107534295,
+          "lower": 95.55420107534295,
+          "upper": 95.55425722412583,
+          "energy": 0.010465264622028665,
+          "energy_lower": 0.010465258472518552,
+          "frank_wolfe_gap": 6.149510112934964e-09,
+          "relative_width": 5.876118711377385e-07,
+          "iterations": 860,
+          "status": "certified",
+          "certified": true,
+          "support": 330,
+          "effective_support": 215.2364051622717
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 109.67293149702112,
+          "lower": 109.67293149702112,
+          "upper": 109.67299961875653,
+          "energy": 0.00911802015638801,
+          "energy_lower": 0.009118014492866826,
+          "frank_wolfe_gap": 5.6635211832800625e-09,
+          "relative_width": 6.211353565558881e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 371,
+          "effective_support": 250.63631672012275
+        },
+        "enrichment": {
+          "estimate": 14.11873042167818,
+          "lower": 14.11867427289529,
+          "upper": 14.11879854341359,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.052635989406653656,
+    "combination": "TO",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 25.131479496777366,
+      "lower": 25.131479496777366,
+      "upper": 25.131479497235727,
+      "energy": 0.03979073337597299,
+      "energy_lower": 0.039790733375247266,
+      "frank_wolfe_gap": 7.257250356218492e-13,
+      "relative_width": 1.8238498881714474e-11,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 52,
+      "effective_support": 47.29149978901249
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 64.23597069791522,
+          "lower": 64.23597069791522,
+          "upper": 64.23599252624554,
+          "energy": 0.015567601596662026,
+          "energy_lower": 0.015567596306563177,
+          "frank_wolfe_gap": 5.290098848559355e-09,
+          "relative_width": 3.398147499169606e-07,
+          "iterations": 680,
+          "status": "certified",
+          "certified": true,
+          "support": 241,
+          "effective_support": 157.1962195425189
+        },
+        "union": {
+          "population": 916,
+          "estimate": 81.19111267395272,
+          "lower": 81.19111267395272,
+          "upper": 81.19116307795863,
+          "energy": 0.012316618987792422,
+          "energy_lower": 0.012316611341554668,
+          "frank_wolfe_gap": 7.646237754066476e-09,
+          "relative_width": 6.208069363551304e-07,
+          "iterations": 700,
+          "status": "certified",
+          "certified": true,
+          "support": 284,
+          "effective_support": 195.52528849696878
+        },
+        "enrichment": {
+          "estimate": 16.955141976037496,
+          "lower": 16.955120147707177,
+          "upper": 16.955192380043414,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 95.55420107534295,
+          "lower": 95.55420107534295,
+          "upper": 95.55425722412583,
+          "energy": 0.010465264622028665,
+          "energy_lower": 0.010465258472518552,
+          "frank_wolfe_gap": 6.149510112934964e-09,
+          "relative_width": 5.876118711377385e-07,
+          "iterations": 860,
+          "status": "certified",
+          "certified": true,
+          "support": 330,
+          "effective_support": 215.2364051622717
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 109.85242291381722,
+          "lower": 109.85242291381722,
+          "upper": 109.85252724046127,
+          "energy": 0.009103121929177041,
+          "energy_lower": 0.009103113283967094,
+          "frank_wolfe_gap": 8.645209947227839e-09,
+          "relative_width": 9.496981612401201e-07,
+          "iterations": 940,
+          "status": "certified",
+          "certified": true,
+          "support": 372,
+          "effective_support": 251.822053768792
+        },
+        "enrichment": {
+          "estimate": 14.298221838474277,
+          "lower": 14.298165689691388,
+          "upper": 14.298326165118326,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.052635989406653656,
+    "combination": "ITO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 22.526496279591193,
+      "lower": 22.526496279591193,
+      "upper": 22.52649630826297,
+      "energy": 0.04439216767615971,
+      "energy_lower": 0.04439216761965725,
+      "frank_wolfe_gap": 5.650245549215782e-11,
+      "relative_width": 1.272802369483611e-09,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 45.47068552272965
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 64.23597069791522,
+          "lower": 64.23597069791522,
+          "upper": 64.23599252624554,
+          "energy": 0.015567601596662026,
+          "energy_lower": 0.015567596306563177,
+          "frank_wolfe_gap": 5.290098848559355e-09,
+          "relative_width": 3.398147499169606e-07,
+          "iterations": 680,
+          "status": "certified",
+          "certified": true,
+          "support": 241,
+          "effective_support": 157.1962195425189
+        },
+        "union": {
+          "population": 916,
+          "estimate": 78.52807792186407,
+          "lower": 78.52807792186407,
+          "upper": 78.52811121913072,
+          "energy": 0.012734298692437198,
+          "energy_lower": 0.012734293292876038,
+          "frank_wolfe_gap": 5.399561159302735e-09,
+          "relative_width": 4.2401733921543197e-07,
+          "iterations": 620,
+          "status": "certified",
+          "certified": true,
+          "support": 283,
+          "effective_support": 193.80530371349204
+        },
+        "enrichment": {
+          "estimate": 14.292107223948847,
+          "lower": 14.292085395618528,
+          "upper": 14.2921405212155,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 95.55420107534295,
+          "lower": 95.55420107534295,
+          "upper": 95.55425722412583,
+          "energy": 0.010465264622028665,
+          "energy_lower": 0.010465258472518552,
+          "frank_wolfe_gap": 6.149510112934964e-09,
+          "relative_width": 5.876118711377385e-07,
+          "iterations": 860,
+          "status": "certified",
+          "certified": true,
+          "support": 330,
+          "effective_support": 215.2364051622717
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 107.25607959784685,
+          "lower": 107.25607959784685,
+          "upper": 107.25618193777785,
+          "energy": 0.009323480811059543,
+          "energy_lower": 0.009323471914934716,
+          "frank_wolfe_gap": 8.896124826379692e-09,
+          "relative_width": 9.54164382923567e-07,
+          "iterations": 620,
+          "status": "certified",
+          "certified": true,
+          "support": 368,
+          "effective_support": 249.02677230544518
+        },
+        "enrichment": {
+          "estimate": 11.701878522503904,
+          "lower": 11.701822373721015,
+          "upper": 11.701980862434908,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10159319887781793,
+    "combination": "I",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 40.421202689264426,
+      "lower": 40.421202689264426,
+      "upper": 40.42120271382991,
+      "energy": 0.024739491491320535,
+      "energy_lower": 0.024739491476285416,
+      "frank_wolfe_gap": 1.503511898315324e-11,
+      "relative_width": 6.07737667057294e-10,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 51.87743093840197
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 604.2500918392667,
+          "lower": 604.2500918392667,
+          "upper": 604.2503117107177,
+          "energy": 0.0016549438941020544,
+          "energy_lower": 0.0016549432919097042,
+          "frank_wolfe_gap": 6.021923502387561e-10,
+          "relative_width": 3.6387491533413663e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 859,
+          "effective_support": 806.8305713886442
+        },
+        "union": {
+          "population": 916,
+          "estimate": 639.0224893041471,
+          "lower": 639.0224893041471,
+          "upper": 639.0227151043085,
+          "energy": 0.0015648901513449602,
+          "energy_lower": 0.0015648895983873885,
+          "frank_wolfe_gap": 5.529575716582691e-10,
+          "relative_width": 3.533524487284636e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 912,
+          "effective_support": 858.3988641282785
+        },
+        "enrichment": {
+          "estimate": 34.77239746488044,
+          "lower": 34.77217759342943,
+          "upper": 34.77262326504183,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 800.6423839245208,
+          "lower": 800.6423839245208,
+          "upper": 800.6429252476827,
+          "energy": 0.0012489970804421882,
+          "energy_lower": 0.0012489962359820332,
+          "frank_wolfe_gap": 8.444601550146313e-10,
+          "relative_width": 6.761110487677958e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1284,
+          "effective_support": 1166.5306680766168
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 830.2902208469413,
+          "lower": 830.2902208469413,
+          "upper": 830.2907690173757,
+          "energy": 0.001204398142832449,
+          "energy_lower": 0.0012043973476707083,
+          "frank_wolfe_gap": 7.951617407055134e-10,
+          "relative_width": 6.602154531461174e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1337,
+          "effective_support": 1216.8079119767863
+        },
+        "enrichment": {
+          "estimate": 29.647836922420538,
+          "lower": 29.647295599258655,
+          "upper": 29.648385092854937,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10159319887781793,
+    "combination": "T",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 22.21708406798845,
+      "lower": 22.21708406798845,
+      "upper": 22.217084084274518,
+      "energy": 0.045010407168637086,
+      "energy_lower": 0.045010407135642534,
+      "frank_wolfe_gap": 3.2994551535381333e-11,
+      "relative_width": 7.330426140594418e-10,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 45.05180898079375
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 604.2500918392667,
+          "lower": 604.2500918392667,
+          "upper": 604.2503117107177,
+          "energy": 0.0016549438941020544,
+          "energy_lower": 0.0016549432919097042,
+          "frank_wolfe_gap": 6.021923502387561e-10,
+          "relative_width": 3.6387491533413663e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 859,
+          "effective_support": 806.8305713886442
+        },
+        "union": {
+          "population": 916,
+          "estimate": 623.1894965560015,
+          "lower": 623.1894965560015,
+          "upper": 623.189707759181,
+          "energy": 0.0016046483541946818,
+          "energy_lower": 0.0016046478103685718,
+          "frank_wolfe_gap": 5.438261100124131e-10,
+          "relative_width": 3.389068344823932e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 912,
+          "effective_support": 844.5306481310333
+        },
+        "enrichment": {
+          "estimate": 18.93940471673477,
+          "lower": 18.939184845283762,
+          "upper": 18.93961591991433,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 800.6423839245208,
+          "lower": 800.6423839245208,
+          "upper": 800.6429252476827,
+          "energy": 0.0012489970804421882,
+          "energy_lower": 0.0012489962359820332,
+          "frank_wolfe_gap": 8.444601550146313e-10,
+          "relative_width": 6.761110487677958e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1284,
+          "effective_support": 1166.5306680766168
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 818.3188270156242,
+          "lower": 818.3188270156242,
+          "upper": 818.3190554878973,
+          "energy": 0.0012220175889719655,
+          "energy_lower": 0.0012220172477882493,
+          "frank_wolfe_gap": 3.4118371626187805e-10,
+          "relative_width": 2.791971364341225e-07,
+          "iterations": 180,
+          "status": "certified",
+          "certified": true,
+          "support": 1336,
+          "effective_support": 1205.4086555838035
+        },
+        "enrichment": {
+          "estimate": 17.67644309110335,
+          "lower": 17.67590176794147,
+          "upper": 17.676671563376544,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10159319887781793,
+    "combination": "O",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 38.68578814839269,
+      "lower": 38.68578814839269,
+      "upper": 38.685788288565185,
+      "energy": 0.025849285948735357,
+      "energy_lower": 0.02584928585507412,
+      "frank_wolfe_gap": 9.36612384871971e-11,
+      "relative_width": 3.6233589269288692e-09,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 51.596178750541625
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 604.2500918392667,
+          "lower": 604.2500918392667,
+          "upper": 604.2503117107177,
+          "energy": 0.0016549438941020544,
+          "energy_lower": 0.0016549432919097042,
+          "frank_wolfe_gap": 6.021923502387561e-10,
+          "relative_width": 3.6387491533413663e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 859,
+          "effective_support": 806.8305713886442
+        },
+        "union": {
+          "population": 916,
+          "estimate": 637.5339187178043,
+          "lower": 637.5339187178043,
+          "upper": 637.5341432071062,
+          "energy": 0.0015685439952923294,
+          "energy_lower": 0.0015685434429747003,
+          "frank_wolfe_gap": 5.523176291322152e-10,
+          "relative_width": 3.5212134650208854e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 912,
+          "effective_support": 857.9487570633881
+        },
+        "enrichment": {
+          "estimate": 33.28382687853764,
+          "lower": 33.28360700708663,
+          "upper": 33.28405136783954,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 800.6423839245208,
+          "lower": 800.6423839245208,
+          "upper": 800.6429252476827,
+          "energy": 0.0012489970804421882,
+          "energy_lower": 0.0012489962359820332,
+          "frank_wolfe_gap": 8.444601550146313e-10,
+          "relative_width": 6.761110487677958e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1284,
+          "effective_support": 1166.5306680766168
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 829.2411306172881,
+          "lower": 829.2411306172881,
+          "upper": 829.2416696040151,
+          "energy": 0.0012059218520137787,
+          "energy_lower": 0.001205921068194181,
+          "frank_wolfe_gap": 7.838195977688533e-10,
+          "relative_width": 6.499758719760857e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 1337,
+          "effective_support": 1216.6944893023092
+        },
+        "enrichment": {
+          "estimate": 28.59874669276735,
+          "lower": 28.598205369605466,
+          "upper": 28.5992856794943,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10159319887781793,
+    "combination": "IT",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 35.46811428932512,
+      "lower": 35.46811428932512,
+      "upper": 35.46811447620421,
+      "energy": 0.028194337929630817,
+      "energy_lower": 0.028194337781076766,
+      "frank_wolfe_gap": 1.4855405100488994e-10,
+      "relative_width": 5.268932064645509e-09,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 51.14749054874784
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 604.2500918392667,
+          "lower": 604.2500918392667,
+          "upper": 604.2503117107177,
+          "energy": 0.0016549438941020544,
+          "energy_lower": 0.0016549432919097042,
+          "frank_wolfe_gap": 6.021923502387561e-10,
+          "relative_width": 3.6387491533413663e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 859,
+          "effective_support": 806.8305713886442
+        },
+        "union": {
+          "population": 916,
+          "estimate": 634.6776100592624,
+          "lower": 634.6776100592624,
+          "upper": 634.6778253594081,
+          "energy": 0.0015756030843858285,
+          "energy_lower": 0.0015756025498979986,
+          "frank_wolfe_gap": 5.344878298632616e-10,
+          "relative_width": 3.3922757358489185e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 912,
+          "effective_support": 856.7206814594017
+        },
+        "enrichment": {
+          "estimate": 30.427518219995704,
+          "lower": 30.427298348544696,
+          "upper": 30.427733520141373,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 800.6423839245208,
+          "lower": 800.6423839245208,
+          "upper": 800.6429252476827,
+          "energy": 0.0012489970804421882,
+          "energy_lower": 0.0012489962359820332,
+          "frank_wolfe_gap": 8.444601550146313e-10,
+          "relative_width": 6.761110487677958e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1284,
+          "effective_support": 1166.5306680766168
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 827.3956096668278,
+          "lower": 827.3956096668278,
+          "upper": 827.3961578428768,
+          "energy": 0.0012086116826298798,
+          "energy_lower": 0.0012086108818865227,
+          "frank_wolfe_gap": 8.007433570378364e-10,
+          "relative_width": 6.62531977021059e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 1337,
+          "effective_support": 1216.2441781232721
+        },
+        "enrichment": {
+          "estimate": 26.753225742306995,
+          "lower": 26.752684419145112,
+          "upper": 26.753773918356046,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10159319887781793,
+    "combination": "IO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 37.39468297255659,
+      "lower": 37.39468297255659,
+      "upper": 37.39468376126234,
+      "energy": 0.02674176969848589,
+      "energy_lower": 0.026741769134464872,
+      "frank_wolfe_gap": 5.640210173907256e-10,
+      "relative_width": 2.109138765816271e-08,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 51.246519234521664
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 604.2500918392667,
+          "lower": 604.2500918392667,
+          "upper": 604.2503117107177,
+          "energy": 0.0016549438941020544,
+          "energy_lower": 0.0016549432919097042,
+          "frank_wolfe_gap": 6.021923502387561e-10,
+          "relative_width": 3.6387491533413663e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 859,
+          "effective_support": 806.8305713886442
+        },
+        "union": {
+          "population": 916,
+          "estimate": 636.343037304833,
+          "lower": 636.343037304833,
+          "upper": 636.3436182617976,
+          "energy": 0.0015714794401387646,
+          "energy_lower": 0.001571478005439179,
+          "frank_wolfe_gap": 1.434699585696475e-09,
+          "relative_width": 9.129619253812083e-07,
+          "iterations": 120,
+          "status": "certified",
+          "certified": true,
+          "support": 912,
+          "effective_support": 857.3774034184956
+        },
+        "enrichment": {
+          "estimate": 32.092945465566345,
+          "lower": 32.092725594115336,
+          "upper": 32.093526422530886,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 800.6423839245208,
+          "lower": 800.6423839245208,
+          "upper": 800.6429252476827,
+          "energy": 0.0012489970804421882,
+          "energy_lower": 0.0012489962359820332,
+          "frank_wolfe_gap": 8.444601550146313e-10,
+          "relative_width": 6.761110487677958e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1284,
+          "effective_support": 1166.5306680766168
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 828.074863996747,
+          "lower": 828.074863996747,
+          "upper": 828.0755756018248,
+          "energy": 0.0012076202810618441,
+          "energy_lower": 0.0012076192432957883,
+          "frank_wolfe_gap": 1.037766055814876e-09,
+          "relative_width": 8.593487240023566e-07,
+          "iterations": 140,
+          "status": "certified",
+          "certified": true,
+          "support": 1337,
+          "effective_support": 1216.1241632298315
+        },
+        "enrichment": {
+          "estimate": 27.432480072226213,
+          "lower": 27.43193874906433,
+          "upper": 27.433191677303967,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10159319887781793,
+    "combination": "TO",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 36.300486265279744,
+      "lower": 36.300486265279744,
+      "upper": 36.30048644596697,
+      "energy": 0.027547840342746818,
+      "energy_lower": 0.02754784020562626,
+      "frank_wolfe_gap": 1.3712055796366585e-10,
+      "relative_width": 4.977542782351268e-09,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 51.2948853628618
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 604.2500918392667,
+          "lower": 604.2500918392667,
+          "upper": 604.2503117107177,
+          "energy": 0.0016549438941020544,
+          "energy_lower": 0.0016549432919097042,
+          "frank_wolfe_gap": 6.021923502387561e-10,
+          "relative_width": 3.6387491533413663e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 859,
+          "effective_support": 806.8305713886442
+        },
+        "union": {
+          "population": 916,
+          "estimate": 635.4428735699032,
+          "lower": 635.4428735699032,
+          "upper": 635.4430979311472,
+          "energy": 0.0015737055864393024,
+          "energy_lower": 0.001573705030797823,
+          "frank_wolfe_gap": 5.556414794417874e-10,
+          "relative_width": 3.530785430986407e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 912,
+          "effective_support": 857.1335334627548
+        },
+        "enrichment": {
+          "estimate": 31.19278173063651,
+          "lower": 31.192561859185503,
+          "upper": 31.193006091880534,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 800.6423839245208,
+          "lower": 800.6423839245208,
+          "upper": 800.6429252476827,
+          "energy": 0.0012489970804421882,
+          "energy_lower": 0.0012489962359820332,
+          "frank_wolfe_gap": 8.444601550146313e-10,
+          "relative_width": 6.761110487677958e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1284,
+          "effective_support": 1166.5306680766168
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 827.8171948214183,
+          "lower": 827.8171948214183,
+          "upper": 827.8177413133689,
+          "energy": 0.001207996169028267,
+          "energy_lower": 0.001207995371557822,
+          "frank_wolfe_gap": 7.974704451484127e-10,
+          "relative_width": 6.601601826793899e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 1337,
+          "effective_support": 1216.3711691135252
+        },
+        "enrichment": {
+          "estimate": 27.174810896897498,
+          "lower": 27.174269573735614,
+          "upper": 27.175357388848056,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10159319887781793,
+    "combination": "ITO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 35.16689571963648,
+      "lower": 35.16689571963648,
+      "upper": 35.16689657508414,
+      "energy": 0.02843583374467768,
+      "energy_lower": 0.02843583305296559,
+      "frank_wolfe_gap": 6.91712090383767e-10,
+      "relative_width": 2.4325367419285073e-08,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 50.86913059927608
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 604.2500918392667,
+          "lower": 604.2500918392667,
+          "upper": 604.2503117107177,
+          "energy": 0.0016549438941020544,
+          "energy_lower": 0.0016549432919097042,
+          "frank_wolfe_gap": 6.021923502387561e-10,
+          "relative_width": 3.6387491533413663e-07,
+          "iterations": 160,
+          "status": "certified",
+          "certified": true,
+          "support": 859,
+          "effective_support": 806.8305713886442
+        },
+        "union": {
+          "population": 916,
+          "estimate": 634.4119900149269,
+          "lower": 634.4119900149269,
+          "upper": 634.4122370577727,
+          "energy": 0.0015762627688932411,
+          "energy_lower": 0.0015762621550897591,
+          "frank_wolfe_gap": 6.138034819996863e-10,
+          "relative_width": 3.894044401330746e-07,
+          "iterations": 120,
+          "status": "certified",
+          "certified": true,
+          "support": 912,
+          "effective_support": 856.4297061515598
+        },
+        "enrichment": {
+          "estimate": 30.161898175660212,
+          "lower": 30.161678304209204,
+          "upper": 30.162145218505998,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 800.6423839245208,
+          "lower": 800.6423839245208,
+          "upper": 800.6429252476827,
+          "energy": 0.0012489970804421882,
+          "energy_lower": 0.0012489962359820332,
+          "frank_wolfe_gap": 8.444601550146313e-10,
+          "relative_width": 6.761110487677958e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 1284,
+          "effective_support": 1166.5306680766168
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 826.8270458885021,
+          "lower": 826.8270458885021,
+          "upper": 826.8276535578663,
+          "energy": 0.0012094427788406554,
+          "energy_lower": 0.001209441889971831,
+          "frank_wolfe_gap": 8.888688244647336e-10,
+          "relative_width": 7.349413244201189e-07,
+          "iterations": 140,
+          "status": "certified",
+          "certified": true,
+          "support": 1337,
+          "effective_support": 1215.6861486901464
+        },
+        "enrichment": {
+          "estimate": 26.184661963981284,
+          "lower": 26.1841206408194,
+          "upper": 26.185269633345456,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.3212659032363669,
+    "combination": "I",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 6.022111009863552,
+      "lower": 6.022111009863552,
+      "upper": 6.022116778169433,
+      "energy": 0.1660547270487227,
+      "energy_lower": 0.16605456799261437,
+      "frank_wolfe_gap": 1.5905610833977235e-07,
+      "relative_width": 9.578544585944928e-07,
+      "iterations": 80,
+      "status": "certified",
+      "certified": true,
+      "support": 39,
+      "effective_support": 27.54417902754133
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.41687239935168,
+          "lower": 19.41687239935168,
+          "upper": 19.416886371617665,
+          "energy": 0.0515016002285409,
+          "energy_lower": 0.05150156316832212,
+          "frank_wolfe_gap": 3.7060218782691834e-08,
+          "relative_width": 7.195940570969994e-07,
+          "iterations": 420,
+          "status": "certified",
+          "certified": true,
+          "support": 582,
+          "effective_support": 416.43148905547577
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.48056408284282,
+          "lower": 19.48056408284282,
+          "upper": 19.48057905173006,
+          "energy": 0.05133321580152461,
+          "energy_lower": 0.051333176357054464,
+          "frank_wolfe_gap": 3.94444701484753e-08,
+          "relative_width": 7.684011189515648e-07,
+          "iterations": 520,
+          "status": "certified",
+          "certified": true,
+          "support": 619,
+          "effective_support": 441.0944741249051
+        },
+        "enrichment": {
+          "estimate": 0.06369168349114318,
+          "lower": 0.0636777112251572,
+          "upper": 0.06370665237838224,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.594159385116082,
+          "lower": 19.594159385116082,
+          "upper": 19.594169399141624,
+          "energy": 0.0510356162949052,
+          "energy_lower": 0.05103559021204582,
+          "frank_wolfe_gap": 2.6082859386211688e-08,
+          "relative_width": 5.110719650900246e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 707,
+          "effective_support": 484.61105874081903
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.625987644744963,
+          "lower": 19.625987644744963,
+          "upper": 19.626000764896247,
+          "energy": 0.0509528497674235,
+          "energy_lower": 0.05095281570500267,
+          "frank_wolfe_gap": 3.406242082837352e-08,
+          "relative_width": 6.685090972806612e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 732,
+          "effective_support": 497.787879070593
+        },
+        "enrichment": {
+          "estimate": 0.03182825962888103,
+          "lower": 0.03181824560333979,
+          "upper": 0.03184137978016466,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.3212659032363669,
+    "combination": "T",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 3.5201272982016354,
+      "lower": 3.5201272982016354,
+      "upper": 3.5201284060513105,
+      "energy": 0.28408063552442564,
+      "energy_lower": 0.2840805461189826,
+      "frank_wolfe_gap": 8.940544304891773e-08,
+      "relative_width": 3.147186397702776e-07,
+      "iterations": 120,
+      "status": "certified",
+      "certified": true,
+      "support": 30,
+      "effective_support": 20.26892229598862
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.41687239935168,
+          "lower": 19.41687239935168,
+          "upper": 19.416886371617665,
+          "energy": 0.0515016002285409,
+          "energy_lower": 0.05150156316832212,
+          "frank_wolfe_gap": 3.7060218782691834e-08,
+          "relative_width": 7.195940570969994e-07,
+          "iterations": 420,
+          "status": "certified",
+          "certified": true,
+          "support": 582,
+          "effective_support": 416.43148905547577
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.4527215998487,
+          "lower": 19.4527215998487,
+          "upper": 19.452728800256534,
+          "energy": 0.05140668851230451,
+          "energy_lower": 0.0514066694841709,
+          "frank_wolfe_gap": 1.902813361043254e-08,
+          "relative_width": 3.701491226141608e-07,
+          "iterations": 520,
+          "status": "certified",
+          "certified": true,
+          "support": 609,
+          "effective_support": 430.69509348991187
+        },
+        "enrichment": {
+          "estimate": 0.03584920049702234,
+          "lower": 0.03583522823103635,
+          "upper": 0.03585640090485498,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.594159385116082,
+          "lower": 19.594159385116082,
+          "upper": 19.594169399141624,
+          "energy": 0.0510356162949052,
+          "energy_lower": 0.05103559021204582,
+          "frank_wolfe_gap": 2.6082859386211688e-08,
+          "relative_width": 5.110719650900246e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 707,
+          "effective_support": 484.61105874081903
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.61736032502613,
+          "lower": 19.61736032502613,
+          "upper": 19.617373518285817,
+          "energy": 0.05097525780388947,
+          "energy_lower": 0.050975223521531894,
+          "frank_wolfe_gap": 3.4282357577741784e-08,
+          "relative_width": 6.725298137938644e-07,
+          "iterations": 720,
+          "status": "certified",
+          "certified": true,
+          "support": 734,
+          "effective_support": 495.41816250462585
+        },
+        "enrichment": {
+          "estimate": 0.02320093991004768,
+          "lower": 0.02319092588450644,
+          "upper": 0.023214133169734197,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.3212659032363669,
+    "combination": "O",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 5.494721924260951,
+      "lower": 5.494721924260951,
+      "upper": 5.4947239474453875,
+      "energy": 0.18199283126315835,
+      "energy_lower": 0.181992764252501,
+      "frank_wolfe_gap": 6.701065735637002e-08,
+      "relative_width": 3.682050638339535e-07,
+      "iterations": 80,
+      "status": "certified",
+      "certified": true,
+      "support": 41,
+      "effective_support": 29.776890445564376
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.41687239935168,
+          "lower": 19.41687239935168,
+          "upper": 19.416886371617665,
+          "energy": 0.0515016002285409,
+          "energy_lower": 0.05150156316832212,
+          "frank_wolfe_gap": 3.7060218782691834e-08,
+          "relative_width": 7.195940570969994e-07,
+          "iterations": 420,
+          "status": "certified",
+          "certified": true,
+          "support": 582,
+          "effective_support": 416.43148905547577
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.472347832412147,
+          "lower": 19.472347832412147,
+          "upper": 19.472364442617,
+          "energy": 0.05135487557055026,
+          "energy_lower": 0.05135483176410827,
+          "frank_wolfe_gap": 4.380644198775929e-08,
+          "relative_width": 8.530150033984476e-07,
+          "iterations": 440,
+          "status": "certified",
+          "certified": true,
+          "support": 619,
+          "effective_support": 439.2269859401495
+        },
+        "enrichment": {
+          "estimate": 0.05547543306046876,
+          "lower": 0.055461460794482775,
+          "upper": 0.0554920432653212,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.594159385116082,
+          "lower": 19.594159385116082,
+          "upper": 19.594169399141624,
+          "energy": 0.0510356162949052,
+          "energy_lower": 0.05103559021204582,
+          "frank_wolfe_gap": 2.6082859386211688e-08,
+          "relative_width": 5.110719650900246e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 707,
+          "effective_support": 484.61105874081903
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.621486473563486,
+          "lower": 19.621486473563486,
+          "upper": 19.621504617580836,
+          "energy": 0.050964538356832685,
+          "energy_lower": 0.05096449122989282,
+          "frank_wolfe_gap": 4.712693986441696e-08,
+          "relative_width": 9.24701468175864e-07,
+          "iterations": 540,
+          "status": "certified",
+          "certified": true,
+          "support": 736,
+          "effective_support": 496.9836393892565
+        },
+        "enrichment": {
+          "estimate": 0.027327088447403725,
+          "lower": 0.027317074421862486,
+          "upper": 0.02734523246475362,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.3212659032363669,
+    "combination": "IT",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 5.1019947938420485,
+      "lower": 5.1019947938420485,
+      "upper": 5.101997627225337,
+      "energy": 0.1960017680157121,
+      "energy_lower": 0.1960016591665564,
+      "frank_wolfe_gap": 1.0884915568887266e-07,
+      "relative_width": 5.553481340867507e-07,
+      "iterations": 80,
+      "status": "certified",
+      "certified": true,
+      "support": 33,
+      "effective_support": 24.784928328016594
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.41687239935168,
+          "lower": 19.41687239935168,
+          "upper": 19.416886371617665,
+          "energy": 0.0515016002285409,
+          "energy_lower": 0.05150156316832212,
+          "frank_wolfe_gap": 3.7060218782691834e-08,
+          "relative_width": 7.195940570969994e-07,
+          "iterations": 420,
+          "status": "certified",
+          "certified": true,
+          "support": 582,
+          "effective_support": 416.43148905547577
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.464909859297165,
+          "lower": 19.464909859297165,
+          "upper": 19.464926927365486,
+          "energy": 0.05137449940577879,
+          "energy_lower": 0.051374454357396696,
+          "frank_wolfe_gap": 4.504838209407058e-08,
+          "relative_width": 8.768634657877452e-07,
+          "iterations": 520,
+          "status": "certified",
+          "certified": true,
+          "support": 618,
+          "effective_support": 437.44131799165297
+        },
+        "enrichment": {
+          "estimate": 0.048037459945486916,
+          "lower": 0.04802348767950093,
+          "upper": 0.048054528013807385,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.594159385116082,
+          "lower": 19.594159385116082,
+          "upper": 19.594169399141624,
+          "energy": 0.0510356162949052,
+          "energy_lower": 0.05103559021204582,
+          "frank_wolfe_gap": 2.6082859386211688e-08,
+          "relative_width": 5.110719650900246e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 707,
+          "effective_support": 484.61105874081903
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.619438968111506,
+          "lower": 19.619438968111506,
+          "upper": 19.61945514585625,
+          "energy": 0.05096985707009013,
+          "energy_lower": 0.050969815041535756,
+          "frank_wolfe_gap": 4.202855437285269e-08,
+          "relative_width": 8.245773373093288e-07,
+          "iterations": 700,
+          "status": "certified",
+          "certified": true,
+          "support": 734,
+          "effective_support": 496.7169087894163
+        },
+        "enrichment": {
+          "estimate": 0.025279582995423766,
+          "lower": 0.025269568969882528,
+          "upper": 0.025295760740167594,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.3212659032363669,
+    "combination": "IO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 5.3260347896023825,
+      "lower": 5.3260347896023825,
+      "upper": 5.326036485437075,
+      "energy": 0.18775694104594,
+      "energy_lower": 0.1877568812632601,
+      "frank_wolfe_gap": 5.978267991757491e-08,
+      "relative_width": 3.184047343323132e-07,
+      "iterations": 100,
+      "status": "certified",
+      "certified": true,
+      "support": 40,
+      "effective_support": 29.08666174953334
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.41687239935168,
+          "lower": 19.41687239935168,
+          "upper": 19.416886371617665,
+          "energy": 0.0515016002285409,
+          "energy_lower": 0.05150156316832212,
+          "frank_wolfe_gap": 3.7060218782691834e-08,
+          "relative_width": 7.195940570969994e-07,
+          "iterations": 420,
+          "status": "certified",
+          "certified": true,
+          "support": 582,
+          "effective_support": 416.43148905547577
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.46679134678649,
+          "lower": 19.46679134678649,
+          "upper": 19.466810027787915,
+          "energy": 0.05136953400207254,
+          "energy_lower": 0.051369484706151096,
+          "frank_wolfe_gap": 4.929592144209405e-08,
+          "relative_width": 9.596343378881698e-07,
+          "iterations": 340,
+          "status": "certified",
+          "certified": true,
+          "support": 620,
+          "effective_support": 438.6928266235786
+        },
+        "enrichment": {
+          "estimate": 0.0499189474348114,
+          "lower": 0.049904975168825416,
+          "upper": 0.04993762843623628,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.594159385116082,
+          "lower": 19.594159385116082,
+          "upper": 19.594169399141624,
+          "energy": 0.0510356162949052,
+          "energy_lower": 0.05103559021204582,
+          "frank_wolfe_gap": 2.6082859386211688e-08,
+          "relative_width": 5.110719650900246e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 707,
+          "effective_support": 484.61105874081903
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.618200202569277,
+          "lower": 19.618200202569277,
+          "upper": 19.61821775742193,
+          "energy": 0.05097307549491906,
+          "energy_lower": 0.05097302988298627,
+          "frank_wolfe_gap": 4.561193278629361e-08,
+          "relative_width": 8.948248296447271e-07,
+          "iterations": 360,
+          "status": "certified",
+          "certified": true,
+          "support": 734,
+          "effective_support": 496.27715825478145
+        },
+        "enrichment": {
+          "estimate": 0.024040817453194308,
+          "lower": 0.02403080342765307,
+          "upper": 0.024058372305848508,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.3212659032363669,
+    "combination": "TO",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 5.171610035794035,
+      "lower": 5.171610035794035,
+      "upper": 5.171612668900575,
+      "energy": 0.1933633806645792,
+      "energy_lower": 0.1933632822143636,
+      "frank_wolfe_gap": 9.845021559096168e-08,
+      "relative_width": 5.091463822084919e-07,
+      "iterations": 100,
+      "status": "certified",
+      "certified": true,
+      "support": 34,
+      "effective_support": 26.94878779482548
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.41687239935168,
+          "lower": 19.41687239935168,
+          "upper": 19.416886371617665,
+          "energy": 0.0515016002285409,
+          "energy_lower": 0.05150156316832212,
+          "frank_wolfe_gap": 3.7060218782691834e-08,
+          "relative_width": 7.195940570969994e-07,
+          "iterations": 420,
+          "status": "certified",
+          "certified": true,
+          "support": 582,
+          "effective_support": 416.43148905547577
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.466566290324913,
+          "lower": 19.466566290324913,
+          "upper": 19.466581187406646,
+          "energy": 0.051370127894461305,
+          "energy_lower": 0.05137008858273078,
+          "frank_wolfe_gap": 3.931173052362791e-08,
+          "relative_width": 7.65264993905297e-07,
+          "iterations": 440,
+          "status": "certified",
+          "certified": true,
+          "support": 619,
+          "effective_support": 437.52620027703784
+        },
+        "enrichment": {
+          "estimate": 0.04969389097323429,
+          "lower": 0.049679918707248305,
+          "upper": 0.04970878805496781,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.594159385116082,
+          "lower": 19.594159385116082,
+          "upper": 19.594169399141624,
+          "energy": 0.0510356162949052,
+          "energy_lower": 0.05103559021204582,
+          "frank_wolfe_gap": 2.6082859386211688e-08,
+          "relative_width": 5.110719650900246e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 707,
+          "effective_support": 484.61105874081903
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.619891564482497,
+          "lower": 19.619891564482497,
+          "upper": 19.619903716677523,
+          "energy": 0.0509686812851851,
+          "energy_lower": 0.050968649716153766,
+          "frank_wolfe_gap": 3.156903133350042e-08,
+          "relative_width": 6.193813552088786e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 732,
+          "effective_support": 496.6041053242341
+        },
+        "enrichment": {
+          "estimate": 0.025732179366414698,
+          "lower": 0.02572216534087346,
+          "upper": 0.02574433156144096,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.3212659032363669,
+    "combination": "ITO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 5.03654745851507,
+      "lower": 5.03654745851507,
+      "upper": 5.036551204942561,
+      "energy": 0.19854870985268763,
+      "energy_lower": 0.1985485621626683,
+      "frank_wolfe_gap": 1.4769001932535275e-07,
+      "relative_width": 7.438483448753735e-07,
+      "iterations": 100,
+      "status": "certified",
+      "certified": true,
+      "support": 36,
+      "effective_support": 26.887130059832828
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.41687239935168,
+          "lower": 19.41687239935168,
+          "upper": 19.416886371617665,
+          "energy": 0.0515016002285409,
+          "energy_lower": 0.05150156316832212,
+          "frank_wolfe_gap": 3.7060218782691834e-08,
+          "relative_width": 7.195940570969994e-07,
+          "iterations": 420,
+          "status": "certified",
+          "certified": true,
+          "support": 582,
+          "effective_support": 416.43148905547577
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.462475308646297,
+          "lower": 19.462475308646297,
+          "upper": 19.462487222843126,
+          "energy": 0.0513809258144952,
+          "energy_lower": 0.05138089436104033,
+          "frank_wolfe_gap": 3.1453454868435315e-08,
+          "relative_width": 6.121624634158115e-07,
+          "iterations": 380,
+          "status": "certified",
+          "certified": true,
+          "support": 619,
+          "effective_support": 437.21328653648635
+        },
+        "enrichment": {
+          "estimate": 0.045602909294618854,
+          "lower": 0.04558893702863287,
+          "upper": 0.045614823491447964,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.594159385116082,
+          "lower": 19.594159385116082,
+          "upper": 19.594169399141624,
+          "energy": 0.0510356162949052,
+          "energy_lower": 0.05103559021204582,
+          "frank_wolfe_gap": 2.6082859386211688e-08,
+          "relative_width": 5.110719650900246e-07,
+          "iterations": 780,
+          "status": "certified",
+          "certified": true,
+          "support": 707,
+          "effective_support": 484.61105874081903
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.616996414209034,
+          "lower": 19.616996414209034,
+          "upper": 19.617012144447113,
+          "energy": 0.05097620343528622,
+          "energy_lower": 0.05097616255914206,
+          "frank_wolfe_gap": 4.087614416392604e-08,
+          "relative_width": 8.018678164115288e-07,
+          "iterations": 380,
+          "status": "certified",
+          "certified": true,
+          "support": 732,
+          "effective_support": 496.18466275624917
+        },
+        "enrichment": {
+          "estimate": 0.022837029092951155,
+          "lower": 0.022827015067409917,
+          "upper": 0.02285275933103037,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10166278432621592,
+    "combination": "I",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 34.08792084395074,
+      "lower": 34.08792084395074,
+      "upper": 34.08792225938331,
+      "energy": 0.02933590477922799,
+      "energy_lower": 0.02933590356111341,
+      "frank_wolfe_gap": 1.218114581424956e-09,
+      "relative_width": 4.152299512867944e-08,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 49.83949987887923
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 578.931497651433,
+          "lower": 578.931497651433,
+          "upper": 578.9315998842343,
+          "energy": 0.0017273200785528633,
+          "energy_lower": 0.0017273197735275883,
+          "frank_wolfe_gap": 3.0502527500336774e-10,
+          "relative_width": 1.7658877034161853e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 855,
+          "effective_support": 794.9725476084276
+        },
+        "union": {
+          "population": 916,
+          "estimate": 607.3233650865387,
+          "lower": 607.3233650865387,
+          "upper": 607.3235457505439,
+          "energy": 0.001646569286622964,
+          "energy_lower": 0.0016465687968085904,
+          "frank_wolfe_gap": 4.898143735228289e-10,
+          "relative_width": 2.9747580206629045e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 908,
+          "effective_support": 843.5737293110434
+        },
+        "enrichment": {
+          "estimate": 28.391867435105723,
+          "lower": 28.39176520230444,
+          "upper": 28.392048099110866,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 744.8839052114541,
+          "lower": 744.8839052114541,
+          "upper": 744.8844676582075,
+          "energy": 0.0013424910821722275,
+          "energy_lower": 0.0013424900684851613,
+          "frank_wolfe_gap": 1.0136870661446584e-09,
+          "relative_width": 7.55079750644573e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1268,
+          "effective_support": 1127.6907895533834
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 768.0141482565397,
+          "lower": 768.0141482565397,
+          "upper": 768.0146290012277,
+          "energy": 0.0013020593465238744,
+          "energy_lower": 0.0013020585314897713,
+          "frank_wolfe_gap": 8.150341031416819e-10,
+          "relative_width": 6.259581143642216e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1322,
+          "effective_support": 1174.3451684461743
+        },
+        "enrichment": {
+          "estimate": 23.130243045085535,
+          "lower": 23.12968059833213,
+          "upper": 23.130723789773583,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10166278432621592,
+    "combination": "T",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 15.99553291587811,
+      "lower": 15.99553291587811,
+      "upper": 15.995536409144531,
+      "energy": 0.06251745442049893,
+      "energy_lower": 0.06251744076730727,
+      "frank_wolfe_gap": 1.3653191660578656e-08,
+      "relative_width": 2.1839012425461708e-07,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 47,
+      "effective_support": 36.37746712404346
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 578.931497651433,
+          "lower": 578.931497651433,
+          "upper": 578.9315998842343,
+          "energy": 0.0017273200785528633,
+          "energy_lower": 0.0017273197735275883,
+          "frank_wolfe_gap": 3.0502527500336774e-10,
+          "relative_width": 1.7658877034161853e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 855,
+          "effective_support": 794.9725476084276
+        },
+        "union": {
+          "population": 916,
+          "estimate": 592.0978320454898,
+          "lower": 592.0978320454898,
+          "upper": 592.0979553194085,
+          "energy": 0.0016889100852562687,
+          "energy_lower": 0.0016889097336276865,
+          "frank_wolfe_gap": 3.5162858215420645e-10,
+          "relative_width": 2.0819856452280785e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 903,
+          "effective_support": 823.3950585931865
+        },
+        "enrichment": {
+          "estimate": 13.166334394056776,
+          "lower": 13.166232161255493,
+          "upper": 13.166457667975465,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 744.8839052114541,
+          "lower": 744.8839052114541,
+          "upper": 744.8844676582075,
+          "energy": 0.0013424910821722275,
+          "energy_lower": 0.0013424900684851613,
+          "frank_wolfe_gap": 1.0136870661446584e-09,
+          "relative_width": 7.55079750644573e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1268,
+          "effective_support": 1127.6907895533834
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 756.9294834572148,
+          "lower": 756.9294834572148,
+          "upper": 756.9300438542766,
+          "energy": 0.001321127029472521,
+          "energy_lower": 0.001321126051369311,
+          "frank_wolfe_gap": 9.781032099705211e-10,
+          "relative_width": 7.403557055862429e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1314,
+          "effective_support": 1157.1047977643418
+        },
+        "enrichment": {
+          "estimate": 12.04557824576068,
+          "lower": 12.045015799007274,
+          "upper": 12.046138642822484,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10166278432621592,
+    "combination": "O",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 32.122547390488506,
+      "lower": 32.122547390488506,
+      "upper": 32.12256049829158,
+      "energy": 0.031130781374334598,
+      "energy_lower": 0.031130768671232937,
+      "frank_wolfe_gap": 1.2703101660849203e-08,
+      "relative_width": 4.0805615168591535e-07,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 49.40810565732882
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 578.931497651433,
+          "lower": 578.931497651433,
+          "upper": 578.9315998842343,
+          "energy": 0.0017273200785528633,
+          "energy_lower": 0.0017273197735275883,
+          "frank_wolfe_gap": 3.0502527500336774e-10,
+          "relative_width": 1.7658877034161853e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 855,
+          "effective_support": 794.9725476084276
+        },
+        "union": {
+          "population": 916,
+          "estimate": 605.7238661210181,
+          "lower": 605.7238661210181,
+          "upper": 605.7239767571614,
+          "energy": 0.0016509172841477724,
+          "energy_lower": 0.0016509169826059344,
+          "frank_wolfe_gap": 3.0154183794026124e-10,
+          "relative_width": 1.826511212094411e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 908,
+          "effective_support": 842.5299567331818
+        },
+        "enrichment": {
+          "estimate": 26.792368469585085,
+          "lower": 26.792266236783803,
+          "upper": 26.792479105728376,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 744.8839052114541,
+          "lower": 744.8839052114541,
+          "upper": 744.8844676582075,
+          "energy": 0.0013424910821722275,
+          "energy_lower": 0.0013424900684851613,
+          "frank_wolfe_gap": 1.0136870661446584e-09,
+          "relative_width": 7.55079750644573e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1268,
+          "effective_support": 1127.6907895533834
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 766.9400633490948,
+          "lower": 766.9400633490948,
+          "upper": 766.9406451284739,
+          "energy": 0.0013038828557647292,
+          "energy_lower": 0.0013038818666762475,
+          "frank_wolfe_gap": 9.890884816905754e-10,
+          "relative_width": 7.585721582509771e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1322,
+          "effective_support": 1173.8145180960767
+        },
+        "enrichment": {
+          "estimate": 22.056158137640637,
+          "lower": 22.05559569088723,
+          "upper": 22.05673991701974,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10166278432621592,
+    "combination": "IT",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 28.367572669637838,
+      "lower": 28.367572669637838,
+      "upper": 28.36757267132165,
+      "energy": 0.035251518050055525,
+      "energy_lower": 0.0352515180479631,
+      "frank_wolfe_gap": 2.0924234567232247e-12,
+      "relative_width": 5.935693618874135e-11,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 47.60544181652784
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 578.931497651433,
+          "lower": 578.931497651433,
+          "upper": 578.9315998842343,
+          "energy": 0.0017273200785528633,
+          "energy_lower": 0.0017273197735275883,
+          "frank_wolfe_gap": 3.0502527500336774e-10,
+          "relative_width": 1.7658877034161853e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 855,
+          "effective_support": 794.9725476084276
+        },
+        "union": {
+          "population": 916,
+          "estimate": 602.4432080594681,
+          "lower": 602.4432080594681,
+          "upper": 602.443388971146,
+          "energy": 0.00165990750102587,
+          "energy_lower": 0.001659907002561356,
+          "frank_wolfe_gap": 4.984645140225508e-10,
+          "relative_width": 3.0029665105387107e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 908,
+          "effective_support": 839.3246057533617
+        },
+        "enrichment": {
+          "estimate": 23.51171040803513,
+          "lower": 23.511608175233846,
+          "upper": 23.51189131971296,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 744.8839052114541,
+          "lower": 744.8839052114541,
+          "upper": 744.8844676582075,
+          "energy": 0.0013424910821722275,
+          "energy_lower": 0.0013424900684851613,
+          "frank_wolfe_gap": 1.0136870661446584e-09,
+          "relative_width": 7.55079750644573e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1268,
+          "effective_support": 1127.6907895533834
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 764.7567181557889,
+          "lower": 764.7567181557889,
+          "upper": 764.7572838910119,
+          "energy": 0.0013076053812400633,
+          "energy_lower": 0.0013076044139286856,
+          "frank_wolfe_gap": 9.67311377698954e-10,
+          "relative_width": 7.397584218853101e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1322,
+          "effective_support": 1171.5865944510613
+        },
+        "enrichment": {
+          "estimate": 19.872812944334783,
+          "lower": 19.872250497581376,
+          "upper": 19.87337867955773,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10166278432621592,
+    "combination": "IO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 30.75025688176335,
+      "lower": 30.75025688176335,
+      "upper": 30.750256882069195,
+      "energy": 0.032520053534676546,
+      "energy_lower": 0.0325200535343531,
+      "frank_wolfe_gap": 3.2344960043673154e-13,
+      "relative_width": 9.946128787039876e-12,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 48.515327260982325
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 578.931497651433,
+          "lower": 578.931497651433,
+          "upper": 578.9315998842343,
+          "energy": 0.0017273200785528633,
+          "energy_lower": 0.0017273197735275883,
+          "frank_wolfe_gap": 3.0502527500336774e-10,
+          "relative_width": 1.7658877034161853e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 855,
+          "effective_support": 794.9725476084276
+        },
+        "union": {
+          "population": 916,
+          "estimate": 604.5080279372773,
+          "lower": 604.5080279372773,
+          "upper": 604.5081648185088,
+          "energy": 0.0016542377500134012,
+          "energy_lower": 0.0016542373754376493,
+          "frank_wolfe_gap": 3.7457575192620385e-10,
+          "relative_width": 2.2643410036514912e-07,
+          "iterations": 140,
+          "status": "certified",
+          "certified": true,
+          "support": 908,
+          "effective_support": 841.2422753828421
+        },
+        "enrichment": {
+          "estimate": 25.576530285844342,
+          "lower": 25.57642805304306,
+          "upper": 25.57666716707581,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 744.8839052114541,
+          "lower": 744.8839052114541,
+          "upper": 744.8844676582075,
+          "energy": 0.0013424910821722275,
+          "energy_lower": 0.0013424900684851613,
+          "frank_wolfe_gap": 1.0136870661446584e-09,
+          "relative_width": 7.55079750644573e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1268,
+          "effective_support": 1127.6907895533834
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 765.8113948915696,
+          "lower": 765.8113948915696,
+          "upper": 765.811860948905,
+          "energy": 0.001305804544918777,
+          "energy_lower": 0.0013058037502330093,
+          "frank_wolfe_gap": 7.946857677118557e-10,
+          "relative_width": 6.085797866302676e-07,
+          "iterations": 140,
+          "status": "certified",
+          "certified": true,
+          "support": 1322,
+          "effective_support": 1172.4861933626669
+        },
+        "enrichment": {
+          "estimate": 20.927489680115514,
+          "lower": 20.926927233362107,
+          "upper": 20.927955737450816,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10166278432621592,
+    "combination": "TO",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 29.323850515916035,
+      "lower": 29.323850515916035,
+      "upper": 29.32386713332413,
+      "energy": 0.034101933491211614,
+      "energy_lower": 0.03410191416614296,
+      "frank_wolfe_gap": 1.9325068656428357e-08,
+      "relative_width": 5.666857455876068e-07,
+      "iterations": 20,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 48.39242368998444
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 578.931497651433,
+          "lower": 578.931497651433,
+          "upper": 578.9315998842343,
+          "energy": 0.0017273200785528633,
+          "energy_lower": 0.0017273197735275883,
+          "frank_wolfe_gap": 3.0502527500336774e-10,
+          "relative_width": 1.7658877034161853e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 855,
+          "effective_support": 794.9725476084276
+        },
+        "union": {
+          "population": 916,
+          "estimate": 603.3345109114149,
+          "lower": 603.3345109114149,
+          "upper": 603.3346212537336,
+          "energy": 0.0016574553285363545,
+          "energy_lower": 0.0016574550254086081,
+          "frank_wolfe_gap": 3.031277464281279e-10,
+          "relative_width": 1.8288746417314794e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 908,
+          "effective_support": 840.4156859650855
+        },
+        "enrichment": {
+          "estimate": 24.40301325998189,
+          "lower": 24.402911027180608,
+          "upper": 24.40312360230064,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 744.8839052114541,
+          "lower": 744.8839052114541,
+          "upper": 744.8844676582075,
+          "energy": 0.0013424910821722275,
+          "energy_lower": 0.0013424900684851613,
+          "frank_wolfe_gap": 1.0136870661446584e-09,
+          "relative_width": 7.55079750644573e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1268,
+          "effective_support": 1127.6907895533834
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 765.3451100899584,
+          "lower": 765.3451100899584,
+          "upper": 765.3456803833825,
+          "energy": 0.0013066001034258393,
+          "energy_lower": 0.0013065991298194467,
+          "frank_wolfe_gap": 9.736063925555594e-10,
+          "relative_width": 7.451454468620595e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1322,
+          "effective_support": 1172.349456894421
+        },
+        "enrichment": {
+          "estimate": 20.461204878504304,
+          "lower": 20.460642431750898,
+          "upper": 20.461775171928366,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "absolute_bandwidth": 0.10166278432621592,
+    "combination": "ITO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 28.213902883472127,
+      "lower": 28.213902883472127,
+      "upper": 28.21390288503544,
+      "energy": 0.035443518896699895,
+      "energy_lower": 0.035443518894735994,
+      "frank_wolfe_gap": 1.963901263835055e-12,
+      "relative_width": 5.5409378042947006e-11,
+      "iterations": 40,
+      "status": "certified",
+      "certified": true,
+      "support": 53,
+      "effective_support": 47.469531570300305
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 578.931497651433,
+          "lower": 578.931497651433,
+          "upper": 578.9315998842343,
+          "energy": 0.0017273200785528633,
+          "energy_lower": 0.0017273197735275883,
+          "frank_wolfe_gap": 3.0502527500336774e-10,
+          "relative_width": 1.7658877034161853e-07,
+          "iterations": 200,
+          "status": "certified",
+          "certified": true,
+          "support": 855,
+          "effective_support": 794.9725476084276
+        },
+        "union": {
+          "population": 916,
+          "estimate": 602.3613224589003,
+          "lower": 602.3613224589003,
+          "upper": 602.3615141577521,
+          "energy": 0.0016601331505115536,
+          "energy_lower": 0.00166013262218162,
+          "frank_wolfe_gap": 5.283299336217295e-10,
+          "relative_width": 3.1824561884796036e-07,
+          "iterations": 140,
+          "status": "certified",
+          "certified": true,
+          "support": 908,
+          "effective_support": 839.1680651248624
+        },
+        "enrichment": {
+          "estimate": 23.4298248074673,
+          "lower": 23.429722574666016,
+          "upper": 23.430016506319134,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 744.8839052114541,
+          "lower": 744.8839052114541,
+          "upper": 744.8844676582075,
+          "energy": 0.0013424910821722275,
+          "energy_lower": 0.0013424900684851613,
+          "frank_wolfe_gap": 1.0136870661446584e-09,
+          "relative_width": 7.55079750644573e-07,
+          "iterations": 220,
+          "status": "certified",
+          "certified": true,
+          "support": 1268,
+          "effective_support": 1127.6907895533834
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 764.4077702427414,
+          "lower": 764.4077702427414,
+          "upper": 764.4084249202314,
+          "energy": 0.0013082022958537498,
+          "energy_lower": 0.0013082011754440741,
+          "frank_wolfe_gap": 1.1204096756270432e-09,
+          "relative_width": 8.564505953746696e-07,
+          "iterations": 140,
+          "status": "certified",
+          "certified": true,
+          "support": 1322,
+          "effective_support": 1171.0612352446674
+        },
+        "enrichment": {
+          "estimate": 19.5238650312873,
+          "lower": 19.523302584533894,
+          "upper": 19.524519708777234,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.32148595174530864,
+    "combination": "I",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 5.27467831871079,
+      "lower": 5.27467831871079,
+      "upper": 5.274679735870995,
+      "energy": 0.18958502103393007,
+      "energy_lower": 0.18958497009769112,
+      "frank_wolfe_gap": 5.0936238948917634e-08,
+      "relative_width": 2.686723473086379e-07,
+      "iterations": 100,
+      "status": "certified",
+      "certified": true,
+      "support": 35,
+      "effective_support": 22.954155885719455
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.195495888189352,
+          "lower": 19.195495888189352,
+          "upper": 19.195509095380036,
+          "energy": 0.0520955543855099,
+          "energy_lower": 0.05209551854192184,
+          "frank_wolfe_gap": 3.584358805597265e-08,
+          "relative_width": 6.88035920522569e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 554,
+          "effective_support": 394.3821133937537
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.236018419667545,
+          "lower": 19.236018419667545,
+          "upper": 19.236027868283895,
+          "energy": 0.05198581006647232,
+          "energy_lower": 0.05198578453136818,
+          "frank_wolfe_gap": 2.5535104142271337e-08,
+          "relative_width": 4.911939749502127e-07,
+          "iterations": 400,
+          "status": "certified",
+          "certified": true,
+          "support": 588,
+          "effective_support": 413.20952127632773
+        },
+        "enrichment": {
+          "estimate": 0.04052253147819229,
+          "lower": 0.040509324287508974,
+          "upper": 0.040531980094542064,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.316204265452136,
+          "lower": 19.316204265452136,
+          "upper": 19.31621414115279,
+          "energy": 0.05177000544504197,
+          "energy_lower": 0.0517699789768597,
+          "frank_wolfe_gap": 2.646818227092229e-08,
+          "relative_width": 5.11265076707318e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 662,
+          "effective_support": 449.66388478970214
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.336970066602234,
+          "lower": 19.336970066602234,
+          "upper": 19.336983271077237,
+          "energy": 0.051714410094017046,
+          "energy_lower": 0.05171437478025451,
+          "frank_wolfe_gap": 3.531376253917973e-08,
+          "relative_width": 6.828616353912851e-07,
+          "iterations": 640,
+          "status": "certified",
+          "certified": true,
+          "support": 689,
+          "effective_support": 458.84892289678373
+        },
+        "enrichment": {
+          "estimate": 0.020765801150098184,
+          "lower": 0.020755925449442714,
+          "upper": 0.020779005625101377,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.32148595174530864,
+    "combination": "T",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 3.049787873352735,
+      "lower": 3.049787873352735,
+      "upper": 3.049789331223616,
+      "energy": 0.32789165723210323,
+      "energy_lower": 0.3278915004921952,
+      "frank_wolfe_gap": 1.5673990805264992e-07,
+      "relative_width": 4.780236993161214e-07,
+      "iterations": 140,
+      "status": "certified",
+      "certified": true,
+      "support": 24,
+      "effective_support": 16.88152669450338
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.195495888189352,
+          "lower": 19.195495888189352,
+          "upper": 19.195509095380036,
+          "energy": 0.0520955543855099,
+          "energy_lower": 0.05209551854192184,
+          "frank_wolfe_gap": 3.584358805597265e-08,
+          "relative_width": 6.88035920522569e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 554,
+          "effective_support": 394.3821133937537
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.22104603735228,
+          "lower": 19.22104603735228,
+          "upper": 19.221062808916226,
+          "energy": 0.05202630481487318,
+          "energy_lower": 0.052026259418710294,
+          "frank_wolfe_gap": 4.5396162884348e-08,
+          "relative_width": 8.725624980579488e-07,
+          "iterations": 540,
+          "status": "certified",
+          "certified": true,
+          "support": 573,
+          "effective_support": 405.15063049495507
+        },
+        "enrichment": {
+          "estimate": 0.025550149162928193,
+          "lower": 0.025536941972244875,
+          "upper": 0.025566920726873832,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.316204265452136,
+          "lower": 19.316204265452136,
+          "upper": 19.31621414115279,
+          "energy": 0.05177000544504197,
+          "energy_lower": 0.0517699789768597,
+          "frank_wolfe_gap": 2.646818227092229e-08,
+          "relative_width": 5.11265076707318e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 662,
+          "effective_support": 449.66388478970214
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.33339501108712,
+          "lower": 19.33339501108712,
+          "upper": 19.333408766315525,
+          "energy": 0.05172397291973448,
+          "energy_lower": 0.05172393611944385,
+          "frank_wolfe_gap": 3.6800290634242394e-08,
+          "relative_width": 7.114750615346982e-07,
+          "iterations": 560,
+          "status": "certified",
+          "certified": true,
+          "support": 680,
+          "effective_support": 457.6186679291485
+        },
+        "enrichment": {
+          "estimate": 0.01719074563498424,
+          "lower": 0.01718086993432877,
+          "upper": 0.017204500863389427,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.32148595174530864,
+    "combination": "O",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 4.778435213071344,
+      "lower": 4.778435213071344,
+      "upper": 4.778436596981504,
+      "energy": 0.20927352897126528,
+      "energy_lower": 0.20927346836237004,
+      "frank_wolfe_gap": 6.060889523595847e-08,
+      "relative_width": 2.896157631068927e-07,
+      "iterations": 100,
+      "status": "certified",
+      "certified": true,
+      "support": 34,
+      "effective_support": 24.047964907731586
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.195495888189352,
+          "lower": 19.195495888189352,
+          "upper": 19.195509095380036,
+          "energy": 0.0520955543855099,
+          "energy_lower": 0.05209551854192184,
+          "frank_wolfe_gap": 3.584358805597265e-08,
+          "relative_width": 6.88035920522569e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 554,
+          "effective_support": 394.3821133937537
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.232002373754614,
+          "lower": 19.232002373754614,
+          "upper": 19.23201418055516,
+          "energy": 0.051996665795168186,
+          "energy_lower": 0.05199663387369307,
+          "frank_wolfe_gap": 3.1921475115992415e-08,
+          "relative_width": 6.139142621536421e-07,
+          "iterations": 400,
+          "status": "certified",
+          "certified": true,
+          "support": 586,
+          "effective_support": 410.41300243095236
+        },
+        "enrichment": {
+          "estimate": 0.036506485565261926,
+          "lower": 0.03649327837457861,
+          "upper": 0.036518292365808946,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.316204265452136,
+          "lower": 19.316204265452136,
+          "upper": 19.31621414115279,
+          "energy": 0.05177000544504197,
+          "energy_lower": 0.0517699789768597,
+          "frank_wolfe_gap": 2.646818227092229e-08,
+          "relative_width": 5.11265076707318e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 662,
+          "effective_support": 449.66388478970214
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.33507587522451,
+          "lower": 19.33507587522451,
+          "upper": 19.335088167249324,
+          "energy": 0.051719476378232127,
+          "energy_lower": 0.05171944349826378,
+          "frank_wolfe_gap": 3.2879968345223e-08,
+          "relative_width": 6.357370869628475e-07,
+          "iterations": 800,
+          "status": "certified",
+          "certified": true,
+          "support": 686,
+          "effective_support": 457.5900699276728
+        },
+        "enrichment": {
+          "estimate": 0.018871609772375564,
+          "lower": 0.018861734071720093,
+          "upper": 0.018883901797188685,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.32148595174530864,
+    "combination": "IT",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 4.4680891947857075,
+      "lower": 4.4680891947857075,
+      "upper": 4.468091655046192,
+      "energy": 0.2238093190187446,
+      "energy_lower": 0.22380919578286088,
+      "frank_wolfe_gap": 1.232358837199854e-07,
+      "relative_width": 5.506292235836178e-07,
+      "iterations": 120,
+      "status": "certified",
+      "certified": true,
+      "support": 28,
+      "effective_support": 21.282636349202065
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.195495888189352,
+          "lower": 19.195495888189352,
+          "upper": 19.195509095380036,
+          "energy": 0.0520955543855099,
+          "energy_lower": 0.05209551854192184,
+          "frank_wolfe_gap": 3.584358805597265e-08,
+          "relative_width": 6.88035920522569e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 554,
+          "effective_support": 394.3821133937537
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.226440802116784,
+          "lower": 19.226440802116784,
+          "upper": 19.226451726226806,
+          "energy": 0.05201170670600159,
+          "energy_lower": 0.052011677153923304,
+          "frank_wolfe_gap": 2.9552078284478256e-08,
+          "relative_width": 5.6818160648335e-07,
+          "iterations": 400,
+          "status": "certified",
+          "certified": true,
+          "support": 582,
+          "effective_support": 409.6363182201539
+        },
+        "enrichment": {
+          "estimate": 0.030944913927431372,
+          "lower": 0.030931706736748055,
+          "upper": 0.030955838037453276,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.316204265452136,
+          "lower": 19.316204265452136,
+          "upper": 19.31621414115279,
+          "energy": 0.05177000544504197,
+          "energy_lower": 0.0517699789768597,
+          "frank_wolfe_gap": 2.646818227092229e-08,
+          "relative_width": 5.11265076707318e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 662,
+          "effective_support": 449.66388478970214
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.33298023435934,
+          "lower": 19.33298023435934,
+          "upper": 19.332998147982813,
+          "energy": 0.05172508262449678,
+          "energy_lower": 0.05172503469692512,
+          "frank_wolfe_gap": 4.792757166138806e-08,
+          "relative_width": 9.265836542696495e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 685,
+          "effective_support": 458.13523649335855
+        },
+        "enrichment": {
+          "estimate": 0.01677596890720423,
+          "lower": 0.01676609320654876,
+          "upper": 0.016793882530677706,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.32148595174530864,
+    "combination": "IO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 4.649755672518785,
+      "lower": 4.649755672518785,
+      "upper": 4.649756821813427,
+      "energy": 0.2150650637215734,
+      "energy_lower": 0.2150650105632826,
+      "frank_wolfe_gap": 5.3158290824750765e-08,
+      "relative_width": 2.471731253473444e-07,
+      "iterations": 120,
+      "status": "certified",
+      "certified": true,
+      "support": 34,
+      "effective_support": 24.228297536693002
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.195495888189352,
+          "lower": 19.195495888189352,
+          "upper": 19.195509095380036,
+          "energy": 0.0520955543855099,
+          "energy_lower": 0.05209551854192184,
+          "frank_wolfe_gap": 3.584358805597265e-08,
+          "relative_width": 6.88035920522569e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 554,
+          "effective_support": 394.3821133937537
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.227802935773244,
+          "lower": 19.227802935773244,
+          "upper": 19.227817074237098,
+          "energy": 0.05200802209905659,
+          "energy_lower": 0.052007983856881844,
+          "frank_wolfe_gap": 3.8242174746350166e-08,
+          "relative_width": 7.353135405601676e-07,
+          "iterations": 320,
+          "status": "certified",
+          "certified": true,
+          "support": 589,
+          "effective_support": 409.91864700302693
+        },
+        "enrichment": {
+          "estimate": 0.0323070475838918,
+          "lower": 0.032293840393208484,
+          "upper": 0.0323211860477457,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.316204265452136,
+          "lower": 19.316204265452136,
+          "upper": 19.31621414115279,
+          "energy": 0.05177000544504197,
+          "energy_lower": 0.0517699789768597,
+          "frank_wolfe_gap": 2.646818227092229e-08,
+          "relative_width": 5.11265076707318e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 662,
+          "effective_support": 449.66388478970214
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.332778041741772,
+          "lower": 19.332778041741772,
+          "upper": 19.332791239782782,
+          "energy": 0.051725623593302565,
+          "energy_lower": 0.05172558828143823,
+          "frank_wolfe_gap": 3.5311864335363374e-08,
+          "relative_width": 6.826769014676612e-07,
+          "iterations": 680,
+          "status": "certified",
+          "certified": true,
+          "support": 685,
+          "effective_support": 457.01757582301934
+        },
+        "enrichment": {
+          "estimate": 0.0165737762896363,
+          "lower": 0.01656390058898083,
+          "upper": 0.016586974330646598,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.32148595174530864,
+    "combination": "TO",
+    "population": 53,
+    "reused": false,
+    "standalone": {
+      "population": 53,
+      "estimate": 4.506577954447984,
+      "lower": 4.506577954447984,
+      "upper": 4.506578478294318,
+      "energy": 0.22189785910903903,
+      "energy_lower": 0.22189783331555052,
+      "frank_wolfe_gap": 2.5793488511727247e-08,
+      "relative_width": 1.1624038008560961e-07,
+      "iterations": 120,
+      "status": "certified",
+      "certified": true,
+      "support": 32,
+      "effective_support": 22.59793605681932
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.195495888189352,
+          "lower": 19.195495888189352,
+          "upper": 19.195509095380036,
+          "energy": 0.0520955543855099,
+          "energy_lower": 0.05209551854192184,
+          "frank_wolfe_gap": 3.584358805597265e-08,
+          "relative_width": 6.88035920522569e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 554,
+          "effective_support": 394.3821133937537
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.22775072588072,
+          "lower": 19.22775072588072,
+          "upper": 19.22776088813216,
+          "energy": 0.05200816331855141,
+          "energy_lower": 0.05200813583120977,
+          "frank_wolfe_gap": 2.7487341638932072e-08,
+          "relative_width": 5.28520032501458e-07,
+          "iterations": 400,
+          "status": "certified",
+          "certified": true,
+          "support": 585,
+          "effective_support": 409.6090694051681
+        },
+        "enrichment": {
+          "estimate": 0.03225483769136872,
+          "lower": 0.0322416305006854,
+          "upper": 0.03226499994280729,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.316204265452136,
+          "lower": 19.316204265452136,
+          "upper": 19.31621414115279,
+          "energy": 0.05177000544504197,
+          "energy_lower": 0.0517699789768597,
+          "frank_wolfe_gap": 2.646818227092229e-08,
+          "relative_width": 5.11265076707318e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 662,
+          "effective_support": 449.66388478970214
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.33373543961012,
+          "lower": 19.33373543961012,
+          "upper": 19.333747101113016,
+          "energy": 0.05172306216372669,
+          "energy_lower": 0.051723030966016485,
+          "frank_wolfe_gap": 3.119771020687612e-08,
+          "relative_width": 6.031686392007382e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 683,
+          "effective_support": 457.8109290244972
+        },
+        "enrichment": {
+          "estimate": 0.017531174157983997,
+          "lower": 0.017521298457328527,
+          "upper": 0.017542835660879774,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "absolute_bandwidth": 0.32148595174530864,
+    "combination": "ITO",
+    "population": 53,
+    "reused": true,
+    "standalone": {
+      "population": 53,
+      "estimate": 4.383366706340299,
+      "lower": 4.383366706340299,
+      "upper": 4.383369168587271,
+      "energy": 0.2281351451963978,
+      "energy_lower": 0.22813501704723924,
+      "frank_wolfe_gap": 1.281491585625183e-07,
+      "relative_width": 5.617250705885234e-07,
+      "iterations": 140,
+      "status": "certified",
+      "certified": true,
+      "support": 33,
+      "effective_support": 22.234413314158864
+    },
+    "contextual": {
+      "2026-08-29": {
+        "background": {
+          "population": 863,
+          "estimate": 19.195495888189352,
+          "lower": 19.195495888189352,
+          "upper": 19.195509095380036,
+          "energy": 0.0520955543855099,
+          "energy_lower": 0.05209551854192184,
+          "frank_wolfe_gap": 3.584358805597265e-08,
+          "relative_width": 6.88035920522569e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 554,
+          "effective_support": 394.3821133937537
+        },
+        "union": {
+          "population": 916,
+          "estimate": 19.224743937406036,
+          "lower": 19.224743937406036,
+          "upper": 19.224763126922277,
+          "energy": 0.05201629749950929,
+          "energy_lower": 0.05201624557857903,
+          "frank_wolfe_gap": 5.192093026351596e-08,
+          "relative_width": 9.981675856590436e-07,
+          "iterations": 360,
+          "status": "certified",
+          "certified": true,
+          "support": 585,
+          "effective_support": 408.7668326379676
+        },
+        "enrichment": {
+          "estimate": 0.029248049216683114,
+          "lower": 0.029234842025999797,
+          "upper": 0.029267238732924028,
+          "monotonicity_violation": false
+        }
+      },
+      "2026-12-13": {
+        "background": {
+          "population": 1299,
+          "estimate": 19.316204265452136,
+          "lower": 19.316204265452136,
+          "upper": 19.31621414115279,
+          "energy": 0.05177000544504197,
+          "energy_lower": 0.0517699789768597,
+          "frank_wolfe_gap": 2.646818227092229e-08,
+          "relative_width": 5.11265076707318e-07,
+          "iterations": 500,
+          "status": "certified",
+          "certified": true,
+          "support": 662,
+          "effective_support": 449.66388478970214
+        },
+        "union": {
+          "population": 1352,
+          "estimate": 19.33167755023809,
+          "lower": 19.33167755023809,
+          "upper": 19.331691650615806,
+          "energy": 0.051728568170106064,
+          "energy_lower": 0.051728530439711685,
+          "frank_wolfe_gap": 3.7730394378265864e-08,
+          "relative_width": 7.293923498654503e-07,
+          "iterations": 440,
+          "status": "certified",
+          "certified": true,
+          "support": 681,
+          "effective_support": 456.9260618641812
+        },
+        "enrichment": {
+          "estimate": 0.015473284785954888,
+          "lower": 0.015463409085299418,
+          "upper": 0.015487385163670098,
+          "monotonicity_violation": false
+        }
+      }
+    }
+  }
+]

@@ -112,3 +112,81 @@ enrichment will be examined after the primary
 factorial geometry has been evaluated.
 
 No empty-document embedding is introduced.
+
+## Certified factorial diversity
+
+For each of the seven nonempty component combinations,
+optimized similarity-sensitive diversity is evaluated
+in the three frozen representations at relative
+bandwidth scales 0.1 and 10^(-1/2).
+
+Bandwidth calibration uses the preceding corpus.
+
+Three population contexts are considered:
+
+    Standalone component population.
+    Chronological background at 2026-08-29.
+    Chronological background at 2026-12-13.
+
+The 53 historical manuscript identities remain fixed.
+
+Component representations replace rather than
+supplement their complete manuscript counterparts.
+
+Previously certified IO and ITO evaluations are
+reused from the T1 ablation experiment.
+
+Previously certified background objective bounds
+are reused.
+
+The nominal additional computational budget is
+90 optimization solves and zero embedding calls.
+
+## Optimized theoretical compression
+
+    C_T*(S) = D*(S) - D*(S union T).
+
+Mean pairwise distance contraction does not imply
+optimized diversity contraction.
+
+Entrywise distance contraction does imply optimized
+diversity contraction for the monotone Gaussian
+similarity kernel and nonnegative admissible weights.
+
+## Contextual factorial interactions
+
+The population functional is
+
+    F_t(S) = D*(B_t union S).
+
+Conditional component contributions and factorial
+interactions are computed directly from union
+diversities.
+
+The common background diversity cancels algebraically.
+
+Certified intervals are propagated using signed
+linear combinations of the objective bounds.
+
+## Chronological factorial change
+
+    Xi_AC|B = J_AC|B(t_final) - J_AC|B(t_initial).
+
+Signed factorial change must be distinguished from
+change in attribution width:
+
+    Delta W = abs(J_final) - abs(J_initial).
+
+Neither quantity establishes causal component
+interaction independently of the embedding pipeline.
+
+## Certification
+
+Positive and negative classifications require the
+entire propagated numerical interval to lie strictly
+on the corresponding side of zero.
+
+An interval containing zero is unresolved.
+
+These are numerical optimization certificates,
+not statistical confidence intervals.

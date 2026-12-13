@@ -1,0 +1,3702 @@
+{
+  "experiment": "chronological-factorial-attribution-v1",
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "records": [
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "components": "IT",
+      "background": "O",
+      "initial_programme_enrichment": {
+        "estimate": 52.66539689580486,
+        "lower": 52.66526399668453,
+        "upper": 52.66557672682427,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 52.62797854387077,
+        "lower": 52.627384222676255,
+        "upper": 52.62839528661266,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.06271139972136552,
+        "lower": 0.06236994924267947,
+        "upper": 0.06305357302596803
+      },
+      "final_width": {
+        "estimate": 0.0673502821580314,
+        "lower": 0.06630095226842059,
+        "upper": 0.0684008934126723
+      },
+      "absolute_width_change": {
+        "estimate": 0.004638882436665881,
+        "lower": 0.0032473792424525527,
+        "upper": 0.006030944169992836,
+        "classification": "positive"
+      },
+      "absolute_width_reduction": {
+        "estimate": -0.07397191670536785,
+        "lower": -0.09669631358086606,
+        "upper": -0.05150190681684519
+      },
+      "initial_normalized_width": {
+        "estimate": 0.0011907514880299115,
+        "lower": 0.0011842640509984665,
+        "upper": 0.0011972516273712685
+      },
+      "final_normalized_width": {
+        "estimate": 0.0012797429052284063,
+        "lower": 0.0012597942974956313,
+        "upper": 0.0012997205622695476
+      },
+      "normalized_width_change": {
+        "estimate": 8.899141719849479e-05,
+        "lower": 6.254267012436275e-05,
+        "upper": 0.00011545651127108114,
+        "classification": "positive"
+      },
+      "normalized_width_reduction": {
+        "estimate": -0.074735507864643,
+        "lower": -0.09749220300467498,
+        "upper": -0.05223853423501601
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.0007104921663863006,
+        "lower": 0.0007000574434449236,
+        "upper": 0.0007251891372256347
+      },
+      "log_width_ratio": {
+        "estimate": 0.07136384742577534,
+        "lower": 0.05021952958440844,
+        "upper": 0.09230230940413221
+      },
+      "log_programme_ratio": {
+        "estimate": -0.0007107446855612303,
+        "lower": -0.0007254522140626753,
+        "upper": -0.0007003025980785462
+      },
+      "log_normalized_width_ratio": {
+        "estimate": 0.07207459211133668,
+        "lower": 0.050919832182487,
+        "upper": 0.09302776161819498
+      },
+      "log_decomposition_error": 1.1102230246251565e-16,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": -0.14321889913742325,
+            "lower": -0.1433805088573763,
+            "upper": -0.14303869696573202,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.1565611410302381,
+            "lower": -0.15719370643228103,
+            "upper": -0.15614373586015518,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": -0.013342241892814855,
+            "lower": -0.014155009466549018,
+            "upper": -0.012763227002778876,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": -0.002719411750010595,
+            "lower": -0.0027224872330726874,
+            "upper": -0.0027159808333187363
+          },
+          "normalized_final": {
+            "estimate": -0.002974865183159723,
+            "lower": -0.0029869184789265836,
+            "upper": -0.0029669104484337985
+          },
+          "normalized_change": {
+            "estimate": -0.0002554534331491282,
+            "lower": -0.0002709376456078473,
+            "upper": -0.000244423215361111,
+            "classification": "negative"
+          }
+        },
+        "T": {
+          "initial": {
+            "estimate": -0.11260616563981785,
+            "lower": -0.11277726203144312,
+            "upper": -0.11243545013979883,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.11984642536822321,
+            "lower": -0.12037175274122092,
+            "upper": -0.11932178216909506,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": -0.007240259728405363,
+            "lower": -0.007936302601422085,
+            "upper": -0.0065445201376519435,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": -0.0021381433023774984,
+            "lower": -0.00214139745010189,
+            "upper": -0.0021348945008805315
+          },
+          "normalized_final": {
+            "estimate": -0.00227723786252438,
+            "lower": -0.002287245595029113,
+            "upper": -0.002267251006215793
+          },
+          "normalized_change": {
+            "estimate": -0.00013909456014688177,
+            "lower": -0.00015235109414858151,
+            "upper": -0.00012585355611390318,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "components": "IO",
+      "background": "T",
+      "initial_programme_enrichment": {
+        "estimate": 52.66539689580486,
+        "lower": 52.66526399668453,
+        "upper": 52.66557672682427,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 52.62797854387077,
+        "lower": 52.627384222676255,
+        "upper": 52.62839528661266,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.638218769107425,
+        "lower": 0.6378774805602916,
+        "upper": 0.6385419276592756
+      },
+      "final_width": {
+        "estimate": 0.6260567029944468,
+        "lower": 0.6250078092679132,
+        "upper": 0.6273217343247097
+      },
+      "absolute_width_change": {
+        "estimate": -0.01216206611297821,
+        "lower": -0.013534118391362426,
+        "upper": -0.010555746235581864,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.01905626518942294,
+        "lower": 0.016548234664609973,
+        "upper": 0.021195348034505623
+      },
+      "initial_normalized_width": {
+        "estimate": 0.012118370063176401,
+        "lower": 0.012111848387590145,
+        "upper": 0.012124536728790996
+      },
+      "final_normalized_width": {
+        "estimate": 0.011895891127046898,
+        "lower": 0.011875866741977206,
+        "upper": 0.011920062978437134
+      },
+      "normalized_width_change": {
+        "estimate": -0.0002224789361295037,
+        "lower": -0.0002486699868137904,
+        "upper": -0.0001917854091530117,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.018358816818570434,
+        "lower": 0.01583452855548584,
+        "upper": 0.02050964852317183
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.0007104921663863006,
+        "lower": 0.0007000574434449236,
+        "upper": 0.0007251891372256347
+      },
+      "log_width_ratio": {
+        "estimate": -0.019240175994783885,
+        "lower": -0.021423194701687822,
+        "upper": -0.016686686244488883
+      },
+      "log_programme_ratio": {
+        "estimate": -0.0007107446855612303,
+        "lower": -0.0007254522140626753,
+        "upper": -0.0007003025980785462
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.018529431309222737,
+        "lower": -0.020722892103609322,
+        "upper": -0.01596123403042618
+      },
+      "log_decomposition_error": 8.326672684688674e-17,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": 0.1445347855556065,
+            "lower": 0.14437325680142976,
+            "upper": 0.1447054803509218,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": 0.1227920693879696,
+            "lower": 0.12215972206746528,
+            "upper": 0.12331668459586353,
+            "classification": "positive"
+          },
+          "change": {
+            "estimate": -0.0217427161676369,
+            "lower": -0.022545758283456507,
+            "upper": -0.021056572205566226,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.00274439753756265,
+            "lower": 0.002741321101452893,
+            "upper": 0.002747645589700861
+          },
+          "normalized_final": {
+            "estimate": 0.002333208927749523,
+            "lower": 0.00232117512613081,
+            "upper": 0.002343203760120163
+          },
+          "normalized_change": {
+            "estimate": -0.00041118860981312734,
+            "lower": -0.0004264704635700508,
+            "upper": -0.0003981173413327302,
+            "classification": "negative"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": 0.353786916475201,
+            "lower": 0.353625408425728,
+            "upper": 0.35395763197522,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": 0.3500936988214107,
+            "lower": 0.3494613794921406,
+            "upper": 0.3506183420205389,
+            "classification": "positive"
+          },
+          "change": {
+            "estimate": -0.0036932176537902706,
+            "lower": -0.004496252483079388,
+            "upper": -0.003007066405189107,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.006717635056945378,
+            "lower": 0.006714545447019005,
+            "upper": 0.006720893528559981
+          },
+          "normalized_final": {
+            "estimate": 0.006652235341503228,
+            "lower": 0.00664016787114607,
+            "upper": 0.006662279480526857
+          },
+          "normalized_change": {
+            "estimate": -6.539971544214981e-05,
+            "lower": -8.072565741391088e-05,
+            "upper": -5.226596649214772e-05,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "components": "TO",
+      "background": "I",
+      "initial_programme_enrichment": {
+        "estimate": 52.66539689580486,
+        "lower": 52.66526399668453,
+        "upper": 52.66557672682427,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 52.62797854387077,
+        "lower": 52.627384222676255,
+        "upper": 52.62839528661266,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.09721343183605313,
+        "lower": 0.09687129994085808,
+        "upper": 0.09755487499387527
+      },
+      "final_width": {
+        "estimate": 0.09396726845557168,
+        "lower": 0.09291671318339922,
+        "upper": 0.09501673997203852
+      },
+      "absolute_width_change": {
+        "estimate": -0.0032461633804814483,
+        "lower": -0.004638161810476049,
+        "upper": -0.001854559968819558,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.03339212821903026,
+        "lower": 0.01914457605040709,
+        "upper": 0.04754413155434056
+      },
+      "initial_normalized_width": {
+        "estimate": 0.0018458691582327524,
+        "lower": 0.0018393665456912847,
+        "upper": 0.0018523570868270347
+      },
+      "final_normalized_width": {
+        "estimate": 0.0017855002425609112,
+        "lower": 0.0017655243462655016,
+        "upper": 0.0018054619543697063
+      },
+      "normalized_width_change": {
+        "estimate": -6.036891567184118e-05,
+        "lower": -8.683274056153312e-05,
+        "upper": -3.3904591321578473e-05,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.03270487260843491,
+        "lower": 0.018432754146257557,
+        "upper": 0.04687689062710465
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.0007104921663863006,
+        "lower": 0.0007000574434449236,
+        "upper": 0.0007251891372256347
+      },
+      "log_width_ratio": {
+        "estimate": -0.03396237582098072,
+        "lower": -0.04871150539517209,
+        "upper": -0.019330206475885337
+      },
+      "log_programme_ratio": {
+        "estimate": -0.0007107446855612303,
+        "lower": -0.0007254522140626753,
+        "upper": -0.0007003025980785462
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.03325163113541948,
+        "lower": -0.0480112027970935,
+        "upper": -0.01860475426182275
+      },
+      "log_decomposition_error": 6.938893903907228e-18,
+      "allocation_changes": {
+        "T": {
+          "initial": {
+            "estimate": -0.19256858141852717,
+            "lower": -0.19273967414972049,
+            "upper": -0.1923978866232119,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.20050520067502475,
+            "lower": -0.20103059886145047,
+            "upper": -0.19998058546713082,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": -0.007936619256497579,
+            "lower": -0.008632712238238582,
+            "upper": -0.007240911317410337,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": -0.00365645362550883,
+            "lower": -0.0036597115351373563,
+            "upper": -0.003653200032749617
+          },
+          "normalized_final": {
+            "estimate": -0.003809859436419039,
+            "lower": -0.003819885822385787,
+            "upper": -0.0037998609757725382
+          },
+          "normalized_change": {
+            "estimate": -0.0001534058109102089,
+            "lower": -0.00016668578963617,
+            "upper": -0.000140149440635182,
+            "classification": "negative"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": -0.013929183996538086,
+            "lower": -0.014090769351355448,
+            "upper": -0.013748981824846851,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.009918286903598528,
+            "lower": -0.010550895127835247,
+            "upper": -0.009500881733515598,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.004010897092939558,
+            "lower": 0.003198086697011604,
+            "upper": 0.0045898876178398496,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.0002644845537591996,
+            "lower": -0.0002675533792490343,
+            "upper": -0.00026106201962170964
+          },
+          "normalized_final": {
+            "estimate": -0.00018846034330067662,
+            "lower": -0.0002004829858765628,
+            "upper": -0.00018052767297528418
+          },
+          "normalized_change": {
+            "estimate": 7.602421045852301e-05,
+            "lower": 6.0579033745146845e-05,
+            "upper": 8.702570627375014e-05,
+            "classification": "positive"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "components": "IT",
+      "background": "O",
+      "initial_programme_enrichment": {
+        "estimate": 14.292107223948847,
+        "lower": 14.292085395618528,
+        "upper": 14.2921405212155,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 11.701878522503904,
+        "lower": 11.701822373721015,
+        "upper": 11.701980862434908,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 1.1029962801324018,
+        "lower": 1.1028705288074434,
+        "upper": 1.1030946891714848
+      },
+      "final_width": {
+        "estimate": 1.1057088482597806,
+        "lower": 1.1055363998803216,
+        "upper": 1.1059055703414913
+      },
+      "absolute_width_change": {
+        "estimate": 0.002712568127378745,
+        "lower": 0.0024417107088368084,
+        "upper": 0.0030350415340478776,
+        "classification": "positive"
+      },
+      "absolute_width_reduction": {
+        "estimate": -0.0024592722353089513,
+        "lower": -0.002751947263773369,
+        "upper": -0.002213509622343235
+      },
+      "initial_normalized_width": {
+        "estimate": 0.077175203267727,
+        "lower": 0.0771662248331748,
+        "upper": 0.07718220669949652
+      },
+      "final_normalized_width": {
+        "estimate": 0.0944898587122905,
+        "lower": 0.09447429566640783,
+        "upper": 0.09450712333704898
+      },
+      "normalized_width_change": {
+        "estimate": 0.017314655444563495,
+        "lower": 0.017292088966911312,
+        "upper": 0.017340898503874186,
+        "classification": "positive"
+      },
+      "normalized_width_reduction": {
+        "estimate": -0.22435516476059747,
+        "lower": -0.22472135369280233,
+        "upper": -0.22404242773514937
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.1812349054521908,
+        "lower": 0.18122649434893934,
+        "upper": 0.18124074162644654
+      },
+      "log_width_ratio": {
+        "estimate": 0.0024562531741277507,
+        "lower": 0.002211063419050408,
+        "upper": 0.002748167589623456
+      },
+      "log_programme_ratio": {
+        "estimate": -0.1999580561136907,
+        "lower": -0.1999651841594451,
+        "upper": -0.19994778325264118
+      },
+      "log_normalized_width_ratio": {
+        "estimate": 0.20241430928781862,
+        "lower": 0.2021588466716917,
+        "upper": 0.20271335174906846
+      },
+      "log_decomposition_error": 1.6653345369377348e-16,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": -3.2145328921548497,
+            "lower": -3.2145906500440233,
+            "upper": -3.2144785698620026,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -3.149197740100263,
+            "lower": -3.1492970944976406,
+            "upper": -3.1491125092670558,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.06533515205458684,
+            "lower": 0.06518147536436203,
+            "upper": 0.06547814077696756,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.22491665097280794,
+            "lower": -0.22492103573838906,
+            "upper": -0.224912326120106
+          },
+          "normalized_final": {
+            "estimate": -0.26911899094184194,
+            "lower": -0.2691287727602217,
+            "upper": -0.2691093539023101
+          },
+          "normalized_change": {
+            "estimate": -0.044202339969034,
+            "lower": -0.044216446640115675,
+            "upper": -0.04418831816392105,
+            "classification": "negative"
+          }
+        },
+        "T": {
+          "initial": {
+            "estimate": -3.4561499486888465,
+            "lower": -3.456220178234581,
+            "upper": -3.4561080980525603,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -2.969706323304166,
+            "lower": -2.9697875752472243,
+            "upper": -2.9696029900166394,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.48644362538468044,
+            "lower": 0.486320522805336,
+            "upper": 0.48661718821794153,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.24182227956542907,
+            "lower": -0.2418275627777974,
+            "upper": -0.24181878795008022
+          },
+          "normalized_final": {
+            "estimate": -0.2537803069475656,
+            "lower": -0.25378846818906836,
+            "upper": -0.25376925709642073
+          },
+          "normalized_change": {
+            "estimate": -0.011958027382136527,
+            "lower": -0.011969680238988145,
+            "upper": -0.011941694318623325,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "components": "IO",
+      "background": "T",
+      "initial_programme_enrichment": {
+        "estimate": 14.292107223948847,
+        "lower": 14.292085395618528,
+        "upper": 14.2921405212155,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 11.701878522503904,
+        "lower": 11.701822373721015,
+        "upper": 11.701980862434908,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 4.9961079573837,
+        "lower": 4.996007936354729,
+        "upper": 4.996232250728426
+      },
+      "final_width": {
+        "estimate": 3.3478123937491375,
+        "lower": 3.347624509656683,
+        "upper": 3.34802024716943
+      },
+      "absolute_width_change": {
+        "estimate": -1.6482955636345622,
+        "lower": -1.6486077410717428,
+        "upper": -1.6479876891852996,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.32991592209262854,
+        "lower": 0.32986090298081705,
+        "upper": 0.32997019720838316
+      },
+      "initial_normalized_width": {
+        "estimate": 0.34957112195547163,
+        "lower": 0.3495633092144993,
+        "upper": 0.3495803525117547
+      },
+      "final_normalized_width": {
+        "estimate": 0.2860918772409877,
+        "lower": 0.28607331946705306,
+        "upper": 0.2861110124768375
+      },
+      "normalized_width_change": {
+        "estimate": -0.0634792447144839,
+        "lower": -0.06350703304470162,
+        "upper": -0.06345229673766178,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.18159178698568212,
+        "lower": 0.18151875515838578,
+        "upper": 0.18166648265098417
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.1812349054521908,
+        "lower": 0.18122649434893934,
+        "upper": 0.18124074162644654
+      },
+      "log_width_ratio": {
+        "estimate": -0.4003520850562759,
+        "lower": -0.4004330858078777,
+        "upper": -0.40026998065326047
+      },
+      "log_programme_ratio": {
+        "estimate": -0.1999580561136907,
+        "lower": -0.1999651841594451,
+        "upper": -0.19994778325264118
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.20039402894258507,
+        "lower": -0.2004853025552366,
+        "upper": -0.2003047964938155
+      },
+      "log_decomposition_error": 1.3877787807814457e-16,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": -0.16498077339679895,
+            "lower": -0.16503933728091624,
+            "upper": -0.16492718009406815,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.9224371190958038,
+            "lower": -0.9225320544985536,
+            "upper": -0.9223341857421801,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": -0.7574563456990049,
+            "lower": -0.7576048744044854,
+            "upper": -0.7572948484612638,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": -0.011543488361208606,
+            "lower": -0.011547603636031432,
+            "upper": -0.011539711623269264
+          },
+          "normalized_final": {
+            "estimate": -0.07882812296520283,
+            "lower": -0.07883661407904291,
+            "upper": -0.07881863733882948
+          },
+          "normalized_change": {
+            "estimate": -0.06728463460399423,
+            "lower": -0.06729690245577365,
+            "upper": -0.06727103370279805,
+            "classification": "negative"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": 3.4930908055425434,
+            "lower": 3.4930204989919815,
+            "upper": 3.4931326561788296,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": 2.3722409159023385,
+            "lower": 2.3721463804334917,
+            "upper": 2.372344249189865,
+            "classification": "positive"
+          },
+          "change": {
+            "estimate": -1.1208498896402048,
+            "lower": -1.120986275745338,
+            "upper": -1.1206762498021163,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.2444069828757846,
+            "lower": 0.24440149422032909,
+            "upper": 0.24441028439766435
+          },
+          "normalized_final": {
+            "estimate": 0.20272308513032994,
+            "lower": 0.20271323362426893,
+            "upper": 0.2027328883847596
+          },
+          "normalized_change": {
+            "estimate": -0.04168389774545467,
+            "lower": -0.04169705077339542,
+            "upper": -0.04166860583556947,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "components": "TO",
+      "background": "I",
+      "initial_programme_enrichment": {
+        "estimate": 14.292107223948847,
+        "lower": 14.292085395618528,
+        "upper": 14.2921405212155,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 11.701878522503904,
+        "lower": 11.701822373721015,
+        "upper": 11.701980862434908,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 3.6879866296677335,
+        "lower": 3.687837393009886,
+        "upper": 3.6880867833808253
+      },
+      "final_width": {
+        "estimate": 3.153735439763963,
+        "lower": 3.15356379125231,
+        "upper": 3.1539309134419398
+      },
+      "absolute_width_change": {
+        "estimate": -0.5342511899037703,
+        "lower": -0.5345229921285153,
+        "upper": -0.5339064795679462,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.14486256148707977,
+        "lower": 0.14477495146069608,
+        "upper": 0.14493232494885178
+      },
+      "initial_normalized_width": {
+        "estimate": 0.2580435881063002,
+        "lower": 0.25803254505758577,
+        "upper": 0.2580509898514508
+      },
+      "final_normalized_width": {
+        "estimate": 0.26950676625970854,
+        "lower": 0.26948974095280886,
+        "upper": 0.26952476398246966
+      },
+      "normalized_width_change": {
+        "estimate": 0.01146317815340836,
+        "lower": 0.011438751101358058,
+        "upper": 0.01149221892488389,
+        "classification": "positive"
+      },
+      "normalized_width_reduction": {
+        "estimate": -0.044423417909869256,
+        "lower": -0.04453786603670151,
+        "upper": -0.044327483912938614
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.1812349054521908,
+        "lower": 0.18122649434893934,
+        "upper": 0.18124074162644654
+      },
+      "log_width_ratio": {
+        "estimate": -0.156493076165022,
+        "lower": -0.15657466107113344,
+        "upper": -0.156390630014427
+      },
+      "log_programme_ratio": {
+        "estimate": -0.1999580561136907,
+        "lower": -0.1999651841594451,
+        "upper": -0.19994778325264118
+      },
+      "log_normalized_width_ratio": {
+        "estimate": 0.0434649799486686,
+        "lower": 0.043373122181507975,
+        "upper": 0.04357455414501804
+      },
+      "log_decomposition_error": 8.326672684688674e-17,
+      "allocation_changes": {
+        "T": {
+          "initial": {
+            "estimate": -4.748645123456512,
+            "lower": -4.748716225339251,
+            "upper": -4.7485915301537815,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -3.9937196190562574,
+            "lower": -3.9938002467974485,
+            "upper": -3.9936166857026336,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.754925504400255,
+            "lower": 0.754791283356333,
+            "upper": 0.7550995396366176,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.33225647198471564,
+            "lower": -0.33226195435377454,
+            "upper": -0.3322519480622857
+          },
+          "normalized_final": {
+            "estimate": -0.3412887607212746,
+            "lower": -0.3412972885117787,
+            "upper": -0.34127697973962123
+          },
+          "normalized_change": {
+            "estimate": -0.00903228873655898,
+            "lower": -0.009045340449493011,
+            "upper": -0.009015025385846698,
+            "classification": "negative"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": -0.8489564879831732,
+            "lower": -0.8490268608757958,
+            "upper": -0.8489021656903262,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.8785330008542118,
+            "lower": -0.8786313311158196,
+            "upper": -0.8784477700210047,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": -0.029576512871038574,
+            "lower": -0.02972916542549342,
+            "upper": -0.029420909145208896,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": -0.0594003721551013,
+            "lower": -0.05940538678393839,
+            "upper": -0.059396432915713435
+          },
+          "normalized_final": {
+            "estimate": -0.07507623662001818,
+            "lower": -0.075084999844894,
+            "upper": -0.07506829658566203
+          },
+          "normalized_change": {
+            "estimate": -0.01567586446491688,
+            "lower": -0.015688566929180567,
+            "upper": -0.015662909801723635,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "components": "IT",
+      "background": "O",
+      "initial_programme_enrichment": {
+        "estimate": 30.161898175660212,
+        "lower": 30.161678304209204,
+        "upper": 30.162145218505998,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 26.184661963981284,
+        "lower": 26.1841206408194,
+        "upper": 26.185269633345456,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.15999785799499477,
+        "lower": 0.15919253978643155,
+        "upper": 0.1604693901426799
+      },
+      "final_width": {
+        "estimate": 0.17611768762492375,
+        "lower": 0.17485959059661127,
+        "upper": 0.17726434371604682
+      },
+      "absolute_width_change": {
+        "estimate": 0.016119829629928972,
+        "lower": 0.014390200453931357,
+        "upper": 0.01807180392961527,
+        "classification": "positive"
+      },
+      "absolute_width_reduction": {
+        "estimate": -0.10075028398463459,
+        "lower": -0.11352167603996977,
+        "upper": -0.08967567235805185
+      },
+      "initial_normalized_width": {
+        "estimate": 0.005304634909354228,
+        "lower": 0.005277891828753576,
+        "upper": 0.005320307063956904
+      },
+      "final_normalized_width": {
+        "estimate": 0.006725986681332192,
+        "lower": 0.006677784611159302,
+        "upper": 0.006769917773740426
+      },
+      "normalized_width_change": {
+        "estimate": 0.0014213517719779637,
+        "lower": 0.0013574775472023981,
+        "upper": 0.0014920259449868502,
+        "classification": "positive"
+      },
+      "normalized_width_reduction": {
+        "estimate": -0.2679452584892399,
+        "lower": -0.28269354382338796,
+        "upper": -0.2551502255196514
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.1318629281391993,
+        "lower": 0.13183645255936638,
+        "upper": 0.13188798571415528
+      },
+      "log_width_ratio": {
+        "estimate": 0.09599202364563891,
+        "lower": 0.08588010366940992,
+        "upper": 0.10752767410863352
+      },
+      "log_programme_ratio": {
+        "estimate": -0.1414056598990231,
+        "lower": -0.1414345239314452,
+        "upper": -0.14137516335995529
+      },
+      "log_normalized_width_ratio": {
+        "estimate": 0.23739768354466215,
+        "lower": 0.22725526702936522,
+        "upper": 0.24896219804007874
+      },
+      "log_decomposition_error": 1.3877787807814457e-16,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": -1.1108824839737963,
+            "lower": -1.1111069092467574,
+            "upper": -1.1104684840686332,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -1.078207776728675,
+            "lower": -1.07875051606743,
+            "upper": -1.0775481395077122,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.032674707245121226,
+            "lower": 0.03171796800120319,
+            "upper": 0.03355876973904515,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.03683065560078863,
+            "lower": -0.036838364829708335,
+            "upper": -0.03681662812853592
+          },
+          "normalized_final": {
+            "estimate": -0.04117707451071243,
+            "lower": -0.0411986535986901,
+            "upper": -0.04115092777717728
+          },
+          "normalized_change": {
+            "estimate": -0.004346418909923801,
+            "lower": -0.004382025470154177,
+            "upper": -0.0043125629474689425,
+            "classification": "negative"
+          }
+        },
+        "T": {
+          "initial": {
+            "estimate": -2.01104621890363,
+            "lower": -2.01144894203685,
+            "upper": -2.010810516858726,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -1.33587695205739,
+            "lower": -1.3365022479597428,
+            "upper": -1.335299871400025,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.6751692668462397,
+            "lower": 0.674308268898983,
+            "upper": 0.676149070636825,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.06667505497139058,
+            "lower": -0.06668889316269058,
+            "upper": -0.06666669437109507
+          },
+          "normalized_final": {
+            "estimate": -0.05101753667452252,
+            "lower": -0.051042472126263415,
+            "upper": -0.05099431436442405
+          },
+          "normalized_change": {
+            "estimate": 0.015657518296868053,
+            "lower": 0.015624222244831655,
+            "upper": 0.01569457879826653,
+            "classification": "positive"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "components": "IO",
+      "background": "T",
+      "initial_programme_enrichment": {
+        "estimate": 30.161898175660212,
+        "lower": 30.161678304209204,
+        "upper": 30.162145218505998,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 26.184661963981284,
+        "lower": 26.1841206408194,
+        "upper": 26.185269633345456,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 12.518997058237233,
+        "lower": 12.518538812211887,
+        "upper": 12.519436719626924
+      },
+      "final_width": {
+        "estimate": 10.066931584119857,
+        "lower": 10.066095442482492,
+        "upper": 10.068026252119466
+      },
+      "absolute_width_change": {
+        "estimate": -2.4520654741173757,
+        "lower": -2.453341277144432,
+        "upper": -2.4505125600924202,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.19586756532576777,
+        "lower": 0.19575068599075918,
+        "upper": 0.1959625925740165
+      },
+      "initial_normalized_width": {
+        "estimate": 0.41505998678623296,
+        "lower": 0.41504139448712457,
+        "upper": 0.4150775892958111
+      },
+      "final_normalized_width": {
+        "estimate": 0.38445910044466414,
+        "lower": 0.38441824672539904,
+        "upper": 0.3845088552037927
+      },
+      "normalized_width_change": {
+        "estimate": -0.030600886341568823,
+        "lower": -0.030659342570412085,
+        "upper": -0.030532539283331883,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.07372641862808405,
+        "lower": 0.07356504601441405,
+        "upper": 0.07386412410852239
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.1318629281391993,
+        "lower": 0.13183645255936638,
+        "upper": 0.13188798571415528
+      },
+      "log_width_ratio": {
+        "estimate": -0.2179913036239082,
+        "lower": -0.21810948423626844,
+        "upper": -0.21784596582047938
+      },
+      "log_programme_ratio": {
+        "estimate": -0.1414056598990231,
+        "lower": -0.1414345239314452,
+        "upper": -0.14137516335995529
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.07658564372488515,
+        "lower": -0.07673432087631303,
+        "upper": -0.07641144188903409
+      },
+      "log_decomposition_error": 4.163336342344337e-17,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": 5.228614974142317,
+            "lower": 5.228397191930526,
+            "upper": 5.228846145638045,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": 4.043316859143715,
+            "lower": 4.0429293770318395,
+            "upper": 4.043894781850327,
+            "classification": "positive"
+          },
+          "change": {
+            "estimate": -1.1852981149986022,
+            "lower": -1.185916768606205,
+            "upper": -1.1845024100801993,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.17335165524700497,
+            "lower": 0.17334301502940316,
+            "upper": 0.17336058335017565
+          },
+          "normalized_final": {
+            "estimate": 0.15441546905228573,
+            "lower": 0.15439708789110188,
+            "upper": 0.15444073289007645
+          },
+          "normalized_change": {
+            "estimate": -0.018936186194719234,
+            "lower": -0.018963495459073776,
+            "upper": -0.01890228213932671,
+            "classification": "negative"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": 5.993878484783124,
+            "lower": 5.99366523312051,
+            "upper": 5.994114186828028,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": 4.464902013734218,
+            "lower": 4.464513689573096,
+            "upper": 4.465479094391583,
+            "classification": "positive"
+          },
+          "change": {
+            "estimate": -1.5289764710489067,
+            "lower": -1.5296004972549326,
+            "upper": -1.5281861387289268,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.19872351699734908,
+            "lower": 0.19871481917814962,
+            "upper": 0.19873278026413807
+          },
+          "normalized_final": {
+            "estimate": 0.1705159310391703,
+            "lower": 0.17049714408469527,
+            "upper": 0.17054149557461865
+          },
+          "normalized_change": {
+            "estimate": -0.028207585958178794,
+            "lower": -0.028235636179442802,
+            "upper": -0.028173323603530975,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "components": "TO",
+      "background": "I",
+      "initial_programme_enrichment": {
+        "estimate": 30.161898175660212,
+        "lower": 30.161678304209204,
+        "upper": 30.162145218505998,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 26.184661963981284,
+        "lower": 26.1841206408194,
+        "upper": 26.185269633345456,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 2.4138319549786047,
+        "lower": 2.413035697868395,
+        "upper": 2.4143047979857784
+      },
+      "final_width": {
+        "estimate": 1.6467930718686148,
+        "lower": 1.6455332907418097,
+        "upper": 1.6479489116671857
+      },
+      "absolute_width_change": {
+        "estimate": -0.7670388831099899,
+        "lower": -0.7687715072439687,
+        "upper": -0.7650867862012092,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.31776813689451244,
+        "lower": 0.31706401479143653,
+        "upper": 0.31842355111307585
+      },
+      "initial_normalized_width": {
+        "estimate": 0.08002917922872964,
+        "lower": 0.08000212453018347,
+        "upper": 0.08004543956855513
+      },
+      "final_normalized_width": {
+        "estimate": 0.06289151542738594,
+        "lower": 0.06284194563520233,
+        "upper": 0.06293695840593312
+      },
+      "normalized_width_change": {
+        "estimate": -0.017137663801343697,
+        "lower": -0.017203493933352798,
+        "upper": -0.017065166124250353,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.21414269103476513,
+        "lower": 0.2133089117878607,
+        "upper": 0.21492159985727632
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.1318629281391993,
+        "lower": 0.13183645255936638,
+        "upper": 0.13188798571415528
+      },
+      "log_width_ratio": {
+        "estimate": -0.38238570368917,
+        "lower": -0.38334685675336083,
+        "upper": -0.3813541497064364
+      },
+      "log_programme_ratio": {
+        "estimate": -0.1414056598990231,
+        "lower": -0.1414345239314452,
+        "upper": -0.14137516335995529
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.24098004379014695,
+        "lower": -0.24197169339340543,
+        "upper": -0.23991962577499126
+      },
+      "log_decomposition_error": 2.7755575615628914e-17,
+      "allocation_changes": {
+        "T": {
+          "initial": {
+            "estimate": -3.1379632673954347,
+            "lower": -3.138366645958399,
+            "upper": -3.1377320958997075,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -2.0712146441792356,
+            "lower": -2.0718445319353123,
+            "upper": -2.0706367214726242,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 1.0667486232161991,
+            "lower": 1.0658875639643952,
+            "upper": 1.067729924485775,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.10403732713107829,
+            "lower": -0.1040514594149897,
+            "upper": -0.10402881072181001
+          },
+          "normalized_final": {
+            "estimate": -0.07910030104754939,
+            "lower": -0.07912599244235977,
+            "upper": -0.07907639487644556
+          },
+          "normalized_change": {
+            "estimate": 0.024937026083528893,
+            "lower": 0.024902818279450248,
+            "upper": 0.02497506453854413,
+            "classification": "positive"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": -1.4725360218247943,
+            "lower": -1.4727565719783229,
+            "upper": -1.4721220219196312,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -1.391960314260018,
+            "lower": -1.3925084875017433,
+            "upper": -1.3913006770390552,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.08057570756477617,
+            "lower": 0.07961353441788788,
+            "upper": 0.08145589493926764,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.04882106601013223,
+            "lower": -0.04882873416804504,
+            "upper": -0.04880694033050441
+          },
+          "normalized_final": {
+            "estimate": -0.05315937689685475,
+            "lower": -0.05318141123024425,
+            "upper": -0.05313295209560542
+          },
+          "normalized_change": {
+            "estimate": -0.00433831088672252,
+            "lower": -0.0043744708997398435,
+            "upper": -0.004304217927560375,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "components": "IT",
+      "background": "O",
+      "initial_programme_enrichment": {
+        "estimate": 0.045602909294618854,
+        "lower": 0.04558893702863287,
+        "upper": 0.045614823491447964,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 0.022837029092951155,
+        "lower": 0.022827015067409917,
+        "upper": 0.02285275933103037,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.001465503947041924,
+        "lower": 0.0014319258638835208,
+        "upper": 0.0014940283487234751
+      },
+      "final_width": {
+        "estimate": 0.00039112072074587445,
+        "lower": 0.00036141367306541383,
+        "upper": 0.00042499497617498605
+      },
+      "absolute_width_change": {
+        "estimate": -0.0010743832262960495,
+        "lower": -0.0011326146756580613,
+        "upper": -0.0010069308877085348,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.7331152048171962,
+        "lower": 0.7032004331408899,
+        "upper": 0.7580945011021964
+      },
+      "initial_normalized_width": {
+        "estimate": 0.03213619415318429,
+        "lower": 0.03139167828089883,
+        "upper": 0.03277173029467931
+      },
+      "final_normalized_width": {
+        "estimate": 0.0171266025521068,
+        "lower": 0.015814881162935637,
+        "upper": 0.01861807051513058
+      },
+      "normalized_width_change": {
+        "estimate": -0.015009591601077493,
+        "lower": -0.01695684913174367,
+        "upper": -0.01277360776576825,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.4670618906996562,
+        "lower": 0.4069106357254151,
+        "upper": 0.5174230649181413
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.49921990841830066,
+        "lower": 0.4987213824117609,
+        "upper": 0.4995702422987648
+      },
+      "log_width_ratio": {
+        "estimate": -1.3209381924117045,
+        "lower": -1.419208129512895,
+        "upper": -1.2146982270595517
+      },
+      "log_programme_ratio": {
+        "estimate": -0.69158821321786,
+        "lower": -0.6922880343293143,
+        "upper": -0.6905932095457049
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.6293499791938445,
+        "lower": -0.7286149199671902,
+        "upper": -0.5224101927302371
+      },
+      "log_decomposition_error": 0.0,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": -0.004823733652136397,
+            "lower": -0.004839487295429379,
+            "upper": -0.004808436053009402,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.00309071063383648,
+            "lower": -0.0031058587400245585,
+            "upper": -0.0030740680884697724,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.0017330230182999173,
+            "lower": 0.0017025773129848432,
+            "upper": 0.0017654192069596064,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.10577688412317146,
+            "lower": -0.10615486148294838,
+            "upper": -0.10541389147128685
+          },
+          "normalized_final": {
+            "estimate": -0.13533768430458645,
+            "lower": -0.13606066018061147,
+            "upper": -0.13451627630347826
+          },
+          "normalized_change": {
+            "estimate": -0.029560800181414992,
+            "lower": -0.030646768709324618,
+            "upper": -0.02836141482052988,
+            "classification": "negative"
+          }
+        },
+        "T": {
+          "initial": {
+            "estimate": -0.005048790113713508,
+            "lower": -0.005066435716852169,
+            "upper": -0.005035384474432192,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.0013993487206160893,
+            "lower": -0.0014171981556181379,
+            "upper": -0.0013854075040633518,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.003649441393097419,
+            "lower": 0.003618186318814054,
+            "upper": 0.003681028212788817,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.11071201797884561,
+            "lower": -0.11113300829256256,
+            "upper": -0.11038921317707706
+          },
+          "normalized_final": {
+            "estimate": -0.06127542750506064,
+            "lower": -0.06208425198971673,
+            "upper": -0.060623204576534064
+          },
+          "normalized_change": {
+            "estimate": 0.04943659047378497,
+            "lower": 0.04830496118736033,
+            "upper": 0.0505098037160285,
+            "classification": "positive"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "components": "IO",
+      "background": "T",
+      "initial_programme_enrichment": {
+        "estimate": 0.045602909294618854,
+        "lower": 0.04558893702863287,
+        "upper": 0.045614823491447964,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 0.022837029092951155,
+        "lower": 0.022827015067409917,
+        "upper": 0.02285275933103037,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.016279241127080013,
+        "lower": 0.01626012652241826,
+        "upper": 0.016311206277134005
+      },
+      "final_width": {
+        "estimate": 0.004973793358839629,
+        "lower": 0.004944869861073897,
+        "upper": 0.0050021232986097175
+      },
+      "absolute_width_change": {
+        "estimate": -0.011305447768240384,
+        "lower": -0.011366336416060108,
+        "upper": -0.011258003223808544,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.6944701955077084,
+        "lower": 0.6923687345413236,
+        "upper": 0.6968421723655165
+      },
+      "initial_normalized_width": {
+        "estimate": 0.3569781265907297,
+        "lower": 0.3564658432903236,
+        "upper": 0.3577886948074593
+      },
+      "final_normalized_width": {
+        "estimate": 0.21779511418036565,
+        "lower": 0.21637955353424476,
+        "upper": 0.21913172983143286
+      },
+      "normalized_width_change": {
+        "estimate": -0.13918301241036404,
+        "lower": -0.14140914127321452,
+        "upper": -0.13733411345889074,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.3898922708223391,
+        "lower": 0.3852658425593921,
+        "upper": 0.39523088159426767
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.49921990841830066,
+        "lower": 0.4987213824117609,
+        "upper": 0.4995702422987648
+      },
+      "log_width_ratio": {
+        "estimate": -1.1857079454162243,
+        "lower": -1.1935017258032505,
+        "upper": -1.1788534032823033
+      },
+      "log_programme_ratio": {
+        "estimate": -0.69158821321786,
+        "lower": -0.6922880343293143,
+        "upper": -0.6905932095457049
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.49411973219836414,
+        "lower": -0.5029085162575455,
+        "upper": -0.48656536895298896
+      },
+      "log_decomposition_error": 1.1102230246251565e-16,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": 0.004048638884924571,
+            "lower": 0.004037590140141489,
+            "upper": 0.004063130017499361,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": -0.0004082535940437282,
+            "lower": -0.0004209263214001169,
+            "upper": -0.00039229960263220676,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": -0.0044568924789682995,
+            "lower": -0.004484056338899478,
+            "upper": -0.004429889742773696,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.08878027624878554,
+            "lower": 0.08851486931432435,
+            "upper": 0.0891253510681209
+          },
+          "normalized_final": {
+            "estimate": -0.017876825938350237,
+            "lower": -0.01843983193409604,
+            "upper": -0.017166399774732104
+          },
+          "normalized_change": {
+            "estimate": -0.10665710218713578,
+            "lower": -0.10756518300221694,
+            "upper": -0.10568126908905645,
+            "classification": "negative"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": 0.005705069912671945,
+            "lower": 0.00569293567459539,
+            "upper": 0.0057184755519532615,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": 4.434277694720379e-05,
+            "lower": 2.965727473203117e-05,
+            "upper": 5.828399349994129e-05,
+            "classification": "positive"
+          },
+          "change": {
+            "estimate": -0.005660727135724741,
+            "lower": -0.00568881827722123,
+            "upper": -0.005634651681095448,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.12510320067112787,
+            "lower": 0.12480450956173758,
+            "upper": 0.12543559742052507
+          },
+          "normalized_final": {
+            "estimate": 0.0019417051476669776,
+            "lower": 0.0012977546519628096,
+            "upper": 0.002553290183925678
+          },
+          "normalized_change": {
+            "estimate": -0.1231614955234609,
+            "lower": -0.12413784276856225,
+            "upper": -0.1222512193778119,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "components": "TO",
+      "background": "I",
+      "initial_programme_enrichment": {
+        "estimate": 0.045602909294618854,
+        "lower": 0.04558893702863287,
+        "upper": 0.045614823491447964,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 0.022837029092951155,
+        "lower": 0.022827015067409917,
+        "upper": 0.02285275933103037,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.011338185405463719,
+        "lower": 0.011302436335718369,
+        "upper": 0.011365068489531893
+      },
+      "final_width": {
+        "estimate": 0.00534488827321411,
+        "lower": 0.005311155675816082,
+        "upper": 0.0053737386625769545
+      },
+      "absolute_width_change": {
+        "estimate": -0.005993297132249609,
+        "lower": -0.006053912813715812,
+        "upper": -0.005928697673141414,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.528594031401314,
+        "lower": 0.5245504152414757,
+        "upper": 0.5326771958560508
+      },
+      "initial_normalized_width": {
+        "estimate": 0.24862855420501923,
+        "lower": 0.247779898519993,
+        "upper": 0.24929443918365277
+      },
+      "final_normalized_width": {
+        "estimate": 0.2340448160511323,
+        "lower": 0.2324076317823199,
+        "upper": 0.2354113600358126
+      },
+      "normalized_width_change": {
+        "estimate": -0.014583738153886916,
+        "lower": -0.01688680740133286,
+        "upper": -0.012368538484180402,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.05865673072233357,
+        "lower": 0.049917441075965296,
+        "upper": 0.06773840385943186
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.49921990841830066,
+        "lower": 0.4987213824117609,
+        "upper": 0.4995702422987648
+      },
+      "log_width_ratio": {
+        "estimate": -0.7520356271290226,
+        "lower": -0.7607350306719719,
+        "upper": -0.7434944283622472
+      },
+      "log_programme_ratio": {
+        "estimate": -0.69158821321786,
+        "lower": -0.6922880343293143,
+        "upper": -0.6905932095457049
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.060447413911162616,
+        "lower": -0.07014182112626692,
+        "upper": -0.05120639403293288
+      },
+      "log_decomposition_error": 2.0816681711721685e-17,
+      "allocation_changes": {
+        "T": {
+          "initial": {
+            "estimate": -0.009985130842924406,
+            "lower": -0.010001955787256378,
+            "upper": -0.009970639710349616,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.003876232496850207,
+            "lower": -0.003891569998819122,
+            "upper": -0.0038602785054386857,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.006108898346074199,
+            "lower": 0.006079069711530494,
+            "upper": 0.006141677281817692,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.21895819800476307,
+            "lower": -0.2193943627370493,
+            "upper": -0.21858332329662414
+          },
+          "normalized_final": {
+            "estimate": -0.16973453425457338,
+            "lower": -0.17048089675005773,
+            "upper": -0.1689195798862262
+          },
+          "normalized_change": {
+            "estimate": 0.04922366375018969,
+            "lower": 0.04810242654656641,
+            "upper": 0.0504747828508231,
+            "classification": "positive"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": -0.00810364335359992,
+            "lower": -0.008119661831379688,
+            "upper": -0.008088345754472925,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.005114998039079666,
+            "lower": -0.005129646987093395,
+            "upper": -0.005098355493712958,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.002988645314520255,
+            "lower": 0.0029586987673795306,
+            "upper": 0.0030213063376667293,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.1777001397267466,
+            "lower": -0.17810596957503094,
+            "upper": -0.17731836134342072
+          },
+          "normalized_final": {
+            "estimate": -0.223978259968082,
+            "lower": -0.22471825474969706,
+            "upper": -0.22309583800631952
+          },
+          "normalized_change": {
+            "estimate": -0.0462781202413354,
+            "lower": -0.047399893406276344,
+            "upper": -0.04498986843128858,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "components": "IT",
+      "background": "O",
+      "initial_programme_enrichment": {
+        "estimate": 23.4298248074673,
+        "lower": 23.429722574666016,
+        "upper": 23.430016506319134,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 19.5238650312873,
+        "lower": 19.523302584533894,
+        "upper": 19.524519708777234,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.24264973122615174,
+        "lower": 0.24240250767593352,
+        "upper": 0.24295206622127807
+      },
+      "final_width": {
+        "estimate": 0.1913286103081191,
+        "lower": 0.19029225954875528,
+        "upper": 0.19256506717715638
+      },
+      "absolute_width_change": {
+        "estimate": -0.05132112091803265,
+        "lower": -0.05265980667252279,
+        "upper": -0.04983744049877714,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.21150289620638774,
+        "lower": 0.20559787510698746,
+        "upper": 0.21674977904720027
+      },
+      "initial_normalized_width": {
+        "estimate": 0.010356446675129088,
+        "lower": 0.010345810367250786,
+        "upper": 0.010369395772700107
+      },
+      "final_normalized_width": {
+        "estimate": 0.00979973022767326,
+        "lower": 0.009746322182932343,
+        "upper": 0.009863344910184608
+      },
+      "normalized_width_change": {
+        "estimate": -0.0005567164474558281,
+        "lower": -0.0006230735897677642,
+        "upper": -0.00048246545706617794,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.05375554617519318,
+        "lower": 0.04663389719508115,
+        "upper": 0.06008774314585941
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.16670887675332224,
+        "lower": 0.166677298608366,
+        "upper": 0.16673969993711224
+      },
+      "log_width_ratio": {
+        "estimate": -0.23762654564398591,
+        "lower": -0.24430306705246146,
+        "upper": -0.2301654914146049
+      },
+      "log_programme_ratio": {
+        "estimate": -0.18237221018080246,
+        "lower": -0.1824092005590919,
+        "upper": -0.182334315205382
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.05525433546318331,
+        "lower": -0.061968751847079354,
+        "upper": -0.047756290855512945
+      },
+      "log_decomposition_error": 1.3877787807814457e-16,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": -1.0945133181276674,
+            "lower": -1.094623807358687,
+            "upper": -1.0943490280860146,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -1.0330041523710634,
+            "lower": -1.0335801887726461,
+            "upper": -1.0324437849584456,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.061509165756604034,
+            "lower": 0.06076883931336852,
+            "upper": 0.06218002240024134,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.046714532742849875,
+            "lower": -0.04671945234820137,
+            "upper": -0.04670713858826629
+          },
+          "normalized_final": {
+            "estimate": -0.05290981835387911,
+            "lower": -0.05294084770224454,
+            "upper": -0.052879343531011994
+          },
+          "normalized_change": {
+            "estimate": -0.006195285611029236,
+            "lower": -0.0062337091139782475,
+            "upper": -0.0061598911828106215,
+            "classification": "negative"
+          }
+        },
+        "T": {
+          "initial": {
+            "estimate": -2.2680303439901195,
+            "lower": -2.2681541026774994,
+            "upper": -2.267879323404827,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -1.4992889539822727,
+            "lower": -1.4998128723394757,
+            "upper": -1.4986764685252751,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.7687413900078468,
+            "lower": 0.7680664510653514,
+            "upper": 0.7694776341522243,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.09680099457112788,
+            "lower": -0.09680669907419215,
+            "upper": -0.09679375696526608
+          },
+          "normalized_final": {
+            "estimate": -0.07679263053599472,
+            "lower": -0.07682167839408523,
+            "upper": -0.07675868553383908
+          },
+          "normalized_change": {
+            "estimate": 0.02000836403513316,
+            "lower": 0.019972078571180857,
+            "upper": 0.02004801354035307,
+            "classification": "positive"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "components": "IO",
+      "background": "T",
+      "initial_programme_enrichment": {
+        "estimate": 23.4298248074673,
+        "lower": 23.429722574666016,
+        "upper": 23.430016506319134,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 19.5238650312873,
+        "lower": 19.523302584533894,
+        "upper": 19.524519708777234,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 11.318564466492944,
+        "lower": 11.31824949372242,
+        "upper": 11.318855720489523
+      },
+      "final_width": {
+        "estimate": 8.764574545791106,
+        "lower": 8.763359471239369,
+        "upper": 8.765710574438117
+      },
+      "absolute_width_change": {
+        "estimate": -2.553989920701838,
+        "lower": -2.5554962492501545,
+        "upper": -2.552538919284302,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.2256460992259729,
+        "lower": 0.2255241785136517,
+        "upper": 0.22577337430180033
+      },
+      "initial_normalized_width": {
+        "estimate": 0.483083614986554,
+        "lower": 0.48306621938016386,
+        "upper": 0.4830981538265555
+      },
+      "final_normalized_width": {
+        "estimate": 0.44891595653553934,
+        "lower": 0.44883867065369126,
+        "upper": 0.44898707769771484
+      },
+      "normalized_width_change": {
+        "estimate": -0.03416765845101466,
+        "lower": -0.03425948317286426,
+        "upper": -0.03407914168244902,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.07072824950182932,
+        "lower": 0.0705475570744254,
+        "upper": 0.07091619560434981
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.16670887675332224,
+        "lower": 0.166677298608366,
+        "upper": 0.16673969993711224
+      },
+      "log_width_ratio": {
+        "estimate": -0.25572627375084783,
+        "lower": -0.2558906501897069,
+        "upper": -0.25556883783543277
+      },
+      "log_programme_ratio": {
+        "estimate": -0.18237221018080246,
+        "lower": -0.1824092005590919,
+        "upper": -0.182334315205382
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.07335406357004533,
+        "lower": -0.07355633498432484,
+        "upper": -0.07315963727634082
+      },
+      "log_decomposition_error": 4.163336342344337e-17,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": 4.6860937807318805,
+            "lower": 4.685976972613162,
+            "upper": 4.686280085996714,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": 3.4449474256785493,
+            "lower": 3.4443820804356164,
+            "upper": 3.4455576320349905,
+            "classification": "positive"
+          },
+          "change": {
+            "estimate": -1.2411463550533313,
+            "lower": -1.2418980055610973,
+            "upper": -1.2404193405781712,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.20000549808799167,
+            "lower": 0.19999887628544102,
+            "upper": 0.20001432245142645
+          },
+          "normalized_final": {
+            "estimate": 0.1764480250277272,
+            "lower": 0.1764131528872998,
+            "upper": 0.1764843636017052
+          },
+          "normalized_change": {
+            "estimate": -0.023557473060264483,
+            "lower": -0.02360116956412664,
+            "upper": -0.023514512683735833,
+            "classification": "negative"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": 5.577396632678642,
+            "lower": 5.5772445398803825,
+            "upper": 5.5775476532639345,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": 4.033339359848071,
+            "lower": 4.032776293705695,
+            "upper": 4.033951845305069,
+            "classification": "positive"
+          },
+          "change": {
+            "estimate": -1.544057272830571,
+            "lower": -1.54477135955824,
+            "upper": -1.5432926945753138,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.23804687736722108,
+            "lower": 0.23803843835859806,
+            "upper": 0.2380543617402794
+          },
+          "normalized_final": {
+            "estimate": 0.20658508719377958,
+            "lower": 0.20654932125642828,
+            "upper": 0.20662241072372217
+          },
+          "normalized_change": {
+            "estimate": -0.0314617901734415,
+            "lower": -0.03150504048385114,
+            "upper": -0.03141602763487589,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "components": "TO",
+      "background": "I",
+      "initial_programme_enrichment": {
+        "estimate": 23.4298248074673,
+        "lower": 23.429722574666016,
+        "upper": 23.430016506319134,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 19.5238650312873,
+        "lower": 19.523302584533894,
+        "upper": 19.524519708777234,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 2.7334515486935516,
+        "lower": 2.7331337557842517,
+        "upper": 2.7338239115505303
+      },
+      "final_width": {
+        "estimate": 1.8538054519225398,
+        "lower": 1.8527736593642885,
+        "upper": 1.8549408741005209
+      },
+      "absolute_width_change": {
+        "estimate": -0.8796460967710118,
+        "lower": -0.8810502521862418,
+        "upper": -0.8781928816837308,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.3218078246864984,
+        "lower": 0.3213135397509077,
+        "upper": 0.3222776157834323
+      },
+      "initial_normalized_width": {
+        "estimate": 0.1166654710888993,
+        "lower": 0.11665095306472015,
+        "upper": 0.11668187290047331
+      },
+      "final_normalized_width": {
+        "estimate": 0.09495074100091286,
+        "lower": 0.0948947112144006,
+        "upper": 0.09501163371662236
+      },
+      "normalized_width_change": {
+        "estimate": -0.02171473008798644,
+        "lower": -0.021787161686072712,
+        "upper": -0.02163931934809779,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.18612816530299503,
+        "lower": 0.18550486540895972,
+        "upper": 0.1867227628807142
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.16670887675332224,
+        "lower": 0.166677298608366,
+        "upper": 0.16673969993711224
+      },
+      "log_width_ratio": {
+        "estimate": -0.3883245867893265,
+        "lower": -0.3890175377019496,
+        "upper": -0.3875960250086339
+      },
+      "log_programme_ratio": {
+        "estimate": -0.18237221018080246,
+        "lower": -0.1824092005590919,
+        "upper": -0.182334315205382
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.20595237660852392,
+        "lower": -0.20668322249656756,
+        "upper": -0.20518682444954187
+      },
+      "log_decomposition_error": 1.3877787807814457e-16,
+      "allocation_changes": {
+        "T": {
+          "initial": {
+            "estimate": -3.5134312527238194,
+            "lower": -3.5135900253421255,
+            "upper": -3.513244947458986,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -2.330527374789483,
+            "lower": -2.331000775801158,
+            "upper": -2.3299171684330418,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 1.1829038779343364,
+            "lower": 1.1822441716578282,
+            "upper": 1.1836728569090837,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.149955506778013,
+            "lower": -0.14996293763807875,
+            "upper": -0.14994632831400076
+          },
+          "normalized_final": {
+            "estimate": -0.11936813592261451,
+            "lower": -0.1193958227973041,
+            "upper": -0.11933288004957321
+          },
+          "normalized_change": {
+            "estimate": 0.03058737085539849,
+            "lower": 0.030550505516696663,
+            "upper": 0.030630057588505538,
+            "classification": "positive"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": -1.4486113749146057,
+            "lower": -1.4487921627560922,
+            "upper": -1.448447084872953,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -1.2758506390087518,
+            "lower": -1.2763738789642503,
+            "upper": -1.275290271596134,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.17276073590585383,
+            "lower": 0.17207320590870268,
+            "upper": 0.17350189115995818,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.06182766567050557,
+            "lower": -0.061835651623235,
+            "upper": -0.06182014786384393
+          },
+          "normalized_final": {
+            "estimate": -0.06534826157444651,
+            "lower": -0.06537694498344644,
+            "upper": -0.06531736967761764
+          },
+          "normalized_change": {
+            "estimate": -0.0035205959039409374,
+            "lower": -0.003556797119602509,
+            "upper": -0.003481718054382646,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "components": "IT",
+      "background": "O",
+      "initial_programme_enrichment": {
+        "estimate": 0.029248049216683114,
+        "lower": 0.029234842025999797,
+        "upper": 0.029267238732924028,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 0.015473284785954888,
+        "lower": 0.015463409085299418,
+        "upper": 0.015487385163670098,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.0011926495066845177,
+        "lower": 0.0011683487913920487,
+        "upper": 0.0012236458234724523
+      },
+      "final_width": {
+        "estimate": 0.0002399441107101552,
+        "lower": 0.00021508456680408017,
+        "upper": 0.0002663365132384854
+      },
+      "absolute_width_change": {
+        "estimate": -0.0009527053959743625,
+        "lower": -0.0010085612566683722,
+        "upper": -0.0009020122781535633,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.7988142288532168,
+        "lower": 0.7720402372983548,
+        "upper": 0.8242264528851045
+      },
+      "initial_normalized_width": {
+        "estimate": 0.040777061671662854,
+        "lower": 0.03992002122419977,
+        "upper": 0.041855735782126396
+      },
+      "final_normalized_width": {
+        "estimate": 0.015506992473114219,
+        "lower": 0.01388772633540618,
+        "upper": 0.01722366082209409
+      },
+      "normalized_width_change": {
+        "estimate": -0.025270069198548635,
+        "lower": -0.02796800944672022,
+        "upper": -0.02269636040210568,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.6197128523389788,
+        "lower": 0.5685457999793598,
+        "upper": 0.6682001623935938
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.4709635274707855,
+        "lower": 0.4702422147553764,
+        "upper": 0.4716478303126036
+      },
+      "log_width_ratio": {
+        "estimate": -1.603526563203732,
+        "lower": -1.738558776526888,
+        "upper": -1.4785861449807634
+      },
+      "log_programme_ratio": {
+        "estimate": -0.6366979033205267,
+        "lower": -0.637992229569231,
+        "upper": -0.6353353858688058
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.9668286598832052,
+        "lower": -1.1032233906580824,
+        "upper": -0.8405939154115326
+      },
+      "log_decomposition_error": 2.220446049250313e-16,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": -0.0036031132280278655,
+            "lower": -0.003614097754020662,
+            "upper": -0.0035864492379804602,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.0021778614273841868,
+            "lower": -0.0021898381912386355,
+            "upper": -0.002164212218021433,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.0014252518006436787,
+            "lower": 0.0013966110467418247,
+            "upper": 0.001449885535999229,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.12319157429387279,
+            "lower": -0.12362296162936301,
+            "upper": -0.12254142834273951
+          },
+          "normalized_final": {
+            "estimate": -0.1407497798632281,
+            "lower": -0.14161419252113344,
+            "upper": -0.13974032382807816
+          },
+          "normalized_change": {
+            "estimate": -0.017558205569355306,
+            "lower": -0.01907276417839393,
+            "upper": -0.01611736219871515,
+            "classification": "negative"
+          }
+        },
+        "T": {
+          "initial": {
+            "estimate": -0.003655323120550946,
+            "lower": -0.003668295752751405,
+            "upper": -0.003640647236711203,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.0012204635590364887,
+            "lower": -0.0012332085919481983,
+            "upper": -0.0012075826187309957,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.0024348595615144575,
+            "lower": 0.0024074386447630047,
+            "upper": 0.002460713134020409,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.1249766469370527,
+            "lower": -0.1254768453850044,
+            "upper": -0.12439325998375364
+          },
+          "normalized_final": {
+            "estimate": -0.0788755313380068,
+            "lower": -0.07975011106189847,
+            "upper": -0.07797201438262873
+          },
+          "normalized_change": {
+            "estimate": 0.046101115599045894,
+            "lower": 0.04464314892185517,
+            "upper": 0.047504831002375666,
+            "classification": "positive"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "components": "IO",
+      "background": "T",
+      "initial_programme_enrichment": {
+        "estimate": 0.029248049216683114,
+        "lower": 0.029234842025999797,
+        "upper": 0.029267238732924028,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 0.015473284785954888,
+        "lower": 0.015463409085299418,
+        "upper": 0.015487385163670098,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.008401553239188786,
+        "lower": 0.008365592159002233,
+        "upper": 0.008422639600649262
+      },
+      "final_width": {
+        "estimate": 0.0016431126442491006,
+        "lower": 0.0016152570381287035,
+        "upper": 0.001672687770618353
+      },
+      "absolute_width_change": {
+        "estimate": -0.006758440594939685,
+        "lower": -0.006807382562520559,
+        "upper": -0.00669290438838388,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.8044275150712784,
+        "lower": 0.8000514800594994,
+        "upper": 0.8082243673344173
+      },
+      "initial_normalized_width": {
+        "estimate": 0.2872517471830748,
+        "lower": 0.28583469166127395,
+        "upper": 0.2881027916333069
+      },
+      "final_normalized_width": {
+        "estimate": 0.10619029294546141,
+        "lower": 0.10429501307410699,
+        "upper": 0.10817069906069582
+      },
+      "normalized_width_change": {
+        "estimate": -0.18106145423761338,
+        "lower": -0.18380777855919989,
+        "upper": -0.17766399260057814,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.6303232478590185,
+        "lower": 0.6215620349230295,
+        "upper": 0.6379937435425749
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.4709635274707855,
+        "lower": 0.4702422147553764,
+        "upper": 0.4716478303126036
+      },
+      "log_width_ratio": {
+        "estimate": -1.6318242013749469,
+        "lower": -1.6514291701429604,
+        "upper": -1.60969534586474
+      },
+      "log_programme_ratio": {
+        "estimate": -0.6366979033205267,
+        "lower": -0.637992229569231,
+        "upper": -0.6353353858688058
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.99512629805442,
+        "lower": -1.0160937842741549,
+        "upper": -0.9717031162955093
+      },
+      "log_decomposition_error": 2.220446049250313e-16,
+      "allocation_changes": {
+        "I": {
+          "initial": {
+            "estimate": 0.0011939881449087864,
+            "lower": 0.0011805212372166807,
+            "upper": 0.0012090449580401952,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": -0.0012363330499045588,
+            "lower": -0.0012490414155550411,
+            "upper": -0.0012203260493102164,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": -0.002430321194813345,
+            "lower": -0.0024580863735952363,
+            "upper": -0.002400847286526897,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.04082283013349603,
+            "lower": 0.04033592809999734,
+            "upper": 0.04135630207835362
+          },
+          "normalized_final": {
+            "estimate": -0.07990113715394027,
+            "lower": -0.08077400065309441,
+            "upper": -0.07879484086008433
+          },
+          "normalized_change": {
+            "estimate": -0.12072396728743631,
+            "lower": -0.12213030273144804,
+            "upper": -0.11913076896008166,
+            "classification": "negative"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": 0.002503911908846135,
+            "lower": 0.0024900640718623634,
+            "upper": 0.002518587792685878,
+            "classification": "positive"
+          },
+          "final": {
+            "estimate": -0.000481127799124792,
+            "lower": -0.0004969622250641237,
+            "upper": -0.00046824685881929895,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": -0.0029850397079709268,
+            "lower": -0.0030155500177500016,
+            "upper": -0.0029583109306816624,
+            "classification": "negative"
+          },
+          "normalized_initial": {
+            "estimate": 0.08560953553845571,
+            "lower": 0.08508025285833265,
+            "upper": 0.08615021043883152
+          },
+          "normalized_final": {
+            "estimate": -0.031094095777356338,
+            "lower": -0.03213794722255458,
+            "upper": -0.030234081084113552
+          },
+          "normalized_change": {
+            "estimate": -0.11670363131581205,
+            "lower": -0.11828815766138609,
+            "upper": -0.1153143339424462,
+            "classification": "negative"
+          }
+        }
+      }
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "components": "TO",
+      "background": "I",
+      "initial_programme_enrichment": {
+        "estimate": 0.029248049216683114,
+        "lower": 0.029234842025999797,
+        "upper": 0.029267238732924028,
+        "monotonicity_violation": false
+      },
+      "final_programme_enrichment": {
+        "estimate": 0.015473284785954888,
+        "lower": 0.015463409085299418,
+        "upper": 0.015487385163670098,
+        "monotonicity_violation": false
+      },
+      "initial_width": {
+        "estimate": 0.006518619183552232,
+        "lower": 0.006493556609676432,
+        "upper": 0.006547257316142918
+      },
+      "final_width": {
+        "estimate": 0.0028893407392125425,
+        "lower": 0.0028582290747287686,
+        "upper": 0.002916645591930944
+      },
+      "absolute_width_change": {
+        "estimate": -0.0036292784443396897,
+        "lower": -0.0036890282414141495,
+        "upper": -0.0035769110177454877,
+        "classification": "negative"
+      },
+      "absolute_width_reduction": {
+        "estimate": 0.5567557088619439,
+        "lower": 0.5508400454098331,
+        "upper": 0.5634463506296723
+      },
+      "initial_normalized_width": {
+        "estimate": 0.22287363971727747,
+        "lower": 0.22187117373568757,
+        "upper": 0.2239539146584121
+      },
+      "final_normalized_width": {
+        "estimate": 0.1867309223077959,
+        "lower": 0.18455207541641874,
+        "upper": 0.18861594981042754
+      },
+      "normalized_width_change": {
+        "estimate": -0.03614271740948158,
+        "lower": -0.039401839241993364,
+        "upper": -0.033255223925260036,
+        "classification": "negative"
+      },
+      "normalized_width_reduction": {
+        "estimate": 0.16216685587102087,
+        "lower": 0.1498852841734032,
+        "upper": 0.17593726504888918
+      },
+      "programme_enrichment_reduction": {
+        "estimate": 0.4709635274707855,
+        "lower": 0.4702422147553764,
+        "upper": 0.4716478303126036
+      },
+      "log_width_ratio": {
+        "estimate": -0.8136342136639351,
+        "lower": -0.82884400319016,
+        "upper": -0.8003762083772635
+      },
+      "log_programme_ratio": {
+        "estimate": -0.6366979033205267,
+        "lower": -0.637992229569231,
+        "upper": -0.6353353858688058
+      },
+      "log_normalized_width_ratio": {
+        "estimate": -0.1769363103434082,
+        "lower": -0.19350861732135435,
+        "upper": -0.16238397880803263
+      },
+      "log_decomposition_error": 1.942890293094024e-16,
+      "allocation_changes": {
+        "T": {
+          "initial": {
+            "estimate": -0.0063183079589848035,
+            "lower": -0.006330101499086638,
+            "upper": -0.006303251145853395,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.0025451618732876824,
+            "lower": -0.0025583631312944277,
+            "upper": -0.00252915487269334,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.003773146085697121,
+            "lower": 0.003744888014558967,
+            "upper": 0.003800946626393298,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.21602493595986,
+            "lower": -0.21652593482314725,
+            "upper": -0.21536883623949754
+          },
+          "normalized_final": {
+            "estimate": -0.16448749625534764,
+            "lower": -0.16544625555606518,
+            "upper": -0.163304188923135
+          },
+          "normalized_change": {
+            "estimate": 0.051537439704512356,
+            "lower": 0.04992258068343236,
+            "upper": 0.053221745900012246,
+            "classification": "positive"
+          }
+        },
+        "O": {
+          "initial": {
+            "estimate": -0.004956174302524374,
+            "lower": -0.004966360665710212,
+            "upper": -0.004939510312476969,
+            "classification": "negative"
+          },
+          "final": {
+            "estimate": -0.0027473544908556136,
+            "lower": -0.0027629135400939475,
+            "upper": -0.0027337052814928597,
+            "classification": "negative"
+          },
+          "change": {
+            "estimate": 0.0022088198116687607,
+            "lower": 0.0021765967723830215,
+            "upper": 0.0022326553842173524,
+            "classification": "positive"
+          },
+          "normalized_initial": {
+            "estimate": -0.16945315791172041,
+            "lower": -0.16987814270702797,
+            "upper": -0.1687726798401481
+          },
+          "normalized_final": {
+            "estimate": -0.177554703403985,
+            "lower": -0.17867428358476034,
+            "upper": -0.17651173859261368
+          },
+          "normalized_change": {
+            "estimate": -0.008101545492264578,
+            "lower": -0.009901603744612242,
+            "upper": -0.006633595885585708,
+            "classification": "negative"
+          }
+        }
+      }
+    }
+  ],
+  "absolute_width_classifications": {
+    "IT|O": {
+      "positive": 3,
+      "negative": 3
+    },
+    "IO|T": {
+      "negative": 6
+    },
+    "TO|I": {
+      "negative": 6
+    }
+  },
+  "normalized_width_classifications": {
+    "IT|O": {
+      "positive": 3,
+      "negative": 3
+    },
+    "IO|T": {
+      "negative": 6
+    },
+    "TO|I": {
+      "negative": 5,
+      "positive": 1
+    }
+  },
+  "total_absolute_classifications": {
+    "positive": 3,
+    "negative": 15
+  },
+  "total_normalized_classifications": {
+    "positive": 4,
+    "negative": 14
+  },
+  "allocation_displacement_classifications": [
+    {
+      "interaction": "IO|T",
+      "component": "I",
+      "normalization": "absolute",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IO|T",
+      "component": "I",
+      "normalization": "normalized",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IO|T",
+      "component": "O",
+      "normalization": "absolute",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IO|T",
+      "component": "O",
+      "normalization": "normalized",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "component": "I",
+      "normalization": "absolute",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "component": "I",
+      "normalization": "normalized",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "component": "T",
+      "normalization": "absolute",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "component": "T",
+      "normalization": "normalized",
+      "counts": {
+        "negative": 2,
+        "positive": 4
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "component": "O",
+      "normalization": "absolute",
+      "counts": {
+        "positive": 5,
+        "negative": 1
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "component": "O",
+      "normalization": "normalized",
+      "counts": {
+        "positive": 1,
+        "negative": 5
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "component": "T",
+      "normalization": "absolute",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "component": "T",
+      "normalization": "normalized",
+      "counts": {
+        "negative": 2,
+        "positive": 4
+      }
+    }
+  ],
+  "theoretical_hierarchy_records": [
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "context": "standalone",
+      "compression": {
+        "I": {
+          "estimate": 0.22707964571338835,
+          "lower": 0.22707964571336703,
+          "upper": 0.22707964571340256
+        },
+        "O": {
+          "estimate": 0.07274297474275926,
+          "lower": 0.07274297474275926,
+          "upper": 0.07274297474278058
+        },
+        "IO": {
+          "estimate": 0.13499009864295175,
+          "lower": 0.13499009864291622,
+          "upper": 0.13499009864295175
+        }
+      },
+      "I_minus_O": {
+        "estimate": 0.1543366709706291,
+        "lower": 0.15433667097058645,
+        "upper": 0.1543366709706433,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 0.0920895470704366,
+        "lower": 0.09208954707041528,
+        "upper": 0.09208954707048633,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": -0.06224712390019249,
+        "lower": -0.06224712390019249,
+        "upper": -0.06224712390013565,
+        "classification": "negative"
+      },
+      "certified_ordering": "I>IO>O"
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "context": "2026-08-29",
+      "compression": {
+        "I": {
+          "estimate": 0.24117529733655374,
+          "lower": 0.24101373876533216,
+          "upper": 0.2413369094749669
+        },
+        "O": {
+          "estimate": 0.08125046577913508,
+          "lower": 0.08108886579850605,
+          "upper": 0.08141208523841215
+        },
+        "IO": {
+          "estimate": 0.1439618655005006,
+          "lower": 0.14378203448109161,
+          "upper": 0.14414243882447408
+        }
+      },
+      "I_minus_O": {
+        "estimate": 0.15992483155741866,
+        "lower": 0.15960165352692002,
+        "upper": 0.16024804367646084,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 0.09721343183605313,
+        "lower": 0.09687129994085808,
+        "upper": 0.09755487499387527,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": -0.06271139972136552,
+        "lower": -0.06305357302596803,
+        "upper": -0.06236994924267947,
+        "classification": "negative"
+      },
+      "certified_ordering": "I>IO>O"
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.1,
+      "context": "2026-12-13",
+      "compression": {
+        "I": {
+          "estimate": 0.2474888349028106,
+          "lower": 0.24685634722891336,
+          "upper": 0.2481215636773868
+        },
+        "O": {
+          "estimate": 0.0861712842892075,
+          "lower": 0.08553874063284184,
+          "upper": 0.0868038714369277
+        },
+        "IO": {
+          "estimate": 0.1535215664472389,
+          "lower": 0.15310482370534828,
+          "upper": 0.15393963404551414
+        }
+      },
+      "I_minus_O": {
+        "estimate": 0.1613175506136031,
+        "lower": 0.16005247579198567,
+        "upper": 0.16258282304454497,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 0.09396726845557168,
+        "lower": 0.09291671318339922,
+        "upper": 0.09501673997203852,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": -0.0673502821580314,
+        "lower": -0.0684008934126723,
+        "upper": -0.06630095226842059,
+        "classification": "negative"
+      },
+      "certified_ordering": "I>IO>O"
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "context": "standalone",
+      "compression": {
+        "I": {
+          "estimate": 7.736953586618821,
+          "lower": 7.736953551237445,
+          "upper": 7.736974644537835
+        },
+        "O": {
+          "estimate": 4.393043320890747,
+          "lower": 4.393043320432387,
+          "upper": 4.393063686523668
+        },
+        "IO": {
+          "estimate": 3.3765963767638176,
+          "lower": 3.37659634809204,
+          "upper": 3.3765963777993413
+        }
+      },
+      "I_minus_O": {
+        "estimate": 3.3439102657280735,
+        "lower": 3.343889864713777,
+        "upper": 3.343931324105448,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 4.360357209855003,
+        "lower": 4.3603571734381035,
+        "upper": 4.360378296445795,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 1.0164469441269297,
+        "lower": 1.0164469426330456,
+        "upper": 1.016467338431628,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "context": "2026-08-29",
+      "compression": {
+        "I": {
+          "estimate": 6.592638438290379,
+          "lower": 6.592564548951572,
+          "upper": 6.592705294736817
+        },
+        "O": {
+          "estimate": 4.007648088755047,
+          "lower": 4.007597684749129,
+          "upper": 4.007713200527476
+        },
+        "IO": {
+          "estimate": 2.9046518086226456,
+          "lower": 2.9046185113559915,
+          "upper": 2.9047271559416856
+        }
+      },
+      "I_minus_O": {
+        "estimate": 2.5849903495353317,
+        "lower": 2.5848513484240954,
+        "upper": 2.5851076099876877,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 3.6879866296677335,
+        "lower": 3.687837393009886,
+        "upper": 3.6880867833808253,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 1.1029962801324018,
+        "lower": 1.1028705288074434,
+        "upper": 1.1030946891714848,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R1-original",
+      "scale": 0.31622776601683794,
+      "context": "2026-12-13",
+      "compression": {
+        "I": {
+          "estimate": 5.570587338938239,
+          "lower": 5.570483812161996,
+          "upper": 5.570680472685211
+        },
+        "O": {
+          "estimate": 3.5225607474340563,
+          "lower": 3.5224564207900073,
+          "upper": 3.522655129584763
+        },
+        "IO": {
+          "estimate": 2.416851899174276,
+          "lower": 2.4167495592432715,
+          "upper": 2.4169200209096857
+        }
+      },
+      "I_minus_O": {
+        "estimate": 2.0480265915041826,
+        "lower": 2.047828682577233,
+        "upper": 2.048224051895204,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 3.153735439763963,
+        "lower": 3.15356379125231,
+        "upper": 3.1539309134419398,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 1.1057088482597806,
+        "lower": 1.1055363998803216,
+        "upper": 1.1059055703414913,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "context": "standalone",
+      "compression": {
+        "I": {
+          "estimate": 4.953088399939304,
+          "lower": 4.953088213060219,
+          "upper": 4.9530884245047915
+        },
+        "O": {
+          "estimate": 2.3853018831129447,
+          "lower": 2.3853017024257213,
+          "upper": 2.3853020232854405
+        },
+        "IO": {
+          "estimate": 2.227787252920109,
+          "lower": 2.2277863974724497,
+          "upper": 2.227788041625864
+        }
+      },
+      "I_minus_O": {
+        "estimate": 2.5677865168263594,
+        "lower": 2.567786189774779,
+        "upper": 2.56778672207907,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 2.725301147019195,
+        "lower": 2.7253001714343554,
+        "upper": 2.725302027032342,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.15751463019283563,
+        "lower": 0.1575136607998573,
+        "upper": 0.15751562581299083,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "context": "2026-08-29",
+      "compression": {
+        "I": {
+          "estimate": 4.344879244884737,
+          "lower": 4.344663944739068,
+          "upper": 4.345105045046125
+        },
+        "O": {
+          "estimate": 2.091045147901127,
+          "lower": 2.0908207866571047,
+          "upper": 2.091269637203027
+        },
+        "IO": {
+          "estimate": 1.9310472899061324,
+          "lower": 1.930800247060347,
+          "upper": 1.9316282468706731
+        }
+      },
+      "I_minus_O": {
+        "estimate": 2.25383409698361,
+        "lower": 2.253394307536041,
+        "upper": 2.2542842583890206,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 2.4138319549786047,
+        "lower": 2.413035697868395,
+        "upper": 2.4143047979857784,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.15999785799499477,
+        "lower": 0.15919253978643155,
+        "upper": 0.1604693901426799,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.1,
+      "context": "2026-12-13",
+      "compression": {
+        "I": {
+          "estimate": 2.894611180113543,
+          "lower": 2.894063004064492,
+          "upper": 2.8951593505479423
+        },
+        "O": {
+          "estimate": 1.423935795869852,
+          "lower": 1.4233893039192935,
+          "upper": 1.4244747825968034
+        },
+        "IO": {
+          "estimate": 1.2478181082449282,
+          "lower": 1.2472104388807566,
+          "upper": 1.2485297133226823
+        }
+      },
+      "I_minus_O": {
+        "estimate": 1.470675384243691,
+        "lower": 1.4695882214676885,
+        "upper": 1.4717700466286487,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 1.6467930718686148,
+        "lower": 1.6455332907418097,
+        "upper": 1.6479489116671857,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.17611768762492375,
+        "lower": 0.17485959059661127,
+        "upper": 0.17726434371604682,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "context": "standalone",
+      "compression": {
+        "I": {
+          "estimate": 0.920116216021504,
+          "lower": 0.9201133826382151,
+          "upper": 0.9201219843273849
+        },
+        "O": {
+          "estimate": 0.32311188846691596,
+          "lower": 0.32310925536037605,
+          "upper": 0.32311391165135284
+        },
+        "IO": {
+          "estimate": 0.2894873310873125,
+          "lower": 0.2894835846598216,
+          "upper": 0.28948902692200473
+        }
+      },
+      "I_minus_O": {
+        "estimate": 0.597004327554588,
+        "lower": 0.5969994709868622,
+        "upper": 0.5970127289670089,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 0.6306288849341914,
+        "lower": 0.6306243557162103,
+        "upper": 0.6306383996675633,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.03362455737960346,
+        "lower": 0.033620228438371313,
+        "upper": 0.033630326991531234,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "context": "2026-08-29",
+      "compression": {
+        "I": {
+          "estimate": 0.015654223545656265,
+          "lower": 0.015637155477335796,
+          "upper": 0.01566919243289533
+        },
+        "O": {
+          "estimate": 0.00578154208723447,
+          "lower": 0.005766645005500948,
+          "upper": 0.005798152292086911
+        },
+        "IO": {
+          "estimate": 0.004316038140192546,
+          "lower": 0.004304123943363436,
+          "upper": 0.004334719141617427
+        }
+      },
+      "I_minus_O": {
+        "estimate": 0.009872681458421795,
+        "lower": 0.009839003185248885,
+        "upper": 0.009902547427394381,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 0.011338185405463719,
+        "lower": 0.011302436335718369,
+        "upper": 0.011365068489531893,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.001465503947041924,
+        "lower": 0.0014319258638835208,
+        "upper": 0.0014940283487234751,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R2-centred",
+      "scale": 0.31622776601683794,
+      "context": "2026-12-13",
+      "compression": {
+        "I": {
+          "estimate": 0.006548676633457262,
+          "lower": 0.006532498888713434,
+          "upper": 0.006561796784740892
+        },
+        "O": {
+          "estimate": 0.0015949090809890265,
+          "lower": 0.001582756885962766,
+          "upper": 0.0016130530983389235
+        },
+        "IO": {
+          "estimate": 0.001203788360243152,
+          "lower": 0.0011880581221639375,
+          "upper": 0.0012213432128973523
+        }
+      },
+      "I_minus_O": {
+        "estimate": 0.004953767552468236,
+        "lower": 0.00491944579037451,
+        "upper": 0.004979039898778126,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 0.00534488827321411,
+        "lower": 0.005311155675816082,
+        "upper": 0.0053737386625769545,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.00039112072074587445,
+        "lower": 0.00036141367306541383,
+        "upper": 0.00042499497617498605,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "context": "standalone",
+      "compression": {
+        "I": {
+          "estimate": 5.720348174312903,
+          "lower": 5.720348172629091,
+          "upper": 5.720349589745474
+        },
+        "O": {
+          "estimate": 2.798696874572471,
+          "lower": 2.798680257164378,
+          "upper": 2.7987099823755415
+        },
+        "IO": {
+          "estimate": 2.536353998291222,
+          "lower": 2.5363539967279074,
+          "upper": 2.5363539985970682
+        }
+      },
+      "I_minus_O": {
+        "estimate": 2.9216512997404323,
+        "lower": 2.9216381902535495,
+        "upper": 2.9216693325810965,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 3.183994176021681,
+        "lower": 3.183994174032023,
+        "upper": 3.183995593017567,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.26234287628124875,
+        "lower": 0.2623262585673096,
+        "upper": 0.26235598564763407,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "context": "2026-08-29",
+      "compression": {
+        "I": {
+          "estimate": 4.880157027070595,
+          "lower": 4.879976115392765,
+          "upper": 4.880337691075738
+        },
+        "O": {
+          "estimate": 2.3893552096031954,
+          "lower": 2.3892448672844466,
+          "upper": 2.3894658457464857
+        },
+        "IO": {
+          "estimate": 2.1467054783770436,
+          "lower": 2.1465137795252076,
+          "upper": 2.146842359608513
+        }
+      },
+      "I_minus_O": {
+        "estimate": 2.4908018174674,
+        "lower": 2.490510269646279,
+        "upper": 2.4910928237912913,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 2.7334515486935516,
+        "lower": 2.7331337557842517,
+        "upper": 2.7338239115505303,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.24264973122615174,
+        "lower": 0.24240250767593352,
+        "upper": 0.24295206622127807,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.1,
+      "context": "2026-12-13",
+      "compression": {
+        "I": {
+          "estimate": 3.257430100750753,
+          "lower": 3.256864365527804,
+          "upper": 3.2579108454388006
+        },
+        "O": {
+          "estimate": 1.5949532591363322,
+          "lower": 1.5943829657122706,
+          "upper": 1.595535038515436
+        },
+        "IO": {
+          "estimate": 1.4036246488282131,
+          "lower": 1.4029699713382797,
+          "upper": 1.4040907061635153
+        }
+      },
+      "I_minus_O": {
+        "estimate": 1.6624768416144207,
+        "lower": 1.6613293270123677,
+        "upper": 1.66352787972653,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 1.8538054519225398,
+        "lower": 1.8527736593642885,
+        "upper": 1.8549408741005209,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.1913286103081191,
+        "lower": 0.19029225954875528,
+        "upper": 0.19256506717715638,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "context": "standalone",
+      "compression": {
+        "I": {
+          "estimate": 0.8065891239250824,
+          "lower": 0.8065866636645982,
+          "upper": 0.8065905410852876
+        },
+        "O": {
+          "estimate": 0.27185725862335985,
+          "lower": 0.27185673477702554,
+          "upper": 0.27185864253352054
+        },
+        "IO": {
+          "estimate": 0.2663889661784866,
+          "lower": 0.2663865039315141,
+          "upper": 0.2663901154731283
+        }
+      },
+      "I_minus_O": {
+        "estimate": 0.5347318653017226,
+        "lower": 0.5347280211310776,
+        "upper": 0.5347338063082621,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 0.5402001577465958,
+        "lower": 0.5401965481914699,
+        "upper": 0.5402040371537735,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.005468292444873235,
+        "lower": 0.005466619303897247,
+        "upper": 0.00547213860200646,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "context": "2026-08-29",
+      "compression": {
+        "I": {
+          "estimate": 0.00957761755076092,
+          "lower": 0.009566693440739016,
+          "upper": 0.009587066167110692
+        },
+        "O": {
+          "estimate": 0.004251647873893205,
+          "lower": 0.004241485622454633,
+          "upper": 0.004263454674440226
+        },
+        "IO": {
+          "estimate": 0.0030589983672086873,
+          "lower": 0.0030398088509677734,
+          "upper": 0.003073136831062584
+        }
+      },
+      "I_minus_O": {
+        "estimate": 0.0053259696768677145,
+        "lower": 0.00530323876629879,
+        "upper": 0.005345580544656059,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 0.006518619183552232,
+        "lower": 0.006493556609676432,
+        "upper": 0.006547257316142918,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.0011926495066845177,
+        "lower": 0.0011683487913920487,
+        "upper": 0.0012236458234724523,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    },
+    {
+      "representation": "R3-pca200",
+      "scale": 0.31622776601683794,
+      "context": "2026-12-13",
+      "compression": {
+        "I": {
+          "estimate": 0.003989832242893954,
+          "lower": 0.003971918619420478,
+          "upper": 0.004003036717897146
+        },
+        "O": {
+          "estimate": 0.0013404356143915663,
+          "lower": 0.0013287741114957896,
+          "upper": 0.0013527276392046872
+        },
+        "IO": {
+          "estimate": 0.0011004915036814111,
+          "lower": 0.0010863911259662018,
+          "upper": 0.0011136895446917094
+        }
+      },
+      "I_minus_O": {
+        "estimate": 0.0026493966285023873,
+        "lower": 0.002619190980215791,
+        "upper": 0.0026742626064013564,
+        "classification": "positive"
+      },
+      "I_minus_IO": {
+        "estimate": 0.0028893407392125425,
+        "lower": 0.0028582290747287686,
+        "upper": 0.002916645591930944,
+        "classification": "positive"
+      },
+      "O_minus_IO": {
+        "estimate": 0.0002399441107101552,
+        "lower": 0.00021508456680408017,
+        "upper": 0.0002663365132384854,
+        "classification": "positive"
+      },
+      "certified_ordering": "I>O>IO"
+    }
+  ],
+  "theoretical_hierarchy_counts": {
+    "I>IO>O": 3,
+    "I>O>IO": 15
+  },
+  "theoretical_compression_changes": {
+    "I": {
+      "positive": 1,
+      "negative": 5
+    },
+    "O": {
+      "positive": 1,
+      "negative": 5
+    },
+    "IO": {
+      "positive": 1,
+      "negative": 5
+    }
+  },
+  "maximum_log_decomposition_error": 2.220446049250313e-16,
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/audit_chronological_factorial_attribution.py": "b73ae558db32169d412d3a3979d620d62ec71c0b08bcbc4a1dea665b5ef478bd",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-effects.json": "9713099ac76e525ae0810efc1491396f7cacc56299843db99c48adbf7730d183",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/chronological-factorial-interactions.json": "e684535976826d4554f24d7a26e9f3f5aa32353e9a355397ff5811b782e71643",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-allocations.json": "2296e7dca2b5fae5a9ea5b4807ea549ad3329d68187d9820b06f293948da9dd7"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "experiment": "programme-factorial-diversity-v1",
+  "population": 53,
+  "embedding_calls": 0,
+  "optimization_solves": 90,
+  "uncertified_solves": 0,
+  "bound_violations": 0,
+  "reused_component_evaluations": 36,
+  "reused_background_evaluations": 12,
+  "component_records": 42,
+  "conditional_records": 54,
+  "conditional_contextual_effects": 162,
+  "factorial_interactions": 54,
+  "chronological_factorial_interactions": 18,
+  "conditional_allocations": 108,
+  "theoretical_classifications": [
+    {
+      "initial_subset": "I",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "I",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "I",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "IO",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "IO",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "IO",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "O",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "O",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "O",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    }
+  ],
+  "factorial_classifications": [
+    {
+      "interaction": "IO|T",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IO|T",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IO|T",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "context": "standalone",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "context": "2026-08-29",
+      "counts": {
+        "positive": 6
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "context": "2026-12-13",
+      "counts": {
+        "positive": 6
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "context": "standalone",
+      "counts": {
+        "positive": 6
+      }
+    }
+  ],
+  "chronological_classifications": {
+    "IT|O": {
+      "negative": 4,
+      "positive": 2
+    },
+    "IO|T": {
+      "positive": 6
+    },
+    "TO|I": {
+      "negative": 6
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/diversity-comparisons.json": "f36626688dc55a248e64f206ff612788533a67a3d72f429ee7c47971c420f5fa",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json": "efbc62b0b8e52c926ae94ae72a460901afdea24ad96e3d6648ab6ccdfdc04377",
+    "experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-effects.json": "9713099ac76e525ae0810efc1491396f7cacc56299843db99c48adbf7730d183",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/factorial-diversity-interactions.json": "7140b502ae81da5faf8037282d475ea554845a2d3239fd69e4c95458e498113e",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/chronological-factorial-interactions.json": "e684535976826d4554f24d7a26e9f3f5aa32353e9a355397ff5811b782e71643",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-allocations.json": "2296e7dca2b5fae5a9ea5b4807ea549ad3329d68187d9820b06f293948da9dd7"
+  },
+  "elapsed_seconds": 12.291129563993309
+}

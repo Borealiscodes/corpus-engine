@@ -1,0 +1,97 @@
+=== Chronological attribution widths ===
+R1-original    0.100000 IT|O absolute=  -7.397% normalized=  -7.474% signs=positive/positive
+    normalized change: +0.00008899 [+0.00006254,+0.00011546]
+R1-original    0.100000 IO|T absolute=  +1.906% normalized=  +1.836% signs=negative/negative
+    normalized change: -0.00022248 [-0.00024867,-0.00019179]
+R1-original    0.100000 TO|I absolute=  +3.339% normalized=  +3.270% signs=negative/negative
+    normalized change: -0.00006037 [-0.00008683,-0.00003390]
+R1-original    0.316228 IT|O absolute=  -0.246% normalized= -22.436% signs=positive/positive
+    normalized change: +0.01731466 [+0.01729209,+0.01734090]
+R1-original    0.316228 IO|T absolute= +32.992% normalized= +18.159% signs=negative/negative
+    normalized change: -0.06347924 [-0.06350703,-0.06345230]
+R1-original    0.316228 TO|I absolute= +14.486% normalized=  -4.442% signs=negative/positive
+    normalized change: +0.01146318 [+0.01143875,+0.01149222]
+R2-centred     0.100000 IT|O absolute= -10.075% normalized= -26.795% signs=positive/positive
+    normalized change: +0.00142135 [+0.00135748,+0.00149203]
+R2-centred     0.100000 IO|T absolute= +19.587% normalized=  +7.373% signs=negative/negative
+    normalized change: -0.03060089 [-0.03065934,-0.03053254]
+R2-centred     0.100000 TO|I absolute= +31.777% normalized= +21.414% signs=negative/negative
+    normalized change: -0.01713766 [-0.01720349,-0.01706517]
+R2-centred     0.316228 IT|O absolute= +73.312% normalized= +46.706% signs=negative/negative
+    normalized change: -0.01500959 [-0.01695685,-0.01277361]
+R2-centred     0.316228 IO|T absolute= +69.447% normalized= +38.989% signs=negative/negative
+    normalized change: -0.13918301 [-0.14140914,-0.13733411]
+R2-centred     0.316228 TO|I absolute= +52.859% normalized=  +5.866% signs=negative/negative
+    normalized change: -0.01458374 [-0.01688681,-0.01236854]
+R3-pca200      0.100000 IT|O absolute= +21.150% normalized=  +5.376% signs=negative/negative
+    normalized change: -0.00055672 [-0.00062307,-0.00048247]
+R3-pca200      0.100000 IO|T absolute= +22.565% normalized=  +7.073% signs=negative/negative
+    normalized change: -0.03416766 [-0.03425948,-0.03407914]
+R3-pca200      0.100000 TO|I absolute= +32.181% normalized= +18.613% signs=negative/negative
+    normalized change: -0.02171473 [-0.02178716,-0.02163932]
+R3-pca200      0.316228 IT|O absolute= +79.881% normalized= +61.971% signs=negative/negative
+    normalized change: -0.02527007 [-0.02796801,-0.02269636]
+R3-pca200      0.316228 IO|T absolute= +80.443% normalized= +63.032% signs=negative/negative
+    normalized change: -0.18106145 [-0.18380778,-0.17766399]
+R3-pca200      0.316228 TO|I absolute= +55.676% normalized= +16.217% signs=negative/negative
+    normalized change: -0.03614272 [-0.03940184,-0.03325522]
+
+=== Absolute width classifications ===
+IO|T {'negative': 6}
+IT|O {'positive': 3, 'negative': 3}
+TO|I {'negative': 6}
+Total: {'positive': 3, 'negative': 15}
+
+=== Normalized width classifications ===
+IO|T {'negative': 6}
+IT|O {'positive': 3, 'negative': 3}
+TO|I {'negative': 5, 'positive': 1}
+Total: {'positive': 4, 'negative': 14}
+
+=== Allocation displacement ===
+IO|T I absolute {'negative': 6}
+IO|T I normalized {'negative': 6}
+IO|T O absolute {'negative': 6}
+IO|T O normalized {'negative': 6}
+IT|O I absolute {'negative': 1, 'positive': 5}
+IT|O I normalized {'negative': 6}
+IT|O T absolute {'negative': 1, 'positive': 5}
+IT|O T normalized {'negative': 2, 'positive': 4}
+TO|I O absolute {'positive': 5, 'negative': 1}
+TO|I O normalized {'positive': 1, 'negative': 5}
+TO|I T absolute {'negative': 1, 'positive': 5}
+TO|I T normalized {'negative': 2, 'positive': 4}
+
+=== Theoretical compression hierarchy ===
+R1-original 0.100000 standalone I>IO>O
+R1-original 0.100000 2026-08-29 I>IO>O
+R1-original 0.100000 2026-12-13 I>IO>O
+R1-original 0.316228 standalone I>O>IO
+R1-original 0.316228 2026-08-29 I>O>IO
+R1-original 0.316228 2026-12-13 I>O>IO
+R2-centred 0.100000 standalone I>O>IO
+R2-centred 0.100000 2026-08-29 I>O>IO
+R2-centred 0.100000 2026-12-13 I>O>IO
+R2-centred 0.316228 standalone I>O>IO
+R2-centred 0.316228 2026-08-29 I>O>IO
+R2-centred 0.316228 2026-12-13 I>O>IO
+R3-pca200 0.100000 standalone I>O>IO
+R3-pca200 0.100000 2026-08-29 I>O>IO
+R3-pca200 0.100000 2026-12-13 I>O>IO
+R3-pca200 0.316228 standalone I>O>IO
+R3-pca200 0.316228 2026-08-29 I>O>IO
+R3-pca200 0.316228 2026-12-13 I>O>IO
+
+Hierarchy counts: {'I>IO>O': 3, 'I>O>IO': 15}
+
+=== Chronological theoretical compression ===
+T|I {'positive': 1, 'negative': 5}
+T|IO {'positive': 1, 'negative': 5}
+T|O {'positive': 1, 'negative': 5}
+
+=== Final audit ===
+Chronological records: 18
+Absolute width changes: {'positive': 3, 'negative': 15}
+Normalized width changes: {'positive': 4, 'negative': 14}
+Maximum logarithmic decomposition error: 2.220446049250313e-16
+Saved: experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/chronological-attribution-audit.json

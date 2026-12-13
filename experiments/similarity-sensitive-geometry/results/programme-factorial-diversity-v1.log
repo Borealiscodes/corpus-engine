@@ -1,0 +1,331 @@
+
+=== R1-original scale=0.10000000 h=0.016644961 ===
+Set   Standalone D*    Initial gain      Final gain
+I       52.90128946     52.87189466     52.83840203
+T       52.19243546     52.16707519     52.15509278
+O       52.93902475     52.92122196     52.90438611
+IT      52.67420981     52.63071936     52.59091320
+IO      52.84252417     52.80935876     52.78150011
+TO      52.86628177     52.83997149     52.81821483
+ITO     52.70753407     52.66539690     52.62797854
+
+Conditional theoretical effects:
+T|I  standalone=-0.22707965 initial=-0.24117530 final=-0.24748883 signs=n/n/n
+T|O  standalone=-0.07274297 initial=-0.08125047 final=-0.08617128 signs=n/n/n
+T|IO standalone=-0.13499010 initial=-0.14396187 final=-0.15352157 signs=n/n/n
+
+Factorial interactions:
+IT|O standalone=-0.06224712 initial=-0.06271140 final=-0.06735028 xi=-0.00463888 signs=n/n/n/n
+IO|T standalone=-0.64052206 initial=-0.63821877 final=-0.62605670 xi=+0.01216207 signs=n/n/n/p
+TO|I standalone=+0.09208955 initial=+0.09721343 final=+0.09396727 xi=-0.00324616 signs=p/p/p/n
+
+=== R1-original scale=0.31622777 h=0.052635989 ===
+Set   Standalone D*    Initial gain      Final gain
+I       29.22910875     19.88970884     16.57413114
+T       15.08606596     10.96399719     10.25207473
+O       29.52452282     20.96279006     17.82078259
+IT      21.49215517     13.29707040     11.00354380
+IO      25.90309266     17.19675903     14.11873042
+TO      25.13147950     16.95514198     14.29822184
+ITO     22.52649628     14.29210722     11.70187852
+
+Conditional theoretical effects:
+T|I  standalone=-7.73695359 initial=-6.59263844 final=-5.57058734 signs=n/n/n
+T|O  standalone=-4.39304332 initial=-4.00764809 final=-3.52256075 signs=n/n/n
+T|IO standalone=-3.37659638 initial=-2.90465181 final=-2.41685190 signs=n/n/n
+
+Factorial interactions:
+IT|O standalone=+1.01644694 initial=+1.10299628 final=+1.10570885 xi=+0.00271257 signs=p/p/p/p
+IO|T standalone=-9.01107242 initial=-4.99610796 final=-3.34781239 xi=+1.64829556 signs=n/n/n/p
+TO|I standalone=+4.36035721 initial=+3.68798663 final=+3.15373544 xi=-0.53425119 signs=p/p/p/n
+
+=== R2-centred scale=0.10000000 h=0.101593199 ===
+Set   Standalone D*    Initial gain      Final gain
+I       40.42120269     34.77239746     29.64783692
+T       22.21708407     18.93940472     17.67644309
+O       38.68578815     33.28382688     28.59874669
+IT      35.46811429     30.42751822     26.75322574
+IO      37.39468297     32.09294547     27.43248007
+TO      36.30048627     31.19278173     27.17481090
+ITO     35.16689572     30.16189818     26.18466196
+
+Conditional theoretical effects:
+T|I  standalone=-4.95308840 initial=-4.34487924 final=-2.89461118 signs=n/n/n
+T|O  standalone=-2.38530188 initial=-2.09104515 final=-1.42393580 signs=n/n/n
+T|IO standalone=-2.22778725 initial=-1.93104729 final=-1.24781811 signs=n/n/n
+
+Factorial interactions:
+IT|O standalone=+0.15751463 initial=+0.15999786 final=+0.17611769 xi=+0.01611983 signs=p/p/p/p
+IO|T standalone=-14.38462077 initial=-12.51899706 final=-10.06693158 xi=+2.45206547 signs=n/n/n/p
+TO|I standalone=+2.72530115 initial=+2.41383195 final=+1.64679307 xi=-0.76703888 signs=p/p/p/n
+
+=== R2-centred scale=0.31622777 h=0.321265903 ===
+Set   Standalone D*    Initial gain      Final gain
+I        6.02211101      0.06369168      0.03182826
+T        3.52012730      0.03584920      0.02320094
+O        5.49472192      0.05547543      0.02732709
+IT       5.10199479      0.04803746      0.02527958
+IO       5.32603479      0.04991895      0.02404082
+TO       5.17161004      0.04969389      0.02573218
+ITO      5.03654746      0.04560291      0.02283703
+
+Conditional theoretical effects:
+T|I  standalone=-0.92011622 initial=-0.01565422 final=-0.00654868 signs=n/n/n
+T|O  standalone=-0.32311189 initial=-0.00578154 final=-0.00159491 signs=n/n/n
+T|IO standalone=-0.28948733 initial=-0.00431604 final=-0.00120379 signs=n/n/n
+
+Factorial interactions:
+IT|O standalone=+0.03362456 initial=+0.00146550 final=+0.00039112 xi=-0.00107438 signs=p/p/p/n
+IO|T standalone=-1.71693007 initial=-0.01627924 final=-0.00497379 xi=+0.01130545 signs=n/n/n/p
+TO|I standalone=+0.63062888 initial=+0.01133819 final=+0.00534489 xi=-0.00599330 signs=p/p/p/n
+
+=== R3-pca200 scale=0.10000000 h=0.101662784 ===
+Set   Standalone D*    Initial gain      Final gain
+I       34.08792084     28.39186744     23.13024305
+T       15.99553292     13.16633439     12.04557825
+O       32.12254739     26.79236847     22.05615814
+IT      28.36757267     23.51171041     19.87281294
+IO      30.75025688     25.57653029     20.92748968
+TO      29.32385052     24.40301326     20.46120488
+ITO     28.21390288     23.42982481     19.52386503
+
+Conditional theoretical effects:
+T|I  standalone=-5.72034817 initial=-4.88015703 final=-3.25743010 signs=n/n/n
+T|O  standalone=-2.79869687 initial=-2.38935521 final=-1.59495326 signs=n/n/n
+T|IO standalone=-2.53635400 initial=-2.14670548 final=-1.40362465 signs=n/n/n
+
+Factorial interactions:
+IT|O standalone=+0.26234288 initial=+0.24264973 final=+0.19132861 xi=-0.05132112 signs=p/p/p/n
+IO|T standalone=-13.48198739 initial=-11.31856447 final=-8.76457455 xi=+2.55398992 signs=n/n/n/p
+TO|I standalone=+3.18399418 initial=+2.73345155 final=+1.85380545 xi=-0.87964610 signs=p/p/p/n
+
+=== R3-pca200 scale=0.31622777 h=0.321485952 ===
+Set   Standalone D*    Initial gain      Final gain
+I        5.27467832      0.04052253      0.02076580
+T        3.04978787      0.02555015      0.01719075
+O        4.77843521      0.03650649      0.01887161
+IT       4.46808919      0.03094491      0.01677597
+IO       4.64975567      0.03230705      0.01657378
+TO       4.50657795      0.03225484      0.01753117
+ITO      4.38336671      0.02924805      0.01547328
+
+Conditional theoretical effects:
+T|I  standalone=-0.80658912 initial=-0.00957762 final=-0.00398983 signs=n/n/n
+T|O  standalone=-0.27185726 initial=-0.00425165 final=-0.00134044 signs=n/n/n
+T|IO standalone=-0.26638897 initial=-0.00305900 final=-0.00110049 signs=n/n/n
+
+Factorial interactions:
+IT|O standalone=+0.00546829 initial=+0.00119265 final=+0.00023994 xi=-0.00095271 signs=p/p/p/n
+IO|T standalone=-1.54151257 initial=-0.00840155 final=-0.00164311 xi=+0.00675844 signs=n/n/n/p
+TO|I standalone=+0.54020016 initial=+0.00651862 final=+0.00288934 xi=-0.00362928 signs=p/p/p/n
+
+=== Certified theoretical effects ===
+T|I  2026-08-29 {'negative': 6}
+T|I  2026-12-13 {'negative': 6}
+T|I  standalone {'negative': 6}
+T|IO 2026-08-29 {'negative': 6}
+T|IO 2026-12-13 {'negative': 6}
+T|IO standalone {'negative': 6}
+T|O  2026-08-29 {'negative': 6}
+T|O  2026-12-13 {'negative': 6}
+T|O  standalone {'negative': 6}
+
+=== Certified factorial interactions ===
+IO|T 2026-08-29 {'negative': 6}
+IO|T 2026-12-13 {'negative': 6}
+IO|T standalone {'negative': 6}
+IT|O 2026-08-29 {'negative': 1, 'positive': 5}
+IT|O 2026-12-13 {'negative': 1, 'positive': 5}
+IT|O standalone {'negative': 1, 'positive': 5}
+TO|I 2026-08-29 {'positive': 6}
+TO|I 2026-12-13 {'positive': 6}
+TO|I standalone {'positive': 6}
+
+=== Chronological factorial changes ===
+IO|T {'positive': 6}
+IT|O {'negative': 4, 'positive': 2}
+TO|I {'negative': 6}
+
+=== Final summary ===
+{
+  "experiment": "programme-factorial-diversity-v1",
+  "population": 53,
+  "embedding_calls": 0,
+  "optimization_solves": 90,
+  "uncertified_solves": 0,
+  "bound_violations": 0,
+  "reused_component_evaluations": 36,
+  "reused_background_evaluations": 12,
+  "component_records": 42,
+  "conditional_records": 54,
+  "conditional_contextual_effects": 162,
+  "factorial_interactions": 54,
+  "chronological_factorial_interactions": 18,
+  "conditional_allocations": 108,
+  "theoretical_classifications": [
+    {
+      "initial_subset": "I",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "I",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "I",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "IO",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "IO",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "IO",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "O",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "O",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "O",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    }
+  ],
+  "factorial_classifications": [
+    {
+      "interaction": "IO|T",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IO|T",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IO|T",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "context": "standalone",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "context": "2026-08-29",
+      "counts": {
+        "positive": 6
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "context": "2026-12-13",
+      "counts": {
+        "positive": 6
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "context": "standalone",
+      "counts": {
+        "positive": 6
+      }
+    }
+  ],
+  "chronological_classifications": {
+    "IT|O": {
+      "negative": 4,
+      "positive": 2
+    },
+    "IO|T": {
+      "positive": 6
+    },
+    "TO|I": {
+      "negative": 6
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/diversity-comparisons.json": "f36626688dc55a248e64f206ff612788533a67a3d72f429ee7c47971c420f5fa",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json": "efbc62b0b8e52c926ae94ae72a460901afdea24ad96e3d6648ab6ccdfdc04377",
+    "experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-effects.json": "9713099ac76e525ae0810efc1491396f7cacc56299843db99c48adbf7730d183",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/factorial-diversity-interactions.json": "7140b502ae81da5faf8037282d475ea554845a2d3239fd69e4c95458e498113e",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/chronological-factorial-interactions.json": "e684535976826d4554f24d7a26e9f3f5aa32353e9a355397ff5811b782e71643",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-allocations.json": "2296e7dca2b5fae5a9ea5b4807ea549ad3329d68187d9820b06f293948da9dd7"
+  },
+  "elapsed_seconds": 12.291129563993309
+}
