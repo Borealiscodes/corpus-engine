@@ -250,7 +250,17 @@ function render() {
     }
 
     $("hint").textContent = target
-        ? "Enter — "+target.label
+        ? (
+            target.type==="door" &&
+            target.destination
+                ? "Enter — "+target.label+
+                  " · "+
+                  target.destination.manuscripts+
+                  " manuscripts · "+
+                  target.destination.connections+
+                  " connections"
+                : "Enter — "+target.label
+        )
         : "WASD / arrows · Q/E strafe · Enter inspect · M map · / search";
 }
 

@@ -281,7 +281,17 @@ export function buildArchitecture(
                 rooms[id].title,
             x:slot.x+0.5,
             y:slot.y+0.5,
-            side:slot.side
+            side:slot.side,
+            destination:{
+                title:rooms[id].title,
+                kind:classify(rooms[id]),
+                manuscripts:(
+                    rooms[id].display_manuscripts ||
+                    rooms[id].manuscripts ||
+                    []
+                ).length,
+                connections:rooms[id].doors.length
+            }
         });
     });
 

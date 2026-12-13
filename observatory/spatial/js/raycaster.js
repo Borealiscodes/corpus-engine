@@ -1,3 +1,4 @@
+import {DOORWAY, doorwaySurface} from "./doorways.js";
 import {FloorRenderer} from "./floors.js";
 import {createTextures} from "./textures.js";
 import {traceRay} from "./trace.js";
@@ -152,35 +153,112 @@ export class Raycaster {
         );
 
         if (hit.material === 2) {
-            // Masonry above the actual door.
-            const masonry = this.textures.get(1);
+            const masonry=this.textures.get(1);
 
-            const doorTop = this.projectHeight(
-                Math.min(1.65,hit.height),
-                distance,
-                focal
-            );
-
-            if (doorTop > top) {
-                const mx = Math.min(
+            const mx=Math.max(
+                0,
+                Math.min(
                     masonry.width-1,
                     Math.floor(
                         hit.textureU*masonry.width
                     )
+                )
+            );
+
+            // Draw the architectural surround.
+            ctx.drawImage(
+                masonry,
+                mx,0,1,masonry.height,
+                x,top,1,height
+            );
+
+            const surface=doorwaySurface(
+                hit,
+                hit.rayAngle
+            );
+
+            const correction=hit.correction;
+
+            const doorDistance=Math.max(
+                0.01,
+                surface.distance*correction
+            );
+
+            const openingTop=this.projectHeight(
+                DOORWAY.height,
+                distance,
+                focal
+            );
+
+            const doorTop=this.projectHeight(
+                DOORWAY.height,
+                doorDistance,
+                focal
+            );
+
+            const doorBottom=this.projectHeight(
+                0,
+                doorDistance,
+                focal
+            );
+
+            if (!surface.frame) {
+                const doorX=Math.max(
+                    0,
+                    Math.min(
+                        texture.width-1,
+                        Math.floor(
+                            surface.textureU *
+                            texture.width
+                        )
+                    )
+                );
+
+                // Dark interior of the doorway recess.
+                ctx.fillStyle="#171b16";
+
+                ctx.fillRect(
+                    x,openingTop,1,
+                    bottom-openingTop
                 );
 
                 ctx.drawImage(
-                    masonry,
-                    mx,0,1,masonry.height,
-                    x,top,1,doorTop-top
+                    texture,
+                    doorX,0,1,texture.height,
+                    x,doorTop,1,
+                    doorBottom-doorTop
+                );
+
+                ctx.fillStyle="rgba(0,0,0,0.20)";
+
+                ctx.fillRect(
+                    x,doorTop,1,
+                    doorBottom-doorTop
+                );
+            } else {
+                // Stone or timber jamb.
+                ctx.fillStyle="#716c57";
+
+                ctx.fillRect(
+                    x,openingTop,1,
+                    bottom-openingTop
                 );
             }
 
-            ctx.drawImage(
-                texture,
-                tx,0,1,texture.height,
-                x,doorTop,1,bottom-doorTop
+            const lintelTop=this.projectHeight(
+                DOORWAY.height+
+                DOORWAY.lintelHeight,
+                distance,
+                focal
             );
+
+            ctx.fillStyle="#938b70";
+
+            ctx.fillRect(
+                x,lintelTop,1,
+                openingTop-lintelTop
+            );
+
         } else {
             ctx.drawImage(
                 texture,
@@ -287,7 +365,11 @@ export class Raycaster {
 
             // Painter's algorithm: distant surfaces first.
             for (let i=hits.length-1; i>=0; i--) {
-                const hit = hits[i];
+                const hit = {
+                    ...hits[i],
+                    rayAngle:player.angle+offset,
+                    correction
+                };
 
                 const near = Math.max(
                     0.01,
