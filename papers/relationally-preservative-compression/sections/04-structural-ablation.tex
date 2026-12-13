@@ -1,0 +1,411 @@
+\section{Structural Ablation}
+\label{sec:ablation}
+
+\subsection{The limitations of generic deletion}
+
+A reduction in textual length can alter an embedding for numerous reasons.
+It can remove subject-specific information, disrupt grammatical continuity,
+change the relative prominence of retained material, alter chunk boundaries,
+or eliminate recurrent organizational structure.
+
+Consequently, the geometric effect of deleting a particular manuscript
+section cannot be attributed to that section's argumentative function merely
+because the resulting representation differs from the complete manuscript.
+
+A comparison with alternative deletions is required.
+
+The initial experiment, designated E8a, examines targeted structural
+removals relative to approximately length-matched deletions drawn from other
+eligible manuscript material.
+
+Its purpose is to determine whether structural identity is associated with
+distinguishable representational responses beyond those produced by generic
+textual removal.
+
+\subsection{Targeted interventions}
+
+The complete LaTeX-derived manuscript is designated S0.
+
+Five targeted ablation conditions are constructed from this baseline.
+
+\begin{table}[htbp]
+\centering
+\caption{Targeted structural ablation conditions.}
+\label{tab:ablation-conditions}
+\begin{tabular}{cl r}
+\toprule
+Condition & Removed material & Population\\
+\midrule
+S1 & Title and section headings & 60\\
+S2 & Abstract & 60\\
+S3 & Recurrent section-heading labels & 60\\
+S5 & Objections heading and body & 56\\
+T1 & Theoretical framing heading and body & 53\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The condition identifiers retain their original experimental nomenclature.
+
+A separately contemplated intervention concerning cross-manuscript
+metadiscourse was not included in the completed ablation grid.
+
+The distinction between S1 and S3 is particularly important. S1 removes both
+manuscript-specific and recurrent structural labels, whereas S3 targets the
+recurrent labels alone.
+
+T1 differs from the heading interventions because it removes the complete
+explicitly designated theoretical component, including its body text.
+
+\subsection{Alternative deletion families}
+
+For each targeted intervention, two alternative deletion families are
+constructed.
+
+The contiguous family removes material from an eligible continuous region of
+the manuscript.
+
+The distributed family removes eligible textual units from multiple
+positions.
+
+The controls exclude the units belonging to the targeted structural
+component. Their purpose is to compare the targeted removal with removal of
+approximately the same quantity of other material.
+
+Five frozen random seeds are used:
+\[
+\{42,137,271,577,997\}.
+\]
+
+Each eligible targeted intervention consequently has ten alternative
+deletion realizations.
+
+The experimental construction contains
+\[
+60+60+60+56+53=289
+\]
+targeted representations and
+\[
+289\times 10=2890
+\]
+alternative deletion representations.
+
+Including the sixty complete baselines gives
+\[
+60+289+2890=3239
+\]
+representations.
+
+\subsection{Token-matching precision}
+
+The ablation controls precede the exact token matching introduced in
+Experiment E8c.
+
+They are constructed by selecting eligible textual units and evaluating the
+resulting token count under the common tokenizer.
+
+The accepted discrepancy is bounded by a small tolerance relative to the
+targeted deletion budget.
+
+Of the 2890 alternative deletions, 2328
+achieve exact token matching, corresponding
+to approximately \(80.55\%\).
+
+The mean absolute discrepancy is approximately 0.198 tokens, and the maximum
+observed discrepancy is two tokens.
+
+The initial ablation controls are therefore closely length-matched but
+should not be described as universally exact.
+
+The distinction is retained because the later experiments introduce stronger
+construction and chunk-equivalence requirements.
+
+\subsection{Displacement and collective coordination}
+
+Let
+\[
+X=(x_1,\ldots,x_n)
+\]
+denote the complete baseline population and
+\[
+Y=(y_1,\ldots,y_n)
+\]
+the corresponding population after an
+intervention.
+
+Define the individual displacement vectors
+\[
+\delta_i=y_i-x_i.
+\]
+
+The mean cosine displacement is
+\[
+L(X,Y)
+=
+\frac1n\sum_{i=1}^{n}
+\left(1-\langle x_i,y_i\rangle\right).
+\]
+
+Since both populations are normalized,
+\[
+L(X,Y)
+=
+\frac{1}{2n}
+\sum_{i=1}^{n}\|\delta_i\|_2^2.
+\]
+
+This quantity measures the magnitude of representational change but does not
+determine whether the displacement vectors exhibit a common direction.
+
+Let
+\[
+\bar{\delta}
+=
+\frac1n\sum_{i=1}^{n}\delta_i.
+\]
+
+Define the total squared displacement,
+collective squared displacement, and residual
+squared displacement by
+\[
+Q_{\mathrm{tot}}
+=
+\frac1n\sum_i\|\delta_i\|_2^2,
+\]
+\[
+Q_{\mathrm{col}}
+=
+\|\bar{\delta}\|_2^2,
+\]
+and
+\[
+Q_{\mathrm{res}}
+=
+\frac1n\sum_i
+\|\delta_i-\bar{\delta}\|_2^2.
+\]
+
+\begin{proposition}[Collective-residual decomposition]
+For any finite population of displacement vectors,
+\[
+Q_{\mathrm{tot}}
+=
+Q_{\mathrm{col}}+Q_{\mathrm{res}}.
+\]
+\end{proposition}
+
+\begin{proof}
+Expanding the residual term gives
+\[
+\begin{aligned}
+Q_{\mathrm{res}}
+&=
+\frac1n\sum_i\|\delta_i\|_2^2
+-
+\frac2n\sum_i
+\langle\delta_i,\bar{\delta}\rangle
++
+\|\bar{\delta}\|_2^2\\
+&=
+Q_{\mathrm{tot}}
+-
+2\|\bar{\delta}\|_2^2
++
+\|\bar{\delta}\|_2^2\\
+&=
+Q_{\mathrm{tot}}-Q_{\mathrm{col}}.
+\end{aligned}
+\]
+\end{proof}
+
+\begin{definition}[Collective displacement fraction]
+For \(Q_{\mathrm{tot}}>0\), define
+\[
+\kappa(X,Y)
+=
+\frac{Q_{\mathrm{col}}}{Q_{\mathrm{tot}}}.
+\]
+\end{definition}
+
+The decomposition immediately establishes
+\[
+0\leq\kappa(X,Y)\leq1.
+\]
+
+A value approaching unity indicates that the displacement is predominantly
+collective. A value approaching zero indicates that the displacement vectors
+largely cancel in their population mean.
+
+The quantity does not measure semantic agreement or causal coordination.
+
+It characterizes the geometric distribution of displacement directions.
+
+A highly collective displacement can alter the position of a population
+substantially without producing a proportionately large change in its
+internal relational structure.
+
+\subsection{Control-relative response profiles}
+
+The targeted ablation is compared with the mean response of each alternative
+deletion family.
+
+Three principal observables are retained: salience, cohesion, and
+coordination.
+
+Salience concerns the magnitude of individual representational displacement.
+
+Cohesion concerns the change in population dispersion.
+
+Coordination concerns the collective fraction of the displacement.
+
+Let \(A\) denote the targeted ablation and
+\(C_1,\ldots,C_5\) the alternative deletions
+from one control family.
+
+For an observable \(f\), define the
+control-relative excess
+\[
+\mathcal{E}_f(A)
+=
+f(A)-\frac15\sum_{j=1}^{5}f(C_j).
+\]
+
+The sign of this excess distinguishes a targeted response exceeding the
+control mean from one falling below it.
+
+The observed control range supplies a
+stronger descriptive comparison:
+\[
+\mathcal{R}_f
+=
+\left[
+\min_j f(C_j),
+\max_j f(C_j)
+\right].
+\]
+
+A targeted response outside this range exceeds or falls below every observed
+control realization.
+
+This is a finite-control comparison, not a confidence interval for an
+underlying sampling distribution.
+
+\subsection{Structural response signatures}
+
+For each ablation condition, the three geometric representations and two
+control families yield six response configurations.
+
+The sign triple
+\[
+\sigma(A)
+=
+\left(
+\operatorname{sgn}\mathcal{E}_{\mathrm{sal}},
+\operatorname{sgn}\mathcal{E}_{\mathrm{coh}},
+\operatorname{sgn}\mathcal{E}_{\mathrm{coord}}
+\right)
+\]
+summarizes the direction of the targeted
+response relative to the corresponding
+control means.
+
+Three conditions exhibit invariant signatures across all six configurations.
+
+\begin{table}[htbp]
+\centering
+\caption{Invariant control-relative ablation signatures.}
+\label{tab:ablation-signatures}
+\begin{tabular}{lccc r}
+\toprule
+Condition & Salience & Cohesion & Coordination
+& Frequency\\
+\midrule
+S3 & \(+\) & \(+\) & \(+\) & \(6/6\)\\
+S5 & \(-\) & \(-\) & \(+\) & \(6/6\)\\
+T1 & \(-\) & \(+\) & \(+\) & \(6/6\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Across these three conditions, all fifty-four individual observable
+comparisons fall outside the corresponding observed five-control ranges.
+
+The title-and-heading intervention and abstract intervention exhibit less
+uniform signatures.
+
+The result is not that every structural component possesses a single
+universal geometric function.
+
+Rather, the experiment establishes that particular targeted removals can
+exhibit recurrent multivariate response profiles that are not reproduced by
+the sampled alternative deletions.
+
+\subsection{Sensitivity to individual manuscripts}
+
+A population-level control-relative excess could be dominated by an
+exceptional manuscript.
+
+To examine this possibility, the individual salience excesses are subjected
+to a leave-one-out audit.
+
+For individual excesses
+\[
+e_1,\ldots,e_n,
+\]
+define
+\[
+\bar{e}_{(-i)}
+=
+\frac{1}{n-1}\sum_{j\neq i}e_j.
+\]
+
+The sign of the population mean excess is retained under every
+single-manuscript exclusion in all thirty evaluated
+condition-representation-family configurations.
+
+This establishes that the observed salience directions do not depend upon
+retaining one particular manuscript.
+
+It does not establish insensitivity to the simultaneous removal of multiple
+manuscripts or to the inclusion of independent manuscript programmes.
+
+\subsection{Theoretical removal and optimized diversity}
+
+The targeted removal of theoretical framing provides the immediate
+motivation for the constructive factorial experiment.
+
+The theoretical component exhibits a distinctive combination of
+control-relative displacement, cohesion, and coordination.
+
+Moreover, removing this component increases optimized diversity in the
+tested absolute standalone and contextual comparisons.
+
+The increase does not establish that theoretical removal improves
+representational quality.
+
+The theoretical material may supply organizational relationships whose
+removal increases differentiation by weakening shared contextual structure.
+
+This possibility cannot be resolved through deletion alone.
+
+A subtractive experiment identifies the consequences of removing a component
+from a particular complete representation. It does not directly establish
+how that component behaves in isolation or how its contribution changes when
+combined with different retained components.
+
+The next experiment therefore replaces the single-removal design with a
+complete constructive decomposition.
+
+\subsection{Interpretive scope}
+
+The initial ablation experiment establishes structural sensitivity under
+closely length-matched alternative deletion.
+
+It does not isolate rhetorical function from lexical composition, component
+position, grammatical continuity, or the details of chunk aggregation.
+
+The observed control ranges are conditional upon the sampled alternative
+deletions.
+
+Nevertheless, the persistence of distinct response signatures motivates a
+more systematic investigation of conditional component contributions.

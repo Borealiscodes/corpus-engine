@@ -1,0 +1,2394 @@
+{
+  "summary_files": 17,
+  "unique_artifact_paths": 106,
+  "recorded_dependency_references": 210,
+  "unresolved_hash_fields": 19,
+  "status_counts": {
+    "verified": 106
+  },
+  "summaries": [
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+      "sha256": "efbc62b0b8e52c926ae94ae72a460901afdea24ad96e3d6648ab6ccdfdc04377"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+      "sha256": "c13c5aeb74916840106ecfcb27d27d5ab16db658e4b6f1eb49eac716dbfebffa"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json",
+      "sha256": "e500f6816ab4e65f19522d750c73bda973f0a0167e591f36bc4b93568e3465c9"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+      "sha256": "019d1f24b2726dab15a8ece510c48d6c2b9a363c5936b2d642145abfd9fdf80d"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+      "sha256": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+      "sha256": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+      "sha256": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+      "sha256": "64f52c6d6ca0460bdf7a90aec361bd7dd2366a66566ba9eb1c809721a3c8366a"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+      "sha256": "98c23cdf0046455da829be6ee6e3c6f4ddd9cf550558b972f3d14d2a8e3e46f4"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+      "sha256": "56dac94b769a7914f0115a72bb2dc752f84f17b1946a39da3a0eb818083f7962"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+      "sha256": "adbb154c3bf70173bdab4b7261363b2cb98ad8cb46317a448224d5785dfdca6d"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+      "sha256": "2ca077a499b220f01d859467d7c156a2c67b3793a28782a9561e35a3e88a4ef5"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+      "sha256": "7d1f192674fe948190c368127142ea07ec5983fd903ce8dc2d821678093e0c81"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-summary.json",
+      "sha256": "5b02b2b9b8ccabfb9ee9eaf81bf6923069c4acfcac63ba5ca1d6b0602b977fa5"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+      "sha256": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006"
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/summary.json",
+      "sha256": "fc0dfb4dd28184da022dfc91a0ed451db223afe7451fbfdf5ab56252d852b9d6"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074"
+      ],
+      "actual_sha256": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json",
+          "field": "inputs.experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json",
+          "expected_sha256": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "field": "inputs.experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json",
+          "expected_sha256": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json",
+          "expected_sha256": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json",
+          "expected_sha256": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json",
+      "status": "verified",
+      "expected_sha256": [
+        "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49"
+      ],
+      "actual_sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json",
+          "expected_sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json",
+          "expected_sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json",
+          "expected_sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json",
+          "expected_sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/complete-historical-enrichment-v1/membership-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "95cfd966135afa8a0d0496fb035fc3f6271cad83b037abd99d4b0348f563141b"
+      ],
+      "actual_sha256": "95cfd966135afa8a0d0496fb035fc3f6271cad83b037abd99d4b0348f563141b",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/complete-historical-enrichment-v1/membership-manifest.json",
+          "expected_sha256": "95cfd966135afa8a0d0496fb035fc3f6271cad83b037abd99d4b0348f563141b"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48"
+      ],
+      "actual_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+      "reference_count": 5,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz",
+          "expected_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz",
+          "expected_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz",
+          "expected_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz",
+          "expected_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz",
+          "expected_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0"
+      ],
+      "actual_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+      "reference_count": 5,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz",
+          "expected_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz",
+          "expected_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz",
+          "expected_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz",
+          "expected_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz",
+          "expected_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+      ],
+      "actual_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34",
+      "reference_count": 5,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz",
+          "expected_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz",
+          "expected_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz",
+          "expected_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz",
+          "expected_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz",
+          "expected_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f"
+      ],
+      "actual_sha256": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz",
+          "expected_sha256": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz",
+          "expected_sha256": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz",
+          "expected_sha256": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz",
+          "expected_sha256": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b"
+      ],
+      "actual_sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+      "reference_count": 7,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+          "expected_sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+          "expected_sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+          "expected_sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+          "expected_sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+          "expected_sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+          "expected_sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+          "expected_sha256": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/diversity-comparisons.json",
+      "status": "verified",
+      "expected_sha256": [
+        "f36626688dc55a248e64f206ff612788533a67a3d72f429ee7c47971c420f5fa"
+      ],
+      "actual_sha256": "f36626688dc55a248e64f206ff612788533a67a3d72f429ee7c47971c420f5fa",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/diversity-comparisons.json",
+          "expected_sha256": "f36626688dc55a248e64f206ff612788533a67a3d72f429ee7c47971c420f5fa"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "efbc62b0b8e52c926ae94ae72a460901afdea24ad96e3d6648ab6ccdfdc04377"
+      ],
+      "actual_sha256": "efbc62b0b8e52c926ae94ae72a460901afdea24ad96e3d6648ab6ccdfdc04377",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "expected_sha256": "efbc62b0b8e52c926ae94ae72a460901afdea24ad96e3d6648ab6ccdfdc04377"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/control-realization-comparisons.json",
+      "status": "verified",
+      "expected_sha256": [
+        "baa1116becc74d355433219051bdd7e376b90626b5bb7a2bc7d9bbfe9007f03c"
+      ],
+      "actual_sha256": "baa1116becc74d355433219051bdd7e376b90626b5bb7a2bc7d9bbfe9007f03c",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/control-realization-comparisons.json",
+          "expected_sha256": "baa1116becc74d355433219051bdd7e376b90626b5bb7a2bc7d9bbfe9007f03c"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/extraction-medium-comparisons.json",
+      "status": "verified",
+      "expected_sha256": [
+        "1f23f694c7fc9f0a770585012fce1308604799d0d1be2b266c7ea200ed3378db"
+      ],
+      "actual_sha256": "1f23f694c7fc9f0a770585012fce1308604799d0d1be2b266c7ea200ed3378db",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/extraction-medium-comparisons.json",
+          "expected_sha256": "1f23f694c7fc9f0a770585012fce1308604799d0d1be2b266c7ea200ed3378db"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/extraction-medium-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "15da5944d6069588bf14473218d2ea7dda513aebc7e2dff5136189db9274b351"
+      ],
+      "actual_sha256": "15da5944d6069588bf14473218d2ea7dda513aebc7e2dff5136189db9274b351",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/extraction-medium-summary.json",
+          "expected_sha256": "15da5944d6069588bf14473218d2ea7dda513aebc7e2dff5136189db9274b351"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/geometric-comparisons.json",
+      "status": "verified",
+      "expected_sha256": [
+        "245d82fd365ff5e7622d4497906fcabb2fa951c742b2f39df928a6c4478cf069"
+      ],
+      "actual_sha256": "245d82fd365ff5e7622d4497906fcabb2fa951c742b2f39df928a6c4478cf069",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/geometric-comparisons.json",
+          "expected_sha256": "245d82fd365ff5e7622d4497906fcabb2fa951c742b2f39df928a6c4478cf069"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/individual-comparisons.json",
+      "status": "verified",
+      "expected_sha256": [
+        "32bd65922aab8cd2ef009f40a68761711e68396956f9a7ae712166c10e11075e"
+      ],
+      "actual_sha256": "32bd65922aab8cd2ef009f40a68761711e68396956f9a7ae712166c10e11075e",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/individual-comparisons.json",
+          "expected_sha256": "32bd65922aab8cd2ef009f40a68761711e68396956f9a7ae712166c10e11075e"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "c13c5aeb74916840106ecfcb27d27d5ab16db658e4b6f1eb49eac716dbfebffa"
+      ],
+      "actual_sha256": "c13c5aeb74916840106ecfcb27d27d5ab16db658e4b6f1eb49eac716dbfebffa",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "expected_sha256": "c13c5aeb74916840106ecfcb27d27d5ab16db658e4b6f1eb49eac716dbfebffa"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "expected_sha256": "c13c5aeb74916840106ecfcb27d27d5ab16db658e4b6f1eb49eac716dbfebffa"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/transformed-ablation-vectors.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4"
+      ],
+      "actual_sha256": "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/transformed-ablation-vectors.npz",
+          "expected_sha256": "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/transformed-ablation-vectors.npz",
+          "expected_sha256": "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/transformed-ablation-vectors.npz",
+          "expected_sha256": "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "e500f6816ab4e65f19522d750c73bda973f0a0167e591f36bc4b93568e3465c9"
+      ],
+      "actual_sha256": "e500f6816ab4e65f19522d750c73bda973f0a0167e591f36bc4b93568e3465c9",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json",
+          "expected_sha256": "e500f6816ab4e65f19522d750c73bda973f0a0167e591f36bc4b93568e3465c9"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json",
+          "expected_sha256": "e500f6816ab4e65f19522d750c73bda973f0a0167e591f36bc4b93568e3465c9"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json",
+      "status": "verified",
+      "expected_sha256": [
+        "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2"
+      ],
+      "actual_sha256": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json",
+          "expected_sha256": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json",
+          "expected_sha256": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json",
+          "expected_sha256": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json",
+          "expected_sha256": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3"
+      ],
+      "actual_sha256": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+      "reference_count": 5,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz",
+          "expected_sha256": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz",
+          "expected_sha256": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz",
+          "expected_sha256": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz",
+          "expected_sha256": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz",
+          "expected_sha256": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json",
+      "status": "verified",
+      "expected_sha256": [
+        "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62"
+      ],
+      "actual_sha256": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+      "reference_count": 6,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json",
+          "expected_sha256": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json",
+          "expected_sha256": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json",
+          "expected_sha256": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json",
+          "expected_sha256": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json",
+          "expected_sha256": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json",
+          "expected_sha256": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac"
+      ],
+      "actual_sha256": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json",
+          "expected_sha256": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json",
+          "expected_sha256": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json",
+          "expected_sha256": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117"
+      ],
+      "actual_sha256": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json",
+          "expected_sha256": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json",
+          "expected_sha256": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json",
+          "expected_sha256": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-attribution-v1/R1-original-attribution.json",
+      "status": "verified",
+      "expected_sha256": [
+        "7e541af6f26a3b9cdbf63f99cdd018f209eb961942570d499ffeed5f3700e8af"
+      ],
+      "actual_sha256": "7e541af6f26a3b9cdbf63f99cdd018f209eb961942570d499ffeed5f3700e8af",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-attribution-v1/R1-original-attribution.json",
+          "expected_sha256": "7e541af6f26a3b9cdbf63f99cdd018f209eb961942570d499ffeed5f3700e8af"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-attribution-v1/R2-centred-attribution.json",
+      "status": "verified",
+      "expected_sha256": [
+        "4f1a5cb433e890ecbfccd4a31e8d75ea9870cc43b4b4216fffaa7457a5b1e700"
+      ],
+      "actual_sha256": "4f1a5cb433e890ecbfccd4a31e8d75ea9870cc43b4b4216fffaa7457a5b1e700",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-attribution-v1/R2-centred-attribution.json",
+          "expected_sha256": "4f1a5cb433e890ecbfccd4a31e8d75ea9870cc43b4b4216fffaa7457a5b1e700"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-attribution-v1/R3-pca200-attribution.json",
+      "status": "verified",
+      "expected_sha256": [
+        "126d542e329f395f5b593363c2a1de15ad20dd9dabce2fcebac9b8a46742e047"
+      ],
+      "actual_sha256": "126d542e329f395f5b593363c2a1de15ad20dd9dabce2fcebac9b8a46742e047",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-attribution-v1/R3-pca200-attribution.json",
+          "expected_sha256": "126d542e329f395f5b593363c2a1de15ad20dd9dabce2fcebac9b8a46742e047"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-attribution-v1/attribution-resolution-audit.json",
+      "status": "verified",
+      "expected_sha256": [
+        "794192eeb8ec18b8909aa82d52111329f4faf2c78407cb61b6f0f1292624b22b"
+      ],
+      "actual_sha256": "794192eeb8ec18b8909aa82d52111329f4faf2c78407cb61b6f0f1292624b22b",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-attribution-v1/attribution-resolution-audit.json",
+          "expected_sha256": "794192eeb8ec18b8909aa82d52111329f4faf2c78407cb61b6f0f1292624b22b"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/chronological-factorial-interactions.json",
+      "status": "verified",
+      "expected_sha256": [
+        "e684535976826d4554f24d7a26e9f3f5aa32353e9a355397ff5811b782e71643"
+      ],
+      "actual_sha256": "e684535976826d4554f24d7a26e9f3f5aa32353e9a355397ff5811b782e71643",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/chronological-factorial-interactions.json",
+          "expected_sha256": "e684535976826d4554f24d7a26e9f3f5aa32353e9a355397ff5811b782e71643"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json",
+      "status": "verified",
+      "expected_sha256": [
+        "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb"
+      ],
+      "actual_sha256": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json",
+          "expected_sha256": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json",
+          "expected_sha256": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json",
+          "expected_sha256": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json",
+          "expected_sha256": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-allocations.json",
+      "status": "verified",
+      "expected_sha256": [
+        "2296e7dca2b5fae5a9ea5b4807ea549ad3329d68187d9820b06f293948da9dd7"
+      ],
+      "actual_sha256": "2296e7dca2b5fae5a9ea5b4807ea549ad3329d68187d9820b06f293948da9dd7",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-allocations.json",
+          "expected_sha256": "2296e7dca2b5fae5a9ea5b4807ea549ad3329d68187d9820b06f293948da9dd7"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-effects.json",
+      "status": "verified",
+      "expected_sha256": [
+        "9713099ac76e525ae0810efc1491396f7cacc56299843db99c48adbf7730d183"
+      ],
+      "actual_sha256": "9713099ac76e525ae0810efc1491396f7cacc56299843db99c48adbf7730d183",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-effects.json",
+          "expected_sha256": "9713099ac76e525ae0810efc1491396f7cacc56299843db99c48adbf7730d183"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/factorial-diversity-interactions.json",
+      "status": "verified",
+      "expected_sha256": [
+        "7140b502ae81da5faf8037282d475ea554845a2d3239fd69e4c95458e498113e"
+      ],
+      "actual_sha256": "7140b502ae81da5faf8037282d475ea554845a2d3239fd69e4c95458e498113e",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/factorial-diversity-interactions.json",
+          "expected_sha256": "7140b502ae81da5faf8037282d475ea554845a2d3239fd69e4c95458e498113e"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe"
+      ],
+      "actual_sha256": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "expected_sha256": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "expected_sha256": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "expected_sha256": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/component-geometries.json",
+      "status": "verified",
+      "expected_sha256": [
+        "b7c3eda6818f446b6d7e41c64b462e4dbce32d9177493e9b9a771265ac3287b0"
+      ],
+      "actual_sha256": "b7c3eda6818f446b6d7e41c64b462e4dbce32d9177493e9b9a771265ac3287b0",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/component-geometries.json",
+          "expected_sha256": "b7c3eda6818f446b6d7e41c64b462e4dbce32d9177493e9b9a771265ac3287b0"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/conditional-component-effects.json",
+      "status": "verified",
+      "expected_sha256": [
+        "f1152203a59783bdf38b887cfbf8fa987e46b7d9e97a7dfd09f62b54418a8e54"
+      ],
+      "actual_sha256": "f1152203a59783bdf38b887cfbf8fa987e46b7d9e97a7dfd09f62b54418a8e54",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/conditional-component-effects.json",
+          "expected_sha256": "f1152203a59783bdf38b887cfbf8fa987e46b7d9e97a7dfd09f62b54418a8e54"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/cross-component-correspondence.json",
+      "status": "verified",
+      "expected_sha256": [
+        "86fd8566cd52ced3d0e0c2eef416ed790bfeae8cb71ea2cf44305731a13c53a7"
+      ],
+      "actual_sha256": "86fd8566cd52ced3d0e0c2eef416ed790bfeae8cb71ea2cf44305731a13c53a7",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/cross-component-correspondence.json",
+          "expected_sha256": "86fd8566cd52ced3d0e0c2eef416ed790bfeae8cb71ea2cf44305731a13c53a7"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/factorial-interactions.json",
+      "status": "verified",
+      "expected_sha256": [
+        "13eb4c5415b9f96f64fe61e9a34776776b7067d1db0c0064bd320cd88ae00b33"
+      ],
+      "actual_sha256": "13eb4c5415b9f96f64fe61e9a34776776b7067d1db0c0064bd320cd88ae00b33",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/factorial-interactions.json",
+          "expected_sha256": "13eb4c5415b9f96f64fe61e9a34776776b7067d1db0c0064bd320cd88ae00b33"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/individual-sufficiency.json",
+      "status": "verified",
+      "expected_sha256": [
+        "2a4037904d3b041e09062bfec619688cd11209ecb07261dbab29639a0442497f"
+      ],
+      "actual_sha256": "2a4037904d3b041e09062bfec619688cd11209ecb07261dbab29639a0442497f",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/individual-sufficiency.json",
+          "expected_sha256": "2a4037904d3b041e09062bfec619688cd11209ecb07261dbab29639a0442497f"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json",
+      "status": "verified",
+      "expected_sha256": [
+        "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4"
+      ],
+      "actual_sha256": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+      "reference_count": 6,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json",
+          "expected_sha256": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json",
+          "expected_sha256": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json",
+          "expected_sha256": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json",
+          "expected_sha256": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json",
+          "expected_sha256": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json",
+          "expected_sha256": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7"
+      ],
+      "actual_sha256": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "expected_sha256": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "expected_sha256": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "expected_sha256": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "expected_sha256": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557"
+      ],
+      "actual_sha256": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+      "reference_count": 5,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz",
+          "expected_sha256": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz",
+          "expected_sha256": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz",
+          "expected_sha256": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz",
+          "expected_sha256": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz",
+          "expected_sha256": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df"
+      ],
+      "actual_sha256": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "expected_sha256": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "expected_sha256": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "expected_sha256": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "expected_sha256": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json",
+      "status": "verified",
+      "expected_sha256": [
+        "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6"
+      ],
+      "actual_sha256": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json",
+          "expected_sha256": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json",
+          "expected_sha256": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json",
+          "expected_sha256": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f"
+      ],
+      "actual_sha256": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz",
+          "expected_sha256": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz",
+          "expected_sha256": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz",
+          "expected_sha256": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json",
+      "status": "verified",
+      "expected_sha256": [
+        "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da"
+      ],
+      "actual_sha256": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json",
+          "expected_sha256": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json",
+          "expected_sha256": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json",
+          "expected_sha256": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f"
+      ],
+      "actual_sha256": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json",
+          "expected_sha256": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json",
+          "expected_sha256": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json",
+          "expected_sha256": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29"
+      ],
+      "actual_sha256": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+      "reference_count": 8,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json",
+          "expected_sha256": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json",
+          "expected_sha256": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json",
+          "expected_sha256": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json",
+          "expected_sha256": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json",
+          "expected_sha256": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json",
+          "expected_sha256": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json",
+          "expected_sha256": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json",
+          "expected_sha256": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-registry.jsonl",
+      "status": "verified",
+      "expected_sha256": [
+        "ee593b165ef5d5a8966e8a93ebbcaa6bb14b093f9e28f1064853f60d282be6bc"
+      ],
+      "actual_sha256": "ee593b165ef5d5a8966e8a93ebbcaa6bb14b093f9e28f1064853f60d282be6bc",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-registry.jsonl",
+          "expected_sha256": "ee593b165ef5d5a8966e8a93ebbcaa6bb14b093f9e28f1064853f60d282be6bc"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/chunk-equivalence.json",
+      "status": "verified",
+      "expected_sha256": [
+        "27608e1949b1adfe78031f3e6e761496dfa79b2bd97f94b31d51f7b90c066859"
+      ],
+      "actual_sha256": "27608e1949b1adfe78031f3e6e761496dfa79b2bd97f94b31d51f7b90c066859",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/chunk-equivalence.json",
+          "expected_sha256": "27608e1949b1adfe78031f3e6e761496dfa79b2bd97f94b31d51f7b90c066859"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/diversity-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "a653356ac9175251a458741e29c52af4052b932df22582a1f5a35b8604abf0b5"
+      ],
+      "actual_sha256": "a653356ac9175251a458741e29c52af4052b932df22582a1f5a35b8604abf0b5",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/diversity-summary.json",
+          "expected_sha256": "a653356ac9175251a458741e29c52af4052b932df22582a1f5a35b8604abf0b5"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/geometry-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "64125a22d5927eb8e62f8cb3dd3f83b438845baeb2f43ca5f847e50cebebfad6"
+      ],
+      "actual_sha256": "64125a22d5927eb8e62f8cb3dd3f83b438845baeb2f43ca5f847e50cebebfad6",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/geometry-summary.json",
+          "expected_sha256": "64125a22d5927eb8e62f8cb3dd3f83b438845baeb2f43ca5f847e50cebebfad6"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/paired-diversity-contrasts.json",
+      "status": "verified",
+      "expected_sha256": [
+        "9e9874a3db58ff43cf954e76c4b36e884ac29741b02ff232305d30e205c03666"
+      ],
+      "actual_sha256": "9e9874a3db58ff43cf954e76c4b36e884ac29741b02ff232305d30e205c03666",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/paired-diversity-contrasts.json",
+          "expected_sha256": "9e9874a3db58ff43cf954e76c4b36e884ac29741b02ff232305d30e205c03666"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/population-order.json",
+      "status": "verified",
+      "expected_sha256": [
+        "3f866242eab2df3093cc08856d3eba5d414435ad8d247eb2e76295b1703381e1"
+      ],
+      "actual_sha256": "3f866242eab2df3093cc08856d3eba5d414435ad8d247eb2e76295b1703381e1",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/population-order.json",
+          "expected_sha256": "3f866242eab2df3093cc08856d3eba5d414435ad8d247eb2e76295b1703381e1"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/standalone-diversity.json",
+      "status": "verified",
+      "expected_sha256": [
+        "513b939a0cbd5b63ee69be6d8a852783daaed78ae5aaead9eb258253ec96d8e2"
+      ],
+      "actual_sha256": "513b939a0cbd5b63ee69be6d8a852783daaed78ae5aaead9eb258253ec96d8e2",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/standalone-diversity.json",
+          "expected_sha256": "513b939a0cbd5b63ee69be6d8a852783daaed78ae5aaead9eb258253ec96d8e2"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/standalone-sufficiency.json",
+      "status": "verified",
+      "expected_sha256": [
+        "3588b16b18aa2dbc2d7eca36e9b05f080294160257da5c354bddaf4a3b23c064"
+      ],
+      "actual_sha256": "3588b16b18aa2dbc2d7eca36e9b05f080294160257da5c354bddaf4a3b23c064",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/standalone-sufficiency.json",
+          "expected_sha256": "3588b16b18aa2dbc2d7eca36e9b05f080294160257da5c354bddaf4a3b23c064"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/transformed-fixed-budget-vectors.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "4e4842c662e61fec12a2d45873e1348578055db2ed211d3c91a439cc80dc376d"
+      ],
+      "actual_sha256": "4e4842c662e61fec12a2d45873e1348578055db2ed211d3c91a439cc80dc376d",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/transformed-fixed-budget-vectors.npz",
+          "expected_sha256": "4e4842c662e61fec12a2d45873e1348578055db2ed211d3c91a439cc80dc376d"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "98c23cdf0046455da829be6ee6e3c6f4ddd9cf550558b972f3d14d2a8e3e46f4"
+      ],
+      "actual_sha256": "98c23cdf0046455da829be6ee6e3c6f4ddd9cf550558b972f3d14d2a8e3e46f4",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "expected_sha256": "98c23cdf0046455da829be6ee6e3c6f4ddd9cf550558b972f3d14d2a8e3e46f4"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/audit.json",
+      "status": "verified",
+      "expected_sha256": [
+        "af75bf26c4e4694e394a2c43bfd445f4726fb236f6d285290ead0e940bf9b22b"
+      ],
+      "actual_sha256": "af75bf26c4e4694e394a2c43bfd445f4726fb236f6d285290ead0e940bf9b22b",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/audit.json",
+          "expected_sha256": "af75bf26c4e4694e394a2c43bfd445f4726fb236f6d285290ead0e940bf9b22b"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/manuscript-embeddings.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "5010c1bbcb95b6b060e4dad520313faa610a2dd6a7bda4516b4ecfef8ce0c90b"
+      ],
+      "actual_sha256": "5010c1bbcb95b6b060e4dad520313faa610a2dd6a7bda4516b4ecfef8ce0c90b",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/manuscript-embeddings.npz",
+          "expected_sha256": "5010c1bbcb95b6b060e4dad520313faa610a2dd6a7bda4516b4ecfef8ce0c90b"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/manuscript-index.json",
+      "status": "verified",
+      "expected_sha256": [
+        "e28e116f0c4e7ceb96dae089fcc6222e3397e01113fbe7d434d5e60a59f0cf1a"
+      ],
+      "actual_sha256": "e28e116f0c4e7ceb96dae089fcc6222e3397e01113fbe7d434d5e60a59f0cf1a",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/manuscript-index.json",
+          "expected_sha256": "e28e116f0c4e7ceb96dae089fcc6222e3397e01113fbe7d434d5e60a59f0cf1a"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/run-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "f36f223d88e82cb70c13a5db5eba20726c4b70be2a1cf468967da0b49e0f94a0"
+      ],
+      "actual_sha256": "f36f223d88e82cb70c13a5db5eba20726c4b70be2a1cf468967da0b49e0f94a0",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/run-manifest.json",
+          "expected_sha256": "f36f223d88e82cb70c13a5db5eba20726c4b70be2a1cf468967da0b49e0f94a0"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "dd375b9789c98945a7b310b1d169b2e901cca7aef966cb14e685ebe841bd503f"
+      ],
+      "actual_sha256": "dd375b9789c98945a7b310b1d169b2e901cca7aef966cb14e685ebe841bd503f",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-manifest.json",
+          "expected_sha256": "dd375b9789c98945a7b310b1d169b2e901cca7aef966cb14e685ebe841bd503f"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "outputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-manifest.json",
+          "expected_sha256": "dd375b9789c98945a7b310b1d169b2e901cca7aef966cb14e685ebe841bd503f"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-registry.jsonl",
+      "status": "verified",
+      "expected_sha256": [
+        "19f14f5b4fff9d4afcbdf790b73b62b225225d60268f4c4f7f51474de64e1bc3"
+      ],
+      "actual_sha256": "19f14f5b4fff9d4afcbdf790b73b62b225225d60268f4c4f7f51474de64e1bc3",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "outputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-registry.jsonl",
+          "expected_sha256": "19f14f5b4fff9d4afcbdf790b73b62b225225d60268f4c4f7f51474de64e1bc3"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/matching-failures.json",
+      "status": "verified",
+      "expected_sha256": [
+        "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      ],
+      "actual_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "outputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/matching-failures.json",
+          "expected_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/contextual-comparisons.json",
+      "status": "verified",
+      "expected_sha256": [
+        "b28cdec508e8aab328f1cbdcfa67634ef64d8b8dcc29b5198536e397fa220fe0"
+      ],
+      "actual_sha256": "b28cdec508e8aab328f1cbdcfa67634ef64d8b8dcc29b5198536e397fa220fe0",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-context-v1/contextual-comparisons.json",
+          "expected_sha256": "b28cdec508e8aab328f1cbdcfa67634ef64d8b8dcc29b5198536e397fa220fe0"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/contextual-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "e4cf92b72a531089a88c2c93048f6be7473a1048dcc571ba65e092d857d60928"
+      ],
+      "actual_sha256": "e4cf92b72a531089a88c2c93048f6be7473a1048dcc571ba65e092d857d60928",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-context-v1/contextual-summary.json",
+          "expected_sha256": "e4cf92b72a531089a88c2c93048f6be7473a1048dcc571ba65e092d857d60928"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "adbb154c3bf70173bdab4b7261363b2cb98ad8cb46317a448224d5785dfdca6d"
+      ],
+      "actual_sha256": "adbb154c3bf70173bdab4b7261363b2cb98ad8cb46317a448224d5785dfdca6d",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "expected_sha256": "adbb154c3bf70173bdab4b7261363b2cb98ad8cb46317a448224d5785dfdca6d"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/audit.json",
+      "status": "verified",
+      "expected_sha256": [
+        "a305e4635a753acd30d6a3c7200af1a9e7a3df08d50831931664604637804eb6"
+      ],
+      "actual_sha256": "a305e4635a753acd30d6a3c7200af1a9e7a3df08d50831931664604637804eb6",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/audit.json",
+          "expected_sha256": "a305e4635a753acd30d6a3c7200af1a9e7a3df08d50831931664604637804eb6"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/manuscript-embeddings.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "85ea01ffe6d373e085bf6a324c57935f356a6a47aaa54a5506319569cf0ebb86"
+      ],
+      "actual_sha256": "85ea01ffe6d373e085bf6a324c57935f356a6a47aaa54a5506319569cf0ebb86",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/manuscript-embeddings.npz",
+          "expected_sha256": "85ea01ffe6d373e085bf6a324c57935f356a6a47aaa54a5506319569cf0ebb86"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/manuscript-index.json",
+      "status": "verified",
+      "expected_sha256": [
+        "9af0043c0358bbf7b4e66561585f5de47f8f4bda2c07a3a3cabb1963b224be8d"
+      ],
+      "actual_sha256": "9af0043c0358bbf7b4e66561585f5de47f8f4bda2c07a3a3cabb1963b224be8d",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/manuscript-index.json",
+          "expected_sha256": "9af0043c0358bbf7b4e66561585f5de47f8f4bda2c07a3a3cabb1963b224be8d"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/run-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "6b4b9edeb098c40ba2c5f11e35d9dfb87893895ed2e02a391781537f2f19f230"
+      ],
+      "actual_sha256": "6b4b9edeb098c40ba2c5f11e35d9dfb87893895ed2e02a391781537f2f19f230",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/run-manifest.json",
+          "expected_sha256": "6b4b9edeb098c40ba2c5f11e35d9dfb87893895ed2e02a391781537f2f19f230"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/length-control-manifest.json",
+      "status": "verified",
+      "expected_sha256": [
+        "d814fa1d594f445928f4faa7c0c0954e629de7edb7360d379698b7a1376719f1"
+      ],
+      "actual_sha256": "d814fa1d594f445928f4faa7c0c0954e629de7edb7360d379698b7a1376719f1",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "field": "outputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/length-control-manifest.json",
+          "expected_sha256": "d814fa1d594f445928f4faa7c0c0954e629de7edb7360d379698b7a1376719f1"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/length-control-manifest.json",
+          "expected_sha256": "d814fa1d594f445928f4faa7c0c0954e629de7edb7360d379698b7a1376719f1"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/length-control-registry.jsonl",
+      "status": "verified",
+      "expected_sha256": [
+        "6411cd9892e4bd9c564b91f490c2193c96b9c32d5a6f9b2c3950d910b773ea8d"
+      ],
+      "actual_sha256": "6411cd9892e4bd9c564b91f490c2193c96b9c32d5a6f9b2c3950d910b773ea8d",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "field": "outputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/length-control-registry.jsonl",
+          "expected_sha256": "6411cd9892e4bd9c564b91f490c2193c96b9c32d5a6f9b2c3950d910b773ea8d"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/matching-failures.json",
+      "status": "verified",
+      "expected_sha256": [
+        "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      ],
+      "actual_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "field": "outputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/matching-failures.json",
+          "expected_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/augmentation-comparisons.json",
+      "status": "verified",
+      "expected_sha256": [
+        "e083e23350e7e102b427a2e8a818fa38cab00e890068733a99597ce83f1da3f2"
+      ],
+      "actual_sha256": "e083e23350e7e102b427a2e8a818fa38cab00e890068733a99597ce83f1da3f2",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/augmentation-comparisons.json",
+          "expected_sha256": "e083e23350e7e102b427a2e8a818fa38cab00e890068733a99597ce83f1da3f2"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/augmentation-comparisons.json",
+          "expected_sha256": "e083e23350e7e102b427a2e8a818fa38cab00e890068733a99597ce83f1da3f2"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/controlled-diversity-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "bbc9fc133bd444061bc750ede914b5d80c6748174208af7961c3f6691157d838"
+      ],
+      "actual_sha256": "bbc9fc133bd444061bc750ede914b5d80c6748174208af7961c3f6691157d838",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/controlled-diversity-summary.json",
+          "expected_sha256": "bbc9fc133bd444061bc750ede914b5d80c6748174208af7961c3f6691157d838"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/diversity-evaluations.json",
+      "status": "verified",
+      "expected_sha256": [
+        "a2db8908979783763f5e25735b35c1cb180b8fd0677b58e4f61686ddb2f9c68f"
+      ],
+      "actual_sha256": "a2db8908979783763f5e25735b35c1cb180b8fd0677b58e4f61686ddb2f9c68f",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/diversity-evaluations.json",
+          "expected_sha256": "a2db8908979783763f5e25735b35c1cb180b8fd0677b58e4f61686ddb2f9c68f"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/standalone-comparisons.json",
+      "status": "verified",
+      "expected_sha256": [
+        "395ff5129e7d18015ef8adab6bf04e63a46e8c682dbf47246e3fb91a76a95048"
+      ],
+      "actual_sha256": "395ff5129e7d18015ef8adab6bf04e63a46e8c682dbf47246e3fb91a76a95048",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/standalone-comparisons.json",
+          "expected_sha256": "395ff5129e7d18015ef8adab6bf04e63a46e8c682dbf47246e3fb91a76a95048"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/standalone-comparisons.json",
+          "expected_sha256": "395ff5129e7d18015ef8adab6bf04e63a46e8c682dbf47246e3fb91a76a95048"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "2ca077a499b220f01d859467d7c156a2c67b3793a28782a9561e35a3e88a4ef5"
+      ],
+      "actual_sha256": "2ca077a499b220f01d859467d7c156a2c67b3793a28782a9561e35a3e88a4ef5",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "expected_sha256": "2ca077a499b220f01d859467d7c156a2c67b3793a28782a9561e35a3e88a4ef5"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "expected_sha256": "2ca077a499b220f01d859467d7c156a2c67b3793a28782a9561e35a3e88a4ef5"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/budget-feasibility.json",
+      "status": "verified",
+      "expected_sha256": [
+        "40bd9cd41766fd1f9484600c07fb42a53b54b1f123d61d02c82093130d3f5780"
+      ],
+      "actual_sha256": "40bd9cd41766fd1f9484600c07fb42a53b54b1f123d61d02c82093130d3f5780",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/budget-feasibility.json",
+          "expected_sha256": "40bd9cd41766fd1f9484600c07fb42a53b54b1f123d61d02c82093130d3f5780"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/manuscript-token-budgets.json",
+      "status": "verified",
+      "expected_sha256": [
+        "a39b07a2e3ffbca9db89a3decd5d0e47d4fc3a5cb74f43fb24b713d3e89b7787"
+      ],
+      "actual_sha256": "a39b07a2e3ffbca9db89a3decd5d0e47d4fc3a5cb74f43fb24b713d3e89b7787",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/manuscript-token-budgets.json",
+          "expected_sha256": "a39b07a2e3ffbca9db89a3decd5d0e47d4fc3a5cb74f43fb24b713d3e89b7787"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/manuscript-token-budgets.json",
+          "expected_sha256": "a39b07a2e3ffbca9db89a3decd5d0e47d4fc3a5cb74f43fb24b713d3e89b7787"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/manuscript-token-budgets.json",
+          "expected_sha256": "a39b07a2e3ffbca9db89a3decd5d0e47d4fc3a5cb74f43fb24b713d3e89b7787"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "7d1f192674fe948190c368127142ea07ec5983fd903ce8dc2d821678093e0c81"
+      ],
+      "actual_sha256": "7d1f192674fe948190c368127142ea07ec5983fd903ce8dc2d821678093e0c81",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+          "expected_sha256": "7d1f192674fe948190c368127142ea07ec5983fd903ce8dc2d821678093e0c81"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+          "expected_sha256": "7d1f192674fe948190c368127142ea07ec5983fd903ce8dc2d821678093e0c81"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-comparisons.json",
+      "status": "verified",
+      "expected_sha256": [
+        "e3fa95bf2798712cd1932bffc28419c8431942a1ae1df62f885d208c0d080a25"
+      ],
+      "actual_sha256": "e3fa95bf2798712cd1932bffc28419c8431942a1ae1df62f885d208c0d080a25",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-comparisons.json",
+          "expected_sha256": "e3fa95bf2798712cd1932bffc28419c8431942a1ae1df62f885d208c0d080a25"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "5b02b2b9b8ccabfb9ee9eaf81bf6923069c4acfcac63ba5ca1d6b0602b977fa5"
+      ],
+      "actual_sha256": "5b02b2b9b8ccabfb9ee9eaf81bf6923069c4acfcac63ba5ca1d6b0602b977fa5",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-summary.json",
+          "expected_sha256": "5b02b2b9b8ccabfb9ee9eaf81bf6923069c4acfcac63ba5ca1d6b0602b977fa5"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/chunk-equivalence.json",
+      "status": "verified",
+      "expected_sha256": [
+        "22cf74e97baa8f389d5e8bfaf82a1e176837a2feac2096f14f444e15cc9a6d85"
+      ],
+      "actual_sha256": "22cf74e97baa8f389d5e8bfaf82a1e176837a2feac2096f14f444e15cc9a6d85",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/chunk-equivalence.json",
+          "expected_sha256": "22cf74e97baa8f389d5e8bfaf82a1e176837a2feac2096f14f444e15cc9a6d85"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json",
+      "status": "verified",
+      "expected_sha256": [
+        "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d"
+      ],
+      "actual_sha256": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json",
+          "expected_sha256": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json",
+          "expected_sha256": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json",
+          "expected_sha256": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json",
+          "expected_sha256": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-sufficiency.json",
+      "status": "verified",
+      "expected_sha256": [
+        "5c285741d2b5c371e45c28a4c767275b1d71a09fd9ab10ba7f69953fb1d5cf2a"
+      ],
+      "actual_sha256": "5c285741d2b5c371e45c28a4c767275b1d71a09fd9ab10ba7f69953fb1d5cf2a",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-sufficiency.json",
+          "expected_sha256": "5c285741d2b5c371e45c28a4c767275b1d71a09fd9ab10ba7f69953fb1d5cf2a"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-sufficiency.json",
+          "expected_sha256": "5c285741d2b5c371e45c28a4c767275b1d71a09fd9ab10ba7f69953fb1d5cf2a"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "bab09a7282f569a41ccea7a692880e704c009c7ab172663a7d3c25658bb3414e"
+      ],
+      "actual_sha256": "bab09a7282f569a41ccea7a692880e704c009c7ab172663a7d3c25658bb3414e",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-summary.json",
+          "expected_sha256": "bab09a7282f569a41ccea7a692880e704c009c7ab172663a7d3c25658bb3414e"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+      "status": "verified",
+      "expected_sha256": [
+        "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006"
+      ],
+      "actual_sha256": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006",
+      "reference_count": 3,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "expected_sha256": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "expected_sha256": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "expected_sha256": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz",
+      "status": "verified",
+      "expected_sha256": [
+        "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27"
+      ],
+      "actual_sha256": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz",
+          "expected_sha256": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz",
+          "expected_sha256": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz",
+          "expected_sha256": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "outputs.experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz",
+          "expected_sha256": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-structure-v1/manuscript-structure.json",
+      "status": "verified",
+      "expected_sha256": [
+        "abf8da65198c0eb7cf6507b1a2d3f7fdad8bf4018d6d4b959c7dec5e5c73c95e"
+      ],
+      "actual_sha256": "abf8da65198c0eb7cf6507b1a2d3f7fdad8bf4018d6d4b959c7dec5e5c73c95e",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-structure-v1/manuscript-structure.json",
+          "expected_sha256": "abf8da65198c0eb7cf6507b1a2d3f7fdad8bf4018d6d4b959c7dec5e5c73c95e"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json",
+      "status": "verified",
+      "expected_sha256": [
+        "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186"
+      ],
+      "actual_sha256": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+      "reference_count": 4,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json",
+          "expected_sha256": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json",
+          "expected_sha256": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json",
+          "expected_sha256": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json",
+          "expected_sha256": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/analyze_optimized_diversity.py",
+      "status": "verified",
+      "expected_sha256": [
+        "b5652d5f90df16d41f98c0bec641c29d82e111e9f426205d465e53230ef1543e"
+      ],
+      "actual_sha256": "b5652d5f90df16d41f98c0bec641c29d82e111e9f426205d465e53230ef1543e",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_optimized_diversity.py",
+          "expected_sha256": "b5652d5f90df16d41f98c0bec641c29d82e111e9f426205d465e53230ef1543e"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/analyze_programme_ablations.py",
+      "status": "verified",
+      "expected_sha256": [
+        "fe5147d8a44c4671d5f9120f41fddae99d1562f9ade905cfeef11881621cbe5b"
+      ],
+      "actual_sha256": "fe5147d8a44c4671d5f9120f41fddae99d1562f9ade905cfeef11881621cbe5b",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_ablations.py",
+          "expected_sha256": "fe5147d8a44c4671d5f9120f41fddae99d1562f9ade905cfeef11881621cbe5b"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/analyze_programme_fixed_budget.py",
+      "status": "verified",
+      "expected_sha256": [
+        "c0982eae712eb6134762ea3af1600cf13b5b46a175dc8d8f1c2f3438eed5c993"
+      ],
+      "actual_sha256": "c0982eae712eb6134762ea3af1600cf13b5b46a175dc8d8f1c2f3438eed5c993",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_fixed_budget.py",
+          "expected_sha256": "c0982eae712eb6134762ea3af1600cf13b5b46a175dc8d8f1c2f3438eed5c993"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_context.py",
+      "status": "verified",
+      "expected_sha256": [
+        "084c347a8c4a5be56b7c8308d11d43940cfc06cb5a34c0f1794aae62fc92d4cd"
+      ],
+      "actual_sha256": "084c347a8c4a5be56b7c8308d11d43940cfc06cb5a34c0f1794aae62fc92d4cd",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_context.py",
+          "expected_sha256": "084c347a8c4a5be56b7c8308d11d43940cfc06cb5a34c0f1794aae62fc92d4cd"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_controls.py",
+      "status": "verified",
+      "expected_sha256": [
+        "905d59ce0ee53eefe6280b0ce512cfb0338acd10d845563f9c51cc66f73c4950"
+      ],
+      "actual_sha256": "905d59ce0ee53eefe6280b0ce512cfb0338acd10d845563f9c51cc66f73c4950",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_controls.py",
+          "expected_sha256": "905d59ce0ee53eefe6280b0ce512cfb0338acd10d845563f9c51cc66f73c4950"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_controls.py",
+          "expected_sha256": "905d59ce0ee53eefe6280b0ce512cfb0338acd10d845563f9c51cc66f73c4950"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_diversity.py",
+      "status": "verified",
+      "expected_sha256": [
+        "aabd765c40f3f468ac4b2b90133cb09aaddab396f11d429247b292a3d50d6fb3"
+      ],
+      "actual_sha256": "aabd765c40f3f468ac4b2b90133cb09aaddab396f11d429247b292a3d50d6fb3",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_diversity.py",
+          "expected_sha256": "aabd765c40f3f468ac4b2b90133cb09aaddab396f11d429247b292a3d50d6fb3"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/analyze_weight_identifiability.py",
+      "status": "verified",
+      "expected_sha256": [
+        "d1c870e45912e8a8d25c3d6142096d41e970fea9036d654ccb7a7d5ae1ea6225"
+      ],
+      "actual_sha256": "d1c870e45912e8a8d25c3d6142096d41e970fea9036d654ccb7a7d5ae1ea6225",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_weight_identifiability.py",
+          "expected_sha256": "d1c870e45912e8a8d25c3d6142096d41e970fea9036d654ccb7a7d5ae1ea6225"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/build_programme_text_components.py",
+      "status": "verified",
+      "expected_sha256": [
+        "7026cd25221d644a69f65ddf44c1445c44c863b3114e3b5fc08b0bce6c56fca2"
+      ],
+      "actual_sha256": "7026cd25221d644a69f65ddf44c1445c44c863b3114e3b5fc08b0bce6c56fca2",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/build_programme_text_components.py",
+          "expected_sha256": "7026cd25221d644a69f65ddf44c1445c44c863b3114e3b5fc08b0bce6c56fca2"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/freeze_programme_ablations.py",
+      "status": "verified",
+      "expected_sha256": [
+        "324950e92fd4589448a2397997e7bd797941b8b4a1a4874fba9075f254616d7c"
+      ],
+      "actual_sha256": "324950e92fd4589448a2397997e7bd797941b8b4a1a4874fba9075f254616d7c",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/scripts/freeze_programme_ablations.py",
+          "expected_sha256": "324950e92fd4589448a2397997e7bd797941b8b4a1a4874fba9075f254616d7c"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/freeze_programme_factorial.py",
+      "status": "verified",
+      "expected_sha256": [
+        "b25368de96dbeef746aaebef1722a148ac44de125cc2317f14fc90fecaae790e"
+      ],
+      "actual_sha256": "b25368de96dbeef746aaebef1722a148ac44de125cc2317f14fc90fecaae790e",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+          "field": "inputs.experiments/similarity-sensitive-geometry/scripts/freeze_programme_factorial.py",
+          "expected_sha256": "b25368de96dbeef746aaebef1722a148ac44de125cc2317f14fc90fecaae790e"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/freeze_programme_fixed_budget.py",
+      "status": "verified",
+      "expected_sha256": [
+        "e04531dfddc6416491722d1c63ea96ca51e92193b90a9b7e8b52c387153d08be"
+      ],
+      "actual_sha256": "e04531dfddc6416491722d1c63ea96ca51e92193b90a9b7e8b52c387153d08be",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/freeze_programme_fixed_budget.py",
+          "expected_sha256": "e04531dfddc6416491722d1c63ea96ca51e92193b90a9b7e8b52c387153d08be"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/freeze_programme_length_controls.py",
+      "status": "verified",
+      "expected_sha256": [
+        "67f53f42fe8772b1b2c09cb622fa22d30fb53c0072b52761328d042056f19af7"
+      ],
+      "actual_sha256": "67f53f42fe8772b1b2c09cb622fa22d30fb53c0072b52761328d042056f19af7",
+      "reference_count": 2,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/freeze_programme_length_controls.py",
+          "expected_sha256": "67f53f42fe8772b1b2c09cb622fa22d30fb53c0072b52761328d042056f19af7"
+        },
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/freeze_programme_length_controls.py",
+          "expected_sha256": "67f53f42fe8772b1b2c09cb622fa22d30fb53c0072b52761328d042056f19af7"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/inventory_factorial_token_budgets.py",
+      "status": "verified",
+      "expected_sha256": [
+        "d8a5308635934ae3738114e42eb0a8d5b25aedb334297b92058e6c64f743eded"
+      ],
+      "actual_sha256": "d8a5308635934ae3738114e42eb0a8d5b25aedb334297b92058e6c64f743eded",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/inventory_factorial_token_budgets.py",
+          "expected_sha256": "d8a5308635934ae3738114e42eb0a8d5b25aedb334297b92058e6c64f743eded"
+        }
+      ]
+    },
+    {
+      "path": "experiments/similarity-sensitive-geometry/scripts/refine_programme_attribution.py",
+      "status": "verified",
+      "expected_sha256": [
+        "4bc16f6c4e5abaff0eefc8aa5913e74844b4294879d7d4e6db1b7a947756a37c"
+      ],
+      "actual_sha256": "4bc16f6c4e5abaff0eefc8aa5913e74844b4294879d7d4e6db1b7a947756a37c",
+      "reference_count": 1,
+      "references": [
+        {
+          "summary": "experiments/similarity-sensitive-geometry/results/programme-attribution-refinement-v1/summary.json",
+          "field": "inputs./home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/refine_programme_attribution.py",
+          "expected_sha256": "4bc16f6c4e5abaff0eefc8aa5913e74844b4294879d7d4e6db1b7a947756a37c"
+        }
+      ]
+    }
+  ],
+  "unresolved_hashes": [
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "field": "source_geometry_sha256",
+      "sha256": "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "field": "chronology_sha256",
+      "sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "field": "preprocessing_sha256",
+      "sha256": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "field": "representations.R1-original.geometry_sha256",
+      "sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "field": "representations.R1-original.retrospective_geometry_sha256",
+      "sha256": "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "field": "representations.R2-centred.geometry_sha256",
+      "sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "field": "representations.R2-centred.retrospective_geometry_sha256",
+      "sha256": "8af6bfb6d8a1c991616c0bb8ea25b6d277702e479b60a56717e369280d502127"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "field": "representations.R3-pca200.geometry_sha256",
+      "sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json",
+      "field": "representations.R3-pca200.retrospective_geometry_sha256",
+      "sha256": "8dc5e300c1d3e0d873ee34428a408032699c2564ceae0d25ba391c87be250592"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json",
+      "field": "results_sha256",
+      "sha256": "f36626688dc55a248e64f206ff612788533a67a3d72f429ee7c47971c420f5fa"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json",
+      "field": "tokenizer_sha256",
+      "sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json",
+      "field": "registry_sha256",
+      "sha256": "b72cee6a08340f32453bddf82ebd06b54673ab9034f7bb98584e4e76d26506b2"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+      "field": "tokenizer_sha256",
+      "sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json",
+      "field": "registry_sha256",
+      "sha256": "ee593b165ef5d5a8966e8a93ebbcaa6bb14b093f9e28f1064853f60d282be6bc"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+      "field": "tokenizer_sha256",
+      "sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json",
+      "field": "registry_sha256",
+      "sha256": "19f14f5b4fff9d4afcbdf790b73b62b225225d60268f4c4f7f51474de64e1bc3"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+      "field": "tokenizer_sha256",
+      "sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json",
+      "field": "registry_sha256",
+      "sha256": "6411cd9892e4bd9c564b91f490c2193c96b9c32d5a6f9b2c3950d910b773ea8d"
+    },
+    {
+      "summary": "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json",
+      "field": "tokenizer_sha256",
+      "sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6"
+    }
+  ]
+}

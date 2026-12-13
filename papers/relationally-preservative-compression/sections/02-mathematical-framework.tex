@@ -1,0 +1,784 @@
+\section{Mathematical Framework}
+
+\subsection{Representational populations}
+
+Let
+\[
+X=(x_1,\ldots,x_n),
+\qquad
+x_i\in\R^d,
+\qquad
+\|x_i\|_2=1,
+\]
+be an indexed representational population.
+The indices identify the underlying objects rather
+than merely their positions in an unordered collection.
+
+Define the cosine dissimilarity matrix by
+\[
+d_{ij}(X)=1-\langle x_i,x_j\rangle.
+\]
+
+Although cosine dissimilarity need not satisfy the
+triangle inequality, it is proportional to squared
+Euclidean distance on the unit sphere:
+\[
+d_{ij}(X)=\frac12\|x_i-x_j\|_2^2.
+\]
+
+For a positive bandwidth \(h\), define the similarity
+kernel
+\[
+Z_{ij}^{(h)}(X)
+=
+\exp\left(-\frac{d_{ij}(X)}{h}\right).
+\]
+
+This is a Gaussian radial basis kernel restricted to the unit sphere. It is
+symmetric and positive semidefinite, with unit diagonal and strictly
+positive entries.
+
+\subsection{Ordinary geometric dispersion}
+
+\begin{definition}[Mean pairwise dispersion]
+For a representational population \(X\) of cardinality
+\(n\geq 2\), define
+\[
+\Disp(X)
+=
+\frac{2}{n(n-1)}
+\sum_{i<j}d_{ij}(X).
+\]
+\end{definition}
+
+Let
+\[
+\bar{x}=\frac1n\sum_{i=1}^{n}x_i.
+\]
+
+The following identity relates mean pairwise dispersion to centroid
+concentration.
+
+\begin{proposition}[Dispersion-concentration identity]
+For a normalized representational population,
+\[
+\Disp(X)
+=
+\frac{n}{n-1}
+\left(1-\|\bar{x}\|_2^2\right).
+\]
+\end{proposition}
+
+\begin{proof}
+Since every vector has unit norm,
+\[
+\left\|\sum_{i=1}^{n}x_i\right\|_2^2
+=
+n+2\sum_{i<j}\langle x_i,x_j\rangle.
+\]
+Substitution into the definition of \(\Disp\)
+gives the result.
+\end{proof}
+
+Consequently, mean pairwise contraction is equivalent to increasing centroid
+concentration. This identity does not determine whether the relative
+ordering of pairwise distances is preserved.
+
+\subsection{Optimized similarity-sensitive diversity}
+
+Similarity-sensitive diversity incorporates the
+degree of similarity between population members
+rather than treating all distinct members as
+mutually orthogonal categories
+\citep{leinster2012diversity}.
+
+Let
+\[
+\Simplex
+=
+\left\{
+p\in\R^n:
+p_i\geq 0,\quad
+\sum_{i=1}^{n}p_i=1
+\right\}.
+\]
+
+\begin{definition}[Optimized diversity]
+For a positive semidefinite similarity kernel
+\(Z^{(h)}\), define
+\[
+E_h^*(X)
+=
+\min_{p\in\Simplex}
+p^\top Z^{(h)}(X)p
+\]
+and
+\[
+\Dopt(X)=\frac{1}{E_h^*(X)}.
+\]
+\end{definition}
+
+The optimization permits the effective contribution of each population
+member to vary. Redundant or highly similar members need not receive the
+same weight as comparatively isolated members.
+
+For the kernels considered here,
+\[
+\frac1n\leq E_h^*(X)\leq 1,
+\]
+and therefore
+\[
+1\leq\Dopt(X)\leq n.
+\]
+
+The lower energy bound follows from nonnegative
+off-diagonal entries and the unit diagonal:
+\[
+p^\top Zp
+\geq
+\sum_i p_i^2
+\geq
+\frac1n.
+\]
+
+The upper bound follows by selecting a simplex vertex.
+
+Optimized diversity is not generally determined by mean pairwise dispersion.
+The latter averages dissimilarities uniformly, whereas the former applies a
+nonlinear similarity transformation followed by optimization over population
+weights.
+
+The minimum-energy formulation corresponds to the order-two
+case of similarity-sensitive diversity maximization.
+The more general maximum-diversity theory establishes
+relationships among optimizing distributions across
+different diversity orders \citep{leinster2016maximizing}.
+
+The present investigation retains this established optimization framework
+while distinguishing changes in optimal population weights from changes in
+the similarity matrix induced by representational transformations.
+
+\subsection{Relationship to Gaussian uniformity}
+\label{sec:gaussian-uniformity}
+
+A closely related geometric objective occurs in
+contrastive representation learning.
+\citet{wang2020alignment} distinguish the alignment
+of designated positive pairs from the uniformity
+of the induced representational distribution on
+the unit hypersphere.
+
+The uniformity functional employs an average Gaussian potential over
+independently sampled representations. Its relationship to optimized
+similarity-sensitive diversity can be made exact for a finite normalized
+population.
+
+Let
+\[
+u=\frac1n\mathbf{1}
+\]
+denote the uniform probability vector, and define
+the uniform-weight Gaussian energy by
+\[
+E_h^{\mathrm{unif}}(X)
+=
+u^\top Z^{(h)}(X)u
+=
+\frac1{n^2}
+\sum_{i,j}
+\exp\left(-\frac{d_{ij}(X)}{h}\right).
+\]
+
+The summation includes diagonal terms because independent sampling from the
+finite empirical distribution permits the same object to be selected twice.
+
+For normalized vectors,
+\[
+\|x_i-x_j\|_2^2=2d_{ij}(X).
+\]
+
+Consequently, the Gaussian uniformity functional
+evaluated under the empirical uniform distribution
+satisfies
+\[
+\mathcal{L}_{\mathrm{unif}}(X;t)
+=
+\log\left[
+\frac1{n^2}
+\sum_{i,j}
+\exp\left(-t\|x_i-x_j\|_2^2\right)
+\right].
+\]
+
+Setting
+\[
+t=\frac1{2h}
+\]
+gives the exact identity
+\[
+\mathcal{L}_{\mathrm{unif}}
+\left(X;\frac1{2h}\right)
+=
+\log E_h^{\mathrm{unif}}(X).
+\]
+
+\begin{proposition}[Uniform-weight diversity bound]
+\label{prop:uniform-weight-bound}
+For every finite normalized population and
+positive bandwidth,
+\[
+D_h^*(X)
+\geq
+\exp\left[
+-\mathcal{L}_{\mathrm{unif}}
+\left(X;\frac1{2h}\right)
+\right].
+\]
+
+Equality holds if and only if uniform weights
+constitute an energy-minimizing distribution.
+\end{proposition}
+
+\begin{proof}
+The uniform probability vector is feasible
+for the simplex optimization. Therefore,
+\[
+E_h^*(X)
+\leq
+E_h^{\mathrm{unif}}(X).
+\]
+
+Both quantities are strictly positive.
+Taking reciprocals and substituting the
+uniformity identity establishes the inequality.
+
+Equality occurs precisely when the uniform
+probability vector attains the minimum energy.
+\end{proof}
+
+The condition for equality has a simple characterization for positive
+semidefinite similarity matrices.
+
+\begin{proposition}[Uniform optimality criterion]
+\label{prop:uniform-optimality}
+For a symmetric positive semidefinite similarity
+matrix \(Z\), the uniform probability vector
+minimizes simplex energy if and only if the
+row sums of \(Z\) are constant.
+\end{proposition}
+
+\begin{proof}
+The uniform probability vector lies in the
+relative interior of the simplex.
+
+First-order optimality therefore requires
+the gradient
+\[
+2Zu
+\]
+to be orthogonal to every feasible tangent
+direction \(v\) satisfying
+\[
+\mathbf{1}^\top v=0.
+\]
+
+This is equivalent to
+\[
+Zu=c\mathbf{1}
+\]
+for some scalar \(c\).
+
+Since \(u=\mathbf{1}/n\), this condition is
+equivalent to constant row sums.
+
+Convexity makes the first-order condition
+sufficient as well as necessary.
+\end{proof}
+
+\begin{definition}[Weight-optimization contribution]
+\label{def:weight-optimization-contribution}
+Define
+\[
+\Gamma_h(X)
+=
+\log
+\frac{E_h^{\mathrm{unif}}(X)}
+     {E_h^*(X)}.
+\]
+\end{definition}
+
+The uniform-weight diversity bound establishes
+\[
+\Gamma_h(X)\geq0.
+\]
+
+The quantity vanishes precisely when uniform weights minimize the energy.
+
+It follows directly that
+\[
+\log D_h^*(X)
+=
+-\mathcal{L}_{\mathrm{unif}}
+\left(X;\frac1{2h}\right)
++
+\Gamma_h(X).
+\]
+
+For an intervention \(X\mapsto Y\), the corresponding
+log-diversity difference decomposes as
+\[
+\begin{aligned}
+\log D_h^*(Y)-\log D_h^*(X)
+={}&
+-\Delta\mathcal{L}_{\mathrm{unif}}
+\\
+&+\Delta\Gamma_h,
+\end{aligned}
+\]
+where the uniformity functional is evaluated
+at the corresponding fixed bandwidth.
+
+This identity distinguishes two contributions to changes in optimized
+diversity.
+
+The first concerns the Gaussian energy of the uniformly weighted population.
+The second concerns the additional reduction in energy attainable by
+redistributing population weights.
+
+These contributions need not have the same sign under a representational
+intervention.
+
+A transformation can increase optimized diversity through changes in the
+equal-weight geometry, through changes in the benefit of adaptive weighting,
+or through a combination of both effects.
+
+Neither contribution, however, determines correspondence to a fixed indexed
+relational reference.
+
+Both uniform-weight Gaussian energy and optimized diversity remain invariant
+under permutations of population members. The additional optimization over
+weights therefore does not resolve the correspondence ambiguity examined in
+the following subsections.
+
+The distinction also prevents the identification of optimized diversity with
+the complete contrastive learning objective. Contrastive learning
+incorporates designated positive-pair relationships in addition to
+distributional differentiation.
+
+The present investigation evaluates changes in a fixed embedding pipeline
+rather than training an encoder through a contrastive objective.
+
+The decomposition is introduced as a mathematical connection between the two
+frameworks. The experimental programme reported below does not separately
+estimate the weight-optimization contribution for every intervention, and no
+empirical attribution to either term is asserted.
+
+\subsection{Relational sufficiency}
+
+Let
+\[
+F=(f_1,\ldots,f_n)
+\]
+be a reference representation of the same indexed
+objects.
+
+Write
+\[
+r(X)=\trivec d(X)
+\]
+for the vector of upper-triangular off-diagonal
+dissimilarities, with a fixed ordering of index
+pairs.
+
+\begin{definition}[Global relational sufficiency]
+Provided the relevant rank vectors are nonconstant,
+define
+\[
+\Suff(X)
+=
+\Spearman\bigl(r(F),r(X)\bigr).
+\]
+\end{definition}
+
+This observable measures the preservation of the ordering of pairwise
+dissimilarities relative to the reference. It is insensitive to strictly
+increasing transformations of those dissimilarities.
+
+It does not require the representation and its reference to occupy the same
+ambient vector space.
+
+The definition is deliberately restricted. Relational rank preservation is
+not equivalent to preservation of every metric property, semantic
+equivalence, or informational sufficiency for an arbitrary downstream task.
+
+\begin{definition}[Local relational sufficiency]
+Let \(N_X(i)\) denote the nearest-neighbour set
+of object \(i\), excluding the object itself.
+Define
+\[
+\Local(X)
+=
+\frac1n\sum_{i=1}^{n}
+\frac{|N_F(i)\cap N_X(i)|}
+{|N_F(i)\cup N_X(i)|}.
+\]
+\end{definition}
+
+The use of sets permits ties to be represented without imposing arbitrary
+nearest-neighbour identities. In the numerical implementation, a fixed
+tolerance is used when determining membership in a nearest-neighbour set.
+
+Global and local relational sufficiency measure different aspects of
+correspondence. Improvement in the global ordering need not imply
+preservation of the nearest neighbours of individual objects.
+
+The comparison of indexed dissimilarity structures follows
+the general methodological principle of representational
+similarity analysis \citep{kriegeskorte2008representational}.
+The terminology of relational sufficiency is used here to
+emphasize correspondence to a specified reference under
+intervention, rather than to introduce a new correlation
+statistic.
+
+The adequacy of this correspondence criterion depends upon
+the representational distinctions that the investigation
+requires. As emphasized in comparative studies of neural
+representations, the invariance properties of a similarity
+measure determine which differences it can and cannot
+identify \citep{kornblith2019similarity}.
+
+\subsection{Non-identifiability under relabelling}
+
+Optimized diversity is a property of the similarity structure of a
+population considered without an external correspondence between population
+members and reference objects.
+
+Relational sufficiency, by contrast, depends essentially upon that
+correspondence.
+
+\begin{theorem}[Permutation invariance of optimized diversity]
+Let \(P\) be an \(n\times n\) permutation matrix.
+For any similarity matrix \(Z\) for which the
+optimized diversity is defined,
+\[
+D^*(PZP^\top)=D^*(Z).
+\]
+\end{theorem}
+
+\begin{proof}
+Since \(P^\top\) maps the probability simplex
+bijectively onto itself,
+\[
+\begin{aligned}
+\min_{p\in\Simplex}p^\top PZP^\top p
+&=
+\min_{p\in\Simplex}
+(P^\top p)^\top Z(P^\top p)\\
+&=
+\min_{q\in\Simplex}q^\top Zq.
+\end{aligned}
+\]
+Taking reciprocals establishes the result.
+\end{proof}
+
+\begin{corollary}[Relational non-identifiability]
+Optimized diversity does not, in general, identify
+global relational sufficiency relative to a fixed
+indexed reference population.
+\end{corollary}
+
+\begin{proof}
+Choose a reference population \(F\) whose pairwise
+dissimilarities are nonconstant and whose dissimilarity
+rank structure is not invariant under every
+permutation of its members.
+
+Set \(X=F\), so that
+\[
+\Suff(X)=1.
+\]
+
+Choose a permutation \(P\) that changes the
+dissimilarity rank structure relative to the fixed
+reference indexing. Then
+\[
+\Suff(PX)<1,
+\]
+whereas permutation invariance gives
+\[
+\Dopt(PX)=\Dopt(X).
+\]
+
+Thus two representations can have identical
+optimized diversity but different relational
+sufficiency.
+\end{proof}
+
+\begin{remark}
+The same argument applies to any scalar population
+observable invariant under simultaneous row and
+column permutations of the similarity matrix.
+The non-identifiability is therefore not peculiar
+to optimized diversity.
+\end{remark}
+
+\subsection{An explicit counterexample}
+
+Consider three unit vectors in the plane,
+\[
+f_1=(1,0),\qquad
+f_2=(0,1),\qquad
+f_3=\left(\frac35,\frac45\right).
+\]
+
+Their dissimilarity vector, ordered by the pairs
+\((1,2),(1,3),(2,3)\), is
+\[
+r(F)=
+\left(1,\frac25,\frac15\right).
+\]
+
+The corresponding rank vector is
+\[
+(3,2,1).
+\]
+
+Now exchange the second and third representations
+while retaining the reference indexing:
+\[
+X=(f_1,f_3,f_2).
+\]
+
+Then
+\[
+r(X)=
+\left(\frac25,1,\frac15\right),
+\]
+with rank vector
+\[
+(2,3,1).
+\]
+
+Consequently,
+\[
+\Suff(F)=1,
+\qquad
+\Suff(X)=\frac12.
+\]
+
+Nevertheless,
+\[
+\Dopt(F)=\Dopt(X)
+\]
+for every positive bandwidth.
+
+Even exact knowledge of optimized diversity at every bandwidth cannot
+resolve the correspondence ambiguity in this example.
+
+\subsection{The converse non-identifiability}
+
+The preceding result establishes that diversity does not determine
+relational sufficiency. The converse also fails.
+
+Consider a normalized population \(X\) and an
+additional unit vector \(u\) orthogonal to the
+span of every \(x_i\). For \(0<a\leq 1\), define
+\[
+y_i(a)
+=
+\sqrt{a}\,x_i+\sqrt{1-a}\,u.
+\]
+
+Every \(y_i(a)\) is normalized, and
+\[
+\langle y_i(a),y_j(a)\rangle
+=
+a\langle x_i,x_j\rangle+1-a.
+\]
+
+It follows that
+\[
+d_{ij}(Y(a))=a\,d_{ij}(X).
+\]
+
+\begin{proposition}[Rank-preserving geometric contraction]
+For every \(0<a\leq 1\), the transformation
+\(X\mapsto Y(a)\) preserves the ordering of
+pairwise dissimilarities and the exact nearest-neighbour
+sets. Moreover,
+\[
+\Disp(Y(a))=a\Disp(X).
+\]
+\end{proposition}
+
+\begin{proof}
+All dissimilarities are multiplied by the same
+strictly positive constant. The rank and
+nearest-neighbour assertions follow immediately,
+as does the dispersion identity.
+\end{proof}
+
+The corresponding similarity kernels satisfy
+\[
+Z^{(h)}(Y(a))
+=
+Z^{(h/a)}(X).
+\]
+
+Thus contraction at a fixed bandwidth is equivalent to increasing the
+bandwidth of the original population.
+
+\begin{proposition}[Diversity monotonicity under contraction]
+If \(0<a<b\leq 1\), then
+\[
+\Dopt(Y(a))\leq\Dopt(Y(b)).
+\]
+\end{proposition}
+
+\begin{proof}
+For every index pair,
+\[
+\exp\left(-\frac{a d_{ij}(X)}{h}\right)
+\geq
+\exp\left(-\frac{b d_{ij}(X)}{h}\right).
+\]
+
+Since simplex weights are nonnegative, for every
+\(p\in\Simplex\),
+\[
+p^\top Z^{(h)}(Y(a))p
+\geq
+p^\top Z^{(h)}(Y(b))p.
+\]
+
+Taking minima preserves the inequality.
+Taking reciprocals reverses it.
+\end{proof}
+
+Furthermore,
+\[
+\lim_{a\to0^+}Z^{(h)}(Y(a))
+=
+\mathbf{1}\mathbf{1}^\top.
+\]
+
+The convergence is uniform over the finite matrix,
+and hence over simplex energies. Therefore,
+\[
+\lim_{a\to0^+}\Dopt(Y(a))=1.
+\]
+
+For every strictly positive \(a\), however,
+\[
+\rho_X(Y(a))=1
+\]
+whenever the original dissimilarity rank vector
+is nonconstant.
+
+A population can consequently approach the minimum possible optimized
+diversity while retaining perfect relational rank correspondence to its
+original geometry.
+
+The limiting population at \(a=0\) is degenerate,
+and its rank correlation is undefined. The
+statement concerns arbitrarily strong but
+nondegenerate contraction.
+
+\begin{corollary}[Mutual non-identifiability]
+Optimized diversity and relational rank sufficiency
+do not determine one another in general.
+\end{corollary}
+
+\subsection{Joint intervention profiles}
+
+For a fixed reference \(F\) and bandwidth \(h\),
+define the representational profile
+\[
+\Phi_{F,h}(X)
+=
+\bigl(
+\Disp(X),
+\Dopt(X),
+\Suff(X),
+\Local(X)
+\bigr).
+\]
+
+An intervention \(X\mapsto X'\) induces the
+profile displacement
+\[
+\Delta\Phi
+=
+\Phi_{F,h}(X')-\Phi_{F,h}(X).
+\]
+
+For the two-coordinate restriction to optimized
+diversity and global relational sufficiency,
+write
+\[
+\Delta D=\Dopt(X')-\Dopt(X),
+\]
+\[
+\Delta\rho=\Suff(X')-\Suff(X).
+\]
+
+The four strict sign combinations define the
+operational regimes in Table~\ref{tab:regimes}.
+
+\begin{table}[htbp]
+\centering
+\caption{Joint diversity and relational response regimes.}
+\label{tab:regimes}
+\begin{tabular}{ccl}
+\toprule
+\(\Delta D\) & \(\Delta\rho\) & Regime\\
+\midrule
+\(>0\) & \(>0\) & Relationally informative differentiation\\
+\(>0\) & \(<0\) & Diversification through impoverishment\\
+\(<0\) & \(>0\) & Relationally preservative compression\\
+\(<0\) & \(<0\) & Relationally destructive compression\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Zero changes and numerically unresolved changes are retained as separate
+boundary cases.
+
+The same classification can be constructed using ordinary geometric
+dispersion in place of optimized diversity. Agreement between the resulting
+classifications is an empirical question rather than a mathematical
+necessity.
+
+\subsection{Preservation-constrained diversity}
+
+The preceding results suggest that diversity optimization over
+representations should be distinguished from diversity optimization over
+weights within a fixed representation.
+
+Suppose \(\mathcal{A}\) is a collection of
+admissible representational transformations.
+A preservation-constrained problem takes the form
+\[
+\max_{A\in\mathcal{A}}
+D_h^*(A(X))
+\]
+subject to
+\[
+\rho_F(A(X))\geq\tau,
+\]
+where \(\tau\) is a specified relational
+preservation threshold.
+
+A complementary compression problem is
+\[
+\min_{A\in\mathcal{A}}
+D_h^*(A(X))
+\]
+subject to the same constraint.
+
+Neither problem defines an unconditional notion of representational quality.
+The admissible transformations, reference population, bandwidth, and
+preservation threshold must be specified independently.
+
+The empirical experiments that follow examine the behaviour of these
+observables under a particular family of textual interventions.

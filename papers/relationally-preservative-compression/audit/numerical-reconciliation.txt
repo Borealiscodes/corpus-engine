@@ -1,0 +1,3405 @@
+=== MANUSCRIPT TABLES ===
+
+========================================================================
+TABLE 1
+SOURCE: sections/02-mathematical-framework.tex:504
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Joint diversity and relational response regimes.}
+\label{tab:regimes}
+\begin{tabular}{ccl}
+\toprule
+\(\Delta D\) & \(\Delta\rho\) & Regime\\
+\midrule
+\(>0\) & \(>0\) & Relationally informative differentiation\\
+\(>0\) & \(<0\) & Diversification through impoverishment\\
+\(<0\) & \(>0\) & Relationally preservative compression\\
+\(<0\) & \(<0\) & Relationally destructive compression\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 2
+SOURCE: sections/03-corpus-and-provenance.tex:49
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Structural inventory of the historical programme.}
+\label{tab:structural-inventory}
+\begin{tabular}{lrr}
+\toprule
+Structural component & Manuscripts & Percentage\\
+\midrule
+Abstract             & 60 & 100.00\\
+Introduction         & 60 & 100.00\\
+Conclusion           & 60 & 100.00\\
+Objections           & 56 & 93.33\\
+Theoretical framing  & 53 & 88.33\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 3
+SOURCE: sections/03-corpus-and-provenance.tex:225
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Frozen geometric representations.}
+\label{tab:representations}
+\begin{tabular}{llr}
+\toprule
+Representation & Transformation & Dimension\\
+\midrule
+R1 & Original normalized embedding & 768\\
+R2 & Centring and normalization & 768\\
+R3 & Centring, projection, normalization & 200\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 4
+SOURCE: sections/04-structural-ablation.tex:39
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Targeted structural ablation conditions.}
+\label{tab:ablation-conditions}
+\begin{tabular}{cl r}
+\toprule
+Condition & Removed material & Population\\
+\midrule
+S1 & Title and section headings & 60\\
+S2 & Abstract & 60\\
+S3 & Recurrent section-heading labels & 60\\
+S5 & Objections heading and body & 56\\
+T1 & Theoretical framing heading and body & 53\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 5
+SOURCE: sections/04-structural-ablation.tex:350
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Invariant control-relative ablation signatures.}
+\label{tab:ablation-signatures}
+\begin{tabular}{lccc r}
+\toprule
+Condition & Salience & Cohesion & Coordination
+& Frequency\\
+\midrule
+S3 & \(+\) & \(+\) & \(+\) & \(6/6\)\\
+S5 & \(-\) & \(-\) & \(+\) & \(6/6\)\\
+T1 & \(-\) & \(+\) & \(+\) & \(6/6\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 6
+SOURCE: sections/05-factorial-decomposition.tex:136
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Mean pairwise dispersion of factorial populations.}
+\label{tab:factorial-dispersion}
+\begin{tabular}{lrrr}
+\toprule
+Component & R1 & R2 & R3\\
+\midrule
+\(I\)   & 0.232784 & 0.573404 & 0.514289\\
+\(T\)   & 0.157739 & 0.376664 & 0.314233\\
+\(O\)   & 0.233713 & 0.549262 & 0.490706\\
+\(IT\)  & 0.193611 & 0.511782 & 0.451127\\
+\(IO\)  & 0.217224 & 0.538192 & 0.479747\\
+\(TO\)  & 0.212535 & 0.522919 & 0.463424\\
+\(ITO\) & 0.200270 & 0.513083 & 0.453594\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 7
+SOURCE: sections/05-factorial-decomposition.tex:180
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Relational rank sufficiency relative to complete
+manuscript geometry.}
+\label{tab:factorial-ranks}
+\begin{tabular}{lrrr}
+\toprule
+Component & R1 & R2 & R3\\
+\midrule
+\(I\)   & 0.670886 & 0.752551 & 0.754949\\
+\(T\)   & 0.488751 & 0.465724 & 0.462467\\
+\(O\)   & 0.850863 & 0.891162 & 0.892414\\
+\(IT\)  & 0.814887 & 0.858458 & 0.855584\\
+\(IO\)  & 0.923444 & 0.946104 & 0.946804\\
+\(TO\)  & 0.854217 & 0.899285 & 0.901663\\
+\(ITO\) & 1.000000 & 1.000000 & 1.000000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 8
+SOURCE: sections/05-factorial-decomposition.tex:295
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Geometric compression and relational recovery
+under theoretical augmentation of investigations.}
+\label{tab:initial-compression}
+\begin{tabular}{lrr}
+\toprule
+Representation & Dispersion reduction (\%)
+& Rank recovery\\
+\midrule
+R1 & 16.83 & 0.144000\\
+R2 & 10.75 & 0.105907\\
+R3 & 12.28 & 0.100635\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 9
+SOURCE: sections/05-factorial-decomposition.tex:420
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional factorial interaction signs.}
+\label{tab:factorial-signs}
+\begin{tabular}{lccc}
+\toprule
+Interaction & Dispersion & Rank & Neighbours\\
+\midrule
+\(IT\mid O\) & \(+\) & \(+\) & \(+\)\\
+\(IO\mid T\) & \(-\) & \(-\) & \(+\)\\
+\(TO\mid I\) & \(+\) & \(-\) & \(+\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 10
+SOURCE: sections/06-length-controlled-complementarity.tex:41
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Source-token inventory of the factorial population.}
+\label{tab:component-lengths}
+\begin{tabular}{lrrrr}
+\toprule
+Component & Total & Mean & Minimum & Maximum\\
+\midrule
+\(I\) & 26462 & 499.28 & 154 & 671\\
+\(T\) & 6110  & 115.28 & 68  & 180\\
+\(O\) & 30239 & 570.55 & 356 & 695\\
+\(ITO\) & 62811 & 1185.11 & 871 & 1392\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 11
+SOURCE: sections/06-length-controlled-complementarity.tex:405
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Mean theoretical augmentation advantage
+relative to exact length-matched alternative augmentation.}
+\label{tab:matched-augmentation}
+\begin{tabular}{llrrrr}
+\toprule
+Rep. & Family &
+\(C_{\mathrm{diff}}\) &
+\(R_{\mathrm{diff}}\) &
+\(N_{\mathrm{diff}}\) &
+\(K_{\mathrm{diff}}\)\\
+\midrule
+R1 & Contiguous  & 0.03450 & 0.05150 & -0.01132 & 0.28143\\
+R1 & Distributed & 0.02437 & 0.04679 &  0.01132 & 0.25029\\
+R2 & Contiguous  & 0.04811 & 0.03084 &  0.06038 & 0.30079\\
+R2 & Distributed & 0.04236 & 0.04778 &  0.09811 & 0.26857\\
+R3 & Contiguous  & 0.05141 & 0.02479 &  0.04528 & 0.35467\\
+R3 & Distributed & 0.04585 & 0.04217 &  0.04528 & 0.32199\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 12
+SOURCE: sections/06-length-controlled-complementarity.tex:664
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Optimized diversity contraction under exact
+length-controlled augmentation.}
+\label{tab:controlled-diversity}
+\begin{tabular}{lrrrr}
+\toprule
+Rep. & Scale &
+Contiguous &
+Distributed &
+Theoretical\\
+\midrule
+R1 & 0.1000 & 0.22218 & 0.20874 & 0.22708\\
+R1 & 0.3162 & 6.70438 & 4.88908 & 7.73695\\
+R2 & 0.1000 & 3.65259 & 3.76588 & 4.95309\\
+R2 & 0.3162 & 0.64199 & 0.47311 & 0.92012\\
+R3 & 0.1000 & 4.42327 & 4.41442 & 5.72035\\
+R3 & 0.3162 & 0.56254 & 0.41402 & 0.80659\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 13
+SOURCE: sections/07-historical-contextualization.tex:434
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Joint classification of absolute and
+normalized chronological compression changes.}
+\label{tab:chronological-joint}
+\begin{tabular}{llr}
+\toprule
+Absolute change & Normalized change & Count\\
+\midrule
+Decrease & Decrease & 42\\
+Decrease & Increase & 7\\
+Decrease & Unresolved & 1\\
+Increase & Increase & 10\\
+\midrule
+Total & & 60\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 14
+SOURCE: sections/07-historical-contextualization.tex:517
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Mean percentage reductions in absolute
+compression, normalized compression, and complete
+programme enrichment.}
+\label{tab:chronological-reductions}
+\begin{tabular}{lrlrrr}
+\toprule
+Rep. & Scale & Family &
+\(r_C\) &
+\(r_{\widehat{C}}\) &
+\(r_G\)\\
+\midrule
+R1 & 0.1000 & Contiguous  & -6.13 & -6.21 & 0.07\\
+R1 & 0.1000 & Distributed & -2.98 & -3.05 & 0.07\\
+R1 & 0.3162 & Contiguous  & 16.03 & -2.55 & 18.12\\
+R1 & 0.3162 & Distributed & 27.48 & 11.43 & 18.12\\
+R2 & 0.1000 & Contiguous  & 40.60 & 31.58 & 13.19\\
+R2 & 0.1000 & Distributed & 44.33 & 35.88 & 13.19\\
+R2 & 0.3162 & Contiguous  & 59.42 & 18.97 & 49.92\\
+R2 & 0.3162 & Distributed & 81.94 & 63.94 & 49.92\\
+R3 & 0.1000 & Contiguous  & 37.96 & 25.55 & 16.67\\
+R3 & 0.1000 & Distributed & 41.24 & 29.49 & 16.67\\
+R3 & 0.3162 & Contiguous  & 51.28 & 7.92 & 47.10\\
+R3 & 0.3162 & Distributed & 66.46 & 36.59 & 47.10\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 15
+SOURCE: sections/08-uniform-budget-sensitivity.tex:61
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Population retention under alternative
+uniform source-token budgets.}
+\label{tab:budget-feasibility}
+\begin{tabular}{rr}
+\toprule
+Uniform budget & Eligible manuscripts\\
+\midrule
+68  & 53\\
+81  & 52\\
+83  & 50\\
+88  & 48\\
+90  & 46\\
+96  & 40\\
+100 & 37\\
+110 & 30\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 16
+SOURCE: sections/08-uniform-budget-sensitivity.tex:314
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Mean relational rank sufficiency under
+the uniform 68-token budget.}
+\label{tab:uniform-rank}
+\begin{tabular}{llrrr}
+\toprule
+Rep. & Family & \(I\) & \(T\) & \(O\)\\
+\midrule
+R1 & Contiguous  & 0.43740 & 0.22100 & 0.54745\\
+R1 & Distributed & 0.46223 & 0.22170 & 0.47301\\
+R2 & Contiguous  & 0.42551 & 0.28807 & 0.57655\\
+R2 & Distributed & 0.46130 & 0.24489 & 0.50875\\
+R3 & Contiguous  & 0.42477 & 0.27610 & 0.58115\\
+R3 & Distributed & 0.45587 & 0.25092 & 0.51304\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 17
+SOURCE: sections/08-uniform-budget-sensitivity.tex:393
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Additional relational rank loss under
+uniform-budget restriction.}
+\label{tab:uniform-loss}
+\begin{tabular}{llrrr}
+\toprule
+Rep. & Family & \(I\) & \(T\) & \(O\)\\
+\midrule
+R1 & Contiguous  & 0.12877 & 0.25678 & 0.10613\\
+R1 & Distributed & 0.13230 & 0.26502 & 0.16086\\
+R2 & Contiguous  & 0.13157 & 0.16729 & 0.12291\\
+R2 & Distributed & 0.12710 & 0.21855 & 0.17628\\
+R3 & Contiguous  & 0.13237 & 0.17689 & 0.12982\\
+R3 & Distributed & 0.12968 & 0.20934 & 0.18341\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 18
+SOURCE: sections/08-uniform-budget-sensitivity.tex:573
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Certified diversity responses and joint
+diversification with relational rank loss.}
+\label{tab:uniform-diversification}
+\begin{tabular}{lrrrr}
+\toprule
+Component &
+Comparisons &
+Increase &
+Decrease &
+Joint loss\\
+\midrule
+\(I\) & 60 & 58 & 2 & 56\\
+\(T\) & 60 & 60 & 0 & 60\\
+\(O\) & 60 & 53 & 7 & 53\\
+\midrule
+Total & 180 & 171 & 9 & 169\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 19
+SOURCE: sections/08-uniform-budget-sensitivity.tex:655
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Illustrative mean additional diversity
+increases in R3 at relative bandwidth 0.1.}
+\label{tab:uniform-diversity-magnitude}
+\begin{tabular}{lrr}
+\toprule
+Component & Contiguous (\%) & Distributed (\%)\\
+\midrule
+\(I\) & 4.07 & 4.61\\
+\(T\) & 79.70 & 58.20\\
+\(O\) & 3.63 & 3.16\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 20
+SOURCE: appendices/a-optimization-certification.tex:763
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Parameters of the shared numerical
+optimization and certification implementation.}
+\label{tab:optimization-configuration}
+\begin{tabular}{ll}
+\toprule
+Parameter & Value \\
+\midrule
+Optimizer relative diversity threshold
+    & \(10^{-6}\) \\
+Maximum iterations
+    & \(20{,}000\) \\
+Certificate evaluation interval
+    & \(20\) iterations \\
+Step-size safety multiplier
+    & \(1+10^{-12}\) \\
+Wrapper acceptance threshold
+    & \(1.01\times10^{-6}\) \\
+Wrapper negative-weight tolerance
+    & \(10^{-12}\) \\
+Reported support threshold
+    & \(10^{-10}\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 21
+SOURCE: appendices/b-experimental-configurations.tex:82
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Preceding-corpus preprocessing inventory.}
+\label{tab:supp-preprocessing}
+\begin{tabular}{lr}
+\toprule
+Quantity & Value \\
+\midrule
+Training population & 863 \\
+Transformed population & 1425 \\
+Original dimensions & 768 \\
+Centred dimensions & 768 \\
+Projected dimensions & 200 \\
+Explained variance ratio & 0.964351 \\
+Post-cutoff refitting & No \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 22
+SOURCE: appendices/b-experimental-configurations.tex:131
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Preceding and retrospective
+representational geometries.}
+\label{tab:supp-preceding-medians}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Representation &
+\(m_{\mathrm{pre}}\) &
+\(m_{\mathrm{ret}}\) &
+Mean change &
+Max. change \\
+\midrule
+R1 & 0.166450 & 0.166450 & 0.000000 & 0.000000 \\
+R2 & 1.015932 & 0.979152 & 0.064049 & 0.297725 \\
+R3 & 1.016628 & 0.977884 & 0.068883 & 0.312478 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 23
+SOURCE: appendices/b-experimental-configurations.tex:203
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Absolute bandwidths associated with
+the preceding-corpus transformations.}
+\label{tab:supp-bandwidths}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Representation &
+\(0.01m\) &
+\(0.1m\) &
+\(10^{-1/2}m\) &
+\(m\) \\
+\midrule
+R1 & 0.001664 & 0.016645 & 0.052636 & 0.166450 \\
+R2 & 0.010159 & 0.101593 & 0.321266 & 1.015932 \\
+R3 & 0.010166 & 0.101663 & 0.321486 & 1.016628 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 24
+SOURCE: appendices/b-experimental-configurations.tex:260
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Structural ablation construction counts
+by condition and sampling family.}
+\label{tab:supp-ablation-construction}
+\begin{tabular}{lrrrrr}
+\toprule
+Condition &
+Population &
+Baseline &
+Targeted &
+Contiguous &
+Distributed \\
+\midrule
+S0 & 60 & 60 & 0  & 0   & 0 \\
+S1 & 60 & 0  & 60 & 300 & 300 \\
+S2 & 60 & 0  & 60 & 300 & 300 \\
+S3 & 60 & 0  & 60 & 300 & 300 \\
+S5 & 56 & 0  & 56 & 280 & 280 \\
+T1 & 53 & 0  & 53 & 265 & 265 \\
+\midrule
+Total variants & & 60 & 289 & 1445 & 1445 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 25
+SOURCE: appendices/b-experimental-configurations.tex:321
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Token-matching diagnostics for the
+initial structural ablation.}
+\label{tab:supp-ablation-matching}
+\begin{tabular}{lr}
+\toprule
+Diagnostic & Value \\
+\midrule
+Exact matches & 2328 \\
+Median error & 0 \\
+Mean error & 0.197924 \\
+Maximum error & 2 \\
+Maximum matching attempts & 128 \\
+Matching failures & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 26
+SOURCE: appendices/b-experimental-configurations.tex:371
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Structural ablation geometric
+evaluation inventory.}
+\label{tab:supp-ablation-geometry}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Targeted configurations & 15 \\
+Control configurations & 150 \\
+Individual comparisons & 1734 \\
+Control realization comparisons & 8670 \\
+Extraction-medium comparisons & 180 \\
+New embedding calls & 0 \\
+Optimization solves & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 27
+SOURCE: appendices/b-experimental-configurations.tex:437
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Structural ablation diversity
+contrast classifications.
+Entries are positive/negative counts.}
+\label{tab:supp-ablation-signs}
+\small
+\begin{tabular}{llccc}
+\toprule
+Condition & Family &
+Standalone &
+29 Aug. &
+13 Dec. \\
+\midrule
+S1 & Contiguous  & \(2/4\) & \(2/4\) & \(2/4\) \\
+S1 & Distributed & \(3/3\) & \(3/3\) & \(4/2\) \\
+S3 & Contiguous  & \(6/0\) & \(5/1\) & \(5/1\) \\
+S3 & Distributed & \(6/0\) & \(5/1\) & \(5/1\) \\
+S5 & Contiguous  & \(0/6\) & \(0/6\) & \(2/4\) \\
+S5 & Distributed & \(0/6\) & \(1/5\) & \(3/3\) \\
+T1 & Contiguous  & \(6/0\) & \(6/0\) & \(4/2\) \\
+T1 & Distributed & \(6/0\) & \(6/0\) & \(6/0\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 28
+SOURCE: appendices/b-experimental-configurations.tex:536
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Factorial representation inventory.}
+\label{tab:supp-factorial-inventory}
+\begin{tabular}{lrrr}
+\toprule
+Combination & Logical & Reused & New \\
+\midrule
+\(I\)   & 53 & 0  & 53 \\
+\(T\)   & 53 & 0  & 53 \\
+\(O\)   & 53 & 0  & 53 \\
+\(IT\)  & 53 & 0  & 53 \\
+\(IO\)  & 53 & 53 & 0 \\
+\(TO\)  & 53 & 0  & 53 \\
+\(ITO\) & 53 & 53 & 0 \\
+\midrule
+Total & 371 & 106 & 265 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 29
+SOURCE: appendices/b-experimental-configurations.tex:574
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Source-token distributions for the
+53-manuscript factorial population.}
+\label{tab:supp-factorial-tokens}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Combination &
+Minimum &
+Median &
+Mean &
+Maximum &
+Total \\
+\midrule
+\(I\)   & 154 & 525  & 499.28  & 671  & 26462 \\
+\(T\)   & 68  & 111  & 115.28  & 180  & 6110 \\
+\(O\)   & 356 & 589  & 570.55  & 695  & 30239 \\
+\(IT\)  & 334 & 639  & 614.57  & 752  & 32572 \\
+\(IO\)  & 738 & 1092 & 1069.83 & 1304 & 56701 \\
+\(TO\)  & 479 & 686  & 685.83  & 864  & 36349 \\
+\(ITO\) & 871 & 1200 & 1185.11 & 1392 & 62811 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 30
+SOURCE: appendices/b-experimental-configurations.tex:644
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Mean manuscript-level source-token
+fractions for the factorial combinations.}
+\label{tab:supp-factorial-fractions}
+\begin{tabular}{lr}
+\toprule
+Combination & Mean fraction \\
+\midrule
+\(I\)   & 0.419323 \\
+\(T\)   & 0.099105 \\
+\(O\)   & 0.481572 \\
+\(IT\)  & 0.518428 \\
+\(IO\)  & 0.900895 \\
+\(TO\)  & 0.580677 \\
+\(ITO\) & 1.000000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 31
+SOURCE: appendices/b-experimental-configurations.tex:710
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Factorial geometric evaluation counts.}
+\label{tab:supp-factorial-geometry}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Logical representations & 371 \\
+Component geometries & 21 \\
+Cross-component comparisons & 63 \\
+Conditional effects & 27 \\
+Factorial interactions & 9 \\
+Individual comparisons & 1113 \\
+New embedding calls & 0 \\
+Optimization solves & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 32
+SOURCE: appendices/b-experimental-configurations.tex:763
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Factorial diversity evaluation
+and derived-record inventory.}
+\label{tab:supp-factorial-diversity}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+New optimization solves & 90 \\
+Reused component evaluations & 36 \\
+Reused background evaluations & 12 \\
+Uncertified solves & 0 \\
+Bound violations & 0 \\
+Component records & 42 \\
+Conditional records & 54 \\
+Conditional contextual effects & 162 \\
+Factorial interactions & 54 \\
+Chronological interactions & 18 \\
+Conditional allocations & 108 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 33
+SOURCE: appendices/b-experimental-configurations.tex:823
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional theoretical diversity
+effects. Entries report negative classifications
+out of six configurations.}
+\label{tab:supp-theoretical-effects}
+\begin{tabular}{lccc}
+\toprule
+Initial subset &
+Standalone &
+29 Aug. &
+13 Dec. \\
+\midrule
+\(I\)  & \(6/6\) & \(6/6\) & \(6/6\) \\
+\(O\)  & \(6/6\) & \(6/6\) & \(6/6\) \\
+\(IO\) & \(6/6\) & \(6/6\) & \(6/6\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 34
+SOURCE: appendices/b-experimental-configurations.tex:889
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional factorial interaction
+classifications. Entries are positive/negative
+counts.}
+\label{tab:supp-factorial-signs}
+\begin{tabular}{lccc}
+\toprule
+Interaction &
+Standalone &
+29 Aug. &
+13 Dec. \\
+\midrule
+\(IO\mid T\) & \(0/6\) & \(0/6\) & \(0/6\) \\
+\(IT\mid O\) & \(5/1\) & \(5/1\) & \(5/1\) \\
+\(TO\mid I\) & \(6/0\) & \(6/0\) & \(6/0\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 35
+SOURCE: appendices/b-experimental-configurations.tex:937
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Signs of chronological factorial
+interaction changes.}
+\label{tab:supp-chronological-factorial}
+\begin{tabular}{lrr}
+\toprule
+Interaction & Positive & Negative \\
+\midrule
+\(IO\mid T\) & 6 & 0 \\
+\(IT\mid O\) & 2 & 4 \\
+\(TO\mid I\) & 0 & 6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 36
+SOURCE: appendices/b-experimental-configurations.tex:1010
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Exact length-controlled geometric
+evaluation inventory.}
+\label{tab:supp-length-geometry}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Manuscripts & 53 \\
+Standalone geometries & 90 \\
+Augmentation geometries & 30 \\
+Chunk-count matches & 2120 \\
+Chunk-count mismatches & 0 \\
+New embedding calls in analysis & 0 \\
+Optimization solves in analysis & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 37
+SOURCE: appendices/b-experimental-configurations.tex:1067
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Mean differential augmentation
+effects over five construction seeds.}
+\label{tab:supp-augmentation-means}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Rep. & Family &
+Compression &
+Rank &
+Nearest &
+Coordination \\
+\midrule
+R1 & Contig. & 0.034502 & 0.051503 & -0.011321 & 0.281427 \\
+R1 & Distrib. & 0.024366 & 0.046790 & 0.011321 & 0.250293 \\
+R2 & Contig. & 0.048109 & 0.030837 & 0.060377 & 0.300794 \\
+R2 & Distrib. & 0.042361 & 0.047784 & 0.098113 & 0.268571 \\
+R3 & Contig. & 0.051413 & 0.024795 & 0.045283 & 0.354671 \\
+R3 & Distrib. & 0.045854 & 0.042169 & 0.045283 & 0.321993 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 38
+SOURCE: appendices/b-experimental-configurations.tex:1135
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Differential geometric augmentation
+sign frequencies across 30 configurations.}
+\label{tab:supp-augmentation-signs}
+\begin{tabular}{lrrr}
+\toprule
+Observable & Positive & Negative & Zero \\
+\midrule
+Dispersion contraction & 30 & 0 & 0 \\
+Global rank recovery & 30 & 0 & 0 \\
+Nearest-neighbour recovery & 22 & 4 & 4 \\
+Collective coordination & 30 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 39
+SOURCE: appendices/b-experimental-configurations.tex:1167
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Nearest-neighbour recovery sign
+frequencies by representation and family.}
+\label{tab:supp-nearest-signs}
+\begin{tabular}{llrrr}
+\toprule
+Representation & Family &
+Positive & Negative & Zero \\
+\midrule
+R1 & Contiguous  & 0 & 3 & 2 \\
+R1 & Distributed & 2 & 1 & 2 \\
+R2 & Contiguous  & 5 & 0 & 0 \\
+R2 & Distributed & 5 & 0 & 0 \\
+R3 & Contiguous  & 5 & 0 & 0 \\
+R3 & Distributed & 5 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 40
+SOURCE: appendices/b-experimental-configurations.tex:1234
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Exact length-controlled optimized
+diversity contrast classifications.}
+\label{tab:supp-length-diversity}
+\begin{tabular}{lrr}
+\toprule
+Contrast & Positive & Negative \\
+\midrule
+\(D^*(I)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(I)\) & 12 & 48 \\
+Differential augmentation compression & 60 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 41
+SOURCE: appendices/b-experimental-configurations.tex:1305
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Historical contextual evaluation
+inventory.}
+\label{tab:supp-context-inventory}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Optimization solves & 120 \\
+Uncertified solves & 0 \\
+Bound violations & 0 \\
+Contextual comparisons & 120 \\
+Chronological comparisons & 60 \\
+Aggregate configurations & 12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 42
+SOURCE: appendices/b-experimental-configurations.tex:1354
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Chronological changes in absolute
+and normalized compression contrasts.}
+\label{tab:supp-context-changes}
+\begin{tabular}{lrrr}
+\toprule
+Quantity & Positive & Negative & Unresolved \\
+\midrule
+Absolute contrast & 10 & 50 & 0 \\
+Normalized contrast & 17 & 42 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 43
+SOURCE: appendices/b-experimental-configurations.tex:1460
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Uniform-budget construction inventory.}
+\label{tab:supp-uniform-construction}
+\begin{tabular}{lr}
+\toprule
+Quantity & Value \\
+\midrule
+Manuscripts & 53 \\
+Uniform source-token budget & 68 \\
+Expected variants & 1590 \\
+Constructed variants & 1590 \\
+Exact token matches & 1590 \\
+Matching failures & 0 \\
+Logical source tokens & 108120 \\
+Reused logical variants & 10 \\
+New logical variants & 1580 \\
+New unique texts & 1580 \\
+Repeated selections & 8 \\
+Complete-component selections & 10 \\
+Maximum matching attempts & 256 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 44
+SOURCE: appendices/b-experimental-configurations.tex:1535
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Aggregate fractional retention under
+the uniform 68-token budget.}
+\label{tab:supp-uniform-retention}
+\begin{tabular}{lrrr}
+\toprule
+Component &
+Original tokens &
+Retained tokens &
+Fraction \\
+\midrule
+\(I\) & 26462 & 3604 & 0.136195 \\
+\(T\) & 6110  & 3604 & 0.589853 \\
+\(O\) & 30239 & 3604 & 0.119184 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 45
+SOURCE: appendices/b-experimental-configurations.tex:1608
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Global rank correspondence orderings
+under the uniform source-token budget.}
+\label{tab:supp-uniform-rank}
+\begin{tabular}{lr}
+\toprule
+Ordering & Count \\
+\midrule
+\(O>I>T\) & 27 \\
+\(I>O>T\) & 3 \\
+\midrule
+Total & 30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 46
+SOURCE: appendices/b-experimental-configurations.tex:1678
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Uniform-budget standalone diversity
+contrast classifications.}
+\label{tab:supp-uniform-diversity}
+\begin{tabular}{lrr}
+\toprule
+Contrast & Positive & Negative \\
+\midrule
+\(D^*(I)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(I)\) & 10 & 50 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 47
+SOURCE: appendices/b-experimental-configurations.tex:1746
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Optimized diversity changes between
+the manuscript-specific and uniform-budget
+regimes.}
+\label{tab:supp-budget-response}
+\begin{tabular}{lrrr}
+\toprule
+Component &
+Increase &
+Decrease &
+Total \\
+\midrule
+\(I\) & 58 & 2 & 60 \\
+\(T\) & 60 & 0 & 60 \\
+\(O\) & 53 & 7 & 60 \\
+\midrule
+Total & 171 & 9 & 180 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 48
+SOURCE: appendices/b-experimental-configurations.tex:1812
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Joint diversification and global
+rank-loss classifications.}
+\label{tab:supp-joint-budget-response}
+\begin{tabular}{lrrr}
+\toprule
+Component &
+Diversity increase &
+Increase with rank loss &
+Total \\
+\midrule
+\(I\) & 58 & 56 & 60 \\
+\(T\) & 60 & 60 & 60 \\
+\(O\) & 53 & 53 & 60 \\
+\midrule
+Total & 171 & 169 & 180 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 49
+SOURCE: appendices/b-experimental-configurations.tex:1912
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Standalone diversity contrast
+classifications across the two length-control
+regimes. Entries are positive/negative counts.}
+\label{tab:supp-cross-budget}
+\begin{tabular}{lcc}
+\toprule
+Contrast &
+Manuscript-specific &
+Uniform \\
+\midrule
+\(D^*(I)-D^*(T)\) & \(60/0\) & \(60/0\) \\
+\(D^*(O)-D^*(T)\) & \(60/0\) & \(60/0\) \\
+\(D^*(O)-D^*(I)\) & \(12/48\) & \(10/50\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 50
+SOURCE: appendices/b-experimental-configurations.tex:1971
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Consolidated optimization inventory
+for the principal programme analyses.}
+\label{tab:supp-total-solves}
+\begin{tabular}{lrr}
+\toprule
+Experimental stage &
+Solves &
+Uncertified \\
+\midrule
+Structural ablation & 858 & 0 \\
+Factorial decomposition & 90 & 0 \\
+Exact length control & 240 & 0 \\
+Historical contextual analysis & 120 & 0 \\
+Uniform-budget sensitivity & 180 & 0 \\
+\midrule
+Total & 1488 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 51
+SOURCE: appendices/c-provenance-and-reproducibility.tex:139
+========================================================================
+
+\begin{longtable}{p{0.57\textwidth}p{0.34\textwidth}}
+\caption{Experimental summary artifacts included
+in the provenance audit.}
+\label{tab:provenance-stages}\\
+\toprule
+Experimental directory & Summary artifact \\
+\midrule
+\endfirsthead
+
+\toprule
+Experimental directory & Summary artifact \\
+\midrule
+\endhead
+
+\bottomrule
+\endfoot
+
+\path{preceding-geometry-v1}
+& \path{summary.json} \\
+
+\path{programme-text-components-v1}
+& \path{summary.json} \\
+
+\path{programme-ablations-v1}
+& \path{construction-summary.json} \\
+
+\path{programme-ablation-geometry-v1}
+& \path{summary.json} \\
+
+\path{programme-ablation-diversity-v1}
+& \path{summary.json} \\
+
+\path{programme-attribution-refinement-v1}
+& \path{summary.json} \\
+
+\path{programme-factorial-v1}
+& \path{construction-summary.json} \\
+
+\path{programme-factorial-geometry-v1}
+& \path{summary.json} \\
+
+\path{programme-factorial-diversity-v1}
+& \path{summary.json} \\
+
+\path{programme-length-feasibility-v1}
+& \path{summary.json} \\
+
+\path{programme-length-controls-v1}
+& \path{construction-summary.json} \\
+
+\path{programme-length-geometry-v1}
+& \path{summary.json} \\
+
+\path{programme-length-geometry-v1}
+& \path{augmentation-summary.json} \\
+
+\path{programme-length-diversity-v1}
+& \path{summary.json} \\
+
+\path{programme-length-context-v1}
+& \path{summary.json} \\
+
+\path{programme-fixed-budget-v1}
+& \path{construction-summary.json} \\
+
+\path{programme-fixed-budget-analysis-v1}
+& \path{summary.json} \\
+
+\end{longtable}
+
+========================================================================
+TABLE 52
+SOURCE: appendices/c-provenance-and-reproducibility.tex:792
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Observed artifact dependency
+audit results.}
+\label{tab:provenance-audit-results}
+\begin{tabular}{lr}
+\toprule
+Audit quantity & Count \\
+\midrule
+Summary artifacts inspected & 17 \\
+Explicit dependency references & 210 \\
+Unique resolved artifact paths & 106 \\
+Verified artifact paths & 106 \\
+Missing artifacts & 0 \\
+Digest mismatches & 0 \\
+Conflicting recorded hashes & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 53
+SOURCE: appendices/c-provenance-and-reproducibility.tex:876
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Digest alias-resolution inventory.}
+\label{tab:provenance-alias-results}
+\begin{tabular}{lr}
+\toprule
+Quantity & Count \\
+\midrule
+Initially unresolved digest references & 19 \\
+References matched to verified artifacts & 9 \\
+Remaining unresolved references & 10 \\
+Distinct remaining digests & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 54
+SOURCE: appendices/c-provenance-and-reproducibility.tex:927
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Remaining unresolved digest
+references by artifact role.}
+\label{tab:provenance-unresolved}
+\begin{tabular}{lrr}
+\toprule
+Artifact role & References & Digests \\
+\midrule
+Tokenizer & 5 & 1 \\
+Original retrospective geometry & 2 & 1 \\
+Centred retrospective geometry & 1 & 1 \\
+Projected retrospective geometry & 1 & 1 \\
+Structural ablation registry & 1 & 1 \\
+\midrule
+Total & 10 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 55
+SOURCE: appendices/c-provenance-and-reproducibility.tex:1514
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Verification layers and their
+evidential scope.}
+\label{tab:provenance-verification-layers}
+\small
+\begin{tabular}{p{0.28\textwidth}p{0.58\textwidth}}
+\toprule
+Layer & Property evaluated \\
+\midrule
+
+Artifact identity &
+Agreement between local artifact digests
+and recorded dependency identifiers. \\
+
+Construction validity &
+Satisfaction of recorded textual
+construction and source-token constraints. \\
+
+Population correspondence &
+Preservation of manuscript identity
+and ordering across representations. \\
+
+Representation reuse &
+Agreement between reused and
+corresponding earlier representations. \\
+
+Numerical certification &
+Satisfaction of the specified
+optimization certificate. \\
+
+Relational evaluation &
+Preservation or recovery of the
+specified geometric observables. \\
+
+Scientific interpretation &
+Adequacy of the experimental evidence
+for the stated scientific conclusion. \\
+
+Independent replication &
+Reconstruction and evaluation by an
+independent experimental procedure. \\
+
+\bottomrule
+\end{tabular}
+\end{table}
+
+=== experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json ===
+{
+  "experiment": "preceding-geometry-v1",
+  "training_cutoff": "2026-08-29",
+  "training_population": 863,
+  "transformed_population": 1425,
+  "preprocessing_refitted_after_cutoff": false,
+  "source_geometry_sha256": "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286",
+  "chronology_sha256": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+  "preprocessing_sha256": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+  "pca_dimensions": 200,
+  "pca_explained_variance_ratio": 0.964350785290351,
+  "representations": {
+    "R1-original": {
+      "population": 1425,
+      "dimension": 768,
+      "preceding_median": 0.16644961342152031,
+      "retrospective_preceding_median": 0.16644961342152031,
+      "absolute_bandwidths": [
+        0.001664496134215203,
+        0.016644961342152032,
+        0.052635989406653656,
+        0.16644961342152031
+      ],
+      "retrospective_geometry_preceding_bandwidths": [
+        0.001664496134215203,
+        0.016644961342152032,
+        0.052635989406653656,
+        0.16644961342152031
+      ],
+      "distance_mean_absolute_change": 0.0,
+      "distance_max_absolute_change": 0.0,
+      "geometry_sha256": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+      "retrospective_geometry_sha256": "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286"
+    },
+    "R2-centred": {
+      "population": 1425,
+      "dimension": 768,
+      "preceding_median": 1.0159319887781793,
+      "retrospective_preceding_median": 0.9791517082504086,
+      "absolute_bandwidths": [
+        0.010159319887781793,
+        0.10159319887781793,
+        0.3212659032363669,
+        1.0159319887781793
+      ],
+      "retrospective_geometry_preceding_bandwidths": [
+        0.009791517082504086,
+        0.09791517082504086,
+        0.3096349572915974,
+        0.9791517082504086
+      ],
+      "distance_mean_absolute_change": 0.06404944058311282,
+      "distance_max_absolute_change": 0.2977249585480468,
+      "geometry_sha256": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+      "retrospective_geometry_sha256": "8af6bfb6d8a1c991616c0bb8ea25b6d277702e479b60a56717e369280d502127"
+    },
+    "R3-pca200": {
+      "population": 1425,
+      "dimension": 200,
+      "preceding_median": 1.0166278432621592,
+      "retrospective_preceding_median": 0.9778837799537207,
+      "absolute_bandwidths": [
+        0.010166278432621592,
+        0.10166278432621592,
+        0.32148595174530864,
+        1.0166278432621592
+      ],
+      "retrospective_geometry_preceding_bandwidths": [
+        0.009778837799537208,
+        0.09778837799537207,
+        0.30923400315886623,
+        0.9778837799537207
+      ],
+      "distance_mean_absolute_change": 0.06888307554167167,
+      "distance_max_absolute_change": 0.3124779515106847,
+      "geometry_sha256": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34",
+      "retrospective_geometry_sha256": "8dc5e300c1d3e0d873ee34428a408032699c2564ceae0d25ba391c87be250592"
+    }
+  }
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json ===
+{
+  "experiment": "programme-ablations-v1",
+  "population": 60,
+  "expected_variants": 3239,
+  "constructed_variants": 3239,
+  "unique_texts": 3239,
+  "deduplicated_variants": 0,
+  "matching_failures": 0,
+  "embedding_calls": 0,
+  "seeds": [
+    42,
+    137,
+    271,
+    577,
+    997
+  ],
+  "maximum_matching_attempts": 128,
+  "counts": [
+    {
+      "condition": "S0",
+      "family": "baseline",
+      "variants": 60
+    },
+    {
+      "condition": "S1",
+      "family": "contiguous",
+      "variants": 300
+    },
+    {
+      "condition": "S1",
+      "family": "distributed",
+      "variants": 300
+    },
+    {
+      "condition": "S1",
+      "family": "targeted",
+      "variants": 60
+    },
+    {
+      "condition": "S2",
+      "family": "contiguous",
+      "variants": 300
+    },
+    {
+      "condition": "S2",
+      "family": "distributed",
+      "variants": 300
+    },
+    {
+      "condition": "S2",
+      "family": "targeted",
+      "variants": 60
+    },
+    {
+      "condition": "S3",
+      "family": "contiguous",
+      "variants": 300
+    },
+    {
+      "condition": "S3",
+      "family": "distributed",
+      "variants": 300
+    },
+    {
+      "condition": "S3",
+      "family": "targeted",
+      "variants": 60
+    },
+    {
+      "condition": "S5",
+      "family": "contiguous",
+      "variants": 280
+    },
+    {
+      "condition": "S5",
+      "family": "distributed",
+      "variants": 280
+    },
+    {
+      "condition": "S5",
+      "family": "targeted",
+      "variants": 56
+    },
+    {
+      "condition": "T1",
+      "family": "contiguous",
+      "variants": 265
+    },
+    {
+      "condition": "T1",
+      "family": "distributed",
+      "variants": 265
+    },
+    {
+      "condition": "T1",
+      "family": "targeted",
+      "variants": 53
+    }
+  ],
+  "token_matching": {
+    "exact_matches": 2328,
+    "median_error": 0.0,
+    "maximum_error": 2,
+    "mean_error": 0.19792387543252596
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+    "experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+    "experiments/similarity-sensitive-geometry/scripts/freeze_programme_ablations.py": "324950e92fd4589448a2397997e7bd797941b8b4a1a4874fba9075f254616d7c"
+  },
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "registry_sha256": "b72cee6a08340f32453bddf82ebd06b54673ab9034f7bb98584e4e76d26506b2",
+  "elapsed_seconds": 65.99861581699224
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json ===
+{
+  "experiment": "programme-ablation-geometry-v1",
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "representations": [
+    "R1-original",
+    "R2-centred",
+    "R3-pca200"
+  ],
+  "conditions": [
+    "S1",
+    "S2",
+    "S3",
+    "S5",
+    "T1"
+  ],
+  "targeted_configurations": 15,
+  "control_configurations": 150,
+  "individual_comparisons": 1734,
+  "control_realization_comparisons": 8670,
+  "extraction_medium_comparisons": 180,
+  "preprocessing_refitted": false,
+  "training_population": 863,
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_ablations.py": "fe5147d8a44c4671d5f9120f41fddae99d1562f9ade905cfeef11881621cbe5b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/control-realization-comparisons.json": "baa1116becc74d355433219051bdd7e376b90626b5bb7a2bc7d9bbfe9007f03c",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/extraction-medium-comparisons.json": "1f23f694c7fc9f0a770585012fce1308604799d0d1be2b266c7ea200ed3378db",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/extraction-medium-summary.json": "15da5944d6069588bf14473218d2ea7dda513aebc7e2dff5136189db9274b351",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/geometric-comparisons.json": "245d82fd365ff5e7622d4497906fcabb2fa951c742b2f39df928a6c4478cf069",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/individual-comparisons.json": "32bd65922aab8cd2ef009f40a68761711e68396956f9a7ae712166c10e11075e",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/transformed-ablation-vectors.npz": "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4"
+  },
+  "elapsed_seconds": 3.669566668002517
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json ===
+{
+  "experiment": "programme-ablation-diversity-v1",
+  "embedding_calls": 0,
+  "optimization_solves": 858,
+  "uncertified_solves": 0,
+  "bound_violations": 0,
+  "reused_population_evaluations": 6,
+  "records": 24,
+  "contrasts": 144,
+  "scales": [
+    0.1,
+    0.31622776601683794
+  ],
+  "cutoffs": [
+    "2026-08-29",
+    "2026-12-13"
+  ],
+  "classifications": [
+    {
+      "condition": "S1",
+      "family": "contiguous",
+      "context": "2026-08-29",
+      "classification": "negative",
+      "count": 4
+    },
+    {
+      "condition": "S1",
+      "family": "contiguous",
+      "context": "2026-08-29",
+      "classification": "positive",
+      "count": 2
+    },
+    {
+      "condition": "S1",
+      "family": "contiguous",
+      "context": "2026-12-13",
+      "classification": "negative",
+      "count": 4
+    },
+    {
+      "condition": "S1",
+      "family": "contiguous",
+      "context": "2026-12-13",
+      "classification": "positive",
+      "count": 2
+    },
+    {
+      "condition": "S1",
+      "family": "contiguous",
+      "context": "standalone",
+      "classification": "negative",
+      "count": 4
+    },
+    {
+      "condition": "S1",
+      "family": "contiguous",
+      "context": "standalone",
+      "classification": "positive",
+      "count": 2
+    },
+    {
+      "condition": "S1",
+      "family": "distributed",
+      "context": "2026-08-29",
+      "classification": "negative",
+      "count": 3
+    },
+    {
+      "condition": "S1",
+      "family": "distributed",
+      "context": "2026-08-29",
+      "classification": "positive",
+      "count": 3
+    },
+    {
+      "condition": "S1",
+      "family": "distributed",
+      "context": "2026-12-13",
+      "classification": "negative",
+      "count": 2
+    },
+    {
+      "condition": "S1",
+      "family": "distributed",
+      "context": "2026-12-13",
+      "classification": "positive",
+      "count": 4
+    },
+    {
+      "condition": "S1",
+      "family": "distributed",
+      "context": "standalone",
+      "classification": "negative",
+      "count": 3
+    },
+    {
+      "condition": "S1",
+      "family": "distributed",
+      "context": "standalone",
+      "classification": "positive",
+      "count": 3
+    },
+    {
+      "condition": "S3",
+      "family": "contiguous",
+      "context": "2026-08-29",
+      "classification": "negative",
+      "count": 1
+    },
+    {
+      "condition": "S3",
+      "family": "contiguous",
+      "context": "2026-08-29",
+      "classification": "positive",
+      "count": 5
+    },
+    {
+      "condition": "S3",
+      "family": "contiguous",
+      "context": "2026-12-13",
+      "classification": "negative",
+      "count": 1
+    },
+    {
+      "condition": "S3",
+      "family": "contiguous",
+      "context": "2026-12-13",
+      "classification": "positive",
+      "count": 5
+    },
+    {
+      "condition": "S3",
+      "family": "contiguous",
+      "context": "standalone",
+      "classification": "positive",
+      "count": 6
+    },
+    {
+      "condition": "S3",
+      "family": "distributed",
+      "context": "2026-08-29",
+      "classification": "negative",
+      "count": 1
+    },
+    {
+      "condition": "S3",
+      "family": "distributed",
+      "context": "2026-08-29",
+      "classification": "positive",
+      "count": 5
+    },
+    {
+      "condition": "S3",
+      "family": "distributed",
+      "context": "2026-12-13",
+      "classification": "negative",
+      "count": 1
+    },
+    {
+      "condition": "S3",
+      "family": "distributed",
+      "context": "2026-12-13",
+      "classification": "positive",
+      "count": 5
+    },
+    {
+      "condition": "S3",
+      "family": "distributed",
+      "context": "standalone",
+      "classification": "positive",
+      "count": 6
+    },
+    {
+      "condition": "S5",
+      "family": "contiguous",
+      "context": "2026-08-29",
+      "classification": "negative",
+      "count": 6
+    },
+    {
+      "condition": "S5",
+      "family": "contiguous",
+      "context": "2026-12-13",
+      "classification": "negative",
+      "count": 4
+    },
+    {
+      "condition": "S5",
+      "family": "contiguous",
+      "context": "2026-12-13",
+      "classification": "positive",
+      "count": 2
+    },
+    {
+      "condition": "S5",
+      "family": "contiguous",
+      "context": "standalone",
+      "classification": "negative",
+      "count": 6
+    },
+    {
+      "condition": "S5",
+      "family": "distributed",
+      "context": "2026-08-29",
+      "classification": "negative",
+      "count": 5
+    },
+    {
+      "condition": "S5",
+      "family": "distributed",
+      "context": "2026-08-29",
+      "classification": "positive",
+      "count": 1
+    },
+    {
+      "condition": "S5",
+      "family": "distributed",
+      "context": "2026-12-13",
+      "classification": "negative",
+      "count": 3
+    },
+    {
+      "condition": "S5",
+      "family": "distributed",
+      "context": "2026-12-13",
+      "classification": "positive",
+      "count": 3
+    },
+    {
+      "condition": "S5",
+      "family": "distributed",
+      "context": "standalone",
+      "classification": "negative",
+      "count": 6
+    },
+    {
+      "condition": "T1",
+      "family": "contiguous",
+      "context": "2026-08-29",
+      "classification": "positive",
+      "count": 6
+    },
+    {
+      "condition": "T1",
+      "family": "contiguous",
+      "context": "2026-12-13",
+      "classification": "negative",
+      "count": 2
+    },
+    {
+      "condition": "T1",
+      "family": "contiguous",
+      "context": "2026-12-13",
+      "classification": "positive",
+      "count": 4
+    },
+    {
+      "condition": "T1",
+      "family": "contiguous",
+      "context": "standalone",
+      "classification": "positive",
+      "count": 6
+    },
+    {
+      "condition": "T1",
+      "family": "distributed",
+      "context": "2026-08-29",
+      "classification": "positive",
+      "count": 6
+    },
+    {
+      "condition": "T1",
+      "family": "distributed",
+      "context": "2026-12-13",
+      "classification": "positive",
+      "count": 6
+    },
+    {
+      "condition": "T1",
+      "family": "distributed",
+      "context": "standalone",
+      "classification": "positive",
+      "count": 6
+    }
+  ],
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/transformed-ablation-vectors.npz": "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4",
+    "experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json": "c13c5aeb74916840106ecfcb27d27d5ab16db658e4b6f1eb49eac716dbfebffa",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+  },
+  "results_sha256": "f36626688dc55a248e64f206ff612788533a67a3d72f429ee7c47971c420f5fa",
+  "elapsed_seconds": 101.23398603699752
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json ===
+{
+  "experiment": "programme-factorial-v1",
+  "population": 53,
+  "combinations": [
+    "I",
+    "T",
+    "O",
+    "IT",
+    "IO",
+    "TO",
+    "ITO"
+  ],
+  "constructed_variants": 371,
+  "reused_representations": 106,
+  "new_representations": 265,
+  "new_unique_texts": 265,
+  "total_unique_texts": 371,
+  "baseline_identity_checks": 53,
+  "theoretical_ablation_identity_checks": 53,
+  "embedding_calls": 0,
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "registry_sha256": "ee593b165ef5d5a8966e8a93ebbcaa6bb14b093f9e28f1064853f60d282be6bc",
+  "combination_summary": {
+    "I": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 154.0,
+        "median": 525.0,
+        "mean": 499.2830188679245,
+        "maximum": 671.0,
+        "total": 26462.0
+      },
+      "token_fraction": {
+        "minimum": 0.15942028985507245,
+        "median": 0.4244139046079224,
+        "mean": 0.41932332894743013,
+        "maximum": 0.5032021957913998,
+        "total": 22.224136434213797
+      }
+    },
+    "T": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 68.0,
+        "median": 111.0,
+        "mean": 115.28301886792453,
+        "maximum": 180.0,
+        "total": 6110.0
+      },
+      "token_fraction": {
+        "minimum": 0.06022304832713755,
+        "median": 0.09335576114381834,
+        "mean": 0.0991047401923581,
+        "maximum": 0.18633540372670807,
+        "total": 5.252551230194979
+      }
+    },
+    "O": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 356.0,
+        "median": 589.0,
+        "mean": 570.5471698113207,
+        "maximum": 695.0,
+        "total": 30239.0
+      },
+      "token_fraction": {
+        "minimum": 0.385,
+        "median": 0.4829136690647482,
+        "mean": 0.4815719308602117,
+        "maximum": 0.6542443064182195,
+        "total": 25.52331233559122
+      }
+    },
+    "IT": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 334.0,
+        "median": 639.0,
+        "mean": 614.566037735849,
+        "maximum": 752.0,
+        "total": 32572.0
+      },
+      "token_fraction": {
+        "minimum": 0.34575569358178054,
+        "median": 0.5170863309352518,
+        "mean": 0.5184280691397882,
+        "maximum": 0.615,
+        "total": 27.47668766440878
+      }
+    },
+    "IO": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 53,
+      "source_tokens": {
+        "minimum": 738.0,
+        "median": 1092.0,
+        "mean": 1069.8301886792453,
+        "maximum": 1304.0,
+        "total": 56701.0
+      },
+      "token_fraction": {
+        "minimum": 0.8136645962732919,
+        "median": 0.9066442388561816,
+        "mean": 0.900895259807642,
+        "maximum": 0.9397769516728625,
+        "total": 47.747448769805025
+      }
+    },
+    "TO": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 479.0,
+        "median": 686.0,
+        "mean": 685.8301886792453,
+        "maximum": 864.0,
+        "total": 36349.0
+      },
+      "token_fraction": {
+        "minimum": 0.4967978042086002,
+        "median": 0.5755860953920776,
+        "mean": 0.5806766710525699,
+        "maximum": 0.8405797101449275,
+        "total": 30.775863565786207
+      }
+    },
+    "ITO": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 53,
+      "source_tokens": {
+        "minimum": 871.0,
+        "median": 1200.0,
+        "mean": 1185.1132075471698,
+        "maximum": 1392.0,
+        "total": 62811.0
+      },
+      "token_fraction": {
+        "minimum": 1.0,
+        "median": 1.0,
+        "mean": 1.0,
+        "maximum": 1.0,
+        "total": 53.0
+      }
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+    "experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+    "experiments/similarity-sensitive-geometry/scripts/freeze_programme_factorial.py": "b25368de96dbeef746aaebef1722a148ac44de125cc2317f14fc90fecaae790e"
+  },
+  "elapsed_seconds": 2.239960388993495
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json ===
+{
+  "experiment": "programme-factorial-geometry-v1",
+  "population": 53,
+  "logical_representations": 371,
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "preprocessing_refitted": false,
+  "training_population": 863,
+  "component_geometries": 21,
+  "cross_component_comparisons": 63,
+  "conditional_effects": 27,
+  "factorial_interactions": 9,
+  "individual_comparisons": 1113,
+  "maximum_reuse_discrepancy": 2.220446049250313e-16,
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/transformed-ablation-vectors.npz": "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json": "c13c5aeb74916840106ecfcb27d27d5ab16db658e4b6f1eb49eac716dbfebffa",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/component-geometries.json": "b7c3eda6818f446b6d7e41c64b462e4dbce32d9177493e9b9a771265ac3287b0",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/conditional-component-effects.json": "f1152203a59783bdf38b887cfbf8fa987e46b7d9e97a7dfd09f62b54418a8e54",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/cross-component-correspondence.json": "86fd8566cd52ced3d0e0c2eef416ed790bfeae8cb71ea2cf44305731a13c53a7",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/factorial-interactions.json": "13eb4c5415b9f96f64fe61e9a34776776b7067d1db0c0064bd320cd88ae00b33",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/individual-sufficiency.json": "2a4037904d3b041e09062bfec619688cd11209ecb07261dbab29639a0442497f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557"
+  },
+  "elapsed_seconds": 1.3316034659947036
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json ===
+{
+  "experiment": "programme-factorial-diversity-v1",
+  "population": 53,
+  "embedding_calls": 0,
+  "optimization_solves": 90,
+  "uncertified_solves": 0,
+  "bound_violations": 0,
+  "reused_component_evaluations": 36,
+  "reused_background_evaluations": 12,
+  "component_records": 42,
+  "conditional_records": 54,
+  "conditional_contextual_effects": 162,
+  "factorial_interactions": 54,
+  "chronological_factorial_interactions": 18,
+  "conditional_allocations": 108,
+  "theoretical_classifications": [
+    {
+      "initial_subset": "I",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "I",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "I",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "IO",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "IO",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "IO",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "O",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "O",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "initial_subset": "O",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    }
+  ],
+  "factorial_classifications": [
+    {
+      "interaction": "IO|T",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IO|T",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IO|T",
+      "context": "standalone",
+      "counts": {
+        "negative": 6
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "context": "2026-08-29",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "context": "2026-12-13",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "IT|O",
+      "context": "standalone",
+      "counts": {
+        "negative": 1,
+        "positive": 5
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "context": "2026-08-29",
+      "counts": {
+        "positive": 6
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "context": "2026-12-13",
+      "counts": {
+        "positive": 6
+      }
+    },
+    {
+      "interaction": "TO|I",
+      "context": "standalone",
+      "counts": {
+        "positive": 6
+      }
+    }
+  ],
+  "chronological_classifications": {
+    "IT|O": {
+      "negative": 4,
+      "positive": 2
+    },
+    "IO|T": {
+      "positive": 6
+    },
+    "TO|I": {
+      "negative": 6
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/diversity-comparisons.json": "f36626688dc55a248e64f206ff612788533a67a3d72f429ee7c47971c420f5fa",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-diversity-v1/summary.json": "efbc62b0b8e52c926ae94ae72a460901afdea24ad96e3d6648ab6ccdfdc04377",
+    "experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-effects.json": "9713099ac76e525ae0810efc1491396f7cacc56299843db99c48adbf7730d183",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/factorial-diversity-interactions.json": "7140b502ae81da5faf8037282d475ea554845a2d3239fd69e4c95458e498113e",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/chronological-factorial-interactions.json": "e684535976826d4554f24d7a26e9f3f5aa32353e9a355397ff5811b782e71643",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/conditional-diversity-allocations.json": "2296e7dca2b5fae5a9ea5b4807ea549ad3329d68187d9820b06f293948da9dd7"
+  },
+  "elapsed_seconds": 12.291129563993309
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json ===
+{
+  "experiment": "programme-length-feasibility-v1",
+  "population": 53,
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "new_tokenization_calls": 0,
+  "component_distributions": {
+    "I": {
+      "population": 53,
+      "minimum": 154.0,
+      "p05": 326.2,
+      "p10": 374.0,
+      "p25": 469.0,
+      "median": 525.0,
+      "mean": 499.2830188679245,
+      "p75": 560.0,
+      "p90": 590.2,
+      "p95": 611.4,
+      "maximum": 671.0,
+      "std": 94.99361991654334,
+      "total": 26462.0
+    },
+    "T": {
+      "population": 53,
+      "minimum": 68.0,
+      "p05": 82.2,
+      "p10": 88.2,
+      "p25": 96.0,
+      "median": 111.0,
+      "mean": 115.28301886792453,
+      "p75": 126.0,
+      "p90": 158.00000000000006,
+      "p95": 164.4,
+      "maximum": 180.0,
+      "std": 25.62234973574391,
+      "total": 6110.0
+    },
+    "O": {
+      "population": 53,
+      "minimum": 356.0,
+      "p05": 429.2,
+      "p10": 464.6,
+      "p25": 524.0,
+      "median": 589.0,
+      "mean": 570.5471698113207,
+      "p75": 628.0,
+      "p90": 663.8,
+      "p95": 670.4,
+      "maximum": 695.0,
+      "std": 79.87078386138164,
+      "total": 30239.0
+    },
+    "IT": {
+      "population": 53,
+      "minimum": 334.0,
+      "p05": 452.2,
+      "p10": 496.6,
+      "p25": 575.0,
+      "median": 639.0,
+      "mean": 614.566037735849,
+      "p75": 664.0,
+      "p90": 716.4000000000001,
+      "p95": 735.0,
+      "maximum": 752.0,
+      "std": 85.896275631248,
+      "total": 32572.0
+    },
+    "IO": {
+      "population": 53,
+      "minimum": 738.0,
+      "p05": 779.4,
+      "p10": 806.6,
+      "p25": 1013.0,
+      "median": 1092.0,
+      "mean": 1069.8301886792453,
+      "p75": 1174.0,
+      "p90": 1219.8,
+      "p95": 1232.6,
+      "maximum": 1304.0,
+      "std": 141.771771926074,
+      "total": 56701.0
+    },
+    "TO": {
+      "population": 53,
+      "minimum": 479.0,
+      "p05": 549.6,
+      "p10": 579.2,
+      "p25": 625.0,
+      "median": 686.0,
+      "mean": 685.8301886792453,
+      "p75": 749.0,
+      "p90": 786.2,
+      "p95": 809.6,
+      "maximum": 864.0,
+      "std": 85.66999779739642,
+      "total": 36349.0
+    },
+    "ITO": {
+      "population": 53,
+      "minimum": 871.0,
+      "p05": 899.8,
+      "p10": 976.2,
+      "p25": 1112.0,
+      "median": 1200.0,
+      "mean": 1185.1132075471698,
+      "p75": 1283.0,
+      "p90": 1343.4,
+      "p95": 1363.4,
+      "maximum": 1392.0,
+      "std": 136.95663276936594,
+      "total": 62811.0
+    }
+  },
+  "limiting_components": {
+    "T": 52,
+    "I": 1
+  },
+  "unique_limiting_components": {
+    "T": 52,
+    "I": 1
+  },
+  "common_budget_statistics": {
+    "population": 53,
+    "minimum": 68.0,
+    "p05": 82.2,
+    "p10": 88.2,
+    "p25": 96.0,
+    "median": 111.0,
+    "mean": 114.79245283018868,
+    "p75": 126.0,
+    "p90": 153.20000000000002,
+    "p95": 163.4,
+    "maximum": 169.0,
+    "std": 24.60737616870503,
+    "total": 6084.0
+  },
+  "matched_component_retention": {
+    "I": {
+      "population": 53,
+      "minimum": 0.12071535022354694,
+      "p05": 0.13923523332538357,
+      "p10": 0.15914285714285714,
+      "p25": 0.17647058823529413,
+      "median": 0.21825396825396826,
+      "mean": 0.2516794856324392,
+      "p75": 0.2693877551020408,
+      "p90": 0.33683692826529893,
+      "p95": 0.4268426433683426,
+      "maximum": 1.0,
+      "std": 0.13685052233784395,
+      "total": 13.339012738519276,
+      "aggregate_token_retention": 0.2299145945128864
+    },
+    "T": {
+      "population": 53,
+      "minimum": 0.8555555555555555,
+      "p05": 1.0,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "mean": 0.9972746331236897,
+      "p75": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "maximum": 1.0,
+      "std": 0.01965290003397563,
+      "total": 52.855555555555554,
+      "aggregate_token_retention": 0.9957446808510638
+    },
+    "O": {
+      "population": 53,
+      "minimum": 0.13056379821958458,
+      "p05": 0.13915917589266075,
+      "p10": 0.1461952499495391,
+      "p25": 0.1610305958132045,
+      "median": 0.18761726078799248,
+      "mean": 0.20567852505671125,
+      "p75": 0.24316546762589927,
+      "p90": 0.2693482309124767,
+      "p95": 0.30171116379754653,
+      "maximum": 0.3937947494033413,
+      "std": 0.056401288255498394,
+      "total": 10.900961828005697,
+      "aggregate_token_retention": 0.20119712953470684
+    }
+  },
+  "augmentation_budget_statistics": {
+    "population": 53,
+    "minimum": 68.0,
+    "p05": 82.2,
+    "p10": 88.2,
+    "p25": 96.0,
+    "median": 111.0,
+    "mean": 115.28301886792453,
+    "p75": 126.0,
+    "p90": 158.00000000000006,
+    "p95": 164.4,
+    "maximum": 180.0,
+    "std": 25.62234973574391,
+    "total": 6110.0
+  },
+  "theoretical_increment_statistics": {
+    "population": 53,
+    "minimum": 68.0,
+    "p05": 82.2,
+    "p10": 88.2,
+    "p25": 96.0,
+    "median": 111.0,
+    "mean": 115.28301886792453,
+    "p75": 126.0,
+    "p90": 158.00000000000006,
+    "p95": 164.4,
+    "maximum": 180.0,
+    "std": 25.62234973574391,
+    "total": 6110.0
+  },
+  "full_theory_nominally_matchable": 53,
+  "boundary_residual_statistics": {
+    "IT": {
+      "population": 53,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p10": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0,
+      "std": 0.0,
+      "total": 0.0
+    },
+    "IO": {
+      "population": 53,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p10": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0,
+      "std": 0.0,
+      "total": 0.0
+    },
+    "TO": {
+      "population": 53,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p10": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0,
+      "std": 0.0,
+      "total": 0.0
+    },
+    "ITO": {
+      "population": 53,
+      "minimum": 0.0,
+      "p05": 0.0,
+      "p10": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "mean": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0,
+      "std": 0.0,
+      "total": 0.0
+    }
+  },
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-registry.jsonl": "ee593b165ef5d5a8966e8a93ebbcaa6bb14b093f9e28f1064853f60d282be6bc",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/inventory_factorial_token_budgets.py": "d8a5308635934ae3738114e42eb0a8d5b25aedb334297b92058e6c64f743eded"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/manuscript-token-budgets.json": "a39b07a2e3ffbca9db89a3decd5d0e47d4fc3a5cb74f43fb24b713d3e89b7787",
+    "experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/budget-feasibility.json": "40bd9cd41766fd1f9484600c07fb42a53b54b1f123d61d02c82093130d3f5780"
+  },
+  "elapsed_seconds": 0.03191178299312014
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json ===
+{
+  "experiment": "programme-length-controls-v1",
+  "population": 53,
+  "expected_variants": 2120,
+  "constructed_variants": 2120,
+  "matching_failures": 0,
+  "exact_matches": 2120,
+  "reused_logical_variants": 530,
+  "new_logical_variants": 1590,
+  "new_unique_texts": 1590,
+  "deduplicated_new_variants": 0,
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "maximum_matching_attempts": 256,
+  "seeds": [
+    42,
+    137,
+    271,
+    577,
+    997
+  ],
+  "counts": [
+    {
+      "condition": "augmentation-IO",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "augmentation-IO",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-I",
+      "family": "contiguous",
+      "embedding_source": "factorial",
+      "variants": 5
+    },
+    {
+      "condition": "matched-I",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 260
+    },
+    {
+      "condition": "matched-I",
+      "family": "distributed",
+      "embedding_source": "factorial",
+      "variants": 5
+    },
+    {
+      "condition": "matched-I",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 260
+    },
+    {
+      "condition": "matched-O",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-O",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-T",
+      "family": "contiguous",
+      "embedding_source": "factorial",
+      "variants": 260
+    },
+    {
+      "condition": "matched-T",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 5
+    },
+    {
+      "condition": "matched-T",
+      "family": "distributed",
+      "embedding_source": "factorial",
+      "variants": 260
+    },
+    {
+      "condition": "matched-T",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 5
+    }
+  ],
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "registry_sha256": "6411cd9892e4bd9c564b91f490c2193c96b9c32d5a6f9b2c3950d910b773ea8d",
+  "inputs": {
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+    "/home/bonobo/corpus-engine/experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json": "7d1f192674fe948190c368127142ea07ec5983fd903ce8dc2d821678093e0c81",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/manuscript-token-budgets.json": "a39b07a2e3ffbca9db89a3decd5d0e47d4fc3a5cb74f43fb24b713d3e89b7787",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/freeze_programme_length_controls.py": "67f53f42fe8772b1b2c09cb622fa22d30fb53c0072b52761328d042056f19af7"
+  },
+  "outputs": {
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/length-control-registry.jsonl": "6411cd9892e4bd9c564b91f490c2193c96b9c32d5a6f9b2c3950d910b773ea8d",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/length-control-manifest.json": "d814fa1d594f445928f4faa7c0c0954e629de7edb7360d379698b7a1376719f1",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/matching-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "elapsed_seconds": 21.53505905700149
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json ===
+{
+  "experiment": "programme-length-geometry-v1",
+  "population": 53,
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "preprocessing_refitted": false,
+  "training_population": 863,
+  "standalone_geometries": 90,
+  "augmentation_geometries": 30,
+  "chunk_count_matches": 2120,
+  "chunk_count_mismatches": 0,
+  "maximum_factorial_reuse_error": 2.220446049250313e-16,
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json": "adbb154c3bf70173bdab4b7261363b2cb98ad8cb46317a448224d5785dfdca6d",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/length-control-manifest.json": "d814fa1d594f445928f4faa7c0c0954e629de7edb7360d379698b7a1376719f1",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/audit.json": "a305e4635a753acd30d6a3c7200af1a9e7a3df08d50831931664604637804eb6",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/manuscript-index.json": "9af0043c0358bbf7b4e66561585f5de47f8f4bda2c07a3a3cabb1963b224be8d",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/manuscript-embeddings.npz": "85ea01ffe6d373e085bf6a324c57935f356a6a47aaa54a5506319569cf0ebb86",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/run-manifest.json": "6b4b9edeb098c40ba2c5f11e35d9dfb87893895ed2e02a391781537f2f19f230",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json": "e500f6816ab4e65f19522d750c73bda973f0a0167e591f36bc4b93568e3465c9",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_controls.py": "905d59ce0ee53eefe6280b0ce512cfb0338acd10d845563f9c51cc66f73c4950"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/chunk-equivalence.json": "22cf74e97baa8f389d5e8bfaf82a1e176837a2feac2096f14f444e15cc9a6d85",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-sufficiency.json": "5c285741d2b5c371e45c28a4c767275b1d71a09fd9ab10ba7f69953fb1d5cf2a",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-comparisons.json": "e3fa95bf2798712cd1932bffc28419c8431942a1ae1df62f885d208c0d080a25",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-summary.json": "bab09a7282f569a41ccea7a692880e704c009c7ab172663a7d3c25658bb3414e",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-summary.json": "5b02b2b9b8ccabfb9ee9eaf81bf6923069c4acfcac63ba5ca1d6b0602b977fa5",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27"
+  },
+  "elapsed_seconds": 2.1877465620054863
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-summary.json ===
+[
+  {
+    "representation": "R1-original",
+    "family": "contiguous",
+    "contrasts": {
+      "differential_compression": {
+        "mean": 0.034501670658516365,
+        "std": 0.0021811184691561242,
+        "minimum": 0.030462162664628145,
+        "maximum": 0.03681672873737213,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_rank_recovery": {
+        "mean": 0.05150286798314654,
+        "std": 0.003578247834094151,
+        "minimum": 0.0482582141539758,
+        "maximum": 0.058213011603773124,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_nearest_recovery": {
+        "mean": -0.01132075471698113,
+        "std": 0.009243357519936518,
+        "minimum": -0.018867924528301883,
+        "maximum": 0.0,
+        "positive": 0,
+        "negative": 3,
+        "zero": 2
+      },
+      "differential_coordination": {
+        "mean": 0.28142669983573415,
+        "std": 0.003319964895250487,
+        "minimum": 0.2769721053350999,
+        "maximum": 0.2868264427730634,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "family": "distributed",
+    "contrasts": {
+      "differential_compression": {
+        "mean": 0.024366480307297555,
+        "std": 0.002207319191932832,
+        "minimum": 0.02157712921971952,
+        "maximum": 0.02811360814503744,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_rank_recovery": {
+        "mean": 0.04678995474558214,
+        "std": 0.011477700435459705,
+        "minimum": 0.026106401211332453,
+        "maximum": 0.06006807973038386,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_nearest_recovery": {
+        "mean": 0.01132075471698113,
+        "std": 0.02264150943396226,
+        "minimum": -0.018867924528301883,
+        "maximum": 0.037735849056603765,
+        "positive": 2,
+        "negative": 1,
+        "zero": 2
+      },
+      "differential_coordination": {
+        "mean": 0.25029304621162807,
+        "std": 0.0027141062302155064,
+        "minimum": 0.24675816749591314,
+        "maximum": 0.25378714477374337,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "family": "contiguous",
+    "contrasts": {
+      "differential_compression": {
+        "mean": 0.048108933003024525,
+        "std": 0.004011798593853958,
+        "minimum": 0.04260579329263592,
+        "maximum": 0.05509729079989134,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_rank_recovery": {
+        "mean": 0.030836704551753337,
+        "std": 0.006992583357189692,
+        "minimum": 0.021281408944299085,
+        "maximum": 0.041097830130884305,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_nearest_recovery": {
+        "mean": 0.060377358490566024,
+        "std": 0.027730072559809558,
+        "minimum": 0.018867924528301883,
+        "maximum": 0.09433962264150941,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_coordination": {
+        "mean": 0.30079422102647596,
+        "std": 0.003597941478371039,
+        "minimum": 0.2959897360067084,
+        "maximum": 0.3066057197809584,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "family": "distributed",
+    "contrasts": {
+      "differential_compression": {
+        "mean": 0.04236114531799808,
+        "std": 0.0038915103507250284,
+        "minimum": 0.038563726935357034,
+        "maximum": 0.049308227740124,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_rank_recovery": {
+        "mean": 0.04778371565866568,
+        "std": 0.014653404076359509,
+        "minimum": 0.018964714300410246,
+        "maximum": 0.059426764655585385,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_nearest_recovery": {
+        "mean": 0.09811320754716979,
+        "std": 0.032461604781292924,
+        "minimum": 0.05660377358490565,
+        "maximum": 0.15094339622641506,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_coordination": {
+        "mean": 0.26857088311882277,
+        "std": 0.003097852438681194,
+        "minimum": 0.26468753528958866,
+        "maximum": 0.2722895297583937,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "family": "contiguous",
+    "contrasts": {
+      "differential_compression": {
+        "mean": 0.05141275238574043,
+        "std": 0.004849413544151782,
+        "minimum": 0.044761327102338266,
+        "maximum": 0.059633161745304086,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_rank_recovery": {
+        "mean": 0.02479497466567677,
+        "std": 0.007123964773151423,
+        "minimum": 0.014287423257715814,
+        "maximum": 0.034705866691759346,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_nearest_recovery": {
+        "mean": 0.04528301886792452,
+        "std": 0.009243357519936518,
+        "minimum": 0.037735849056603765,
+        "maximum": 0.05660377358490565,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_coordination": {
+        "mean": 0.3546714272117405,
+        "std": 0.003954358483033479,
+        "minimum": 0.34934348809726706,
+        "maximum": 0.36126764203874095,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "family": "distributed",
+    "contrasts": {
+      "differential_compression": {
+        "mean": 0.04585354706129132,
+        "std": 0.004343149455256983,
+        "minimum": 0.041897574042223884,
+        "maximum": 0.053802341303588186,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_rank_recovery": {
+        "mean": 0.04216853307711188,
+        "std": 0.013732516301036628,
+        "minimum": 0.015181555207583797,
+        "maximum": 0.05219214708952569,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_nearest_recovery": {
+        "mean": 0.04528301886792452,
+        "std": 0.015094339622641508,
+        "minimum": 0.018867924528301883,
+        "maximum": 0.05660377358490565,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "differential_coordination": {
+        "mean": 0.32199284281516616,
+        "std": 0.0033596464072155013,
+        "minimum": 0.31731076618927945,
+        "maximum": 0.32653194449525264,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  }
+]
+
+=== experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json ===
+{
+  "experiment": "programme-length-diversity-v1",
+  "population": 53,
+  "embedding_calls": 0,
+  "optimization_solves": 240,
+  "reused_evaluations": 0,
+  "uncertified_solves": 0,
+  "logical_evaluations": 240,
+  "standalone_component_comparisons": 60,
+  "augmentation_comparisons": 60,
+  "differential_compression_classifications": {
+    "positive": 60
+  },
+  "standalone_classifications": {
+    "I-T": {
+      "positive": 60
+    },
+    "O-T": {
+      "positive": 60
+    },
+    "O-I": {
+      "negative": 48,
+      "positive": 12
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_diversity.py": "aabd765c40f3f468ac4b2b90133cb09aaddab396f11d429247b292a3d50d6fb3"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/diversity-evaluations.json": "a2db8908979783763f5e25735b35c1cb180b8fd0677b58e4f61686ddb2f9c68f",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/standalone-comparisons.json": "395ff5129e7d18015ef8adab6bf04e63a46e8c682dbf47246e3fb91a76a95048",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/augmentation-comparisons.json": "e083e23350e7e102b427a2e8a818fa38cab00e890068733a99597ce83f1da3f2",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/controlled-diversity-summary.json": "bbc9fc133bd444061bc750ede914b5d80c6748174208af7961c3f6691157d838"
+  },
+  "elapsed_seconds": 0.8773971519985935
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-length-context-v1/summary.json ===
+{
+  "experiment": "programme-length-context-v1",
+  "population": 53,
+  "embedding_calls": 0,
+  "optimization_solves": 120,
+  "uncertified_solves": 0,
+  "bound_violations": 0,
+  "contextual_comparisons": 120,
+  "chronological_comparisons": 60,
+  "aggregate_configurations": 12,
+  "contextual_compression_classifications": {
+    "2026-08-29": {
+      "positive": 60
+    },
+    "2026-12-13": {
+      "positive": 60
+    }
+  },
+  "chronological_classifications": {
+    "absolute_change": {
+      "positive": 10,
+      "negative": 50
+    },
+    "normalized_change": {
+      "positive": 17,
+      "negative": 42,
+      "unresolved": 1
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json": "2ca077a499b220f01d859467d7c156a2c67b3793a28782a9561e35a3e88a4ef5",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/augmentation-comparisons.json": "e083e23350e7e102b427a2e8a818fa38cab00e890068733a99597ce83f1da3f2",
+    "experiments/similarity-sensitive-geometry/results/chronological-enrichment-v1/chronological-background.json": "6a9a3ac40b547309c67e9bee1e093d482a7f07a418d4cc51b3be8e6cf75bcf49",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R1-original/geometry.npz": "75855cf06f7a1c89e060aacacc41f50c9acbce7f536530d672e6d8950ededa48",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R2-centred/geometry.npz": "a9591586a144bd9f3cc9df57f112f276627a4375aa68ebad2143bf4a1c7814b0",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/R3-pca200/geometry.npz": "a98f245dc73e3ec984623de2c6ba9f9858b210336f8346a11190bda9d4214d34",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_context.py": "084c347a8c4a5be56b7c8308d11d43940cfc06cb5a34c0f1794aae62fc92d4cd"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/contextual-comparisons.json": "b28cdec508e8aab328f1cbdcfa67634ef64d8b8dcc29b5198536e397fa220fe0",
+    "experiments/similarity-sensitive-geometry/results/programme-length-context-v1/contextual-summary.json": "e4cf92b72a531089a88c2c93048f6be7473a1048dcc571ba65e092d857d60928"
+  },
+  "elapsed_seconds_current_invocation": 20.529343652000534
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json ===
+{
+  "experiment": "programme-fixed-budget-v1",
+  "population": 53,
+  "fixed_token_budget": 68,
+  "logical_source_tokens": 108120,
+  "repeated_selections": 8,
+  "complete_component_selections": 10,
+  "expected_variants": 1590,
+  "constructed_variants": 1590,
+  "matching_failures": 0,
+  "exact_matches": 1590,
+  "reused_logical_variants": 10,
+  "new_logical_variants": 1580,
+  "new_unique_texts": 1580,
+  "deduplicated_new_variants": 0,
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "maximum_matching_attempts": 256,
+  "seeds": [
+    42,
+    137,
+    271,
+    577,
+    997
+  ],
+  "counts": [
+    {
+      "condition": "matched-I",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-I",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-O",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-O",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-T",
+      "family": "contiguous",
+      "embedding_source": "factorial",
+      "variants": 5
+    },
+    {
+      "condition": "matched-T",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 260
+    },
+    {
+      "condition": "matched-T",
+      "family": "distributed",
+      "embedding_source": "factorial",
+      "variants": 5
+    },
+    {
+      "condition": "matched-T",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 260
+    }
+  ],
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "registry_sha256": "19f14f5b4fff9d4afcbdf790b73b62b225225d60268f4c4f7f51474de64e1bc3",
+  "inputs": {
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+    "/home/bonobo/corpus-engine/experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json": "7d1f192674fe948190c368127142ea07ec5983fd903ce8dc2d821678093e0c81",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/manuscript-token-budgets.json": "a39b07a2e3ffbca9db89a3decd5d0e47d4fc3a5cb74f43fb24b713d3e89b7787",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/freeze_programme_fixed_budget.py": "e04531dfddc6416491722d1c63ea96ca51e92193b90a9b7e8b52c387153d08be",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/freeze_programme_length_controls.py": "67f53f42fe8772b1b2c09cb622fa22d30fb53c0072b52761328d042056f19af7"
+  },
+  "outputs": {
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-registry.jsonl": "19f14f5b4fff9d4afcbdf790b73b62b225225d60268f4c4f7f51474de64e1bc3",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-manifest.json": "dd375b9789c98945a7b310b1d169b2e901cca7aef966cb14e685ebe841bd503f",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/matching-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "elapsed_seconds": 10.535256019007647
+}
+
+=== experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/summary.json ===
+{
+  "experiment": "programme-fixed-budget-analysis-v1",
+  "population": 53,
+  "fixed_token_budget": 68,
+  "embedding_calls": 0,
+  "optimization_solves": 180,
+  "reused_optimization_evaluations": 0,
+  "uncertified_solves": 0,
+  "logical_diversity_evaluations": 180,
+  "standalone_geometries": 90,
+  "paired_diversity_contrasts": 180,
+  "chunk_count_matches": 1590,
+  "preprocessing_refitted": false,
+  "training_population": 863,
+  "maximum_matched_geometry_error": 0.0,
+  "rank_orderings": {
+    "O>I>T": 27,
+    "I>O>T": 3
+  },
+  "diversity_contrast_classifications": {
+    "I-T": {
+      "positive": 60
+    },
+    "O-T": {
+      "positive": 60
+    },
+    "O-I": {
+      "negative": 50,
+      "positive": 10
+    }
+  },
+  "component_responses": {
+    "I": {
+      "diversity_change_classifications": {
+        "positive": 58,
+        "negative": 2
+      },
+      "diversification_with_rank_loss": 56,
+      "comparisons": 60
+    },
+    "T": {
+      "diversity_change_classifications": {
+        "positive": 60
+      },
+      "diversification_with_rank_loss": 60,
+      "comparisons": 60
+    },
+    "O": {
+      "diversity_change_classifications": {
+        "positive": 53,
+        "negative": 7
+      },
+      "diversification_with_rank_loss": 53,
+      "comparisons": 60
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json": "98c23cdf0046455da829be6ee6e3c6f4ddd9cf550558b972f3d14d2a8e3e46f4",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-manifest.json": "dd375b9789c98945a7b310b1d169b2e901cca7aef966cb14e685ebe841bd503f",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/audit.json": "af75bf26c4e4694e394a2c43bfd445f4726fb236f6d285290ead0e940bf9b22b",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/manuscript-index.json": "e28e116f0c4e7ceb96dae089fcc6222e3397e01113fbe7d434d5e60a59f0cf1a",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/manuscript-embeddings.npz": "5010c1bbcb95b6b060e4dad520313faa610a2dd6a7bda4516b4ecfef8ce0c90b",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/run-manifest.json": "f36f223d88e82cb70c13a5db5eba20726c4b70be2a1cf468967da0b49e0f94a0",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json": "e500f6816ab4e65f19522d750c73bda973f0a0167e591f36bc4b93568e3465c9",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json": "2ca077a499b220f01d859467d7c156a2c67b3793a28782a9561e35a3e88a4ef5",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-sufficiency.json": "5c285741d2b5c371e45c28a4c767275b1d71a09fd9ab10ba7f69953fb1d5cf2a",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/standalone-comparisons.json": "395ff5129e7d18015ef8adab6bf04e63a46e8c682dbf47246e3fb91a76a95048",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_fixed_budget.py": "c0982eae712eb6134762ea3af1600cf13b5b46a175dc8d8f1c2f3438eed5c993",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_controls.py": "905d59ce0ee53eefe6280b0ce512cfb0338acd10d845563f9c51cc66f73c4950"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/chunk-equivalence.json": "27608e1949b1adfe78031f3e6e761496dfa79b2bd97f94b31d51f7b90c066859",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/standalone-sufficiency.json": "3588b16b18aa2dbc2d7eca36e9b05f080294160257da5c354bddaf4a3b23c064",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/standalone-diversity.json": "513b939a0cbd5b63ee69be6d8a852783daaed78ae5aaead9eb258253ec96d8e2",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/paired-diversity-contrasts.json": "9e9874a3db58ff43cf954e76c4b36e884ac29741b02ff232305d30e205c03666",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/geometry-summary.json": "64125a22d5927eb8e62f8cb3dd3f83b438845baeb2f43ca5f847e50cebebfad6",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/diversity-summary.json": "a653356ac9175251a458741e29c52af4052b932df22582a1f5a35b8604abf0b5",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/population-order.json": "3f866242eab2df3093cc08856d3eba5d414435ad8d247eb2e76295b1703381e1",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/transformed-fixed-budget-vectors.npz": "4e4842c662e61fec12a2d45873e1348578055db2ed211d3c91a439cc80dc376d"
+  },
+  "elapsed_seconds": 2.658073703001719
+}

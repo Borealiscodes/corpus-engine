@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "manuscript": "Relationally Preservative Compression",
+  "author": "Flyxion",
+  "status": "audit-in-progress",
+  "source_snapshot": [
+    {
+      "path": "main.tex",
+      "sha256": "a3c37ce2f960546aab8a97193b439bae3daa8c52773859bfbbd77f7a874792dd"
+    },
+    {
+      "path": "references.bib",
+      "sha256": "5b55adc86ecd563e1a2ab10fde370e8a9d0ccaa20a6c696e238e1be4a545c5d0"
+    },
+    {
+      "path": "sections/01-introduction.tex",
+      "sha256": "3188eb6ee9215d6f1e7be6fccf72e8ac4edbba2d8315a70da0e769d51888db7b"
+    },
+    {
+      "path": "sections/02-mathematical-framework.tex",
+      "sha256": "59b41af4e2fa669a0660bdef6a035d89fd309e6e2b780975eed0e0972a4f29eb"
+    },
+    {
+      "path": "sections/03-corpus-and-provenance.tex",
+      "sha256": "c0d54281191209300c3d85e5caeee4b1ce6c6835ea362116c9dc8a82e5c9aa37"
+    },
+    {
+      "path": "sections/04-structural-ablation.tex",
+      "sha256": "c5ac3511941ca22f56b70de57879105b993571e5e1a756fd8d3c5f83bfaf1974"
+    },
+    {
+      "path": "sections/05-factorial-decomposition.tex",
+      "sha256": "5d32e97ad2a204dc320ac787bc5dbd2c410c5283cff3e55b18f3fbe54deac1f3"
+    },
+    {
+      "path": "sections/06-length-controlled-complementarity.tex",
+      "sha256": "c79fbaabf8b2e600ef0335b6e5bcd4c1f8b7d8026f34e765f982e608a6a62cc1"
+    },
+    {
+      "path": "sections/07-historical-contextualization.tex",
+      "sha256": "e293a4604de26f70d3aed205bea40a543444a27493f65614aea253ce87bf1ce0"
+    },
+    {
+      "path": "sections/08-uniform-budget-sensitivity.tex",
+      "sha256": "91612c918c253a5a4cd26f5048a88d860e8de67069aa85d0c3246db15bc90225"
+    },
+    {
+      "path": "sections/09-organizational-efficacy-and-integrity.tex",
+      "sha256": "23433b20d676a38a2dbea7aab000f3b0b059f551b2e5fad6ab7d905d60c08d32"
+    },
+    {
+      "path": "sections/10-selection-induced-differentiation.tex",
+      "sha256": "8b90f62e2278cf9284ea5b0696dfecf1a8867c54d8dd506b2cefdb4920a646bb"
+    },
+    {
+      "path": "sections/11-implications.tex",
+      "sha256": "4855e00ea78f6a4bb814194dab51d5ac6bf4d8aba5c5bcb3ae978059326adff8"
+    },
+    {
+      "path": "sections/12-limitations.tex",
+      "sha256": "9180fa6966e315e6eb399c9ca8adeeafb2a78fdc8015e839ce521e6a60eeb33c"
+    },
+    {
+      "path": "sections/13-conclusion.tex",
+      "sha256": "5743225df7b04d6187c2e4e25a703c1d26632f09a6d4219ca1700aab207f543b"
+    },
+    {
+      "path": "appendices/a-optimization-certification.tex",
+      "sha256": "76f5e9fbe55b519f0601f7ee79d6de5b0210fd1697a4be5855fb51c7eb53414d"
+    },
+    {
+      "path": "appendices/b-experimental-configurations.tex",
+      "sha256": "db60beac11f4a7dc80b6179a1b47a72549ed7b29940077c911ccc2830d93e14c"
+    },
+    {
+      "path": "appendices/c-provenance-and-reproducibility.tex",
+      "sha256": "7bea655f2cd206027e53d47abcfaef26f0689ffe7e28926253bdc84c1b304712"
+    }
+  ],
+  "records": [
+    {
+      "id": "TAB-002",
+      "subject": "Structural population inventory",
+      "status": "verified",
+      "verification_method": "Source count comparison and percentage reconstruction",
+      "evidence": [
+        "programme-text-components-v1/summary.json"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "TAB-005",
+      "subject": "Invariant ablation signatures",
+      "status": "verified",
+      "verification_method": "Reconstruction of 54 control-relative signs",
+      "evidence": [
+        "programme-ablation-geometry-v1/geometric-comparisons.json"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "TAB-006",
+      "subject": "Factorial dispersion",
+      "status": "verified",
+      "verification_method": "21 configuration-indexed numerical comparisons",
+      "evidence": [
+        "programme-factorial-geometry-v1/component-geometries.json"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "TAB-007",
+      "subject": "Factorial relational sufficiency",
+      "status": "verified",
+      "verification_method": "21 configuration-indexed numerical comparisons",
+      "evidence": [
+        "programme-factorial-geometry-v1/component-geometries.json"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "TAB-014",
+      "subject": "Chronological percentage reductions",
+      "status": "verified",
+      "verification_method": "36 reconstructed aggregate values from 60 paired observations",
+      "evidence": [
+        "programme-length-context-v1/contextual-comparisons.json"
+      ],
+      "limitations": [
+        "Mean of seed-specific percentage reductions",
+        "Not percentage reduction between aggregate means"
+      ]
+    },
+    {
+      "id": "PROV-001",
+      "subject": "Path-addressable dependency integrity",
+      "status": "verified",
+      "verification_method": "SHA-256 comparison",
+      "evidence": [
+        "audit/dependency-ledger.json"
+      ],
+      "limitations": [
+        "106 verified artifact paths",
+        "210 recorded dependency references",
+        "17 discovered summary files",
+        "Does not establish independent reproducibility"
+      ]
+    },
+    {
+      "id": "PROV-002",
+      "subject": "Non-path hash alias resolution",
+      "status": "partially-verified",
+      "verification_method": "Hash alias resolution",
+      "evidence": [
+        "audit/hash-alias-audit.json"
+      ],
+      "limitations": [
+        "19 original alias occurrences",
+        "9 resolved occurrences",
+        "10 unresolved occurrences"
+      ]
+    },
+    {
+      "id": "PROSE-001",
+      "subject": "Numerical assertions in manuscript prose",
+      "status": "pending",
+      "verification_method": "Context-sensitive claim reconciliation",
+      "evidence": [
+        "audit/numerical-claims.json"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "BIB-001",
+      "subject": "Bibliographic and citation integrity",
+      "status": "pending",
+      "verification_method": "Citation-key and bibliographic verification",
+      "evidence": [
+        "references.bib"
+      ],
+      "limitations": []
+    },
+    {
+      "id": "REP-001",
+      "subject": "Independent experimental replication",
+      "status": "not-performed",
+      "verification_method": "Independent execution",
+      "evidence": [],
+      "limitations": [
+        "Recorded result reconciliation is not replication",
+        "Embeddings and optimizations were not rerun"
+      ]
+    },
+    {
+      "id": "MATH-001",
+      "subject": "Bandwidth-independent spherical preference reversal",
+      "status": "analytically-established-and-numerically-corroborated",
+      "verification_method": "Analytical kernel-ordering proof and separate SLSQP numerical regression test",
+      "evidence": [
+        "sections/10-selection-induced-differentiation.tex",
+        "audit/verify_spherical_counterexample.py",
+        "audit/spherical-counterexample.json"
+      ],
+      "numerical_results": {
+        "positive": 25,
+        "negative": 0,
+        "unresolved": 1
+      },
+      "bandwidth_count": 26,
+      "optimization_evaluations": 52,
+      "rank_correspondence": -1.0,
+      "result_sha256": "03ec0c7984a8465aed6a693423318a205c0fa29735992dbd24ca2533bb2a371e",
+      "limitations": [
+        "One numerically unresolved positive analytical contrast",
+        "Floating-point numerical certificates",
+        "Not an independent corpus replication",
+        "Excluded from the 1488 principal experimental solves"
+      ]
+    }
+  ]
+}

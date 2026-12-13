@@ -1,0 +1,515 @@
+\section{Limitations and External Validity}
+\label{sec:limitations}
+
+\subsection{The scope of the empirical claims}
+
+The investigation establishes a collection of geometric and relational
+phenomena within a specified manuscript corpus and embedding pipeline.
+
+Its empirical contribution consists primarily in controlled comparisons
+among alternative representations of the same indexed manuscript population.
+
+The results should not be interpreted as population-level estimates for
+scientific literature in general.
+
+The experiments do not establish the frequency with which organizational
+complementarity occurs across authors, disciplines, languages, or
+representational architectures.
+
+They establish that the phenomenon occurs under the investigated conditions
+and persists across the specified experimental controls.
+
+The mathematical counterexamples have a different scope.
+
+They establish limitations upon universal implications between specified
+geometric and relational observables.
+
+Their validity does not depend upon the representativeness of the manuscript
+population.
+
+\subsection{Single-author corpus structure}
+
+The manuscript corpus is associated with a single research programme and
+author.
+
+This construction provides a relatively coherent historical and conceptual
+setting for examining recurring organizational structures.
+
+It also introduces substantial limitations upon external validity.
+
+Shared vocabulary, argumentative conventions, notation, recurring research
+problems, and stylistic regularities may contribute to the measured
+geometry.
+
+The theoretical components may be particularly sensitive to such
+regularities.
+
+Their comparatively low differentiation could partly reflect the recurrence
+of author-specific theoretical language.
+
+The controlled augmentation experiments reduce several quantitative
+confounds, but they do not eliminate authorial or stylistic dependence.
+
+A multi-author replication would need to distinguish organizational effects
+that persist across authors from effects associated with a particular
+authorial vocabulary.
+
+A stronger design would include both within-author and between-author
+comparisons, while retaining comparable structural component definitions.
+
+\subsection{The construction of structural components}
+
+The investigative, theoretical, and remaining components are operationally
+defined textual categories.
+
+They should not be identified with exhaustive or mutually exclusive
+philosophical categories of scientific discourse.
+
+Investigative material can contain theoretical commitments.
+
+Theoretical material can describe empirical procedures.
+
+The remaining component can contain summaries, methodological
+qualifications, and substantive theoretical arguments.
+
+The observed effects therefore concern the designated structural partition,
+rather than a perfect separation of theoretical and non-theoretical content.
+
+A replication using alternative segmentation rules could produce different
+effect magnitudes or different component orderings.
+
+The extent to which the results depend upon the particular structural
+partition remains an empirical question.
+
+Independent annotation and multiple segmentation procedures would provide
+useful additional controls.
+
+\subsection{Reference inclusion and relational sufficiency}
+
+The complete-manuscript reference includes the components whose standalone
+sufficiency is being evaluated.
+
+Consequently, the reference is not independent of the experimental
+representations.
+
+A component can exhibit high correspondence partly because its own material
+contributes to the construction of the reference geometry.
+
+This issue is particularly relevant to the comparatively high standalone
+sufficiency of the remaining component.
+
+The result establishes correspondence with the complete-manuscript
+reference, not independent semantic superiority.
+
+The same qualification applies to the augmentation experiments.
+
+The complete reference contains the designated theoretical material as well
+as the alternative material from which matched samples are drawn.
+
+The observed advantage is therefore measured relative to a reference
+containing both component classes.
+
+A stronger test of semantic preservation would employ independently
+constructed references.
+
+These could include expert-annotated conceptual relations, citation
+structures, formal dependency graphs, or downstream task behaviour.
+
+Such references would make it possible to investigate whether the observed
+geometric correspondence predicts preservation outside the embedding
+construction itself.
+
+\subsection{Embedding-model dependence}
+
+The measured geometries depend upon the embedding model and its associated
+preprocessing pipeline.
+
+Different embedding models can encode different linguistic regularities and
+can respond differently to textual length, rhetorical structure,
+mathematical notation, and conceptual repetition.
+
+The use of multiple geometric representations provides a sensitivity
+analysis of the investigated embedding space.
+
+It does not constitute replication across independently trained embedding
+architectures.
+
+In particular, centring and principal component projection transform
+representations derived from a common underlying embedding model.
+
+Their agreement should not be interpreted as agreement among independent
+models.
+
+Cross-model replication would be required to establish whether the observed
+organizational relationships persist under substantially different embedding
+procedures.
+
+\subsection{Geometric preprocessing}
+
+The original, centred, and projected representations exhibit several
+consistent qualitative patterns.
+
+Nevertheless, the effect magnitudes and some local relational outcomes
+depend upon the representation.
+
+Geometric preprocessing can change the relative contribution of different
+embedding directions.
+
+It can also alter the effective similarity relationships among manuscripts.
+
+The use of frozen transformations prevents the historical comparisons from
+confounding corpus expansion with the re-estimation of preprocessing
+parameters.
+
+This improves comparability within the experiment.
+
+It does not establish that the frozen transformations are optimal for every
+historical background or every downstream task.
+
+The distinction between robustness to the investigated transformations and
+invariance under arbitrary transformations must be maintained.
+
+\subsection{Bandwidth dependence}
+
+Optimized similarity-sensitive diversity depends upon the kernel bandwidth.
+
+At sufficiently narrow bandwidths, distinct objects can become nearly
+independent under the similarity kernel.
+
+At sufficiently broad bandwidths, many objects can become nearly
+indistinguishable.
+
+The functional therefore evaluates differentiation at a specified geometric
+scale.
+
+The use of multiple bandwidths provides evidence about the persistence of
+observed effects across the investigated scales.
+
+It does not establish the same effect direction for every positive
+bandwidth.
+
+The exact geometric
+counterexample in
+Section~\ref{sec:selection-induced-differentiation}
+likewise assumes
+a fixed positive
+bandwidth.
+
+A bandwidth that changes adaptively with the representation would define a
+different comparison.
+
+Future investigations could examine continuous bandwidth response profiles,
+including the locations of sign changes and the stability of the
+corresponding relational comparisons.
+
+\subsection{Source-token equivalence}
+
+Exact source-token matching addresses an important quantitative confound.
+
+The matched representations contain equal numbers of source tokens under the
+specified tokenizer.
+
+However, equal source-token counts do not imply equal quantities of semantic
+information.
+
+Nor do they necessarily imply equal syntactic complexity, lexical diversity,
+argumentative completeness, or model-effective context length.
+
+The chunk-equivalence audit additionally controls the number of aggregated
+embedding passages.
+
+It does not make the internal linguistic structure of those passages
+identical.
+
+The theoretical augmentation retains a complete designated component,
+whereas the alternative augmentation retains a sampled portion of another
+component.
+
+Differences in rhetorical completeness and textual continuity therefore
+remain possible contributors to the measured advantage.
+
+The experiment establishes an advantage under exact quantitative matching,
+not the isolation of a single linguistic mechanism.
+
+\subsection{Sampling topology and positional coverage}
+
+Contiguous and distributed sampling provide two different procedures for
+constructing restricted representations.
+
+Their comparison helps determine whether the observed effects depend
+exclusively upon one sampling topology.
+
+Nevertheless, the two families do not exhaust the space of possible textual
+restriction procedures.
+
+Sentence-preserving, argument-preserving, citation-preserving, or
+dependency-aware sampling could produce different results.
+
+Furthermore, distributed sampling changes several properties simultaneously.
+
+It can increase positional coverage while decreasing local continuity.
+
+The observed sampling-family differences therefore cannot be assigned
+uniquely to either property.
+
+A more extensive factorial sampling design would be required to separate
+these effects.
+
+\subsection{Uniform-budget severity}
+
+The uniform 68-token budget is determined by the feasibility constraint
+imposed by the shortest eligible component.
+
+It preserves the complete 53-manuscript population while equalizing absolute
+source-token length.
+
+However, the resulting restriction is severe.
+
+The uniform-budget experiment compares a small number of discrete
+construction conditions.
+
+It does not estimate a continuous compression-response curve.
+
+In particular, the transition from manuscript-specific matching to uniform
+restriction changes both the absolute budgets and their distribution across
+manuscripts.
+
+The observed effects cannot be attributed uniquely to one of these changes.
+
+Additional uniform budgets would provide useful information, but larger
+budgets would require either a restricted manuscript population or a
+different component construction.
+
+Such changes would introduce additional comparison requirements.
+
+\subsection{Historical membership and contextual change}
+
+The historical backgrounds are nested corpus populations associated with
+recorded membership boundaries.
+
+These boundaries do not constitute independently verified composition dates
+for every manuscript.
+
+The historical experiment therefore investigates the effect of changing
+recorded corpus membership.
+
+It does not reconstruct a complete chronology of intellectual development.
+
+Furthermore, corpus expansion changes both the size and the composition of
+the historical background.
+
+The experiment does not separately identify the effects of background
+cardinality, thematic composition, stylistic evolution, or conceptual
+overlap.
+
+Contextual absorption is an operational description of the measured change
+in marginal differentiation.
+
+It should not be interpreted as proof of historical influence, intellectual
+priority, or the causal transmission of particular ideas.
+
+\subsection{The limits of chronological normalization}
+
+Normalization by complete-programme enrichment distinguishes absolute
+attenuation from attenuation relative to a context-dependent scale.
+
+The resulting ratio remains a derived geometric quantity.
+
+It is not a probability, a fraction of retained meaning, or a direct measure
+of intellectual novelty.
+
+The normalization can also become numerically sensitive when the denominator
+is small.
+
+Consequently, well-resolved absolute quantities can produce less
+well-resolved normalized comparisons.
+
+The unresolved comparison retained in the historical analysis illustrates
+the importance of propagating numerical uncertainty through derived
+quantities.
+
+The decomposition of chronological attenuation is an exact algebraic
+identity.
+
+Its terms should not be interpreted as independently identified causal
+mechanisms.
+
+\subsection{Numerical certification and statistical inference}
+
+The optimization certificates concern the numerical evaluation of the
+specified diversity functional.
+
+They establish bounds on the computed optimization quantities under the
+stated numerical assumptions.
+
+They do not provide statistical confidence intervals for an independently
+sampled population of manuscripts.
+
+Similarly, the five sampling seeds provide repeated construction
+realizations.
+
+They do not constitute five independent manuscript corpora.
+
+The different representations, bandwidths, sampling families, and seeds
+share substantial experimental structure.
+
+Counts of positive and negative comparisons should therefore be interpreted
+as descriptions of robustness across a specified experimental grid.
+
+They should not be treated as independent Bernoulli trials without an
+appropriate dependence model.
+
+The present investigation emphasizes controlled effect directions,
+configuration-level sensitivity, and numerical resolution.
+
+Population-level statistical generalization requires a different sampling
+design.
+
+\subsection{Dependence among pairwise relations}
+
+A population
+of \(n\)
+manuscripts contains
+\[
+\binom{n}{2}
+\]
+unordered pairwise
+relationships.
+
+For the focal population of 53 manuscripts, this gives 1378 pairwise
+relationships.
+
+However, these relationships are not generally independent observations.
+
+Multiple pairs share manuscript indices, and the entire distance structure
+is constrained by the geometry of the underlying population.
+
+A large number of pairwise distances does not therefore imply a
+correspondingly large independent sample size.
+
+Inferential procedures that treat all pairwise relationships as independent
+can underestimate uncertainty.
+
+A future statistical analysis should account for the manuscript-level
+dependence structure.
+
+Resampling or permutation procedures would need to respect the indexed
+correspondence and the experimental construction.
+
+\subsection{The incompleteness of relational observables}
+
+Global rank correspondence measures the agreement of relative pairwise
+distance orderings.
+
+Local neighbourhood correspondence measures a restricted form of proximity
+preservation.
+
+Neither observable captures every property of the represented objects.
+
+Rank correspondence is insensitive to some changes in distance magnitude.
+
+Neighbourhood correspondence depends upon the specified neighbourhood
+construction.
+
+Both can remain high while unmeasured semantic properties deteriorate.
+
+Conversely, a representation can change its geometric relationships while
+preserving the behaviour required by a particular downstream task.
+
+The relational integrity profile should therefore be interpreted as a
+partial verification instrument.
+
+It does not constitute a complete theory of semantic fidelity.
+
+\subsection{Mechanistic underdetermination}
+
+The controlled experiments establish reproducible relationships among
+textual construction, geometric differentiation, and relational
+correspondence.
+
+They do not uniquely identify the internal mechanisms responsible for those
+relationships.
+
+The observed theoretical augmentation advantage could involve lexical
+regularities, shared conceptual structures, rhetorical completeness,
+embedding-model sensitivities, or combinations of these properties.
+
+The experiments reduce several alternative explanations without eliminating
+all mechanistic underdetermination.
+
+A mechanistic investigation would require additional interventions designed
+to vary these properties independently.
+
+Such interventions could include terminological substitution, structural
+reordering, controlled paraphrase, and independently annotated conceptual
+dependencies.
+
+\subsection{External computational validity}
+
+The implications for retrieval, model compression, distillation, and
+semantic computation are motivated by the observed separation of
+differentiation and preservation.
+
+The present experiments do not directly evaluate those systems.
+
+No claim is made that the proposed preservation constraints improve
+retrieval accuracy, reduce model size, or increase computational efficiency
+in an independently tested application.
+
+The architectural contribution is instead a distinction between the
+optimization objective and the properties required to survive the
+optimization.
+
+The empirical evaluation of particular architectures remains future work.
+
+\subsection{Priority experiments for replication}
+
+The most informative extensions would address the principal limitations
+independently.
+
+Cross-author replication would test the dependence of the results upon
+authorial and programme-specific regularities.
+
+Cross-model replication would test their dependence upon the embedding
+architecture.
+
+Independent relational references would test whether the observed
+preservation extends beyond the complete-manuscript embedding geometry.
+
+A broader budget-response experiment would characterize the transition
+between organizational preservation and relational impoverishment.
+
+An explicit outer selection experiment would test whether
+differentiation-only optimization actually selects progressively
+impoverished representations.
+
+These experiments would extend the present investigation without requiring
+its existing results to be interpreted more broadly than their design
+permits.
+
+\subsection{What remains established}
+
+The limitations identified here restrict the scope of the empirical
+generalizations.
+
+They do not eliminate the controlled observations.
+
+Within the investigated corpus and embedding configuration, the theoretical
+component exhibits low standalone relational sufficiency while providing a
+substantial conditional organizational contribution.
+
+The controlled geometric compression advantage persists across the two
+historical backgrounds.
+
+Severe uniform restriction can increase optimized differentiation while
+decreasing relational correspondence.
+
+The mathematical analysis independently establishes that such divergences
+are compatible with the properties of the diversity functional.
+
+The appropriate conclusion is therefore neither that diversity is an
+inadequate geometric quantity nor that relational correspondence provides a
+complete semantic criterion.
+
+It is that the two quantities measure distinct properties and must be
+evaluated accordingly.

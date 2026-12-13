@@ -1,0 +1,44 @@
+{
+  "search_roots": [
+    "/home/bonobo/corpus-engine/experiments",
+    "/home/bonobo/corpus-engine/models",
+    "/home/bonobo/corpus-engine/tokenizers",
+    "/home/bonobo/.cache/huggingface",
+    "/home/bonobo/.cache/nomic",
+    "/home/bonobo/.ollama/models"
+  ],
+  "files_scanned": 146512,
+  "bytes_hashed": 7155112262,
+  "target_digests": [
+    "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286",
+    "8af6bfb6d8a1c991616c0bb8ea25b6d277702e479b60a56717e369280d502127",
+    "8dc5e300c1d3e0d873ee34428a408032699c2564ceae0d25ba391c87be250592",
+    "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+    "b72cee6a08340f32453bddf82ebd06b54673ab9034f7bb98584e4e76d26506b2"
+  ],
+  "resolved_digests": 4,
+  "unresolved_digests": [
+    "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6"
+  ],
+  "matches": {
+    "b72cee6a08340f32453bddf82ebd06b54673ab9034f7bb98584e4e76d26506b2": [
+      "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-ablations-v1/ablation-registry.jsonl"
+    ],
+    "8dc5e300c1d3e0d873ee34428a408032699c2564ceae0d25ba391c87be250592": [
+      "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/historical-geometry-v1/R3-pca200/geometry.npz"
+    ],
+    "8af6bfb6d8a1c991616c0bb8ea25b6d277702e479b60a56717e369280d502127": [
+      "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/historical-geometry-v1/R2-centred/geometry.npz"
+    ],
+    "5aa9bb20a3315d42fe183141eb04c237156ea4a70834b5c9147a2343db2fb286": [
+      "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/historical-geometry-v1/R1-original/geometry.npz"
+    ]
+  },
+  "errors": [],
+  "limitations": [
+    "Search is restricted to the listed roots.",
+    "Matching content establishes digest identity.",
+    "Matching content does not establish historical use.",
+    "Missing matches do not establish artifact destruction."
+  ]
+}

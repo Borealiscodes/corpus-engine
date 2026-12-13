@@ -1,0 +1,1449 @@
+
+========================================================================
+TABLE 1
+SOURCE: sections/02-mathematical-framework.tex:504
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Joint diversity and relational response regimes.}
+\label{tab:regimes}
+\begin{tabular}{ccl}
+\toprule
+\(\Delta D\) & \(\Delta\rho\) & Regime\\
+\midrule
+\(>0\) & \(>0\) & Relationally informative differentiation\\
+\(>0\) & \(<0\) & Diversification through impoverishment\\
+\(<0\) & \(>0\) & Relationally preservative compression\\
+\(<0\) & \(<0\) & Relationally destructive compression\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 2
+SOURCE: sections/03-corpus-and-provenance.tex:49
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Structural inventory of the historical programme.}
+\label{tab:structural-inventory}
+\begin{tabular}{lrr}
+\toprule
+Structural component & Manuscripts & Percentage\\
+\midrule
+Abstract             & 60 & 100.00\\
+Introduction         & 60 & 100.00\\
+Conclusion           & 60 & 100.00\\
+Objections           & 56 & 93.33\\
+Theoretical framing  & 53 & 88.33\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 3
+SOURCE: sections/03-corpus-and-provenance.tex:225
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Frozen geometric representations.}
+\label{tab:representations}
+\begin{tabular}{llr}
+\toprule
+Representation & Transformation & Dimension\\
+\midrule
+R1 & Original normalized embedding & 768\\
+R2 & Centring and normalization & 768\\
+R3 & Centring, projection, normalization & 200\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 4
+SOURCE: sections/04-structural-ablation.tex:39
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Targeted structural ablation conditions.}
+\label{tab:ablation-conditions}
+\begin{tabular}{cl r}
+\toprule
+Condition & Removed material & Population\\
+\midrule
+S1 & Title and section headings & 60\\
+S2 & Abstract & 60\\
+S3 & Recurrent section-heading labels & 60\\
+S5 & Objections heading and body & 56\\
+T1 & Theoretical framing heading and body & 53\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 5
+SOURCE: sections/04-structural-ablation.tex:350
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Invariant control-relative ablation signatures.}
+\label{tab:ablation-signatures}
+\begin{tabular}{lccc r}
+\toprule
+Condition & Salience & Cohesion & Coordination
+& Frequency\\
+\midrule
+S3 & \(+\) & \(+\) & \(+\) & \(6/6\)\\
+S5 & \(-\) & \(-\) & \(+\) & \(6/6\)\\
+T1 & \(-\) & \(+\) & \(+\) & \(6/6\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 6
+SOURCE: sections/05-factorial-decomposition.tex:136
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Mean pairwise dispersion of factorial populations.}
+\label{tab:factorial-dispersion}
+\begin{tabular}{lrrr}
+\toprule
+Component & R1 & R2 & R3\\
+\midrule
+\(I\)   & 0.232784 & 0.573404 & 0.514289\\
+\(T\)   & 0.157739 & 0.376664 & 0.314233\\
+\(O\)   & 0.233713 & 0.549262 & 0.490706\\
+\(IT\)  & 0.193611 & 0.511782 & 0.451127\\
+\(IO\)  & 0.217224 & 0.538192 & 0.479747\\
+\(TO\)  & 0.212535 & 0.522919 & 0.463424\\
+\(ITO\) & 0.200270 & 0.513083 & 0.453594\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 7
+SOURCE: sections/05-factorial-decomposition.tex:180
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Relational rank sufficiency relative to complete
+manuscript geometry.}
+\label{tab:factorial-ranks}
+\begin{tabular}{lrrr}
+\toprule
+Component & R1 & R2 & R3\\
+\midrule
+\(I\)   & 0.670886 & 0.752551 & 0.754949\\
+\(T\)   & 0.488751 & 0.465724 & 0.462467\\
+\(O\)   & 0.850863 & 0.891162 & 0.892414\\
+\(IT\)  & 0.814887 & 0.858458 & 0.855584\\
+\(IO\)  & 0.923444 & 0.946104 & 0.946804\\
+\(TO\)  & 0.854217 & 0.899285 & 0.901663\\
+\(ITO\) & 1.000000 & 1.000000 & 1.000000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 8
+SOURCE: sections/05-factorial-decomposition.tex:295
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Geometric compression and relational recovery
+under theoretical augmentation of investigations.}
+\label{tab:initial-compression}
+\begin{tabular}{lrr}
+\toprule
+Representation & Dispersion reduction (\%)
+& Rank recovery\\
+\midrule
+R1 & 16.83 & 0.144000\\
+R2 & 10.75 & 0.105907\\
+R3 & 12.28 & 0.100635\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 9
+SOURCE: sections/05-factorial-decomposition.tex:420
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional factorial interaction signs.}
+\label{tab:factorial-signs}
+\begin{tabular}{lccc}
+\toprule
+Interaction & Dispersion & Rank & Neighbours\\
+\midrule
+\(IT\mid O\) & \(+\) & \(+\) & \(+\)\\
+\(IO\mid T\) & \(-\) & \(-\) & \(+\)\\
+\(TO\mid I\) & \(+\) & \(-\) & \(+\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 10
+SOURCE: sections/06-length-controlled-complementarity.tex:41
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Source-token inventory of the factorial population.}
+\label{tab:component-lengths}
+\begin{tabular}{lrrrr}
+\toprule
+Component & Total & Mean & Minimum & Maximum\\
+\midrule
+\(I\) & 26462 & 499.28 & 154 & 671\\
+\(T\) & 6110  & 115.28 & 68  & 180\\
+\(O\) & 30239 & 570.55 & 356 & 695\\
+\(ITO\) & 62811 & 1185.11 & 871 & 1392\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 11
+SOURCE: sections/06-length-controlled-complementarity.tex:405
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Mean theoretical augmentation advantage
+relative to exact length-matched alternative augmentation.}
+\label{tab:matched-augmentation}
+\begin{tabular}{llrrrr}
+\toprule
+Rep. & Family &
+\(C_{\mathrm{diff}}\) &
+\(R_{\mathrm{diff}}\) &
+\(N_{\mathrm{diff}}\) &
+\(K_{\mathrm{diff}}\)\\
+\midrule
+R1 & Contiguous  & 0.03450 & 0.05150 & -0.01132 & 0.28143\\
+R1 & Distributed & 0.02437 & 0.04679 &  0.01132 & 0.25029\\
+R2 & Contiguous  & 0.04811 & 0.03084 &  0.06038 & 0.30079\\
+R2 & Distributed & 0.04236 & 0.04778 &  0.09811 & 0.26857\\
+R3 & Contiguous  & 0.05141 & 0.02479 &  0.04528 & 0.35467\\
+R3 & Distributed & 0.04585 & 0.04217 &  0.04528 & 0.32199\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 12
+SOURCE: sections/06-length-controlled-complementarity.tex:664
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Optimized diversity contraction under exact
+length-controlled augmentation.}
+\label{tab:controlled-diversity}
+\begin{tabular}{lrrrr}
+\toprule
+Rep. & Scale &
+Contiguous &
+Distributed &
+Theoretical\\
+\midrule
+R1 & 0.1000 & 0.22218 & 0.20874 & 0.22708\\
+R1 & 0.3162 & 6.70438 & 4.88908 & 7.73695\\
+R2 & 0.1000 & 3.65259 & 3.76588 & 4.95309\\
+R2 & 0.3162 & 0.64199 & 0.47311 & 0.92012\\
+R3 & 0.1000 & 4.42327 & 4.41442 & 5.72035\\
+R3 & 0.3162 & 0.56254 & 0.41402 & 0.80659\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 13
+SOURCE: sections/07-historical-contextualization.tex:434
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Joint classification of absolute and
+normalized chronological compression changes.}
+\label{tab:chronological-joint}
+\begin{tabular}{llr}
+\toprule
+Absolute change & Normalized change & Count\\
+\midrule
+Decrease & Decrease & 42\\
+Decrease & Increase & 7\\
+Decrease & Unresolved & 1\\
+Increase & Increase & 10\\
+\midrule
+Total & & 60\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 14
+SOURCE: sections/07-historical-contextualization.tex:517
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Mean percentage reductions in absolute
+compression, normalized compression, and complete
+programme enrichment.}
+\label{tab:chronological-reductions}
+\begin{tabular}{lrlrrr}
+\toprule
+Rep. & Scale & Family &
+\(r_C\) &
+\(r_{\widehat{C}}\) &
+\(r_G\)\\
+\midrule
+R1 & 0.1000 & Contiguous  & -6.13 & -6.21 & 0.07\\
+R1 & 0.1000 & Distributed & -2.98 & -3.05 & 0.07\\
+R1 & 0.3162 & Contiguous  & 16.03 & -2.55 & 18.12\\
+R1 & 0.3162 & Distributed & 27.48 & 11.43 & 18.12\\
+R2 & 0.1000 & Contiguous  & 40.60 & 31.58 & 13.19\\
+R2 & 0.1000 & Distributed & 44.33 & 35.88 & 13.19\\
+R2 & 0.3162 & Contiguous  & 59.42 & 18.97 & 49.92\\
+R2 & 0.3162 & Distributed & 81.94 & 63.94 & 49.92\\
+R3 & 0.1000 & Contiguous  & 37.96 & 25.55 & 16.67\\
+R3 & 0.1000 & Distributed & 41.24 & 29.49 & 16.67\\
+R3 & 0.3162 & Contiguous  & 51.28 & 7.92 & 47.10\\
+R3 & 0.3162 & Distributed & 66.46 & 36.59 & 47.10\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 15
+SOURCE: sections/08-uniform-budget-sensitivity.tex:61
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Population retention under alternative
+uniform source-token budgets.}
+\label{tab:budget-feasibility}
+\begin{tabular}{rr}
+\toprule
+Uniform budget & Eligible manuscripts\\
+\midrule
+68  & 53\\
+81  & 52\\
+83  & 50\\
+88  & 48\\
+90  & 46\\
+96  & 40\\
+100 & 37\\
+110 & 30\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 16
+SOURCE: sections/08-uniform-budget-sensitivity.tex:314
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Mean relational rank sufficiency under
+the uniform 68-token budget.}
+\label{tab:uniform-rank}
+\begin{tabular}{llrrr}
+\toprule
+Rep. & Family & \(I\) & \(T\) & \(O\)\\
+\midrule
+R1 & Contiguous  & 0.43740 & 0.22100 & 0.54745\\
+R1 & Distributed & 0.46223 & 0.22170 & 0.47301\\
+R2 & Contiguous  & 0.42551 & 0.28807 & 0.57655\\
+R2 & Distributed & 0.46130 & 0.24489 & 0.50875\\
+R3 & Contiguous  & 0.42477 & 0.27610 & 0.58115\\
+R3 & Distributed & 0.45587 & 0.25092 & 0.51304\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 17
+SOURCE: sections/08-uniform-budget-sensitivity.tex:393
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Additional relational rank loss under
+uniform-budget restriction.}
+\label{tab:uniform-loss}
+\begin{tabular}{llrrr}
+\toprule
+Rep. & Family & \(I\) & \(T\) & \(O\)\\
+\midrule
+R1 & Contiguous  & 0.12877 & 0.25678 & 0.10613\\
+R1 & Distributed & 0.13230 & 0.26502 & 0.16086\\
+R2 & Contiguous  & 0.13157 & 0.16729 & 0.12291\\
+R2 & Distributed & 0.12710 & 0.21855 & 0.17628\\
+R3 & Contiguous  & 0.13237 & 0.17689 & 0.12982\\
+R3 & Distributed & 0.12968 & 0.20934 & 0.18341\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 18
+SOURCE: sections/08-uniform-budget-sensitivity.tex:573
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Certified diversity responses and joint
+diversification with relational rank loss.}
+\label{tab:uniform-diversification}
+\begin{tabular}{lrrrr}
+\toprule
+Component &
+Comparisons &
+Increase &
+Decrease &
+Joint loss\\
+\midrule
+\(I\) & 60 & 58 & 2 & 56\\
+\(T\) & 60 & 60 & 0 & 60\\
+\(O\) & 60 & 53 & 7 & 53\\
+\midrule
+Total & 180 & 171 & 9 & 169\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 19
+SOURCE: sections/08-uniform-budget-sensitivity.tex:655
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Illustrative mean additional diversity
+increases in R3 at relative bandwidth 0.1.}
+\label{tab:uniform-diversity-magnitude}
+\begin{tabular}{lrr}
+\toprule
+Component & Contiguous (\%) & Distributed (\%)\\
+\midrule
+\(I\) & 4.07 & 4.61\\
+\(T\) & 79.70 & 58.20\\
+\(O\) & 3.63 & 3.16\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 20
+SOURCE: appendices/a-optimization-certification.tex:763
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Parameters of the shared numerical
+optimization and certification implementation.}
+\label{tab:optimization-configuration}
+\begin{tabular}{ll}
+\toprule
+Parameter & Value \\
+\midrule
+Optimizer relative diversity threshold
+    & \(10^{-6}\) \\
+Maximum iterations
+    & \(20{,}000\) \\
+Certificate evaluation interval
+    & \(20\) iterations \\
+Step-size safety multiplier
+    & \(1+10^{-12}\) \\
+Wrapper acceptance threshold
+    & \(1.01\times10^{-6}\) \\
+Wrapper negative-weight tolerance
+    & \(10^{-12}\) \\
+Reported support threshold
+    & \(10^{-10}\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 21
+SOURCE: appendices/b-experimental-configurations.tex:82
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Preceding-corpus preprocessing inventory.}
+\label{tab:supp-preprocessing}
+\begin{tabular}{lr}
+\toprule
+Quantity & Value \\
+\midrule
+Training population & 863 \\
+Transformed population & 1425 \\
+Original dimensions & 768 \\
+Centred dimensions & 768 \\
+Projected dimensions & 200 \\
+Explained variance ratio & 0.964351 \\
+Post-cutoff refitting & No \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 22
+SOURCE: appendices/b-experimental-configurations.tex:131
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Preceding and retrospective
+representational geometries.}
+\label{tab:supp-preceding-medians}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Representation &
+\(m_{\mathrm{pre}}\) &
+\(m_{\mathrm{ret}}\) &
+Mean change &
+Max. change \\
+\midrule
+R1 & 0.166450 & 0.166450 & 0.000000 & 0.000000 \\
+R2 & 1.015932 & 0.979152 & 0.064049 & 0.297725 \\
+R3 & 1.016628 & 0.977884 & 0.068883 & 0.312478 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 23
+SOURCE: appendices/b-experimental-configurations.tex:203
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Absolute bandwidths associated with
+the preceding-corpus transformations.}
+\label{tab:supp-bandwidths}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Representation &
+\(0.01m\) &
+\(0.1m\) &
+\(10^{-1/2}m\) &
+\(m\) \\
+\midrule
+R1 & 0.001664 & 0.016645 & 0.052636 & 0.166450 \\
+R2 & 0.010159 & 0.101593 & 0.321266 & 1.015932 \\
+R3 & 0.010166 & 0.101663 & 0.321486 & 1.016628 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 24
+SOURCE: appendices/b-experimental-configurations.tex:260
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Structural ablation construction counts
+by condition and sampling family.}
+\label{tab:supp-ablation-construction}
+\begin{tabular}{lrrrrr}
+\toprule
+Condition &
+Population &
+Baseline &
+Targeted &
+Contiguous &
+Distributed \\
+\midrule
+S0 & 60 & 60 & 0  & 0   & 0 \\
+S1 & 60 & 0  & 60 & 300 & 300 \\
+S2 & 60 & 0  & 60 & 300 & 300 \\
+S3 & 60 & 0  & 60 & 300 & 300 \\
+S5 & 56 & 0  & 56 & 280 & 280 \\
+T1 & 53 & 0  & 53 & 265 & 265 \\
+\midrule
+Total variants & & 60 & 289 & 1445 & 1445 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 25
+SOURCE: appendices/b-experimental-configurations.tex:321
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Token-matching diagnostics for the
+initial structural ablation.}
+\label{tab:supp-ablation-matching}
+\begin{tabular}{lr}
+\toprule
+Diagnostic & Value \\
+\midrule
+Exact matches & 2328 \\
+Median error & 0 \\
+Mean error & 0.197924 \\
+Maximum error & 2 \\
+Maximum matching attempts & 128 \\
+Matching failures & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 26
+SOURCE: appendices/b-experimental-configurations.tex:371
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Structural ablation geometric
+evaluation inventory.}
+\label{tab:supp-ablation-geometry}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Targeted configurations & 15 \\
+Control configurations & 150 \\
+Individual comparisons & 1734 \\
+Control realization comparisons & 8670 \\
+Extraction-medium comparisons & 180 \\
+New embedding calls & 0 \\
+Optimization solves & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 27
+SOURCE: appendices/b-experimental-configurations.tex:437
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Structural ablation diversity
+contrast classifications.
+Entries are positive/negative counts.}
+\label{tab:supp-ablation-signs}
+\small
+\begin{tabular}{llccc}
+\toprule
+Condition & Family &
+Standalone &
+29 Aug. &
+13 Dec. \\
+\midrule
+S1 & Contiguous  & \(2/4\) & \(2/4\) & \(2/4\) \\
+S1 & Distributed & \(3/3\) & \(3/3\) & \(4/2\) \\
+S3 & Contiguous  & \(6/0\) & \(5/1\) & \(5/1\) \\
+S3 & Distributed & \(6/0\) & \(5/1\) & \(5/1\) \\
+S5 & Contiguous  & \(0/6\) & \(0/6\) & \(2/4\) \\
+S5 & Distributed & \(0/6\) & \(1/5\) & \(3/3\) \\
+T1 & Contiguous  & \(6/0\) & \(6/0\) & \(4/2\) \\
+T1 & Distributed & \(6/0\) & \(6/0\) & \(6/0\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 28
+SOURCE: appendices/b-experimental-configurations.tex:536
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Factorial representation inventory.}
+\label{tab:supp-factorial-inventory}
+\begin{tabular}{lrrr}
+\toprule
+Combination & Logical & Reused & New \\
+\midrule
+\(I\)   & 53 & 0  & 53 \\
+\(T\)   & 53 & 0  & 53 \\
+\(O\)   & 53 & 0  & 53 \\
+\(IT\)  & 53 & 0  & 53 \\
+\(IO\)  & 53 & 53 & 0 \\
+\(TO\)  & 53 & 0  & 53 \\
+\(ITO\) & 53 & 53 & 0 \\
+\midrule
+Total & 371 & 106 & 265 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 29
+SOURCE: appendices/b-experimental-configurations.tex:574
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Source-token distributions for the
+53-manuscript factorial population.}
+\label{tab:supp-factorial-tokens}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Combination &
+Minimum &
+Median &
+Mean &
+Maximum &
+Total \\
+\midrule
+\(I\)   & 154 & 525  & 499.28  & 671  & 26462 \\
+\(T\)   & 68  & 111  & 115.28  & 180  & 6110 \\
+\(O\)   & 356 & 589  & 570.55  & 695  & 30239 \\
+\(IT\)  & 334 & 639  & 614.57  & 752  & 32572 \\
+\(IO\)  & 738 & 1092 & 1069.83 & 1304 & 56701 \\
+\(TO\)  & 479 & 686  & 685.83  & 864  & 36349 \\
+\(ITO\) & 871 & 1200 & 1185.11 & 1392 & 62811 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 30
+SOURCE: appendices/b-experimental-configurations.tex:644
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Mean manuscript-level source-token
+fractions for the factorial combinations.}
+\label{tab:supp-factorial-fractions}
+\begin{tabular}{lr}
+\toprule
+Combination & Mean fraction \\
+\midrule
+\(I\)   & 0.419323 \\
+\(T\)   & 0.099105 \\
+\(O\)   & 0.481572 \\
+\(IT\)  & 0.518428 \\
+\(IO\)  & 0.900895 \\
+\(TO\)  & 0.580677 \\
+\(ITO\) & 1.000000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 31
+SOURCE: appendices/b-experimental-configurations.tex:710
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Factorial geometric evaluation counts.}
+\label{tab:supp-factorial-geometry}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Logical representations & 371 \\
+Component geometries & 21 \\
+Cross-component comparisons & 63 \\
+Conditional effects & 27 \\
+Factorial interactions & 9 \\
+Individual comparisons & 1113 \\
+New embedding calls & 0 \\
+Optimization solves & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 32
+SOURCE: appendices/b-experimental-configurations.tex:763
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Factorial diversity evaluation
+and derived-record inventory.}
+\label{tab:supp-factorial-diversity}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+New optimization solves & 90 \\
+Reused component evaluations & 36 \\
+Reused background evaluations & 12 \\
+Uncertified solves & 0 \\
+Bound violations & 0 \\
+Component records & 42 \\
+Conditional records & 54 \\
+Conditional contextual effects & 162 \\
+Factorial interactions & 54 \\
+Chronological interactions & 18 \\
+Conditional allocations & 108 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 33
+SOURCE: appendices/b-experimental-configurations.tex:823
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional theoretical diversity
+effects. Entries report negative classifications
+out of six configurations.}
+\label{tab:supp-theoretical-effects}
+\begin{tabular}{lccc}
+\toprule
+Initial subset &
+Standalone &
+29 Aug. &
+13 Dec. \\
+\midrule
+\(I\)  & \(6/6\) & \(6/6\) & \(6/6\) \\
+\(O\)  & \(6/6\) & \(6/6\) & \(6/6\) \\
+\(IO\) & \(6/6\) & \(6/6\) & \(6/6\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 34
+SOURCE: appendices/b-experimental-configurations.tex:889
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional factorial interaction
+classifications. Entries are positive/negative
+counts.}
+\label{tab:supp-factorial-signs}
+\begin{tabular}{lccc}
+\toprule
+Interaction &
+Standalone &
+29 Aug. &
+13 Dec. \\
+\midrule
+\(IO\mid T\) & \(0/6\) & \(0/6\) & \(0/6\) \\
+\(IT\mid O\) & \(5/1\) & \(5/1\) & \(5/1\) \\
+\(TO\mid I\) & \(6/0\) & \(6/0\) & \(6/0\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 35
+SOURCE: appendices/b-experimental-configurations.tex:937
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Signs of chronological factorial
+interaction changes.}
+\label{tab:supp-chronological-factorial}
+\begin{tabular}{lrr}
+\toprule
+Interaction & Positive & Negative \\
+\midrule
+\(IO\mid T\) & 6 & 0 \\
+\(IT\mid O\) & 2 & 4 \\
+\(TO\mid I\) & 0 & 6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 36
+SOURCE: appendices/b-experimental-configurations.tex:1010
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Exact length-controlled geometric
+evaluation inventory.}
+\label{tab:supp-length-geometry}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Manuscripts & 53 \\
+Standalone geometries & 90 \\
+Augmentation geometries & 30 \\
+Chunk-count matches & 2120 \\
+Chunk-count mismatches & 0 \\
+New embedding calls in analysis & 0 \\
+Optimization solves in analysis & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 37
+SOURCE: appendices/b-experimental-configurations.tex:1067
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Mean differential augmentation
+effects over five construction seeds.}
+\label{tab:supp-augmentation-means}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Rep. & Family &
+Compression &
+Rank &
+Nearest &
+Coordination \\
+\midrule
+R1 & Contig. & 0.034502 & 0.051503 & -0.011321 & 0.281427 \\
+R1 & Distrib. & 0.024366 & 0.046790 & 0.011321 & 0.250293 \\
+R2 & Contig. & 0.048109 & 0.030837 & 0.060377 & 0.300794 \\
+R2 & Distrib. & 0.042361 & 0.047784 & 0.098113 & 0.268571 \\
+R3 & Contig. & 0.051413 & 0.024795 & 0.045283 & 0.354671 \\
+R3 & Distrib. & 0.045854 & 0.042169 & 0.045283 & 0.321993 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 38
+SOURCE: appendices/b-experimental-configurations.tex:1135
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Differential geometric augmentation
+sign frequencies across 30 configurations.}
+\label{tab:supp-augmentation-signs}
+\begin{tabular}{lrrr}
+\toprule
+Observable & Positive & Negative & Zero \\
+\midrule
+Dispersion contraction & 30 & 0 & 0 \\
+Global rank recovery & 30 & 0 & 0 \\
+Nearest-neighbour recovery & 22 & 4 & 4 \\
+Collective coordination & 30 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 39
+SOURCE: appendices/b-experimental-configurations.tex:1167
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Nearest-neighbour recovery sign
+frequencies by representation and family.}
+\label{tab:supp-nearest-signs}
+\begin{tabular}{llrrr}
+\toprule
+Representation & Family &
+Positive & Negative & Zero \\
+\midrule
+R1 & Contiguous  & 0 & 3 & 2 \\
+R1 & Distributed & 2 & 1 & 2 \\
+R2 & Contiguous  & 5 & 0 & 0 \\
+R2 & Distributed & 5 & 0 & 0 \\
+R3 & Contiguous  & 5 & 0 & 0 \\
+R3 & Distributed & 5 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 40
+SOURCE: appendices/b-experimental-configurations.tex:1234
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Exact length-controlled optimized
+diversity contrast classifications.}
+\label{tab:supp-length-diversity}
+\begin{tabular}{lrr}
+\toprule
+Contrast & Positive & Negative \\
+\midrule
+\(D^*(I)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(I)\) & 12 & 48 \\
+Differential augmentation compression & 60 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 41
+SOURCE: appendices/b-experimental-configurations.tex:1305
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Historical contextual evaluation
+inventory.}
+\label{tab:supp-context-inventory}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Optimization solves & 120 \\
+Uncertified solves & 0 \\
+Bound violations & 0 \\
+Contextual comparisons & 120 \\
+Chronological comparisons & 60 \\
+Aggregate configurations & 12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 42
+SOURCE: appendices/b-experimental-configurations.tex:1354
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Chronological changes in absolute
+and normalized compression contrasts.}
+\label{tab:supp-context-changes}
+\begin{tabular}{lrrr}
+\toprule
+Quantity & Positive & Negative & Unresolved \\
+\midrule
+Absolute contrast & 10 & 50 & 0 \\
+Normalized contrast & 17 & 42 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 43
+SOURCE: appendices/b-experimental-configurations.tex:1460
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Uniform-budget construction inventory.}
+\label{tab:supp-uniform-construction}
+\begin{tabular}{lr}
+\toprule
+Quantity & Value \\
+\midrule
+Manuscripts & 53 \\
+Uniform source-token budget & 68 \\
+Expected variants & 1590 \\
+Constructed variants & 1590 \\
+Exact token matches & 1590 \\
+Matching failures & 0 \\
+Logical source tokens & 108120 \\
+Reused logical variants & 10 \\
+New logical variants & 1580 \\
+New unique texts & 1580 \\
+Repeated selections & 8 \\
+Complete-component selections & 10 \\
+Maximum matching attempts & 256 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 44
+SOURCE: appendices/b-experimental-configurations.tex:1535
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Aggregate fractional retention under
+the uniform 68-token budget.}
+\label{tab:supp-uniform-retention}
+\begin{tabular}{lrrr}
+\toprule
+Component &
+Original tokens &
+Retained tokens &
+Fraction \\
+\midrule
+\(I\) & 26462 & 3604 & 0.136195 \\
+\(T\) & 6110  & 3604 & 0.589853 \\
+\(O\) & 30239 & 3604 & 0.119184 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 45
+SOURCE: appendices/b-experimental-configurations.tex:1608
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Global rank correspondence orderings
+under the uniform source-token budget.}
+\label{tab:supp-uniform-rank}
+\begin{tabular}{lr}
+\toprule
+Ordering & Count \\
+\midrule
+\(O>I>T\) & 27 \\
+\(I>O>T\) & 3 \\
+\midrule
+Total & 30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 46
+SOURCE: appendices/b-experimental-configurations.tex:1678
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Uniform-budget standalone diversity
+contrast classifications.}
+\label{tab:supp-uniform-diversity}
+\begin{tabular}{lrr}
+\toprule
+Contrast & Positive & Negative \\
+\midrule
+\(D^*(I)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(I)\) & 10 & 50 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 47
+SOURCE: appendices/b-experimental-configurations.tex:1746
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Optimized diversity changes between
+the manuscript-specific and uniform-budget
+regimes.}
+\label{tab:supp-budget-response}
+\begin{tabular}{lrrr}
+\toprule
+Component &
+Increase &
+Decrease &
+Total \\
+\midrule
+\(I\) & 58 & 2 & 60 \\
+\(T\) & 60 & 0 & 60 \\
+\(O\) & 53 & 7 & 60 \\
+\midrule
+Total & 171 & 9 & 180 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 48
+SOURCE: appendices/b-experimental-configurations.tex:1812
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Joint diversification and global
+rank-loss classifications.}
+\label{tab:supp-joint-budget-response}
+\begin{tabular}{lrrr}
+\toprule
+Component &
+Diversity increase &
+Increase with rank loss &
+Total \\
+\midrule
+\(I\) & 58 & 56 & 60 \\
+\(T\) & 60 & 60 & 60 \\
+\(O\) & 53 & 53 & 60 \\
+\midrule
+Total & 171 & 169 & 180 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 49
+SOURCE: appendices/b-experimental-configurations.tex:1912
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Standalone diversity contrast
+classifications across the two length-control
+regimes. Entries are positive/negative counts.}
+\label{tab:supp-cross-budget}
+\begin{tabular}{lcc}
+\toprule
+Contrast &
+Manuscript-specific &
+Uniform \\
+\midrule
+\(D^*(I)-D^*(T)\) & \(60/0\) & \(60/0\) \\
+\(D^*(O)-D^*(T)\) & \(60/0\) & \(60/0\) \\
+\(D^*(O)-D^*(I)\) & \(12/48\) & \(10/50\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 50
+SOURCE: appendices/b-experimental-configurations.tex:1971
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Consolidated optimization inventory
+for the principal programme analyses.}
+\label{tab:supp-total-solves}
+\begin{tabular}{lrr}
+\toprule
+Experimental stage &
+Solves &
+Uncertified \\
+\midrule
+Structural ablation & 858 & 0 \\
+Factorial decomposition & 90 & 0 \\
+Exact length control & 240 & 0 \\
+Historical contextual analysis & 120 & 0 \\
+Uniform-budget sensitivity & 180 & 0 \\
+\midrule
+Total & 1488 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 51
+SOURCE: appendices/c-provenance-and-reproducibility.tex:139
+========================================================================
+
+\begin{longtable}{p{0.57\textwidth}p{0.34\textwidth}}
+\caption{Experimental summary artifacts included
+in the provenance audit.}
+\label{tab:provenance-stages}\\
+\toprule
+Experimental directory & Summary artifact \\
+\midrule
+\endfirsthead
+
+\toprule
+Experimental directory & Summary artifact \\
+\midrule
+\endhead
+
+\bottomrule
+\endfoot
+
+\path{preceding-geometry-v1}
+& \path{summary.json} \\
+
+\path{programme-text-components-v1}
+& \path{summary.json} \\
+
+\path{programme-ablations-v1}
+& \path{construction-summary.json} \\
+
+\path{programme-ablation-geometry-v1}
+& \path{summary.json} \\
+
+\path{programme-ablation-diversity-v1}
+& \path{summary.json} \\
+
+\path{programme-attribution-refinement-v1}
+& \path{summary.json} \\
+
+\path{programme-factorial-v1}
+& \path{construction-summary.json} \\
+
+\path{programme-factorial-geometry-v1}
+& \path{summary.json} \\
+
+\path{programme-factorial-diversity-v1}
+& \path{summary.json} \\
+
+\path{programme-length-feasibility-v1}
+& \path{summary.json} \\
+
+\path{programme-length-controls-v1}
+& \path{construction-summary.json} \\
+
+\path{programme-length-geometry-v1}
+& \path{summary.json} \\
+
+\path{programme-length-geometry-v1}
+& \path{augmentation-summary.json} \\
+
+\path{programme-length-diversity-v1}
+& \path{summary.json} \\
+
+\path{programme-length-context-v1}
+& \path{summary.json} \\
+
+\path{programme-fixed-budget-v1}
+& \path{construction-summary.json} \\
+
+\path{programme-fixed-budget-analysis-v1}
+& \path{summary.json} \\
+
+\end{longtable}
+
+========================================================================
+TABLE 52
+SOURCE: appendices/c-provenance-and-reproducibility.tex:792
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Observed artifact dependency
+audit results.}
+\label{tab:provenance-audit-results}
+\begin{tabular}{lr}
+\toprule
+Audit quantity & Count \\
+\midrule
+Summary artifacts inspected & 17 \\
+Explicit dependency references & 210 \\
+Unique resolved artifact paths & 106 \\
+Verified artifact paths & 106 \\
+Missing artifacts & 0 \\
+Digest mismatches & 0 \\
+Conflicting recorded hashes & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 53
+SOURCE: appendices/c-provenance-and-reproducibility.tex:876
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Digest alias-resolution inventory.}
+\label{tab:provenance-alias-results}
+\begin{tabular}{lr}
+\toprule
+Quantity & Count \\
+\midrule
+Initially unresolved digest references & 19 \\
+References matched to verified artifacts & 9 \\
+Remaining unresolved references & 10 \\
+Distinct remaining digests & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 54
+SOURCE: appendices/c-provenance-and-reproducibility.tex:927
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Remaining unresolved digest
+references by artifact role.}
+\label{tab:provenance-unresolved}
+\begin{tabular}{lrr}
+\toprule
+Artifact role & References & Digests \\
+\midrule
+Tokenizer & 5 & 1 \\
+Original retrospective geometry & 2 & 1 \\
+Centred retrospective geometry & 1 & 1 \\
+Projected retrospective geometry & 1 & 1 \\
+Structural ablation registry & 1 & 1 \\
+\midrule
+Total & 10 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+========================================================================
+TABLE 55
+SOURCE: appendices/c-provenance-and-reproducibility.tex:1514
+========================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Verification layers and their
+evidential scope.}
+\label{tab:provenance-verification-layers}
+\small
+\begin{tabular}{p{0.28\textwidth}p{0.58\textwidth}}
+\toprule
+Layer & Property evaluated \\
+\midrule
+
+Artifact identity &
+Agreement between local artifact digests
+and recorded dependency identifiers. \\
+
+Construction validity &
+Satisfaction of recorded textual
+construction and source-token constraints. \\
+
+Population correspondence &
+Preservation of manuscript identity
+and ordering across representations. \\
+
+Representation reuse &
+Agreement between reused and
+corresponding earlier representations. \\
+
+Numerical certification &
+Satisfaction of the specified
+optimization certificate. \\
+
+Relational evaluation &
+Preservation or recovery of the
+specified geometric observables. \\
+
+Scientific interpretation &
+Adequacy of the experimental evidence
+for the stated scientific conclusion. \\
+
+Independent replication &
+Reconstruction and evaluation by an
+independent experimental procedure. \\
+
+\bottomrule
+\end{tabular}
+\end{table}

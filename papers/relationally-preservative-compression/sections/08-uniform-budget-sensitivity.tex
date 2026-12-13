@@ -1,0 +1,605 @@
+\section{Uniform-Budget Sensitivity}
+\label{sec:fixed-budget}
+
+\subsection{The residual variation in manuscript-specific budgets}
+
+The exact length-controlled experiment equalizes the source-token budgets of
+the three standalone components within each manuscript.
+
+However, the common budget \(m_i\)
+varies across manuscripts.
+
+Consequently, a population of matched component representations can retain
+between-manuscript differences in textual length.
+
+Furthermore, because the theoretical component determines the common budget
+in 52 of the 53 manuscripts, the manuscript-specific matching procedure
+retains almost the entire theoretical token inventory.
+
+The preceding experiment therefore establishes the persistence of the
+standalone relational hierarchy under within-manuscript length matching, but
+does not establish its persistence under a single absolute budget imposed
+throughout the population.
+
+Experiment E8e introduces this stronger restriction.
+
+\subsection{Uniform-budget feasibility}
+
+Let
+\[
+m_*=\min_i m_i.
+\]
+
+For the complete factorial population,
+\[
+m_*=68.
+\]
+
+This is the largest uniform source-token budget that can be imposed on every
+component of every manuscript without excluding any manuscript.
+
+The feasibility inventory illustrates the consequences of choosing a larger
+uniform budget.
+
+\begin{table}[htbp]
+\centering
+\caption{Population retention under alternative
+uniform source-token budgets.}
+\label{tab:budget-feasibility}
+\begin{tabular}{rr}
+\toprule
+Uniform budget & Eligible manuscripts\\
+\midrule
+68  & 53\\
+81  & 52\\
+83  & 50\\
+88  & 48\\
+90  & 46\\
+96  & 40\\
+100 & 37\\
+110 & 30\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A larger budget would permit more text to be retained within each eligible
+component, but would simultaneously change the manuscript population.
+
+The choice of 68 tokens preserves the entire 53-manuscript correspondence
+structure.
+
+This permits the uniform-budget experiment to be compared directly with the
+preceding factorial and manuscript-specific matching experiments.
+
+\subsection{Uniform component construction}
+
+For each component \(A_i\),
+sampling family \(f\), and
+seed \(q\), construct
+\[
+A_i^{(*,f,q)}
+=
+\mathcal{S}_{68,f,q}(A_i).
+\]
+
+The realized representations
+satisfy
+\[
+\ell(A_i^{(*,f,q)})=68
+\]
+for every manuscript and
+every component.
+
+The budget is therefore identical across manuscripts, components, sampling
+families, and seeds.
+
+The construction produces
+\[
+3\times2\times5\times53=1590
+\]
+logical representations.
+
+Their combined source-token
+inventory is
+\[
+1590\times68=108120.
+\]
+
+All constructions satisfy the exact token constraint.
+
+Of the 1590 logical representations, 1580 require new manuscript embeddings
+and ten reuse existing factorial representations.
+
+The chunk-equivalence audit establishes that all 1590 logical
+representations contain exactly one embedding chunk.
+
+Thus both source-token length and chunk count are uniform throughout the
+standalone experimental grid.
+
+\subsection{Fractional retention asymmetry}
+
+Uniform absolute budgets do not imply uniform fractional retention.
+
+For component \(A\),
+define its population-level
+retention fraction by
+\[
+r_A
+=
+\frac{53m_*}
+{\sum_i\ell(A_i)}.
+\]
+
+The resulting retention
+fractions are approximately
+\[
+r_I=0.1362,
+\]
+\[
+r_T=0.5899,
+\]
+and
+\[
+r_O=0.1192.
+\]
+
+The theoretical component retains a considerably larger fraction of its
+original token inventory than either of the other components.
+
+Nevertheless, its absolute representation is now restricted much more
+severely than in the manuscript-specific matching experiment.
+
+This distinction permits a comparison between three representational
+conditions:
+
+the complete component, the manuscript-specific matched component, and the
+uniformly restricted component.
+
+\subsection{Budget-response profiles}
+
+Let \(A\) denote a
+structural component
+population.
+
+For a specified sampling
+procedure, let \(A_m\)
+denote its budget-restricted
+representation.
+
+Define the budget-response
+profile
+\[
+\mathcal{B}_A(m)
+=
+\left(
+\rho_F(A_m),
+D_h^*(A_m)
+\right).
+\]
+
+The profile retains both relational preservation and optimized
+differentiation.
+
+A change in textual budget can move these coordinates in the same direction
+or in opposite directions.
+
+The profile is not necessarily a single-valued deterministic function of the
+token budget alone.
+
+Different sampling realizations can produce different representations at the
+same budget.
+
+More explicitly, one may
+write
+\[
+\mathcal{B}_{A,f,q}(m)
+=
+\left(
+\rho_F(A_{m,f,q}),
+D_h^*(A_{m,f,q})
+\right).
+\]
+
+The present experiment evaluates discrete budget conditions rather than a
+continuous response curve.
+
+The manuscript-specific
+condition additionally
+uses a vector of budgets
+\[
+\mathbf{m}=(m_1,\ldots,m_{53}),
+\]
+whereas the uniform
+condition uses
+\[
+\mathbf{m}_*=(68,\ldots,68).
+\]
+
+The observed contrasts are therefore finite differences between specified
+construction procedures.
+
+They should not be interpreted as estimates of an intrinsic differential
+response to textual length.
+
+\subsection{Relational sufficiency under uniform restriction}
+
+The geometric analysis evaluates ninety standalone population geometries.
+
+The previously evaluated manuscript-specific matched geometries are
+reconstructed without discrepancy.
+
+The preprocessing transformations remain frozen.
+
+Table~\ref{tab:uniform-rank}
+reports mean relational
+rank sufficiency under
+the uniform 68-token
+budget.
+
+\begin{table}[htbp]
+\centering
+\caption{Mean relational rank sufficiency under
+the uniform 68-token budget.}
+\label{tab:uniform-rank}
+\begin{tabular}{llrrr}
+\toprule
+Rep. & Family & \(I\) & \(T\) & \(O\)\\
+\midrule
+R1 & Contiguous  & 0.43740 & 0.22100 & 0.54745\\
+R1 & Distributed & 0.46223 & 0.22170 & 0.47301\\
+R2 & Contiguous  & 0.42551 & 0.28807 & 0.57655\\
+R2 & Distributed & 0.46130 & 0.24489 & 0.50875\\
+R3 & Contiguous  & 0.42477 & 0.27610 & 0.58115\\
+R3 & Distributed & 0.45587 & 0.25092 & 0.51304\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The mean standalone
+relational hierarchy remains
+\[
+\rho_F(O_*)>\rho_F(I_*)>\rho_F(T_*)
+\]
+in all six representation-family
+configurations.
+
+At the individual seed level, this ordering occurs in 27 of the thirty
+comparisons.
+
+The remaining three
+comparisons exhibit
+\[
+\rho_F(I_*)>\rho_F(O_*)>\rho_F(T_*).
+\]
+
+The theoretical component therefore remains the least sufficient standalone
+representation throughout the uniform-budget grid.
+
+The remaining component generally retains the greatest relational
+sufficiency despite having the smallest fractional token retention.
+
+The result further weakens an explanation of the relational hierarchy based
+solely upon absolute textual length.
+
+\subsection{Additional relational loss}
+
+Let
+\[
+L_A^{m\to *}
+=
+\rho_F(A_m)-\rho_F(A_*).
+\]
+
+Positive values indicate a loss of relational sufficiency under the
+uniform-budget construction relative to the manuscript-specific matched
+construction.
+
+Table~\ref{tab:uniform-loss}
+reports the mean additional
+relational loss.
+
+\begin{table}[htbp]
+\centering
+\caption{Additional relational rank loss under
+uniform-budget restriction.}
+\label{tab:uniform-loss}
+\begin{tabular}{llrrr}
+\toprule
+Rep. & Family & \(I\) & \(T\) & \(O\)\\
+\midrule
+R1 & Contiguous  & 0.12877 & 0.25678 & 0.10613\\
+R1 & Distributed & 0.13230 & 0.26502 & 0.16086\\
+R2 & Contiguous  & 0.13157 & 0.16729 & 0.12291\\
+R2 & Distributed & 0.12710 & 0.21855 & 0.17628\\
+R3 & Contiguous  & 0.13237 & 0.17689 & 0.12982\\
+R3 & Distributed & 0.12968 & 0.20934 & 0.18341\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The theoretical component exhibits the greatest mean additional relational
+loss in all six configurations.
+
+This occurs despite its greater fractional retention relative to the
+original complete component.
+
+The relational correspondence provided by the theoretical component is
+therefore particularly sensitive to the transition from near-complete
+theoretical retention to a severe uniform token restriction.
+
+The measured sensitivity concerns correspondence with the
+complete-manuscript reference.
+
+It does not directly establish the preservation or destruction of the
+theoretical component's own internal relational geometry.
+
+\subsection{Optimized diversity under uniform restriction}
+
+The optimized diversity
+analysis evaluates
+\[
+3\times3\times2\times2\times5=180
+\]
+population configurations.
+
+The factors are component, geometric representation, relative bandwidth,
+sampling family, and seed.
+
+All 180 optimization solves satisfy the numerical certification criterion.
+
+The standalone theoretical component remains less diverse than either of the
+other components throughout the grid.
+
+All sixty paired
+investigative-theoretical
+comparisons satisfy
+\[
+D_h^*(I_*)>D_h^*(T_*).
+\]
+
+All sixty paired
+remaining-theoretical
+comparisons satisfy
+\[
+D_h^*(O_*)>D_h^*(T_*).
+\]
+
+The investigative component exhibits greater optimized diversity than the
+remaining component in fifty comparisons.
+
+The remaining component exhibits greater optimized diversity in ten.
+
+The theoretical component therefore retains its comparatively low absolute
+standalone differentiation even under severe uniform restriction.
+
+However, the direction of its diversity response to that restriction reveals
+a different property.
+
+\subsection{Diversification through relational impoverishment}
+
+Define the additional
+diversity change by
+\[
+\Delta_A^D
+=
+D_h^*(A_*)-D_h^*(A_m).
+\]
+
+Define the corresponding
+relational change by
+\[
+\Delta_A^\rho
+=
+\rho_F(A_*)-\rho_F(A_m).
+\]
+
+The joint condition
+\[
+\Delta_A^D>0,
+\qquad
+\Delta_A^\rho<0
+\]
+describes an increase
+in optimized differentiation
+accompanied by a decrease
+in relational correspondence.
+
+\begin{definition}[Diversification through relational
+impoverishment]
+\label{def:relational-impoverishment}
+Relative to a fixed reference
+population \(F\), an
+intervention \(A\mapsto A'\)
+exhibits diversification
+through relational
+impoverishment when
+\[
+D_h^*(A')>D_h^*(A)
+\]
+and
+\[
+\rho_F(A')<\rho_F(A).
+\]
+\end{definition}
+
+The term impoverishment is used operationally.
+
+It refers to the loss of measured relational correspondence with the
+specified reference.
+
+It does not imply that every semantic property of the representation has
+deteriorated.
+
+The uniform-budget experiment supplies a substantial collection of instances
+of this response regime.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Certified diversity responses and joint
+diversification with relational rank loss.}
+\label{tab:uniform-diversification}
+\begin{tabular}{lrrrr}
+\toprule
+Component &
+Comparisons &
+Increase &
+Decrease &
+Joint loss\\
+\midrule
+\(I\) & 60 & 58 & 2 & 56\\
+\(T\) & 60 & 60 & 0 & 60\\
+\(O\) & 60 & 53 & 7 & 53\\
+\midrule
+Total & 180 & 171 & 9 & 169\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of the 180 comparisons, 171 exhibit certified increases in optimized
+diversity.
+
+Of these, 169 additionally exhibit a decrease in relational rank
+sufficiency.
+
+Every theoretical component comparison exhibits the joint condition.
+
+The theoretical component is consequently the most consistent instance of
+diversification through relational impoverishment within the experimental
+grid.
+
+The total counts describe the specified dependent experimental
+configurations.
+
+They are not estimates of independent population frequencies.
+
+\subsection{Magnitude of theoretical diversification}
+
+The theoretical component does not merely exhibit a consistent direction of
+diversity change.
+
+In several configurations, the magnitude of its diversification is
+substantial.
+
+For example, in the
+projected representation
+at relative bandwidth
+0.1, the mean additional
+diversity increase is
+approximately \(79.70\%\)
+under contiguous sampling
+and \(58.20\%\) under
+distributed sampling.
+
+The corresponding
+investigative increases
+are approximately
+\(4.07\%\) and \(4.61\%\).
+
+The remaining component
+increases are approximately
+\(3.63\%\) and \(3.16\%\).
+
+\begin{table}[htbp]
+\centering
+\caption{Illustrative mean additional diversity
+increases in R3 at relative bandwidth 0.1.}
+\label{tab:uniform-diversity-magnitude}
+\begin{tabular}{lrr}
+\toprule
+Component & Contiguous (\%) & Distributed (\%)\\
+\midrule
+\(I\) & 4.07 & 4.61\\
+\(T\) & 79.70 & 58.20\\
+\(O\) & 3.63 & 3.16\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The theoretical component therefore exhibits both the greatest mean
+additional relational loss and a particularly pronounced increase in
+optimized differentiation under this configuration.
+
+Its diversification does not require the addition of new source material to
+the original theoretical component.
+
+The uniformly restricted representations are constructed from material
+already present in their corresponding complete components.
+
+The increase consequently cannot be interpreted as evidence that new
+theoretical content has been authored.
+
+\subsection{Non-nested sampling and interpretive scope}
+
+The manuscript-specific and uniform-budget representations are sampled
+separately from their corresponding complete components.
+
+The uniform-budget representations are not required to be literal subsets of
+the earlier matched realizations.
+
+The two construction procedures use distinct sampling identities.
+
+Consequently, the comparison combines a reduction in available token budget
+with a change in the particular material retained.
+
+The observed diversity increase is not a demonstration that deleting any
+specified subset of an existing matched representation will increase
+diversity.
+
+It establishes that the more severely restricted sampling procedure
+generally produces greater optimized differentiation and lower relational
+sufficiency under the tested conditions.
+
+A nested deletion experiment would be required to isolate the response along
+particular textual restriction trajectories.
+
+\subsection{Implications for diversity-based optimization}
+
+Suppose a representation selection procedure ranks candidate populations
+solely according to optimized diversity.
+
+Whenever the candidates
+include both \(A_m\)
+and \(A_*\), the
+procedure prefers
+\(A_*\) if
+\[
+D_h^*(A_*)>D_h^*(A_m).
+\]
+
+In the 169 joint response configurations, this preference selects the
+representation with lower measured relational sufficiency.
+
+The result is a concrete instance of objective insufficiency.
+
+The diversity functional need not be numerically incorrect.
+
+The optimization procedure need not fail to find its intended optimum.
+
+The failure arises when the optimized quantity is interpreted as sufficient
+evidence of a different representational property.
+
+A perfectly executed diversity optimization can prefer a relationally
+impoverished representation when relational preservation is absent from the
+selection criterion.
+
+\subsection{Synthesis of the controlled experiments}
+
+The exact length-controlled augmentation experiment establishes that
+theoretical material can produce greater geometric compression and greater
+global relational recovery than equally long alternative material.
+
+The historical experiment establishes that the differential compression
+persists within two historically defined corpus backgrounds, although its
+magnitude usually attenuates.
+
+The uniform-budget experiment establishes that severe restriction of the
+same structural component can produce greater optimized differentiation
+while reducing relational correspondence.
+
+Taken together, these results distinguish the organizational contribution of
+a component from its standalone diversity, its standalone relational
+sufficiency, and its response to textual restriction.
+
+The distinction motivates a more general account of organizational efficacy
+and representational integrity, developed in the following section.

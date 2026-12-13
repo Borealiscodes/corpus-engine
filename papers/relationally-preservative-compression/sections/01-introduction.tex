@@ -1,0 +1,289 @@
+\section{Differentiation Is Not Preservation}
+
+The differentiation of a collection of representations is frequently treated
+as evidence of the informational richness of the collection itself. A
+population whose members occupy widely separated regions of a
+representational space appears to contain more distinguishable objects than
+a population concentrated within a comparatively restricted region. This
+intuition motivates numerous approaches to diversity estimation, semantic
+coverage, novelty detection, document selection, and the evaluation of
+compressed representations. Nevertheless, differentiation is a property of
+the representations supplied to an estimator, whereas representational
+adequacy concerns the relationship between those representations and the
+objects or structures they are intended to encode.
+
+The distinction becomes consequential when the representations are
+themselves subject to transformation. A document may be abbreviated,
+summarized, decomposed, reordered, or partially reconstructed. Each
+intervention can modify the similarities between documents without
+necessarily introducing new information about their subject matter. Indeed,
+the removal of shared organizational material may render a population more
+geometrically differentiated while simultaneously destroying the
+relationships that made its members intelligible as parts of a coherent
+collection.
+
+Conversely, the addition of a common organizing framework may decrease the
+differentiation of a population while improving the preservation of
+relationships among its members. Such contraction need not constitute a loss
+of representational adequacy. It may instead reflect the suppression of
+distinctions that were exaggerated by the independent representation of
+otherwise related objects.
+
+The present investigation concerns this non-equivalence between
+differentiation and relational preservation. Its principal claim is not that
+diversity is an inadequate mathematical observable, but that its
+interpretation as an unconditional measure of representational quality is
+underdetermined. A diversity estimator may accurately characterize the
+geometry presented to it while remaining insensitive to whether that
+geometry preserves the organization of a more complete representation.
+
+\subsection{Relationship to existing research}
+\label{sec:related-research}
+
+The present investigation lies at the intersection of similarity-sensitive
+diversity, representational comparison, and preservation-constrained
+compression. These research traditions address related but distinguishable
+mathematical problems, and their conjunction provides the conceptual setting
+for the distinction developed here.
+
+\paragraph{Similarity-sensitive diversity.}
+
+The diversity framework introduced by
+\citet{leinster2012diversity} incorporates graded similarity
+between population members into the estimation of effective
+diversity. This generalizes approaches in which distinct
+population members are treated as categorically dissimilar.
+
+The subsequent analysis of maximum diversity by
+\citet{leinster2016maximizing} establishes important
+relationships between similarity matrices, maximizing
+distributions, and the diversity values attainable through
+the redistribution of population weights.
+
+The present investigation adopts the order-two minimum-energy formulation of
+this framework. Its concern, however, is not primarily the identification of
+optimal weights for a fixed similarity matrix. Instead, it examines the
+consequences of altering the representational construction from which that
+matrix is obtained.
+
+This distinction separates two optimization problems. The first concerns the
+distribution of weight within an already specified representational
+population. The second concerns the selection or transformation of the
+representations themselves.
+
+A diversity functional may provide an appropriate objective for the former
+problem without providing an adequate unconditional objective for the
+latter.
+
+The distinction becomes especially consequential when representations can be
+transformed in ways that alter their internal differentiation while
+degrading their correspondence to an independently specified reference.
+
+\paragraph{Representational comparison.}
+
+Representational similarity analysis provides a complementary
+approach to the evaluation of representational organization.
+Rather than requiring direct correspondence between the
+coordinates of different representations, it compares the
+relationships among their indexed objects
+\citep{kriegeskorte2008representational}.
+
+A representational dissimilarity matrix consequently permits the comparison
+of populations occupying different ambient spaces, provided that the
+correspondence between their represented objects is established.
+
+The global relational sufficiency observable employed here belongs to this
+methodological tradition. Its use of rank correspondence between indexed
+pairwise dissimilarities does not constitute a new general method of
+representational similarity analysis.
+
+The distinctive contribution concerns the joint evaluation of this
+correspondence with optimized similarity-sensitive diversity under
+controlled representational interventions.
+
+Related work on neural network representations emphasizes
+that the invariance properties of a comparison statistic
+must be assessed relative to the distinctions that the
+statistic is intended to preserve
+\citep{kornblith2019similarity}.
+
+An invariance that is desirable when comparing alternative coordinate
+systems may be inappropriate when the transformation changes the
+correspondence between represented objects.
+
+The permutation-invariance argument developed in the present investigation
+identifies precisely such a distinction. Optimized diversity is invariant
+under the relabelling of population members, whereas correspondence to a
+fixed indexed reference is generally not.
+
+This difference in invariance properties supplies a formal obstruction to
+the unconditional substitution of diversity for relational preservation.
+
+\paragraph{Preservation-constrained compression.}
+
+The information bottleneck framework formulates compression
+relative to the information that a representation retains
+about another specified variable
+\citep{tishby1999information}.
+
+Its importance for the present investigation is the explicit separation
+between reducing a representation and preserving what has been designated as
+relevant.
+
+The mathematical observables used here are different. The investigation does
+not estimate mutual information, construct an information-theoretic
+bottleneck, or establish that relational rank sufficiency measures
+information in the Shannon-theoretic sense.
+
+Nevertheless, both approaches reject the interpretation of compression as an
+unconditional reduction objective. The adequacy of a compressed
+representation depends upon the preservation criterion against which it is
+evaluated.
+
+The present investigation extends this methodological principle to a setting
+in which compression is geometric rather than necessarily textual or
+computational.
+
+In particular, adding textual material may contract a representational
+population while improving its relational correspondence. Conversely,
+removing textual material may increase differentiation while weakening that
+correspondence.
+
+The resulting distinction cannot be identified from textual length,
+geometric dispersion, or optimized diversity alone.
+
+\paragraph{Position of the present contribution.}
+
+The investigation does not propose a replacement for similarity-sensitive
+diversity, nor does it claim that relational rank comparison is
+independently sufficient to characterize representational adequacy.
+
+Instead, it establishes that these observables answer different questions,
+that neither generally determines the other, and that their joint evaluation
+can distinguish interventions that would otherwise receive misleadingly
+similar interpretations.
+
+The mathematical counterexamples establish the general possibility of
+disagreement between diversity preference and relational preference. The
+empirical experiments examine whether this disagreement arises under
+controlled transformations of a historically situated textual corpus.
+
+The experimental contribution therefore concerns the organization of
+representational populations under intervention, rather than the invention
+of either underlying observable.
+
+\subsection{Compression without relational impoverishment}
+
+Compression is often understood as the elimination of redundancy from a
+representation. Under this interpretation, a compressed representation is
+successful when it retains the information necessary for some specified task
+while reducing the resources required to store, transmit, or manipulate that
+information. The adequacy of compression is therefore necessarily relative
+to a preservation criterion.
+
+Geometric compression introduces a related but distinct problem. A
+population may become more concentrated in a representational space without
+undergoing any reduction in its textual length or computational storage
+requirements. The addition of material can itself induce geometric
+compression when the added material supplies common contextual or
+organizational structure.
+
+We designate a transformation as relationally preservative compression when
+it reduces a specified measure of representational differentiation while
+improving correspondence to a specified relational reference. The
+terminology does not imply lossless encoding, semantic equivalence, or
+preservation in the Shannon-theoretic sense. It identifies an operational
+relationship between independently measured properties of a representational
+population.
+
+The converse phenomenon is equally important. A transformation may increase
+differentiation while degrading relational correspondence. We designate this
+response diversification through representational impoverishment. The
+apparent increase in diversity then accompanies a deterioration in the
+preservation criterion rather than an improvement in it.
+
+\subsection{The experimental setting}
+
+The experimental population comprises manuscripts investigating
+heterogeneous speculative physical mechanisms within a comparatively stable
+theoretical and methodological framework. The programme extends the range of
+physical phenomena under investigation while maintaining recurrent
+constraints on theoretical admissibility.
+
+This organizational structure motivates a distinction between referential
+novelty and theoretical novelty. Referential novelty concerns the
+introduction of new objects, phenomena, or mechanisms of investigation,
+whereas theoretical novelty concerns the introduction or modification of the
+principles through which those objects are interpreted.
+
+The expansion of an investigative programme need not, therefore, entail a
+proportional expansion of its theoretical apparatus. Conversely, theoretical
+development may reorganize the interpretation of previously investigated
+phenomena without substantially enlarging the collection of referents.
+
+The historical programme consequently provides an experimental setting in
+which the differentiation of investigative material can be distinguished
+from the organizational contribution of theoretical material.
+
+The experimental design neither presupposes the validity of the recurrent
+theoretical framework nor requires the structural classification to
+constitute an independently validated semantic taxonomy. Instead, it
+exploits the observable partition of the manuscripts to examine the
+geometric consequences of controlled interventions on their constituent
+components.
+
+\subsection{Experimental progression}
+
+The investigation proceeds through five related experimental stages.
+
+The first stage examines targeted structural ablation relative to
+alternative deletions. Its purpose is to determine whether the removal of
+particular manuscript components produces effects that differ from those
+associated with more generic textual removal.
+
+The second stage constructs all nonempty combinations of three disjoint
+manuscript components. This factorial decomposition permits the
+investigation of conditional contributions, nonadditivity, and
+construction-order dependence.
+
+The third stage introduces exact manuscript-specific token budgets and
+length-matched augmentation controls. These interventions distinguish
+component identity from textual quantity more directly than the preceding
+factorial comparisons.
+
+The fourth stage evaluates the controlled augmentation contrast within two
+chronological corpus backgrounds. This extends the analysis from standalone
+populations to the historically conditioned marginal contribution of an
+organizing component.
+
+The fifth stage imposes a uniform absolute token budget on every component
+of every retained manuscript. This addresses the asymmetry whereby the
+preceding manuscript-specific budget preserved almost all theoretical
+material while substantially truncating the investigative and remaining
+components.
+
+Together, these experiments distinguish standalone differentiation,
+relational sufficiency, contextual organizational efficacy, and sensitivity
+to partial textual removal.
+
+\subsection{Scope of the contribution}
+
+The mathematical contribution establishes why optimized similarity-sensitive
+diversity cannot identify correspondence to an independently specified
+relational reference. The empirical contribution demonstrates that the
+resulting non-identifiability is consequential under ordinary textual
+interventions.
+
+The optimization certificates reported throughout the investigation concern
+numerical accuracy. They do not constitute statistical confidence intervals,
+independent experimental replications, or certificates of semantic validity.
+
+The complete-manuscript representation is an endogenous reference containing
+the evaluated components. Relational recovery therefore means improved
+correspondence to that reference, not necessarily improved correspondence to
+an external semantic ground truth.
+
+Within these restrictions, the experiments provide a constructive
+demonstration that representational differentiation and relational
+preservation are distinct observables whose joint behaviour can reveal
+organizational properties inaccessible to either observable in isolation.

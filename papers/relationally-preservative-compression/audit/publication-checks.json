@@ -1,0 +1,438 @@
+{
+  "schema_version": "1.0",
+  "scope": "Arithmetic reconstruction and static manuscript source checks",
+  "source_snapshot": [
+    {
+      "path": "main.tex",
+      "sha256": "36beb3967ab4b18cb7562d8c7e68709b905aa7ca9227bf3fa53097e7cc691991"
+    },
+    {
+      "path": "sections/01-introduction.tex",
+      "sha256": "44b793e94b143ef13989073083faa322b384a73068b84b8b5bf3dd1e81c25f49"
+    },
+    {
+      "path": "sections/02-mathematical-framework.tex",
+      "sha256": "8445734e346cc111811ab6a5199f86c991709e99b0d58d07437973118c41525d"
+    },
+    {
+      "path": "sections/03-corpus-and-provenance.tex",
+      "sha256": "9fedeff201847fcb871e9aa7cc19d68d575fea4958ddf072f4173ea171167426"
+    },
+    {
+      "path": "sections/04-structural-ablation.tex",
+      "sha256": "c5ac3511941ca22f56b70de57879105b993571e5e1a756fd8d3c5f83bfaf1974"
+    },
+    {
+      "path": "sections/05-factorial-decomposition.tex",
+      "sha256": "5d32e97ad2a204dc320ac787bc5dbd2c410c5283cff3e55b18f3fbe54deac1f3"
+    },
+    {
+      "path": "sections/06-length-controlled-complementarity.tex",
+      "sha256": "c79fbaabf8b2e600ef0335b6e5bcd4c1f8b7d8026f34e765f982e608a6a62cc1"
+    },
+    {
+      "path": "sections/07-historical-contextualization.tex",
+      "sha256": "e293a4604de26f70d3aed205bea40a543444a27493f65614aea253ce87bf1ce0"
+    },
+    {
+      "path": "sections/08-uniform-budget-sensitivity.tex",
+      "sha256": "91612c918c253a5a4cd26f5048a88d860e8de67069aa85d0c3246db15bc90225"
+    },
+    {
+      "path": "sections/09-organizational-efficacy-and-integrity.tex",
+      "sha256": "23433b20d676a38a2dbea7aab000f3b0b059f551b2e5fad6ab7d905d60c08d32"
+    },
+    {
+      "path": "sections/10-selection-induced-differentiation.tex",
+      "sha256": "3cd0a7190a247d4a1c3c23df668e368d907dc0a73124f070fe73638228f32abf"
+    },
+    {
+      "path": "sections/11-implications.tex",
+      "sha256": "48628b32b0e2dc86492d53656fd2bb195b53a227d51acd9e911f39417a3b8270"
+    },
+    {
+      "path": "sections/12-limitations.tex",
+      "sha256": "9180fa6966e315e6eb399c9ca8adeeafb2a78fdc8015e839ce521e6a60eeb33c"
+    },
+    {
+      "path": "sections/13-conclusion.tex",
+      "sha256": "5743225df7b04d6187c2e4e25a703c1d26632f09a6d4219ca1700aab207f543b"
+    },
+    {
+      "path": "appendices/a-optimization-certification.tex",
+      "sha256": "b8f7ff5111573666a8cdbe94f472986ef725061ee32cc3528cb3f3bc176e3dcd"
+    },
+    {
+      "path": "appendices/b-experimental-configurations.tex",
+      "sha256": "db60beac11f4a7dc80b6179a1b47a72549ed7b29940077c911ccc2830d93e14c"
+    },
+    {
+      "path": "appendices/c-provenance-and-reproducibility.tex",
+      "sha256": "282debb41f742cc6ce8aad4c8d07117d75df56cfb95f5f116a05ccddcd3169be"
+    },
+    {
+      "path": "references.bib",
+      "sha256": "5875da667ac214ecf2b0f5874a2abf3631f9e5e701391c882dc7d05b768175b0"
+    }
+  ],
+  "source_statistics": {
+    "labels": 89,
+    "reference_occurrences": 40,
+    "citation_keys": 16,
+    "bibliography_entries": 16
+  },
+  "status_counts": {
+    "passed": 38
+  },
+  "records": [
+    {
+      "id": "AR-001",
+      "subject": "Ablation construction count",
+      "actual": 3239,
+      "expected": 3239,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-002",
+      "subject": "Exact ablation matching percentage",
+      "actual": 80.55363321799308,
+      "expected": 80.55,
+      "absolute_tolerance": 0.005,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-003",
+      "subject": "Factorial construction count",
+      "actual": 371,
+      "expected": 371,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-004",
+      "subject": "Factorial embedding inventory",
+      "actual": 371,
+      "expected": 371,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-005",
+      "subject": "Matched construction count",
+      "actual": 2120,
+      "expected": 2120,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-006",
+      "subject": "Matched embedding inventory",
+      "actual": 2120,
+      "expected": 2120,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-007",
+      "subject": "Mean matched source-token budget",
+      "actual": 114.79245283018868,
+      "expected": 114.79,
+      "absolute_tolerance": 0.005,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-008",
+      "subject": "Matched investigative retention",
+      "actual": 22.99145945128864,
+      "expected": 22.99,
+      "absolute_tolerance": 0.005,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-009",
+      "subject": "Matched theoretical retention",
+      "actual": 99.57446808510639,
+      "expected": 99.57,
+      "absolute_tolerance": 0.005,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-010",
+      "subject": "Matched remaining retention",
+      "actual": 20.119712953470682,
+      "expected": 20.12,
+      "absolute_tolerance": 0.005,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-011",
+      "subject": "Uniform construction count",
+      "actual": 1590,
+      "expected": 1590,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-012",
+      "subject": "Uniform logical source tokens",
+      "actual": 108120,
+      "expected": 108120,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-013",
+      "subject": "Uniform embedding inventory",
+      "actual": 1590,
+      "expected": 1590,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-014",
+      "subject": "Uniform investigative retention",
+      "actual": 0.1361952989192049,
+      "expected": 0.136195,
+      "absolute_tolerance": 5e-07,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-015",
+      "subject": "Uniform theoretical retention",
+      "actual": 0.5898527004909984,
+      "expected": 0.589853,
+      "absolute_tolerance": 5e-07,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-016",
+      "subject": "Uniform remaining retention",
+      "actual": 0.1191838354442938,
+      "expected": 0.119184,
+      "absolute_tolerance": 5e-07,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-017",
+      "subject": "Absolute attenuation percentage",
+      "actual": 83.33333333333333,
+      "expected": 83.33,
+      "absolute_tolerance": 0.005,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-018",
+      "subject": "Normalized attenuation percentage",
+      "actual": 70.0,
+      "expected": 70,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-019",
+      "subject": "Joint chronological classifications",
+      "actual": 60,
+      "expected": 60,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-020",
+      "subject": "Uniform diversity increases",
+      "actual": 171,
+      "expected": 171,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-021",
+      "subject": "Uniform diversity decreases",
+      "actual": 9,
+      "expected": 9,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-022",
+      "subject": "Joint diversification and rank loss",
+      "actual": 169,
+      "expected": 169,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-023",
+      "subject": "Joint loss among diversity increases",
+      "actual": 98.83040935672514,
+      "expected": 98.83,
+      "absolute_tolerance": 0.005,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-024",
+      "subject": "Principal optimization inventory",
+      "actual": 1488,
+      "expected": 1488,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-025",
+      "subject": "Recorded digest references",
+      "actual": 229,
+      "expected": 229,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-026",
+      "subject": "Digest reference resolution",
+      "actual": 229,
+      "expected": 229,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-027",
+      "subject": "Resolved digest-reference fraction",
+      "actual": 0.9563318777292577,
+      "expected": 0.95633,
+      "absolute_tolerance": 5e-06,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-028",
+      "subject": "Supplementary digest recovery",
+      "actual": 4,
+      "expected": 4,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-029",
+      "subject": "Remaining distinct digest count",
+      "actual": 1,
+      "expected": 1,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-030",
+      "subject": "Final resolved-reference accounting",
+      "actual": 224,
+      "expected": 224,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-031",
+      "subject": "Final total-reference accounting",
+      "actual": 229,
+      "expected": 229,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-032",
+      "subject": "Final resolved-reference fraction",
+      "actual": 0.9781659388646288,
+      "expected": 0.9781659388646288,
+      "absolute_tolerance": 1e-12,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "AR-033",
+      "subject": "Content-addressed search read errors",
+      "actual": 0,
+      "expected": 0,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "ST-001",
+      "subject": "Duplicate LaTeX labels",
+      "actual": [],
+      "expected": [],
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "ST-002",
+      "subject": "Undefined cross-reference targets",
+      "actual": [],
+      "expected": [],
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "ST-003",
+      "subject": "Undefined bibliography keys",
+      "actual": [],
+      "expected": [],
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "ST-004",
+      "subject": "Principal section count",
+      "actual": 13,
+      "expected": 13,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    },
+    {
+      "id": "ST-005",
+      "subject": "Appendix source count",
+      "actual": 3,
+      "expected": 3,
+      "absolute_tolerance": 0.0,
+      "status": "passed",
+      "evidence": []
+    }
+  ],
+  "limitations": [
+    "Arithmetic inputs are recorded experimental counts.",
+    "Arithmetic consistency is not experimental replication.",
+    "Citation resolution does not verify external metadata.",
+    "Static checks do not establish theorem correctness.",
+    "The remaining digest aliases require resolution."
+  ]
+}

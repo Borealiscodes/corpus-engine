@@ -1,0 +1,1618 @@
+\section{Experimental Configurations and Supplementary Results}
+\label{app:experimental-configurations}
+
+\subsection{Purpose and organization}
+
+This appendix consolidates the construction inventories, counts of numerical
+evaluations, results for individual configurations, and classification
+frequencies underlying the principal experimental findings.
+
+The purpose is not to reproduce every intermediate computational artifact.
+
+Rather, it is to provide a sufficiently detailed numerical account of the
+experimental programme that the scope of each reported regularity can be
+distinguished from the scope of the investigation as a whole.
+
+In particular, manuscript populations, constructed textual variants, unique
+texts, embedding evaluations, transformed representations, optimization
+solves, and derived comparisons are different units of experimental
+accounting.
+
+A single constructed text can contribute to several representational
+geometries.
+
+A single transformed population can be evaluated at several bandwidths.
+
+An existing numerical evaluation can be reused in multiple derived
+comparisons.
+
+Consequently, the number of reported comparisons need not equal the number
+of independently constructed texts, and neither quantity should be
+interpreted as the number of independent statistical observations.
+
+The tables below preserve these distinctions.
+
+\subsection{Preceding-corpus geometry}
+
+The preprocessing transformations were constructed using the preceding
+population associated with the cutoff of 29 August 2026.
+
+The training population contained 863 manuscripts.
+
+The resulting transformations were applied to a larger population of 1425
+manuscripts without subsequent refitting.
+
+The original and centred representations retain 768 dimensions.
+
+The projected representation retains 200 principal components.
+
+The recorded explained variance ratio
+of the principal-component transformation
+is
+\[
+0.964350785290351.
+\]
+
+This value describes the variance retained by the fitted projection.
+
+It does not establish that every relational property of the original
+representation is preserved to the same proportion.
+
+\begin{table}[htbp]
+\centering
+\caption{Preceding-corpus preprocessing inventory.}
+\label{tab:supp-preprocessing}
+\begin{tabular}{lr}
+\toprule
+Quantity & Value \\
+\midrule
+Training population & 863 \\
+Transformed population & 1425 \\
+Original dimensions & 768 \\
+Centred dimensions & 768 \\
+Projected dimensions & 200 \\
+Explained variance ratio & 0.964351 \\
+Post-cutoff refitting & No \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The distinction between the training population and the transformed
+population is essential to the chronological design.
+
+The latter population is not an additional preprocessing training set.
+
+It is the population to which the previously fitted transformations were
+applied.
+
+\subsection{Preceding and retrospective transformations}
+
+The preprocessing audit also compares the geometry obtained from
+preceding-corpus transformations with the geometry obtained from
+retrospective transformations.
+
+Let \(m_{\mathrm{pre}}\) denote the
+recorded preceding median dissimilarity
+under the preceding-corpus transformation,
+and let \(m_{\mathrm{ret}}\) denote
+the corresponding median under the
+retrospective transformation.
+
+Table~\ref{tab:supp-preceding-medians}
+reports these values together with
+the recorded absolute changes in
+pairwise dissimilarities.
+
+\begin{table}[htbp]
+\centering
+\caption{Preceding and retrospective
+representational geometries.}
+\label{tab:supp-preceding-medians}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Representation &
+\(m_{\mathrm{pre}}\) &
+\(m_{\mathrm{ret}}\) &
+Mean change &
+Max. change \\
+\midrule
+R1 & 0.166450 & 0.166450 & 0.000000 & 0.000000 \\
+R2 & 1.015932 & 0.979152 & 0.064049 & 0.297725 \\
+R3 & 1.016628 & 0.977884 & 0.068883 & 0.312478 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The original representation is unchanged by the distinction between
+preceding and retrospective preprocessing.
+
+The centred and projected representations are not.
+
+This observation establishes that the choice of preprocessing population has
+measurable consequences for the resulting geometry.
+
+It also motivates the decision to freeze the preprocessing transformations
+before constructing the subsequent programme comparisons.
+
+Otherwise, a change attributed to a textual intervention could be confounded
+with a change in the coordinate transformation used to evaluate it.
+
+\subsection{Bandwidth inventory}
+
+The general preceding-geometry experiment
+records four relative bandwidth scales:
+\[
+0.01,\qquad
+0.1,\qquad
+10^{-1/2},\qquad
+1.
+\]
+
+The programme-specific diversity analyses
+use the two intermediate scales,
+\[
+0.1
+\quad\text{and}\quad
+10^{-1/2}.
+\]
+
+These are relative scales rather than common absolute bandwidths across all
+three representations.
+
+The corresponding absolute bandwidth is obtained by multiplying the relative
+scale by the recorded preceding median dissimilarity.
+
+\begin{table}[htbp]
+\centering
+\caption{Absolute bandwidths associated with
+the preceding-corpus transformations.}
+\label{tab:supp-bandwidths}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Representation &
+\(0.01m\) &
+\(0.1m\) &
+\(10^{-1/2}m\) &
+\(m\) \\
+\midrule
+R1 & 0.001664 & 0.016645 & 0.052636 & 0.166450 \\
+R2 & 0.010159 & 0.101593 & 0.321266 & 1.015932 \\
+R3 & 0.010166 & 0.101663 & 0.321486 & 1.016628 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The use of relative bandwidths makes the similarity scale responsive to the
+characteristic dissimilarity of each representation.
+
+It does not make the three representational geometries equivalent.
+
+The resulting diversity values remain conditional upon both the
+representation and the bandwidth.
+
+\subsection{Structural ablation construction inventory}
+
+The initial structural ablation experiment begins with a population of 60
+manuscripts.
+
+The construction registry contains 3239 expected variants and 3239
+successfully constructed variants.
+
+All constructed variants are recorded as unique texts.
+
+No construction matching failures are reported.
+
+The construction stage itself performs no embedding calls.
+
+Embedding evaluation is a separate stage in the experimental dependency
+structure.
+
+\begin{table}[htbp]
+\centering
+\caption{Structural ablation construction counts
+by condition and sampling family.}
+\label{tab:supp-ablation-construction}
+\begin{tabular}{lrrrrr}
+\toprule
+Condition &
+Population &
+Baseline &
+Targeted &
+Contiguous &
+Distributed \\
+\midrule
+S0 & 60 & 60 & 0  & 0   & 0 \\
+S1 & 60 & 0  & 60 & 300 & 300 \\
+S2 & 60 & 0  & 60 & 300 & 300 \\
+S3 & 60 & 0  & 60 & 300 & 300 \\
+S5 & 56 & 0  & 56 & 280 & 280 \\
+T1 & 53 & 0  & 53 & 265 & 265 \\
+\midrule
+Total variants & & 60 & 289 & 1445 & 1445 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The total construction inventory
+can be recovered directly from
+the condition-specific counts:
+\[
+60+3(660)+616+583=3239.
+\]
+
+The populations associated with conditions S5 and T1 are smaller than the
+initial baseline population.
+
+Their results therefore concern their respective eligible populations,
+rather than an unqualified population of 60 manuscripts.
+
+This distinction becomes particularly important when comparing the
+structural ablation results with the subsequent factorial and
+length-controlled experiments, which use the 53-manuscript population.
+
+\subsection{Token matching in the initial ablation}
+
+The initial ablation construction records 2328 exact token matches.
+
+The median matching error is zero, the mean error is approximately 0.197924
+tokens, and the maximum error is two tokens.
+
+The maximum number of matching attempts is 128.
+
+\begin{table}[htbp]
+\centering
+\caption{Token-matching diagnostics for the
+initial structural ablation.}
+\label{tab:supp-ablation-matching}
+\begin{tabular}{lr}
+\toprule
+Diagnostic & Value \\
+\midrule
+Exact matches & 2328 \\
+Median error & 0 \\
+Mean error & 0.197924 \\
+Maximum error & 2 \\
+Maximum matching attempts & 128 \\
+Matching failures & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The initial ablation experiment should therefore be described as closely
+token-matched, rather than universally exactly token-matched.
+
+The subsequent length-control experiments strengthen this aspect of the
+construction.
+
+A small residual token-count difference does not invalidate the initial
+comparison, but it does delimit the strength of the length-control claim
+that can be made from that experiment alone.
+
+\subsection{Structural ablation geometry inventory}
+
+The geometric analysis of the structural ablation uses the three frozen
+representations.
+
+It performs neither new embedding calls nor diversity optimization solves.
+
+Its principal recorded inventories
+are given in
+Table~\ref{tab:supp-ablation-geometry}.
+
+\begin{table}[htbp]
+\centering
+\caption{Structural ablation geometric
+evaluation inventory.}
+\label{tab:supp-ablation-geometry}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Targeted configurations & 15 \\
+Control configurations & 150 \\
+Individual comparisons & 1734 \\
+Control realization comparisons & 8670 \\
+Extraction-medium comparisons & 180 \\
+New embedding calls & 0 \\
+Optimization solves & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The targeted configuration count corresponds to five intervention conditions
+evaluated under three representations.
+
+The control configuration count
+additionally distinguishes two
+sampling families and five seeds:
+\[
+5\cdot3\cdot2\cdot5=150.
+\]
+
+The individual comparison counts are larger because the population-level
+configurations contain manuscript-level comparisons.
+
+These inventories should not be combined into a single undifferentiated
+sample size.
+
+\subsection{Structural ablation diversity classifications}
+
+The diversity analysis records 858 optimization solves, six reused
+population evaluations, 24 records, and 144 derived contrasts.
+
+No uncertified solves or bound violations are reported.
+
+The diversity contrast classifications are organized by intervention
+condition, control family, and contextual population.
+
+Each cell in
+Table~\ref{tab:supp-ablation-signs}
+contains six classifications,
+corresponding to three representations
+and two bandwidth scales.
+
+The entries report the number of positive and negative classifications in
+that order.
+
+\begin{table}[htbp]
+\centering
+\caption{Structural ablation diversity
+contrast classifications.
+Entries are positive/negative counts.}
+\label{tab:supp-ablation-signs}
+\small
+\begin{tabular}{llccc}
+\toprule
+Condition & Family &
+Standalone &
+29 Aug. &
+13 Dec. \\
+\midrule
+S1 & Contiguous  & \(2/4\) & \(2/4\) & \(2/4\) \\
+S1 & Distributed & \(3/3\) & \(3/3\) & \(4/2\) \\
+S3 & Contiguous  & \(6/0\) & \(5/1\) & \(5/1\) \\
+S3 & Distributed & \(6/0\) & \(5/1\) & \(5/1\) \\
+S5 & Contiguous  & \(0/6\) & \(0/6\) & \(2/4\) \\
+S5 & Distributed & \(0/6\) & \(1/5\) & \(3/3\) \\
+T1 & Contiguous  & \(6/0\) & \(6/0\) & \(4/2\) \\
+T1 & Distributed & \(6/0\) & \(6/0\) & \(6/0\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The table records the signs of the contrasts as defined by the structural
+ablation implementation.
+
+It should not be read as a table of the absolute diversity values of the
+corresponding populations.
+
+In particular, the sign of a targeted-versus-control contrast does not by
+itself establish whether the intervention increases or decreases diversity
+relative to the complete baseline.
+
+The absence of unresolved classifications in this table concerns numerical
+resolution of the evaluated contrasts.
+
+It does not establish uniformity of their direction.
+
+Indeed, the coexistence of positive and negative classifications for several
+conditions is part of the evidence that the interventions cannot be
+adequately described by a single undifferentiated response.
+
+Condition S2 participates in the geometric analysis but is not represented
+in this recorded diversity contrast inventory.
+
+The geometric and diversity evaluation inventories are therefore not
+identical.
+
+\subsection{Factorial construction inventory}
+
+The factorial experiment constructs the seven nonempty combinations of the
+investigative, theoretical, and remaining textual components.
+
+For each of the 53 manuscripts,
+the combinations are
+\[
+I,\ T,\ O,\ IT,\ IO,\ TO,\ ITO.
+\]
+
+The resulting logical inventory is
+\[
+53(2^3-1)=371.
+\]
+
+Of these representations, 106 are reused and 265 are newly constructed for
+embedding evaluation.
+
+The reused representations correspond
+to the complete baseline \(ITO\)
+and the theoretical ablation \(IO\).
+
+The construction summary records 53 baseline identity checks and 53
+theoretical-ablation identity checks.
+
+\begin{table}[htbp]
+\centering
+\caption{Factorial representation inventory.}
+\label{tab:supp-factorial-inventory}
+\begin{tabular}{lrrr}
+\toprule
+Combination & Logical & Reused & New \\
+\midrule
+\(I\)   & 53 & 0  & 53 \\
+\(T\)   & 53 & 0  & 53 \\
+\(O\)   & 53 & 0  & 53 \\
+\(IT\)  & 53 & 0  & 53 \\
+\(IO\)  & 53 & 53 & 0 \\
+\(TO\)  & 53 & 0  & 53 \\
+\(ITO\) & 53 & 53 & 0 \\
+\midrule
+Total & 371 & 106 & 265 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The identity checks are significant because the factorial decomposition is
+intended to extend the preceding ablation experiment rather than silently
+replace its baseline constructions.
+
+Reuse preserves this dependency while avoiding unnecessary embedding
+evaluation.
+
+\subsection{Factorial source-token distributions}
+
+The source-token inventories of
+the seven combinations are reported
+in Table~\ref{tab:supp-factorial-tokens}.
+
+\begin{table}[htbp]
+\centering
+\caption{Source-token distributions for the
+53-manuscript factorial population.}
+\label{tab:supp-factorial-tokens}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Combination &
+Minimum &
+Median &
+Mean &
+Maximum &
+Total \\
+\midrule
+\(I\)   & 154 & 525  & 499.28  & 671  & 26462 \\
+\(T\)   & 68  & 111  & 115.28  & 180  & 6110 \\
+\(O\)   & 356 & 589  & 570.55  & 695  & 30239 \\
+\(IT\)  & 334 & 639  & 614.57  & 752  & 32572 \\
+\(IO\)  & 738 & 1092 & 1069.83 & 1304 & 56701 \\
+\(TO\)  & 479 & 686  & 685.83  & 864  & 36349 \\
+\(ITO\) & 871 & 1200 & 1185.11 & 1392 & 62811 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The aggregate source-token counts
+satisfy the expected additive
+identities:
+\[
+\begin{aligned}
+26462+6110 &= 32572,\\
+26462+30239 &= 56701,\\
+6110+30239 &= 36349,\\
+26462+6110+30239 &= 62811.
+\end{aligned}
+\]
+
+These are identities of the source-token accounting.
+
+They do not imply additive representational geometry.
+
+In particular, an additive textual inventory can produce nonadditive
+geometric and diversity responses after embedding and normalization.
+
+The theoretical component
+accounts for approximately
+\[
+\frac{6110}{62811}
+\approx 0.09728
+\]
+of the aggregate complete-programme
+source-token inventory.
+
+This aggregate fraction is distinct from the mean of the individual
+manuscript fractions.
+
+The latter gives equal weight to each manuscript, whereas the former weights
+manuscripts according to their total source-token counts.
+
+\begin{table}[htbp]
+\centering
+\caption{Mean manuscript-level source-token
+fractions for the factorial combinations.}
+\label{tab:supp-factorial-fractions}
+\begin{tabular}{lr}
+\toprule
+Combination & Mean fraction \\
+\midrule
+\(I\)   & 0.419323 \\
+\(T\)   & 0.099105 \\
+\(O\)   & 0.481572 \\
+\(IT\)  & 0.518428 \\
+\(IO\)  & 0.900895 \\
+\(TO\)  & 0.580677 \\
+\(ITO\) & 1.000000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The relative brevity of the theoretical component supplies a plausible
+competing explanation for some of its standalone geometric properties.
+
+The subsequent exact length controls are designed to address this
+explanation more directly.
+
+\subsection{Factorial geometric evaluation inventory}
+
+The factorial geometric analysis records 21 component geometries, 63
+cross-component comparisons, 27 conditional effects, nine factorial
+interactions, and 1113 individual comparisons.
+
+The component geometry count is
+\[
+7\cdot3=21.
+\]
+
+The individual comparison count is
+\[
+53\cdot7\cdot3=1113.
+\]
+
+The maximum recorded discrepancy
+associated with reused representations is
+\[
+2.220446049250313\times10^{-16}.
+\]
+
+This discrepancy is consistent with the scale of ordinary double-precision
+numerical differences.
+
+It should not be interpreted as a nontrivial semantic difference between the
+reused representations.
+
+\begin{table}[htbp]
+\centering
+\caption{Factorial geometric evaluation counts.}
+\label{tab:supp-factorial-geometry}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Logical representations & 371 \\
+Component geometries & 21 \\
+Cross-component comparisons & 63 \\
+Conditional effects & 27 \\
+Factorial interactions & 9 \\
+Individual comparisons & 1113 \\
+New embedding calls & 0 \\
+Optimization solves & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The factorial geometric analysis uses the same preceding-corpus
+preprocessing transformations as the structural ablation.
+
+The transformation is not refitted to the factorial component populations.
+
+This permits differences among the combinations to be evaluated within a
+common representational construction.
+
+\subsection{Factorial diversity evaluation inventory}
+
+The factorial diversity analysis records 90 new optimization solves.
+
+It additionally reuses 36 component evaluations and 12 background
+evaluations.
+
+The reported inventory contains 42 component records, 54 conditional
+records, 162 conditional contextual effects, 54 factorial interactions, 18
+chronological factorial interactions, and 108 conditional allocations.
+
+\begin{table}[htbp]
+\centering
+\caption{Factorial diversity evaluation
+and derived-record inventory.}
+\label{tab:supp-factorial-diversity}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+New optimization solves & 90 \\
+Reused component evaluations & 36 \\
+Reused background evaluations & 12 \\
+Uncertified solves & 0 \\
+Bound violations & 0 \\
+Component records & 42 \\
+Conditional records & 54 \\
+Conditional contextual effects & 162 \\
+Factorial interactions & 54 \\
+Chronological interactions & 18 \\
+Conditional allocations & 108 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The number of component records
+is consistent with seven
+component combinations,
+three representations, and
+two bandwidth scales:
+\[
+7\cdot3\cdot2=42.
+\]
+
+The contextual interaction inventory additionally distinguishes standalone
+evaluation and the two historical backgrounds.
+
+\subsection{Conditional theoretical effects}
+
+The factorial diversity summary
+records the sign of the
+theoretical component's
+conditional contribution when
+added to each of the
+initial subsets
+\[
+I,\qquad O,\qquad IO.
+\]
+
+Each initial subset is evaluated under six representation-bandwidth
+configurations in each of three contexts.
+
+All 54 recorded conditional theoretical effects in this classification
+inventory are negative.
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional theoretical diversity
+effects. Entries report negative classifications
+out of six configurations.}
+\label{tab:supp-theoretical-effects}
+\begin{tabular}{lccc}
+\toprule
+Initial subset &
+Standalone &
+29 Aug. &
+13 Dec. \\
+\midrule
+\(I\)  & \(6/6\) & \(6/6\) & \(6/6\) \\
+\(O\)  & \(6/6\) & \(6/6\) & \(6/6\) \\
+\(IO\) & \(6/6\) & \(6/6\) & \(6/6\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The regularity concerns the conditional effect of introducing the
+theoretical component into the specified textual construction.
+
+It should not be confused with a monotonicity violation of optimized
+diversity under population inclusion.
+
+The textual intervention changes the representations associated with
+existing manuscript identities.
+
+It is not merely the addition of extra population members while preserving
+every existing kernel entry.
+
+Consequently, a negative
+conditional theoretical effect
+is compatible with the
+population-inclusion monotonicity
+established in
+Appendix~\ref{app:optimization-certification}.
+
+\subsection{Factorial interaction classifications}
+
+The three conditional mixed differences exhibit distinct classification
+profiles.
+
+The interaction \(IO\mid T\)
+is negative in every recorded
+configuration and context.
+
+The interaction \(TO\mid I\)
+is positive in every recorded
+configuration and context.
+
+The interaction \(IT\mid O\)
+is positive in five of the
+six configurations and negative
+in the remaining configuration,
+in each context.
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional factorial interaction
+classifications. Entries are positive/negative
+counts.}
+\label{tab:supp-factorial-signs}
+\begin{tabular}{lccc}
+\toprule
+Interaction &
+Standalone &
+29 Aug. &
+13 Dec. \\
+\midrule
+\(IO\mid T\) & \(0/6\) & \(0/6\) & \(0/6\) \\
+\(IT\mid O\) & \(5/1\) & \(5/1\) & \(5/1\) \\
+\(TO\mid I\) & \(6/0\) & \(6/0\) & \(6/0\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The table establishes a stable aggregate sign profile across the three
+evaluated contexts.
+
+The equality of aggregate classification counts does not by itself establish
+that the same individual configuration has the exceptional sign in every
+context.
+
+That stronger statement requires the configuration-level interaction
+records.
+
+The distinction is relevant because an aggregate classification inventory
+can remain unchanged even when individual configurations exchange
+classifications.
+
+\subsection{Chronological factorial differences}
+
+The chronological factorial interaction inventory records 18 comparisons
+between the two historical backgrounds.
+
+\begin{table}[htbp]
+\centering
+\caption{Signs of chronological factorial
+interaction changes.}
+\label{tab:supp-chronological-factorial}
+\begin{tabular}{lrr}
+\toprule
+Interaction & Positive & Negative \\
+\midrule
+\(IO\mid T\) & 6 & 0 \\
+\(IT\mid O\) & 2 & 4 \\
+\(TO\mid I\) & 0 & 6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A positive chronological change in an initially negative interaction can
+indicate a reduction in its magnitude.
+
+A negative chronological change in an initially positive interaction can
+likewise indicate attenuation.
+
+The sign of a chronological difference is therefore not equivalent to the
+sign of the interaction itself.
+
+This distinction motivates the separate treatment of signed effects and
+absolute effect magnitudes in the historical analysis.
+
+\subsection{Exact length-controlled geometry inventory}
+
+The manuscript-specific length-control analysis uses the 53-manuscript
+factorial population and the frozen preceding-corpus transformations.
+
+The standalone geometric
+inventory contains 90
+configurations:
+\[
+3\cdot3\cdot2\cdot5=90,
+\]
+corresponding to three
+textual components,
+three representations,
+two sampling families,
+and five seeds.
+
+The augmentation inventory
+contains 30 configurations:
+\[
+3\cdot2\cdot5=30.
+\]
+
+The chunk-equivalence audit records 2120 matches and zero mismatches.
+
+The maximum recorded discrepancy
+associated with factorial reuse is
+\[
+2.220446049250313\times10^{-16}.
+\]
+
+\begin{table}[htbp]
+\centering
+\caption{Exact length-controlled geometric
+evaluation inventory.}
+\label{tab:supp-length-geometry}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Manuscripts & 53 \\
+Standalone geometries & 90 \\
+Augmentation geometries & 30 \\
+Chunk-count matches & 2120 \\
+Chunk-count mismatches & 0 \\
+New embedding calls in analysis & 0 \\
+Optimization solves in analysis & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The chunk-count equivalence audit addresses a potential difference in the
+number of embedding chunks associated with the matched textual
+constructions.
+
+It does not establish equivalence of chunk boundaries, syntactic continuity,
+or the distribution of information within each chunk.
+
+\subsection{Configuration-specific augmentation effects}
+
+The exact length-controlled augmentation experiment compares the addition of
+the theoretical component with an alternative addition of equally many
+source tokens drawn from the remaining textual component.
+
+The four recorded differential geometric observables concern dispersion
+contraction, global rank recovery, nearest-neighbour recovery, and
+collective displacement coordination.
+
+Table~\ref{tab:supp-augmentation-means}
+reports the mean of each
+observable over the five
+construction seeds.
+
+\begin{table}[htbp]
+\centering
+\caption{Mean differential augmentation
+effects over five construction seeds.}
+\label{tab:supp-augmentation-means}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Rep. & Family &
+Compression &
+Rank &
+Nearest &
+Coordination \\
+\midrule
+R1 & Contig. & 0.034502 & 0.051503 & -0.011321 & 0.281427 \\
+R1 & Distrib. & 0.024366 & 0.046790 & 0.011321 & 0.250293 \\
+R2 & Contig. & 0.048109 & 0.030837 & 0.060377 & 0.300794 \\
+R2 & Distrib. & 0.042361 & 0.047784 & 0.098113 & 0.268571 \\
+R3 & Contig. & 0.051413 & 0.024795 & 0.045283 & 0.354671 \\
+R3 & Distrib. & 0.045854 & 0.042169 & 0.045283 & 0.321993 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The compression column in this table refers to the differential geometric
+dispersion contraction.
+
+It is not the optimized similarity-sensitive diversity contrast reported in
+the subsequent subsection.
+
+The distinction is necessary because dispersion and optimized diversity are
+different geometric functionals.
+
+The rank and coordination columns are positive in every
+configuration-specific mean.
+
+The nearest-neighbour column exhibits a more heterogeneous response.
+
+In particular, the original representation under contiguous sampling has a
+negative mean nearest-neighbour recovery contrast despite positive mean
+global rank recovery.
+
+This is a direct example of the non-equivalence of global and local
+relational preservation.
+
+\subsection{Augmentation sign frequencies}
+
+The configuration means can conceal variation among individual construction
+seeds.
+
+The corresponding sign frequencies are therefore reported separately.
+
+\begin{table}[htbp]
+\centering
+\caption{Differential geometric augmentation
+sign frequencies across 30 configurations.}
+\label{tab:supp-augmentation-signs}
+\begin{tabular}{lrrr}
+\toprule
+Observable & Positive & Negative & Zero \\
+\midrule
+Dispersion contraction & 30 & 0 & 0 \\
+Global rank recovery & 30 & 0 & 0 \\
+Nearest-neighbour recovery & 22 & 4 & 4 \\
+Collective coordination & 30 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All four negative nearest-neighbour recovery contrasts occur in the original
+representation.
+
+All four zero contrasts also occur in that representation.
+
+The centred and projected representations together supply 20 positive
+nearest-neighbour recovery contrasts.
+
+\begin{table}[htbp]
+\centering
+\caption{Nearest-neighbour recovery sign
+frequencies by representation and family.}
+\label{tab:supp-nearest-signs}
+\begin{tabular}{llrrr}
+\toprule
+Representation & Family &
+Positive & Negative & Zero \\
+\midrule
+R1 & Contiguous  & 0 & 3 & 2 \\
+R1 & Distributed & 2 & 1 & 2 \\
+R2 & Contiguous  & 5 & 0 & 0 \\
+R2 & Distributed & 5 & 0 & 0 \\
+R3 & Contiguous  & 5 & 0 & 0 \\
+R3 & Distributed & 5 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These observations delimit the scope of the relational preservation claim.
+
+The global rank recovery regularity is universal over the evaluated
+augmentation configurations.
+
+The local recovery regularity is not.
+
+An adequate description of the experimental result must retain this
+qualification.
+
+\subsection{Exact length-controlled diversity}
+
+The diversity analysis of the length-controlled constructions records 240
+optimization solves.
+
+No optimization evaluations are reused within this recorded solve inventory,
+and no uncertified solves are reported.
+
+The standalone component comparison inventory contains 60 configurations.
+
+The augmentation comparison inventory also contains 60 configurations.
+
+The factor of two relative to the geometric augmentation inventory arises
+from the two diversity bandwidth scales.
+
+All 60 differential compression contrasts are positive.
+
+\begin{table}[htbp]
+\centering
+\caption{Exact length-controlled optimized
+diversity contrast classifications.}
+\label{tab:supp-length-diversity}
+\begin{tabular}{lrr}
+\toprule
+Contrast & Positive & Negative \\
+\midrule
+\(D^*(I)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(I)\) & 12 & 48 \\
+Differential augmentation compression & 60 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The theoretical component has lower optimized diversity than either of the
+other components in every evaluated standalone configuration.
+
+The relative ordering of the investigative and remaining components is not
+universal.
+
+The standalone optimized diversity ordering should also not be identified
+with the ordering of global relational correspondence.
+
+The two quantities describe different properties of the component
+populations.
+
+\subsection{Historical contextual evaluation inventory}
+
+The historical contextual analysis evaluates the length-controlled
+augmentation contrast within two background populations.
+
+It records 120 optimization solves and 120 contextual comparisons.
+
+The chronological comparison inventory contains 60 paired comparisons.
+
+No uncertified solves or bound violations are reported.
+
+The 12 aggregate configurations distinguish three representations, two
+bandwidth scales, and two sampling families.
+
+Each aggregate configuration contains five seed-specific comparisons.
+
+\begin{table}[htbp]
+\centering
+\caption{Historical contextual evaluation
+inventory.}
+\label{tab:supp-context-inventory}
+\begin{tabular}{lr}
+\toprule
+Evaluation category & Count \\
+\midrule
+Optimization solves & 120 \\
+Uncertified solves & 0 \\
+Bound violations & 0 \\
+Contextual comparisons & 120 \\
+Chronological comparisons & 60 \\
+Aggregate configurations & 12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+All 60 contextual compression contrasts are positive in the earlier
+background.
+
+All 60 are also positive in the later background.
+
+Thus, the differential compression regularity persists under both evaluated
+historical contexts.
+
+\subsection{Historical attenuation classifications}
+
+Persistence of the contrast's sign does not imply persistence of its
+magnitude.
+
+The chronological classification inventory distinguishes absolute change
+from change after normalization by complete-programme enrichment.
+
+\begin{table}[htbp]
+\centering
+\caption{Chronological changes in absolute
+and normalized compression contrasts.}
+\label{tab:supp-context-changes}
+\begin{tabular}{lrrr}
+\toprule
+Quantity & Positive & Negative & Unresolved \\
+\midrule
+Absolute contrast & 10 & 50 & 0 \\
+Normalized contrast & 17 & 42 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Absolute attenuation occurs in 50 of the 60 evaluated chronological
+comparisons.
+
+Normalized attenuation occurs in 42.
+
+The normalized contrast increases in 17 comparisons, while one comparison
+remains numerically unresolved.
+
+These correspond to
+descriptive frequencies of
+\[
+\frac{50}{60}
+=
+83.33\%
+\]
+for absolute attenuation
+and
+\[
+\frac{42}{60}
+=
+70\%
+\]
+for normalized attenuation.
+
+The unresolved comparison remains part of the denominator.
+
+It should not be silently excluded when reporting the fraction of all
+evaluated configurations exhibiting normalized attenuation.
+
+Nor should it be reclassified as an exactly zero change.
+
+The numerical certificate establishes that its available interval does not
+resolve the direction of change.
+
+\subsection{Uniform-budget construction inventory}
+
+The uniform-budget experiment imposes a common source-token budget of 68
+tokens on every selected component of every manuscript.
+
+The resulting logical
+construction inventory is
+\[
+53\cdot3\cdot2\cdot5=1590.
+\]
+
+Its total logical
+source-token inventory is
+\[
+1590\cdot68=108120.
+\]
+
+All 1590 constructions are exactly token-matched.
+
+No matching failures are reported.
+
+Ten logical variants reuse existing factorial representations, leaving 1580
+new logical variants.
+
+The construction summary records 1580 new unique texts and zero deduplicated
+new variants.
+
+\begin{table}[htbp]
+\centering
+\caption{Uniform-budget construction inventory.}
+\label{tab:supp-uniform-construction}
+\begin{tabular}{lr}
+\toprule
+Quantity & Value \\
+\midrule
+Manuscripts & 53 \\
+Uniform source-token budget & 68 \\
+Expected variants & 1590 \\
+Constructed variants & 1590 \\
+Exact token matches & 1590 \\
+Matching failures & 0 \\
+Logical source tokens & 108120 \\
+Reused logical variants & 10 \\
+New logical variants & 1580 \\
+New unique texts & 1580 \\
+Repeated selections & 8 \\
+Complete-component selections & 10 \\
+Maximum matching attempts & 256 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The repeated-selection count is distinct from the number of reused logical
+representations.
+
+Likewise, a repeated selection need not be equivalent to a duplicate text in
+the registry.
+
+The recorded diagnostics concern different aspects of the construction
+procedure and should remain separate.
+
+\subsection{Unequal fractional retention}
+
+A uniform absolute source-token budget does not imply uniform fractional
+retention.
+
+Using the aggregate
+factorial component
+inventories, the total
+retained source-token
+count for one
+complete realization
+of a component
+population is
+\[
+53\cdot68=3604.
+\]
+
+The corresponding
+aggregate retention
+fractions are
+\[
+\begin{aligned}
+r_I &= \frac{3604}{26462},\\
+r_T &= \frac{3604}{6110},\\
+r_O &= \frac{3604}{30239}.
+\end{aligned}
+\]
+
+\begin{table}[htbp]
+\centering
+\caption{Aggregate fractional retention under
+the uniform 68-token budget.}
+\label{tab:supp-uniform-retention}
+\begin{tabular}{lrrr}
+\toprule
+Component &
+Original tokens &
+Retained tokens &
+Fraction \\
+\midrule
+\(I\) & 26462 & 3604 & 0.136195 \\
+\(T\) & 6110  & 3604 & 0.589853 \\
+\(O\) & 30239 & 3604 & 0.119184 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The theoretical component retains a substantially larger fraction of its
+original source tokens than either of the other components.
+
+Nevertheless, the uniform-budget analysis continues to identify it as the
+component with the lowest global rank correspondence.
+
+This observation qualifies an explanation based solely on the fraction of
+source tokens retained.
+
+It does not establish that source-token fraction is irrelevant to
+representational preservation.
+
+Rather, it demonstrates that fractional retention alone is insufficient to
+account for the observed ordering in this experiment.
+
+\subsection{Uniform-budget geometric evaluation}
+
+The uniform-budget analysis records 90 standalone geometries and 1590
+chunk-count matches.
+
+It uses the same frozen preprocessing transformations as the preceding
+experiments.
+
+The recorded global
+rank orderings are
+given in
+Table~\ref{tab:supp-uniform-rank}.
+
+\begin{table}[htbp]
+\centering
+\caption{Global rank correspondence orderings
+under the uniform source-token budget.}
+\label{tab:supp-uniform-rank}
+\begin{tabular}{lr}
+\toprule
+Ordering & Count \\
+\midrule
+\(O>I>T\) & 27 \\
+\(I>O>T\) & 3 \\
+\midrule
+Total & 30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The theoretical component has the lowest global rank correspondence in all
+30 evaluated configurations.
+
+The investigative and remaining components exchange their relative ordering
+in three configurations.
+
+The persistence of the theoretical component's lower standalone rank
+correspondence is therefore stronger than the persistence of the complete
+three-component ordering.
+
+\subsection{Uniform-budget optimized diversity}
+
+The uniform-budget diversity analysis records 180 new optimization solves.
+
+No optimization evaluations are reused within this inventory.
+
+No uncertified solves are reported.
+
+The logical
+diversity evaluation
+count is
+\[
+3\cdot3\cdot2\cdot2\cdot5=180,
+\]
+corresponding to
+three components,
+three representations,
+two bandwidth scales,
+two sampling families,
+and five seeds.
+
+\begin{table}[htbp]
+\centering
+\caption{Uniform-budget standalone diversity
+contrast classifications.}
+\label{tab:supp-uniform-diversity}
+\begin{tabular}{lrr}
+\toprule
+Contrast & Positive & Negative \\
+\midrule
+\(D^*(I)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(T)\) & 60 & 0 \\
+\(D^*(O)-D^*(I)\) & 10 & 50 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The theoretical component remains the least diverse of the three components
+in every evaluated configuration.
+
+The ordering between the investigative and remaining components is more
+variable.
+
+The relative standalone diversity regularity therefore survives the
+transition from manuscript-specific length matching to the more restrictive
+uniform source-token budget.
+
+\subsection{Paired budget-response classifications}
+
+The uniform-budget analysis also compares the resulting component
+populations against their manuscript-specific length-controlled
+counterparts.
+
+These paired comparisons concern the response to a change in the sampling
+budget regime.
+
+They do not assume that the uniform-budget text is a nested deletion of the
+corresponding manuscript-specific text.
+
+\begin{table}[htbp]
+\centering
+\caption{Optimized diversity changes between
+the manuscript-specific and uniform-budget
+regimes.}
+\label{tab:supp-budget-response}
+\begin{tabular}{lrrr}
+\toprule
+Component &
+Increase &
+Decrease &
+Total \\
+\midrule
+\(I\) & 58 & 2 & 60 \\
+\(T\) & 60 & 0 & 60 \\
+\(O\) & 53 & 7 & 60 \\
+\midrule
+Total & 171 & 9 & 180 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The direction of the diversity response is predominantly positive.
+
+The more restrictive uniform-budget regime produces greater optimized
+diversity in 171 of the 180 paired comparisons.
+
+This is a
+descriptive frequency
+of
+\[
+\frac{171}{180}=0.95.
+\]
+
+A smaller source-token budget can therefore be associated with greater
+optimized diversity.
+
+The result is not paradoxical once textual quantity and representational
+diversity are recognized as different quantities.
+
+\subsection{Diversification through relational impoverishment}
+
+The paired budget-response analysis additionally records the conjunction of
+increased optimized diversity and decreased global rank correspondence.
+
+\begin{table}[htbp]
+\centering
+\caption{Joint diversification and global
+rank-loss classifications.}
+\label{tab:supp-joint-budget-response}
+\begin{tabular}{lrrr}
+\toprule
+Component &
+Diversity increase &
+Increase with rank loss &
+Total \\
+\midrule
+\(I\) & 58 & 56 & 60 \\
+\(T\) & 60 & 60 & 60 \\
+\(O\) & 53 & 53 & 60 \\
+\midrule
+Total & 171 & 169 & 180 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The conjunction
+occurs in
+169 of the
+180 paired
+comparisons:
+\[
+\frac{169}{180}
+\approx 0.93889.
+\]
+
+Conditional upon
+an observed diversity
+increase, its
+frequency is
+\[
+\frac{169}{171}
+\approx 0.98830.
+\]
+
+Thus, almost every observed increase in optimized diversity is accompanied
+by diminished global rank correspondence.
+
+For the theoretical component, the conjunction occurs in every evaluated
+configuration.
+
+These results do not establish that every increase in optimized diversity
+must arise through relational impoverishment.
+
+They establish that such a response is both possible and recurrent within
+the evaluated budget intervention.
+
+The empirical conjunction supplies a direct reason not to identify optimized
+diversity with relational integrity.
+
+\subsection{Cross-regime comparison of component orderings}
+
+The two length-control regimes exhibit the same strict standalone diversity
+ordering of the theoretical component relative to the other two components.
+
+The relative ordering of the investigative and remaining components remains
+configuration-dependent.
+
+\begin{table}[htbp]
+\centering
+\caption{Standalone diversity contrast
+classifications across the two length-control
+regimes. Entries are positive/negative counts.}
+\label{tab:supp-cross-budget}
+\begin{tabular}{lcc}
+\toprule
+Contrast &
+Manuscript-specific &
+Uniform \\
+\midrule
+\(D^*(I)-D^*(T)\) & \(60/0\) & \(60/0\) \\
+\(D^*(O)-D^*(T)\) & \(60/0\) & \(60/0\) \\
+\(D^*(O)-D^*(I)\) & \(12/48\) & \(10/50\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The preservation of the aggregate classification profile does not imply
+preservation of the absolute diversity values.
+
+Indeed, the paired budget-response inventory demonstrates that the absolute
+values change in almost every configuration.
+
+A relative ordering can remain stable while the quantities being ordered
+undergo substantial changes.
+
+This is another reason to distinguish sign persistence from magnitude
+persistence.
+
+\subsection{Consolidated optimization inventory}
+
+Table~\ref{tab:supp-total-solves}
+consolidates the
+reported optimization
+solve counts
+for the five
+principal programme
+diversity analyses.
+
+\begin{table}[htbp]
+\centering
+\caption{Consolidated optimization inventory
+for the principal programme analyses.}
+\label{tab:supp-total-solves}
+\begin{tabular}{lrr}
+\toprule
+Experimental stage &
+Solves &
+Uncertified \\
+\midrule
+Structural ablation & 858 & 0 \\
+Factorial decomposition & 90 & 0 \\
+Exact length control & 240 & 0 \\
+Historical contextual analysis & 120 & 0 \\
+Uniform-budget sensitivity & 180 & 0 \\
+\midrule
+Total & 1488 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The consolidated inventory contains 1488 reported optimization solves.
+
+Every solve in this inventory satisfies the recorded numerical certification
+criterion.
+
+The total excludes reused evaluations and optimization work performed by
+prerequisite experiments outside the five listed stages.
+
+It is therefore a consolidated programme-stage inventory rather than a
+complete accounting of all computational work associated with the corpus.
+
+The absence of uncertified primary solves does not imply that every derived
+contrast is numerically resolved.
+
+As the historical normalization example demonstrates, uncertainty can remain
+after interval propagation even when the primary diversity evaluations are
+individually certified.
+
+\subsection{Configuration counts and evidential scope}
+
+The experimental programme repeatedly evaluates the same focal manuscript
+population under different textual constructions, representational
+transformations, bandwidths, sampling families, and construction seeds.
+
+These evaluations provide evidence of robustness across specified
+experimental choices.
+
+They do not supply independent replications in the ordinary statistical
+sense.
+
+The three representations are derived from related embedding vectors.
+
+The two bandwidths evaluate the same underlying populations at different
+similarity scales.
+
+The construction seeds produce alternative samples from the same source
+manuscripts.
+
+The historical backgrounds are nested rather than independently sampled.
+
+Consequently,
+classification counts
+such as
+\(60/60\),
+\(169/180\),
+and \(120/120\)
+must be interpreted
+as frequencies
+within the
+specified experimental
+configuration inventory.
+
+They are not binomial estimates based on independent draws from an
+unspecified population of possible scientific programmes.
+
+The evidential strength of the investigation arises from the conjunction of
+controlled comparisons, persistent directional regularities, explicitly
+recorded exceptions, numerical certification, and complementary experimental
+constructions.
+
+It does not arise from treating every derived evaluation as an independent
+statistical observation.
+
+\subsection{Summary of supplementary findings}
+
+The supplementary inventories establish several distinct forms of
+experimental regularity.
+
+The factorial construction demonstrates that additive source-token
+accounting does not entail additive representational effects.
+
+The exact length-controlled augmentation experiment establishes a persistent
+differential compression advantage together with global relational recovery
+and collective displacement coordination.
+
+The local nearest-neighbour response supplies an important qualification to
+this regularity.
+
+The historical contextual experiment establishes persistence of the
+compression contrast's sign without universal persistence of its magnitude.
+
+The uniform-budget experiment establishes that greater optimized diversity
+can coexist systematically with diminished correspondence to the complete
+programme.
+
+Taken together, these results support a distinction between the organization
+of a representational population and the preservation of its relational
+structure.
+
+The numerical inventories also establish the limits of that conclusion.
+
+They concern a specified corpus, specified textual decompositions, specified
+embedding representations, and a specified family of experimental
+interventions.
+
+Their broader significance lies in the demonstrated insufficiency of an
+unqualified diversity objective, rather than in a claim that every
+representational system must exhibit the same quantitative response.

@@ -1,0 +1,576 @@
+\section{Factorial Component Decomposition}
+\label{sec:factorial}
+
+\subsection{Constructive rather than subtractive analysis}
+
+The preceding experiment investigates the consequences of removing
+designated structural components from complete manuscripts.
+
+A limitation of this approach is that a component's contribution is
+evaluated against only one principal background: the remainder of the
+complete manuscript.
+
+If representational contributions are nonadditive, the effect of removing a
+component from a complete representation need not equal its effect when
+added to a partial representation.
+
+The constructive experiment, designated E8b, addresses this limitation by
+evaluating every nonempty combination of three disjoint structural
+components.
+
+\subsection{The component partition}
+
+For each manuscript \(i\), let
+\[
+I_i
+\]
+denote the individual investigative sections,
+including their headings and bodies.
+
+Let
+\[
+T_i
+\]
+denote the explicitly designated theoretical
+framing section, including its heading and body.
+
+Let
+\[
+O_i
+\]
+denote the remaining textual material.
+
+The latter includes the manuscript title, abstract, introduction, objections
+where present, and conclusion.
+
+The partition is disjoint at the level of extracted textual components.
+
+The complete manuscript is reconstructed by retaining all three components
+in their original textual order.
+
+We write
+\[
+F_i=I_i\cup T_i\cup O_i
+\]
+as a notation for component membership.
+
+The union notation does not imply that the text is rendered in an arbitrary
+order.
+
+Nor does it imply that embedding the combined text is equivalent to adding
+the embeddings of its individual components.
+
+Let \(\mathcal{E}\) denote the common embedding
+pipeline. In general,
+\[
+\mathcal{E}(I_i\cup T_i)
+\neq
+\mathcal{E}(I_i)+\mathcal{E}(T_i).
+\]
+
+The combined representations are therefore constructed textually and
+subsequently embedded.
+
+\subsection{Complete nonempty factorial design}
+
+The component combinations are
+\[
+\mathcal{S}
+=
+\{I,T,O,IT,IO,TO,ITO\}.
+\]
+
+For every \(S\in\mathcal{S}\), the corresponding
+population contains the representation of
+that component combination for each of the
+fifty-three eligible manuscripts.
+
+The experiment consequently contains
+\[
+53(2^3-1)=371
+\]
+logical manuscript representations.
+
+Of these, 106 reuse existing embeddings through exact textual identity, and
+265 require new embeddings.
+
+The reused representations correspond to the complete manuscript and the
+representation obtained by removing the theoretical component.
+
+All three geometric transformations remain frozen.
+
+The geometric analysis produces twenty-one component geometries, sixty-three
+cross-component comparisons, twenty-seven conditional component effects,
+nine conditional factorial interactions, and 1113 individual comparisons.
+
+The maximum discrepancy in the reconstruction
+of reused geometric representations is
+approximately
+\[
+2.22\times10^{-16}.
+\]
+
+\subsection{Standalone component geometry}
+
+The standalone components differ substantially in their geometric
+dispersion.
+
+Table~\ref{tab:factorial-dispersion} reports
+mean pairwise cosine dissimilarity for
+all seven component combinations.
+
+\begin{table}[htbp]
+\centering
+\caption{Mean pairwise dispersion of factorial populations.}
+\label{tab:factorial-dispersion}
+\begin{tabular}{lrrr}
+\toprule
+Component & R1 & R2 & R3\\
+\midrule
+\(I\)   & 0.232784 & 0.573404 & 0.514289\\
+\(T\)   & 0.157739 & 0.376664 & 0.314233\\
+\(O\)   & 0.233713 & 0.549262 & 0.490706\\
+\(IT\)  & 0.193611 & 0.511782 & 0.451127\\
+\(IO\)  & 0.217224 & 0.538192 & 0.479747\\
+\(TO\)  & 0.212535 & 0.522919 & 0.463424\\
+\(ITO\) & 0.200270 & 0.513083 & 0.453594\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The theoretical component exhibits the lowest standalone mean pairwise
+dispersion in all three representations.
+
+This observation is consistent with the recurrent theoretical organization
+of the manuscript programme.
+
+However, it does not establish whether the theoretical component is
+informationally redundant.
+
+A component can exhibit low standalone differentiation while supplying
+relationships that become consequential when combined with other material.
+
+\subsection{Standalone relational sufficiency}
+
+The complete manuscript population provides the reference for relational
+correspondence.
+
+Table~\ref{tab:factorial-ranks} reports
+global relational rank sufficiency.
+
+\begin{table}[htbp]
+\centering
+\caption{Relational rank sufficiency relative to complete
+manuscript geometry.}
+\label{tab:factorial-ranks}
+\begin{tabular}{lrrr}
+\toprule
+Component & R1 & R2 & R3\\
+\midrule
+\(I\)   & 0.670886 & 0.752551 & 0.754949\\
+\(T\)   & 0.488751 & 0.465724 & 0.462467\\
+\(O\)   & 0.850863 & 0.891162 & 0.892414\\
+\(IT\)  & 0.814887 & 0.858458 & 0.855584\\
+\(IO\)  & 0.923444 & 0.946104 & 0.946804\\
+\(TO\)  & 0.854217 & 0.899285 & 0.901663\\
+\(ITO\) & 1.000000 & 1.000000 & 1.000000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The standalone relational hierarchy is
+\[
+\rho_F(O)>\rho_F(I)>\rho_F(T)
+\]
+in every geometric representation.
+
+The remaining component \(O\) also exceeds
+the combined investigative-theoretical
+representation \(IT\).
+
+This is noteworthy because \(O\) is not
+a single argumentative section. It is
+distributed across the manuscript's title,
+abstract, introduction, objections, and
+conclusion.
+
+These components may collectively function as distributed condensations of
+the manuscript's argumentative organization.
+
+The interpretation remains provisional. The experiment does not establish
+whether the observed sufficiency is attributable to summarization,
+rhetorical placement, component length, lexical overlap, or some combination
+of these properties.
+
+\subsection{Conditional theoretical compression}
+
+For a component \(A\) and an existing
+component combination \(S\), define
+the conditional dispersion contraction
+\[
+C_A(S)
+=
+\Disp(S)-\Disp(SA),
+\]
+where \(A\notin S\).
+
+Positive values indicate contraction
+following the addition of \(A\).
+
+For the theoretical component, the
+eligible nonempty backgrounds are
+\[
+S\in\{I,O,IO\}.
+\]
+
+All nine representation-background
+comparisons satisfy
+\[
+C_T(S)>0.
+\]
+
+Moreover, the complete conditional
+ordering is
+\[
+C_T(I)>C_T(O)>C_T(IO)>0
+\]
+in every geometric representation.
+
+The theoretical component therefore has its greatest marginal geometric
+compressive effect when added to the investigations alone.
+
+This dependence upon the existing component combination is incompatible with
+an account in which the theoretical component contributes a fixed additive
+amount of dispersion independently of its representational context.
+
+\subsection{Compression accompanied by relational recovery}
+
+Consider the intervention
+\[
+I\longmapsto IT.
+\]
+
+The preceding dispersion results establish
+that
+\[
+\Disp(IT)<\Disp(I)
+\]
+in all three geometric representations.
+
+At the same time,
+\[
+\rho_F(IT)>\rho_F(I).
+\]
+
+Table~\ref{tab:initial-compression}
+reports the magnitude of these responses.
+
+\begin{table}[htbp]
+\centering
+\caption{Geometric compression and relational recovery
+under theoretical augmentation of investigations.}
+\label{tab:initial-compression}
+\begin{tabular}{lrr}
+\toprule
+Representation & Dispersion reduction (\%)
+& Rank recovery\\
+\midrule
+R1 & 16.83 & 0.144000\\
+R2 & 10.75 & 0.105907\\
+R3 & 12.28 & 0.100635\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The addition of theoretical material therefore contracts the population
+while improving its relational correspondence with the complete manuscripts.
+
+This is an empirical instance of relationally preservative compression with
+respect to ordinary geometric dispersion.
+
+The intervention adds textual material rather than removing it.
+
+Geometric compression must therefore be distinguished from textual
+compression.
+
+The observed contraction concerns the differentiation of the embedded
+population, not the length of the underlying manuscripts.
+
+\subsection{Global and local recovery}
+
+Relational recovery is not uniform across all relational observables.
+
+Adding theoretical material to the
+remaining component,
+\[
+O\longmapsto TO,
+\]
+improves global relational rank
+correspondence in all three geometric
+representations.
+
+Nevertheless, nearest-neighbour correspondence decreases in all three.
+
+The global ordering of pairwise dissimilarities can therefore improve while
+the immediate relational neighbourhoods of individual manuscripts become
+less faithful to the reference.
+
+This result motivates the retention of both global and local preservation
+criteria.
+
+A scalar global correlation cannot fully characterize the consequences of a
+representational intervention.
+
+\subsection{Conditional nonadditivity}
+
+Let \(f(S)\) denote any scalar observable
+evaluated on the population associated
+with component combination \(S\).
+
+For two distinct components \(A\) and
+\(C\), and a fixed nonempty background
+\(B\) containing neither, define the
+conditional interaction
+\[
+J_{AC\mid B}
+=
+f(ABC)-f(AB)-f(BC)+f(B).
+\]
+
+This is a discrete mixed difference.
+
+It measures the extent to which the marginal contribution of one component
+changes when the other component is already present.
+
+Indeed,
+\[
+\begin{aligned}
+J_{AC\mid B}
+&=
+\bigl[f(ABC)-f(BC)\bigr]\\
+&\quad-
+\bigl[f(AB)-f(B)\bigr].
+\end{aligned}
+\]
+
+Thus \(J_{AC\mid B}=0\) if and only if
+the two conditional marginal contributions
+of \(A\) are equal.
+
+The factorial interaction is symmetric:
+\[
+J_{AC\mid B}=J_{CA\mid B}.
+\]
+
+The geometric experiment evaluates
+three conditional interactions:
+\[
+J_{IT\mid O},
+\qquad
+J_{IO\mid T},
+\qquad
+J_{TO\mid I}.
+\]
+
+Their sign signatures are invariant across the three geometric
+representations.
+
+\begin{table}[htbp]
+\centering
+\caption{Conditional factorial interaction signs.}
+\label{tab:factorial-signs}
+\begin{tabular}{lccc}
+\toprule
+Interaction & Dispersion & Rank & Neighbours\\
+\midrule
+\(IT\mid O\) & \(+\) & \(+\) & \(+\)\\
+\(IO\mid T\) & \(-\) & \(-\) & \(+\)\\
+\(TO\mid I\) & \(+\) & \(-\) & \(+\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The interactions demonstrate that conditional contributions depend both upon
+component combination and upon the observable being evaluated.
+
+A component can interact positively with another component under one
+observable and negatively under another.
+
+Consequently, there is no unique observable-independent scalar notion of
+component complementarity.
+
+\subsection{Construction-order attribution}
+
+Conditional nonadditivity creates an attribution problem.
+
+Suppose the representation is constructed
+from background \(B\) by adding
+components \(A\) and \(C\).
+
+The marginal contribution attributed
+to \(A\) depends upon whether it is
+added before or after \(C\).
+
+Define
+\[
+a_0=f(AB)-f(B)
+\]
+and
+\[
+a_1=f(ABC)-f(BC).
+\]
+
+The difference between these two
+attributions is
+\[
+a_1-a_0=J_{AC\mid B}.
+\]
+
+\begin{proposition}[Construction-order attribution width]
+The width of the interval hull of
+the two possible marginal attributions
+to component \(A\) is
+\[
+W_{A\mid B}=|J_{AC\mid B}|.
+\]
+
+The corresponding width for component
+\(C\) is identical.
+\end{proposition}
+
+\begin{proof}
+For component \(A\), the width is
+\[
+|a_1-a_0|=|J_{AC\mid B}|.
+\]
+
+For component \(C\), the two possible
+marginal contributions are
+\[
+c_0=f(BC)-f(B)
+\]
+and
+\[
+c_1=f(ABC)-f(AB).
+\]
+
+Their difference is likewise
+\[
+c_1-c_0=J_{AC\mid B}.
+\]
+\end{proof}
+
+The interval hull summarizes the two construction orders. It does not imply
+that every intermediate value is attained by an actual construction order.
+
+An order-averaged allocation is
+\[
+\phi_{A\mid B}
+=
+\frac12(a_0+a_1),
+\]
+with an analogous expression for
+component \(C\).
+
+These allocations satisfy
+\[
+\phi_{A\mid B}+\phi_{C\mid B}
+=
+f(ABC)-f(B).
+\]
+
+The symmetric allocation provides a consistent accounting convention for the
+total conditional change.
+
+It does not identify a unique causal contribution of either component.
+
+\subsection{Optimized factorial diversity}
+
+The geometric factorial analysis is
+extended to optimized similarity-sensitive
+diversity using the frozen bandwidths
+defined in Section~\ref{sec:corpus}.
+
+The additional analysis requires ninety optimization solves, all of which
+satisfy the numerical certification criterion.
+
+Thirty-six component evaluations and twelve background evaluations are
+reused.
+
+For optimized diversity, define the
+conditional theoretical effect by
+\[
+\Delta_T^D(S)
+=
+D_h^*(ST)-D_h^*(S).
+\]
+
+The theoretical component is evaluated
+against the three nonempty backgrounds
+\(I\), \(O\), and \(IO\), in three
+geometric representations and at two
+relative bandwidths.
+
+The comparison is performed both for the standalone programme and for the
+two historical corpus contexts.
+
+All fifty-four conditional theoretical effects are certified negative.
+
+The theoretical organizing effect therefore persists under optimization of
+the population weights.
+
+It is not restricted to contraction of the uniformly averaged pairwise
+dissimilarity.
+
+The finer ordering of the optimized compression magnitudes is not identical
+to the ordinary dispersion hierarchy.
+
+Across the eighteen representation,
+bandwidth, and population-context
+configurations, the compression
+ordering is
+\[
+I>O>IO
+\]
+in fifteen configurations, and
+\[
+I>IO>O
+\]
+in three.
+
+The latter ordering occurs in the original embedding representation at the
+narrower relative bandwidth.
+
+The greatest marginal theoretical compression nevertheless occurs
+conditional upon the investigations alone in every configuration.
+
+\subsection{The unresolved length confound}
+
+The factorial experiment establishes that theoretical augmentation can
+simultaneously contract representational geometry and improve relational
+correspondence.
+
+It also establishes that conditional component contributions are
+nonadditive.
+
+However, the component populations differ in textual length.
+
+The theoretical sections are substantially shorter than the investigative
+and remaining components.
+
+Furthermore, adding any relevant material to a partial manuscript may
+improve its correspondence with the complete manuscript.
+
+The observed recovery under
+\(I\longmapsto IT\) therefore does not
+by itself establish that theoretical
+material provides greater recovery
+than an equally long addition of
+other material.
+
+The distinction between ordinary augmentation and specifically
+organizational augmentation requires a stronger control.
+
+The following experiment introduces exact manuscript-specific token matching
+and directly compares theoretical augmentation with equally long alternative
+augmentation.

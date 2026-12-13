@@ -1,0 +1,1671 @@
+\section{Numerical Optimization Certification}
+\label{app:optimization-certification}
+
+The optimization procedure documented in this appendix combines
+projected-gradient minimization with an a posteriori optimality certificate
+derived from the convex first-order lower bound.
+
+Efficient projection onto simplex-related constraint sets
+belongs to an established literature on constrained
+optimization \citep{duchi2008efficient}. The gap certificate
+used here is the simplex specialization of the
+Frank--Wolfe duality gap, whose role in convex optimization
+and convergence certification is developed by
+\citet{jaggi2013revisiting}.
+
+The use of a Frank--Wolfe gap does not imply that the principal experimental
+solver implements Frank--Wolfe iterations. The iterative minimization
+procedure and the subsequent optimality certificate are distinct components
+of the numerical methodology.
+
+The purpose of the following derivations is to specialize these established
+techniques to the reciprocal minimum-energy diversity functional and to
+establish how optimization uncertainty propagates through the experimental
+contrasts.
+
+
+\subsection{Purpose and scope}
+
+The experimental programme evaluates optimized similarity-sensitive
+diversity through a sequence of simplex-constrained quadratic optimization
+problems.
+
+The numerical evaluation of these problems must be distinguished from the
+interpretation of the resulting diversity values.
+
+In particular, three questions arise: whether a feasible candidate has been
+constructed, whether its objective value is sufficiently close to the global
+optimum, and whether the resulting numerical bounds resolve the sign of a
+derived experimental contrast.
+
+These questions are related but not equivalent.
+
+The optimization algorithm constructs candidate probability vectors. An
+independently evaluated first-order certificate bounds their optimality
+error. Interval propagation subsequently determines whether the uncertainty
+remaining in individual evaluations permits a comparative claim to be
+resolved.
+
+This appendix develops the mathematical basis of these operations and
+describes their implementation in the experimental software.
+
+\subsection{Kernel construction and convexity}
+
+Let \(x_1,\ldots,x_n\) be normalized
+representational vectors satisfying
+\[
+\|x_i\|_2=1.
+\]
+
+For a positive bandwidth \(h\), define
+\[
+Z_{ij}^{(h)}
+=
+\exp\left(
+-\frac{1-x_i^\top x_j}{h}
+\right).
+\]
+
+Since
+\[
+\|x_i-x_j\|_2^2
+=
+2(1-x_i^\top x_j),
+\]
+the kernel can equivalently be expressed as
+\[
+Z_{ij}^{(h)}
+=
+\exp\left(
+-\frac{\|x_i-x_j\|_2^2}{2h}
+\right).
+\]
+
+This is a Gaussian similarity kernel.
+
+Its positive semidefiniteness in exact
+arithmetic can also be established directly
+from the expansion
+\[
+Z_{ij}^{(h)}
+=
+e^{-1/h}
+\sum_{k=0}^{\infty}
+\frac{(x_i^\top x_j)^k}{k!h^k}.
+\]
+
+For every nonnegative integer \(k\), the
+matrix with entries
+\[
+(x_i^\top x_j)^k
+\]
+is a Gram matrix associated with tensor-power
+features.
+
+Each such matrix is positive semidefinite. The coefficients in the expansion
+are nonnegative, and the series converges entrywise.
+
+Consequently,
+\[
+Z^{(h)}\succeq 0.
+\]
+
+The kernel also satisfies
+\[
+Z_{ii}^{(h)}=1,
+\qquad
+0<Z_{ij}^{(h)}\leq 1.
+\]
+
+These properties supply the assumptions required by the minimum-energy
+formulation and its analytical lower bounds.
+
+The numerical implementation normalizes
+vectors in double precision, clips their
+computed inner products to the interval
+\([-1,1]\), exponentiates the resulting
+cosine dissimilarities, symmetrizes the
+kernel, and explicitly restores the unit
+diagonal.
+
+These operations suppress several ordinary floating-point inconsistencies.
+
+They do not constitute a formally verified construction of an exact Gaussian
+Gram matrix. In particular, the positive semidefiniteness argument concerns
+the ideal kernel, while the implemented matrix is its finite-precision
+approximation.
+
+\subsection{Convex minimum-energy formulation}
+
+For the remainder of this appendix,
+write \(Z=Z^{(h)}\).
+
+Define the probability simplex
+\[
+\Simplex
+=
+\left\{
+p\in\R^n:
+p_i\geq 0,\ 
+\sum_{i=1}^{n}p_i=1
+\right\}.
+\]
+
+The energy of a feasible probability
+vector is
+\[
+E(p)=p^\top Zp.
+\]
+
+The optimized energy is
+\[
+\Emin
+=
+\min_{p\in\Simplex}E(p),
+\]
+and optimized diversity is
+\[
+\Dopt=\frac{1}{\Emin}.
+\]
+
+The simplex is compact and nonempty, and the energy is continuous.
+
+An energy minimizer therefore exists.
+
+Furthermore,
+\[
+\nabla E(p)=2Zp,
+\qquad
+\nabla^2 E(p)=2Z.
+\]
+
+Positive semidefiniteness of \(Z\)
+establishes convexity of the energy.
+
+Strict convexity is not required for the numerical certification argument.
+
+The optimized energy can be uniquely defined even when several probability
+vectors attain the same minimum.
+
+The distinction between uniqueness of the objective value and uniqueness of
+the optimizing weights is important when interpreting support statistics.
+
+A numerically certified diversity value does not by itself establish that
+the reported probability vector is the unique optimal allocation.
+
+\subsection{Universal energy and diversity bounds}
+
+The nonnegative entries and unit diagonal of the kernel supply a lower bound
+independent of the optimization algorithm.
+
+\begin{lemma}
+\label{lem:universal-energy-bound}
+For every \(p\in\Simplex\),
+\[
+\frac1n\leq E(p)\leq 1.
+\]
+Consequently,
+\[
+1\leq\Dopt\leq n.
+\]
+\end{lemma}
+
+\begin{proof}
+Since the off-diagonal kernel entries
+are nonnegative,
+\[
+E(p)
+=
+\sum_i p_i^2+
+\sum_{i\neq j}p_iZ_{ij}p_j
+\geq
+\sum_i p_i^2.
+\]
+
+By the Cauchy--Schwarz inequality,
+\[
+1
+=
+\left(\sum_i p_i\right)^2
+\leq
+n\sum_i p_i^2.
+\]
+
+Hence
+\[
+E(p)\geq\frac1n.
+\]
+
+Since every kernel entry is at most one,
+\[
+E(p)
+\leq
+\sum_{i,j}p_ip_j
+=
+1.
+\]
+
+Taking the minimum over the simplex
+and applying the reciprocal transformation
+establishes the diversity bounds.
+\end{proof}
+
+The universal lower bound is useful even when the first-order optimization
+certificate is initially weak.
+
+It ensures that a finite upper diversity bound remains available throughout
+the optimization procedure.
+
+\subsection{First-order optimality conditions}
+
+A feasible probability vector \(p^*\)
+minimizes the convex energy if and only if
+\[
+\nabla E(p^*)^\top(q-p^*)\geq 0
+\]
+for every \(q\in\Simplex\).
+
+Substituting the gradient gives
+\[
+(Zp^*)^\top q
+\geq
+(p^*)^\top Zp^*
+\]
+for every feasible \(q\).
+
+Since the simplex contains each coordinate
+unit vector, this condition is equivalent to
+\[
+(Zp^*)_i\geq E(p^*)
+\]
+for every index \(i\).
+
+Moreover,
+\[
+E(p^*)
+=
+\sum_i p_i^*(Zp^*)_i.
+\]
+
+The weighted average on the right
+cannot equal \(E(p^*)\) if a positively
+weighted coordinate strictly exceeds
+that value while every coordinate
+is at least that value.
+
+It follows that
+\[
+p_i^*>0
+\quad\Longrightarrow\quad
+(Zp^*)_i=E(p^*).
+\]
+
+The complete first-order characterization is
+therefore
+\[
+\begin{aligned}
+(Zp^*)_i&\geq E(p^*),
+\\
+p_i^*\bigl((Zp^*)_i-E(p^*)\bigr)&=0.
+\end{aligned}
+\]
+
+These conditions characterize global optimality for the convex problem.
+
+They do not require the optimizer to have been constructed through any
+particular iterative algorithm.
+
+\subsection{The Frank--Wolfe certificate}
+
+For a feasible candidate \(p\),
+define the Frank--Wolfe gap
+\[
+\Gap(p)
+=
+\max_{q\in\Simplex}
+\nabla E(p)^\top(p-q).
+\]
+
+The linear minimization problem over the simplex is attained at a coordinate
+unit vector.
+
+Consequently,
+\[
+\Gap(p)
+=
+2\left(
+E(p)-\min_i(Zp)_i
+\right).
+\]
+
+The gap is nonnegative in exact
+arithmetic because \(E(p)\) is a
+convex combination of the coordinates
+of \(Zp\).
+
+\begin{proposition}
+\label{prop:fw-energy-certificate}
+For every feasible candidate \(p\),
+\[
+E(p)-\Gap(p)
+\leq
+\Emin
+\leq
+E(p).
+\]
+\end{proposition}
+
+\begin{proof}
+Convexity gives
+\[
+E(q)
+\geq
+E(p)+\nabla E(p)^\top(q-p)
+\]
+for every feasible \(q\).
+
+Taking the minimum over \(q\) yields
+\[
+\Emin
+\geq
+E(p)-
+\max_{q\in\Simplex}
+\nabla E(p)^\top(p-q).
+\]
+
+The expression being maximized is
+the Frank--Wolfe gap.
+
+The upper bound follows from the
+feasibility of \(p\).
+\end{proof}
+
+In particular,
+\[
+0\leq E(p)-\Emin\leq\Gap(p).
+\]
+
+The gap vanishes precisely when the first-order optimality conditions are
+satisfied.
+
+The certificate therefore bounds global objective error without requiring
+knowledge of the exact minimizing probability vector.
+
+\subsection{Reciprocal diversity intervals}
+
+Combining the universal energy bound
+with Proposition~\ref{prop:fw-energy-certificate},
+define
+\[
+E_{\mathrm{lo}}(p)
+=
+\max\left\{
+\frac1n,
+E(p)-\Gap(p)
+\right\},
+\]
+and
+\[
+E_{\mathrm{hi}}(p)=E(p).
+\]
+
+Then
+\[
+0<E_{\mathrm{lo}}(p)
+\leq
+\Emin
+\leq
+E_{\mathrm{hi}}(p).
+\]
+
+Since the reciprocal function is
+strictly decreasing on the positive
+real numbers,
+\[
+D_{\mathrm{lo}}(p)
+=
+\frac{1}{E_{\mathrm{hi}}(p)}
+\leq
+\Dopt
+\leq
+\frac{1}{E_{\mathrm{lo}}(p)}
+=
+D_{\mathrm{hi}}(p).
+\]
+
+The reported diversity estimate is
+the lower endpoint
+\[
+\widehat D=D_{\mathrm{lo}}(p).
+\]
+
+In exact arithmetic, this estimate is conservative: it cannot exceed the
+optimized diversity.
+
+This convention does not imply that a difference between two such estimates
+is conservative in either direction.
+
+Subtraction requires explicit propagation of both underlying intervals.
+
+The absolute diversity interval width is
+\[
+w_D
+=
+D_{\mathrm{hi}}-D_{\mathrm{lo}}
+=
+\frac{
+E_{\mathrm{hi}}-E_{\mathrm{lo}}
+}{
+E_{\mathrm{hi}}E_{\mathrm{lo}}
+}.
+\]
+
+The corresponding relative width is
+\[
+r_D
+=
+\frac{
+D_{\mathrm{hi}}-D_{\mathrm{lo}}
+}{
+D_{\mathrm{lo}}
+}
+=
+\frac{E_{\mathrm{hi}}}{E_{\mathrm{lo}}}-1.
+\]
+
+These expressions clarify why the absolute energy gap alone is not an
+adequate measure of diversity precision.
+
+The reciprocal transformation can amplify energy uncertainty when the
+minimum energy is small.
+
+When the first-order lower bound is
+the active lower bound,
+\[
+E_{\mathrm{lo}}
+=
+E(p)-\Gap(p),
+\]
+and therefore
+\[
+r_D
+=
+\frac{\Gap(p)}{E(p)-\Gap(p)}.
+\]
+
+Writing
+\[
+r_E=\frac{\Gap(p)}{E(p)},
+\]
+we obtain
+\[
+r_D=\frac{r_E}{1-r_E},
+\]
+provided \(r_E<1\) and the first-order
+bound is active.
+
+The implementation consequently evaluates the relative diversity interval
+directly rather than substituting an absolute energy-gap criterion.
+
+\subsection{Projection onto the probability simplex}
+
+The numerical optimizer constructs feasible candidates using Euclidean
+projection onto the probability simplex.
+
+For an arbitrary vector \(v\in\R^n\),
+the projection problem is
+\[
+\Pi_{\Simplex}(v)
+=
+\operatorname*{arg\,min}_{p\in\Simplex}
+\frac12\|p-v\|_2^2.
+\]
+
+The first-order conditions imply that
+the projected coordinates have the form
+\[
+p_i=\max\{v_i-\theta,0\},
+\]
+where \(\theta\) is chosen so that
+\[
+\sum_i\max\{v_i-\theta,0\}=1.
+\]
+
+Let
+\[
+u_1\geq u_2\geq\cdots\geq u_n
+\]
+be the coordinates of \(v\) sorted
+in descending order.
+
+Define
+\[
+\rho
+=
+\max\left\{
+j:
+u_j-
+\frac{\sum_{i=1}^{j}u_i-1}{j}
+>0
+\right\}.
+\]
+
+Then
+\[
+\theta
+=
+\frac{\sum_{i=1}^{\rho}u_i-1}{\rho}.
+\]
+
+The software implements this sorting-based construction and subsequently
+divides the projected vector by its computed coordinate sum.
+
+The final normalization compensates for ordinary numerical discrepancies in
+the simplex sum.
+
+It should not be interpreted as a formally verified exact-arithmetic
+projection.
+
+\subsection{Accelerated projected gradient optimization}
+
+The optimization algorithm is accelerated projected gradient descent with
+adaptive restart.
+
+It is not a Frank--Wolfe iteration.
+
+The Frank--Wolfe construction is used to evaluate the candidate's optimality
+gap, independently of the method by which the candidate was obtained.
+
+For the quadratic energy,
+\[
+\|\nabla E(p)-\nabla E(q)\|_2
+\leq
+2\lambda_{\max}(Z)\|p-q\|_2.
+\]
+
+Thus,
+\[
+L=2\lambda_{\max}(Z)
+\]
+is a Lipschitz constant for the
+gradient.
+
+The shared chronological solver
+uses the maximum row sum
+\[
+s_{\max}
+=
+\max_i\sum_j Z_{ij}
+\]
+as a spectral upper bound.
+
+For a symmetric nonnegative matrix,
+\[
+\lambda_{\max}(Z)\leq s_{\max}.
+\]
+
+The optimizer constructs its
+step-size denominator using
+\[
+L_{\mathrm{impl}}
+=
+2s_{\max}(1+10^{-12}).
+\]
+
+The multiplicative factor supplies a small numerical margin.
+
+It is not a rigorous bound on every rounding error incurred during the
+spectral estimate or gradient evaluation.
+
+Starting from a feasible candidate
+\(p_k\), an extrapolated vector \(y_k\),
+and an acceleration parameter \(t_k\),
+the projected gradient step is
+\[
+p_{k+1}
+=
+\Pi_{\Simplex}
+\left(
+y_k-\frac{2Zy_k}{L_{\mathrm{impl}}}
+\right).
+\]
+
+The proposed acceleration parameter is
+\[
+t_{k+1}
+=
+\frac{1+\sqrt{1+4t_k^2}}{2}.
+\]
+
+In the absence of a restart, the
+extrapolated vector is updated as
+\[
+y_{k+1}
+=
+p_{k+1}
++
+\frac{t_k-1}{t_{k+1}}
+(p_{k+1}-p_k).
+\]
+
+The implementation instead restarts
+when
+\[
+(y_k-p_{k+1})^\top
+(p_{k+1}-p_k)>0.
+\]
+
+Under this condition it sets
+\[
+y_{k+1}=p_{k+1},
+\qquad
+t_{k+1}=1.
+\]
+
+The extrapolated vector need not itself belong to the simplex.
+
+Feasibility is required of the projected candidates used for energy
+evaluation and certification.
+
+\subsection{Initialization and candidate reuse}
+
+The shared solver always supplies
+the uniform probability vector
+\[
+p^{(0)}
+=
+\left(
+\frac1n,\ldots,\frac1n
+\right)
+\]
+as an initial candidate.
+
+Additional candidates can be supplied when previous optimization results are
+available.
+
+Every supplied candidate is projected onto the simplex, after which the
+candidate with the lowest computed energy is selected as the starting point.
+
+This construction permits the reuse of previously obtained probability
+vectors without making the final certificate depend upon the provenance of
+the initialization.
+
+For nested populations, an existing probability vector can be lifted into
+the larger population by assigning zero weight to newly introduced indices.
+
+The chronological implementation performs this operation using recorded
+matrix-row identities.
+
+It then renormalizes the lifted weights, with a uniform fallback when their
+total mass is nonpositive.
+
+Candidate reuse can reduce the computational effort required to obtain a
+sufficiently narrow diversity interval.
+
+It does not change the mathematical optimization problem being solved.
+
+Nor does the reuse of a candidate establish the validity of the resulting
+certificate without its subsequent evaluation.
+
+\subsection{Stopping conditions and solver configuration}
+
+The original optimization implementation
+uses the parameters in
+Table~\ref{tab:optimization-configuration}.
+
+\begin{table}[htbp]
+\centering
+\caption{Parameters of the shared numerical
+optimization and certification implementation.}
+\label{tab:optimization-configuration}
+\begin{tabular}{ll}
+\toprule
+Parameter & Value \\
+\midrule
+Optimizer relative diversity threshold
+    & \(10^{-6}\) \\
+Maximum iterations
+    & \(20{,}000\) \\
+Certificate evaluation interval
+    & \(20\) iterations \\
+Step-size safety multiplier
+    & \(1+10^{-12}\) \\
+Wrapper acceptance threshold
+    & \(1.01\times10^{-6}\) \\
+Wrapper negative-weight tolerance
+    & \(10^{-12}\) \\
+Reported support threshold
+    & \(10^{-10}\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The initial candidate is certified before iterative optimization begins.
+
+If its relative diversity interval already satisfies the stopping threshold,
+it is returned immediately.
+
+Otherwise, certificates are evaluated at the specified iteration interval
+and at the final permitted iteration.
+
+The optimizer retains the lowest-energy candidate encountered among these
+evaluated candidates.
+
+If the iteration limit is reached without satisfying the stopping threshold,
+the retained candidate and its certificate are returned with an
+iteration-limit status.
+
+The distinction between the lowest energy candidate and the narrowest
+certificate should be maintained.
+
+The implementation retains candidates according to their computed energy,
+not according to an independently minimized certificate width.
+
+The later solver wrapper recomputes the certificate and determines
+acceptance using its own relative width threshold.
+
+An iteration-limit status is therefore not logically equivalent to failure
+of the wrapper's acceptance criterion.
+
+Conversely, an optimizer status indicating convergence does not remove the
+need for the wrapper's final certificate evaluation.
+
+\subsection{Final feasibility checks and recertification}
+
+The chronological solver wrapper converts the returned probability vector to
+double precision and checks that all coordinates are finite.
+
+It additionally requires
+\[
+\min_i p_i\geq-10^{-12}.
+\]
+
+The vector is then clipped and
+renormalized:
+\[
+\widetilde p_i
+=
+\frac{\max\{p_i,0\}}
+{\sum_j\max\{p_j,0\}}.
+\]
+
+The energy and first-order gap are recomputed using this postprocessed
+candidate.
+
+The implemented gap is
+\[
+\widehat g
+=
+\max\left\{
+0,\,
+2\left(
+\widehat E-\min_i(Z\widetilde p)_i
+\right)
+\right\}.
+\]
+
+The lower energy endpoint is
+constructed as
+\[
+\widehat E_{\mathrm{lo}}
+=
+\min\left\{
+\widehat E,\,
+\max\left\{
+\frac1n,
+\widehat E-\widehat g
+\right\}
+\right\}.
+\]
+
+The outer minimum ensures that the reported lower energy endpoint does not
+exceed the computed candidate energy.
+
+In exact arithmetic, this additional minimum is redundant because the
+analytical lower bounds cannot exceed a feasible candidate's energy.
+
+In finite precision, it prevents an inverted numerical interval.
+
+This safeguard must not be confused with an independently verified error
+enclosure.
+
+Clamping a computed endpoint can restore numerical ordering without
+establishing that every rounding error has been bounded.
+
+The wrapper marks a solve as
+certified when
+\[
+\frac{
+\widehat D_{\mathrm{hi}}
+-
+\widehat D_{\mathrm{lo}}
+}{
+\widehat D_{\mathrm{lo}}
+}
+\leq
+1.01\times10^{-6}.
+\]
+
+The acceptance flag consequently concerns the recomputed numerical interval
+rather than the optimizer's status string alone.
+
+\subsection{Probability support and allocation statistics}
+
+The optimization software reports several statistics of the candidate
+probability vector.
+
+The thresholded support size is
+\[
+s_{\epsilon}(p)
+=
+\#\{i:p_i>\epsilon\},
+\qquad
+\epsilon=10^{-10}.
+\]
+
+This differs from the strictly
+positive support size
+\[
+s_0(p)=\#\{i:p_i>0\}.
+\]
+
+The effective quadratic support is
+\[
+s_2(p)
+=
+\frac{1}{\sum_i p_i^2}.
+\]
+
+The original optimizer additionally
+reports the entropy-effective support
+\[
+s_1(p)
+=
+\exp\left(
+-\sum_{i:p_i>0}p_i\log p_i
+\right).
+\]
+
+These quantities describe the computed allocation.
+
+They are not themselves bounded by the diversity certificate.
+
+A narrow energy interval does not generally imply a narrow interval for the
+support size or for every individual weight.
+
+Such an implication would require additional assumptions concerning the
+curvature of the energy and the identifiability of the optimizing
+allocation.
+
+\subsection{Conditional stability of optimizing weights}
+
+The distinction between objective precision and allocation precision can be
+expressed mathematically.
+
+Let \(p^*\) be an exact minimizer
+and let \(p\) be feasible.
+
+Expanding the quadratic energy gives
+\[
+E(p)-E(p^*)
+=
+2(p-p^*)^\top Zp^*
++
+(p-p^*)^\top Z(p-p^*).
+\]
+
+The first term is nonnegative
+by the optimality of \(p^*\).
+
+Consequently,
+\[
+E(p)-\Emin
+\geq
+(p-p^*)^\top Z(p-p^*).
+\]
+
+Suppose there exists \(\mu>0\)
+such that
+\[
+v^\top Zv\geq\mu\|v\|_2^2
+\]
+for every vector satisfying
+\[
+\mathbf{1}^\top v=0.
+\]
+
+Since the difference of two
+simplex vectors belongs to
+this tangent subspace,
+\[
+E(p)-\Emin
+\geq
+\mu\|p-p^*\|_2^2.
+\]
+
+Combining this inequality with
+the Frank--Wolfe certificate yields
+\[
+\|p-p^*\|_2
+\leq
+\sqrt{\frac{\Gap(p)}{\mu}}.
+\]
+
+Thus, an objective certificate can be converted into an allocation-distance
+bound when a suitable positive curvature bound is available.
+
+No such uniform curvature bound is established for the experimental kernel
+population in the present investigation.
+
+The reported diversity certificates should therefore not be interpreted as
+general certificates of weight identifiability.
+
+\subsection{Certification of pairwise contrasts}
+
+Suppose two optimized diversity
+values satisfy
+\[
+D_A\in[L_A,U_A],
+\qquad
+D_B\in[L_B,U_B].
+\]
+
+Their difference satisfies
+\[
+D_A-D_B
+\in
+[L_A-U_B,U_A-L_B].
+\]
+
+The implementation assigns one of three classifications: positive, negative,
+or unresolved.
+
+A contrast is positive when
+\[
+L_A-U_B>0,
+\]
+and negative when
+\[
+U_A-L_B<0.
+\]
+
+Otherwise its sign remains unresolved.
+
+An unresolved interval does not establish equality.
+
+It establishes that the available numerical enclosure does not exclude zero.
+
+This distinction is particularly important for derived historical
+comparisons, whose intervals can be substantially wider than those of the
+individual diversity evaluations.
+
+\subsection{Linear combinations and factorial interactions}
+
+For a collection of enclosed
+quantities
+\[
+D_j\in[L_j,U_j],
+\qquad j=1,\ldots,k,
+\]
+consider the linear combination
+\[
+Q=\sum_{j=1}^{k}c_jD_j.
+\]
+
+An interval enclosure is
+\[
+Q\in[L_Q,U_Q],
+\]
+where
+\[
+L_Q
+=
+\sum_j\min\{c_jL_j,c_jU_j\},
+\]
+and
+\[
+U_Q
+=
+\sum_j\max\{c_jL_j,c_jU_j\}.
+\]
+
+Its width is
+\[
+U_Q-L_Q
+=
+\sum_j|c_j|(U_j-L_j).
+\]
+
+This construction is used for factorial interactions, conditional effects,
+arithmetic means, and chronological differences.
+
+For example, a conditional
+mixed difference of the form
+\[
+J
+=
+D_{ABC}-D_{AC}-D_{BC}+D_C
+\]
+has lower endpoint
+\[
+L_J
+=
+L_{ABC}-U_{AC}-U_{BC}+L_C
+\]
+and upper endpoint
+\[
+U_J
+=
+U_{ABC}-L_{AC}-L_{BC}+U_C.
+\]
+
+The enclosure does not require statistical independence among the underlying
+quantities.
+
+It follows from interval containment alone.
+
+Nevertheless, it can be conservative because the underlying diversity values
+may be mathematically dependent.
+
+If the same quantity occurs with opposite coefficients, algebraic
+cancellation before interval propagation can produce a narrower enclosure.
+
+The dependency structure of an expression is therefore relevant to numerical
+precision even when every individual term has already been certified.
+
+\subsection{Arithmetic means and control ensembles}
+
+The ablation analysis compares selected constructions against ensembles of
+control realizations.
+
+If
+\[
+D_j\in[L_j,U_j],
+\qquad j=1,\ldots,m,
+\]
+then the arithmetic mean satisfies
+\[
+\overline D
+\in
+\left[
+\frac1m\sum_jL_j,
+\frac1m\sum_jU_j
+\right].
+\]
+
+This interval describes numerical uncertainty in the mean of the evaluated
+quantities.
+
+It is not a confidence interval for a population mean.
+
+For a target diversity
+interval \([L_T,U_T]\),
+the condition
+\[
+L_T>\max_jU_j
+\]
+establishes that the target
+exceeds every evaluated
+control.
+
+Similarly,
+\[
+U_T<\min_jL_j
+\]
+establishes that the target
+is below every evaluated
+control.
+
+These all-control comparisons are stronger than comparisons against the
+arithmetic mean of the controls.
+
+The implementation records the distinction explicitly.
+
+\subsection{Contextual enrichment and monotonicity}
+
+Let \(B\) be a background
+population and \(A\) an
+additional population.
+
+Assume that the similarity
+kernel on \(B\) is preserved
+as a principal submatrix
+of the kernel on \(B\cup A\).
+
+Any feasible weight vector
+on \(B\) can be extended
+to the union by assigning
+zero weight to the
+additional indices.
+
+Consequently,
+\[
+\Emin(B\cup A)\leq\Emin(B),
+\]
+and hence
+\[
+\Dopt(B\cup A)\geq\Dopt(B).
+\]
+
+Define contextual enrichment by
+\[
+G_B(A)
+=
+\Dopt(B\cup A)-\Dopt(B).
+\]
+
+The analytical monotonicity
+property establishes
+\[
+G_B(A)\geq 0.
+\]
+
+Given diversity intervals
+for the union and background,
+ordinary subtraction supplies
+\[
+G_B(A)
+\in
+[L_{B\cup A}-U_B,
+ U_{B\cup A}-L_B].
+\]
+
+The lower endpoint can be
+strengthened using the
+known monotonicity property:
+\[
+L_G
+=
+\max\{0,L_{B\cup A}-U_B\}.
+\]
+
+The chronological implementation performs this strengthening.
+
+It also records a monotonicity
+violation when the computed
+upper enrichment endpoint
+is below \(-10^{-9}\).
+
+The threshold is an implementation-level numerical diagnostic.
+
+It does not modify the exact mathematical requirement that enrichment be
+nonnegative.
+
+A negative upper endpoint is inconsistent with the analytical monotonicity
+property, even if its magnitude is smaller than the diagnostic threshold.
+
+\subsection{Cancellation of shared background terms}
+
+The contextual compression
+contrast between two
+augmentations \(P\) and \(Q\)
+can be written as
+\[
+C_B=G_B(Q)-G_B(P).
+\]
+
+Expanding both enrichment
+terms gives
+\[
+\begin{aligned}
+C_B
+&=
+\bigl(D^*(B\cup Q)-D^*(B)\bigr)
+\\
+&\quad-
+\bigl(D^*(B\cup P)-D^*(B)\bigr)
+\\
+&=
+D^*(B\cup Q)-D^*(B\cup P).
+\end{aligned}
+\]
+
+The background diversity cancels exactly.
+
+This identity is important for the construction of numerical enclosures.
+
+If the two enrichment intervals are independently subtracted, the
+uncertainty associated with the shared background can be counted twice.
+
+Directly enclosing the difference between the two union diversities avoids
+this redundant contribution.
+
+The two expressions are algebraically equivalent, but their naive interval
+evaluations need not have the same width.
+
+The identity therefore provides a useful audit criterion for contextual
+contrast implementations.
+
+\subsection{Absolute effects and attribution widths}
+
+Several derived comparisons concern magnitudes rather than signed effects.
+
+For a quantity
+\[
+X\in[L,U],
+\]
+the absolute value satisfies
+\[
+|X|\in[L_{\mathrm{abs}},U_{\mathrm{abs}}],
+\]
+where
+\[
+L_{\mathrm{abs}}
+=
+\begin{cases}
+0,&L\leq0\leq U,\\
+\min\{|L|,|U|\},&\text{otherwise},
+\end{cases}
+\]
+and
+\[
+U_{\mathrm{abs}}
+=
+\max\{|L|,|U|\}.
+\]
+
+The lower endpoint is zero when the original interval spans zero.
+
+Taking the smaller absolute endpoint in this case would incorrectly exclude
+the possibility of an exactly vanishing effect.
+
+The factorial and chronological attribution implementations use the
+piecewise construction.
+
+Attribution width and numerical interval width must nevertheless remain
+conceptually distinct.
+
+An attribution width describes the variation among admissible contextual
+contributions or allocation orders.
+
+A numerical interval width describes uncertainty in the evaluation of a
+specified quantity.
+
+A precisely evaluated attribution width can be large, while an imprecisely
+evaluated attribution width can be small.
+
+The two widths answer different questions.
+
+\subsection{Ratios with positive denominator intervals}
+
+Let
+\[
+C\in[L_C,U_C],
+\qquad
+G\in[L_G,U_G],
+\]
+with
+\[
+L_G>0.
+\]
+
+The ratio is enclosed by
+\[
+\frac{C}{G}
+\in
+\left[
+\min\mathcal Q,
+\max\mathcal Q
+\right],
+\]
+where
+\[
+\mathcal Q
+=
+\left\{
+\frac{L_C}{L_G},
+\frac{L_C}{U_G},
+\frac{U_C}{L_G},
+\frac{U_C}{U_G}
+\right\}.
+\]
+
+The four-endpoint construction remains valid when the numerator is signed.
+
+For a nonnegative numerator,
+it simplifies to
+\[
+\frac{C}{G}
+\in
+\left[
+\frac{L_C}{U_G},
+\frac{U_C}{L_G}
+\right].
+\]
+
+The contextual length-control implementation explicitly requires a strictly
+positive denominator lower endpoint before evaluating its general signed
+ratio.
+
+The chronological factorial attribution audit instead returns an undefined
+result when the denominator cannot be certified strictly positive.
+
+These behaviours preserve the distinction between a defined numerical ratio
+and a ratio whose denominator has not been adequately resolved.
+
+A positive point estimate alone is insufficient to establish the
+admissibility of interval division.
+
+\subsection{Historical normalization and reduction}
+
+Let \(C_0\) and \(C_1\)
+denote initial and final
+compression contrasts.
+
+Let \(G_0\) and \(G_1\)
+denote the corresponding
+complete-programme enrichment
+values.
+
+Define
+\[
+N_0=\frac{C_0}{G_0},
+\qquad
+N_1=\frac{C_1}{G_1}.
+\]
+
+When all required denominators are strictly positive, the normalized
+quantities can be enclosed using the preceding ratio construction.
+
+Absolute chronological
+change is
+\[
+\Delta C=C_1-C_0,
+\]
+whereas normalized
+chronological change is
+\[
+\Delta N=N_1-N_0.
+\]
+
+These changes can have different signs.
+
+For a strictly positive
+initial quantity \(X_0\),
+relative reduction is
+defined by
+\[
+R_X=1-\frac{X_1}{X_0}.
+\]
+
+If
+\[
+\frac{X_1}{X_0}\in[L_R,U_R],
+\]
+then
+\[
+R_X\in[1-U_R,1-L_R].
+\]
+
+The reversal of endpoints follows from the decreasing affine transformation.
+
+When \(C_0,C_1,G_0,G_1\)
+are strictly positive,
+the normalized quantities
+also satisfy
+\[
+\frac{C_1}{C_0}
+=
+\frac{G_1}{G_0}
+\frac{N_1}{N_0}.
+\]
+
+Taking logarithms yields
+\[
+\log\frac{C_1}{C_0}
+=
+\log\frac{G_1}{G_0}
++
+\log\frac{N_1}{N_0}.
+\]
+
+This is an exact algebraic decomposition.
+
+The contextual audit evaluates its residual at the point-estimate level and
+records the maximum observed decomposition error.
+
+The residual check verifies numerical consistency of the decomposition.
+
+It does not independently certify the sign of every normalized change.
+
+Nor does the decomposition identify separate causal mechanisms of historical
+attenuation.
+
+\subsection{Precision of derived quantities}
+
+A narrow interval for each primary diversity evaluation does not guarantee a
+narrow relative interval for every derived quantity.
+
+Consider a contrast
+\[
+C=D_A-D_B.
+\]
+
+Its interval width is
+\[
+w_C=w_A+w_B
+\]
+under ordinary interval
+subtraction.
+
+When \(D_A\) and \(D_B\)
+are close, the contrast
+can be small relative
+to the uncertainties
+of its constituent
+values.
+
+The relative uncertainty
+of \(C\) can therefore
+be large even when
+both diversity evaluations
+satisfy a stringent
+relative tolerance.
+
+Normalization introduces a further sensitivity to denominator magnitude.
+
+For positive \(G\),
+the differential of
+\(N=C/G\) is
+\[
+dN
+=
+\frac{dC}{G}
+-
+\frac{C}{G^2}dG.
+\]
+
+This local expression illustrates the amplification of uncertainty when the
+denominator is small.
+
+The actual numerical classification uses interval propagation rather than
+relying upon this differential approximation.
+
+A primary solve can therefore satisfy its certification criterion while a
+derived chronological contrast remains unresolved.
+
+Such an outcome is not a contradiction.
+
+It indicates that the precision sufficient for one numerical quantity is
+insufficient for a more sensitive derived comparison.
+
+\subsection{Floating-point limitations}
+
+The analytical certification results established above hold for the exact
+convex optimization problem.
+
+The experimental implementation uses ordinary floating-point arithmetic.
+
+The reported intervals do not incorporate directed rounding or explicit
+enclosures of every intermediate operation.
+
+In particular, the implementation does not supply a formal rounding-error
+bound for every kernel entry, matrix-vector product, energy evaluation,
+projection, or reciprocal transformation.
+
+The use of clipping, symmetrization, normalization, small numerical margins,
+and interval-ordering safeguards improves practical numerical behaviour.
+
+These operations do not establish formally verified interval arithmetic.
+
+The possible discrepancy between the ideal positive semidefinite kernel and
+its floating-point approximation also deserves explicit recognition.
+
+The first-order certificate relies upon convexity.
+
+If a computed matrix were materially indefinite, the unmodified convex
+certificate would not automatically remain valid.
+
+A stronger certification procedure could explicitly bound this discrepancy.
+
+For example, suppose
+\(Z\) is the ideal
+kernel and \(\widetilde Z\)
+is its computed
+approximation, with
+\[
+\max_{i,j}
+|Z_{ij}-\widetilde Z_{ij}|
+\leq\eta.
+\]
+
+For any feasible
+probability vector,
+\[
+\begin{aligned}
+|p^\top(Z-\widetilde Z)p|
+&\leq
+\eta\sum_{i,j}p_ip_j
+\\
+&=\eta.
+\end{aligned}
+\]
+
+Taking minima over
+the same feasible
+set gives
+\[
+\left|
+\Emin(Z)-\Emin(\widetilde Z)
+\right|
+\leq\eta.
+\]
+
+Thus, a rigorously established entrywise kernel error bound would supply a
+uniform energy perturbation bound.
+
+A valid enclosure
+for the computed
+minimum could then
+be enlarged by
+\(\eta\) before
+the reciprocal
+transformation.
+
+Such an extension would still require a valid minimum-energy enclosure for
+the computed matrix, including treatment of any loss of positive
+semidefiniteness.
+
+The present implementation does not establish this complete formal
+verification chain.
+
+The certificates reported in the experimental sections should accordingly be
+understood as numerical optimization certificates under the stated
+computational assumptions and tolerances.
+
+\subsection{Numerical certification and statistical uncertainty}
+
+The certification procedure addresses optimization uncertainty for specified
+representational populations.
+
+It does not estimate uncertainty arising from corpus selection, authorial
+variation, embedding-model choice, or sampling from a larger scientific
+population.
+
+In particular, an interval excluding zero is not a statistical confidence
+interval excluding zero.
+
+The five construction seeds produce alternative realizations of specified
+textual sampling procedures.
+
+Their associated numerical intervals bound the optimization quantities for
+those realizations.
+
+The intervals do not establish a probability distribution over unobserved
+manuscripts or future sampling realizations.
+
+Likewise, agreement across representations and bandwidths describes
+robustness over the evaluated configuration grid.
+
+It does not establish independence among those configurations.
+
+Numerical resolution, experimental robustness, statistical generalization,
+and semantic validity are distinct evidential properties.
+
+\subsection{Implementation correspondence}
+
+The primary optimization
+and certification routines
+are defined in
+\path{analyze_optimized_diversity.py}.
+
+The shared chronological
+wrapper, together with
+difference, enrichment,
+realization, and
+weight-lifting operations,
+is defined in
+\path{analyze_chronological_enrichment.py}.
+
+The programme ablation analysis imports this wrapper and supplies the
+normalized Gaussian kernel construction and sign-classification procedure.
+
+The factorial analysis imports the shared solver and defines the
+linear-combination and absolute-interval operations.
+
+The length-controlled, historical contextual, and uniform-budget analyses
+subsequently reuse these numerical procedures.
+
+The chronological factorial attribution audit supplies additional ratio,
+logarithm, absolute-value, and reduction operations.
+
+The contextual length-control audit checks the configuration inventory,
+prerequisite certification counts, artifact hashes, and the consistency of
+the logarithmic decomposition.
+
+This organization provides a shared numerical foundation for the principal
+experimental comparisons.
+
+It also establishes a distinction between the implementation that constructs
+numerical results and the subsequent audits that evaluate selected
+properties of the recorded results.
+
+\subsection{The hierarchy of certification claims}
+
+The numerical architecture supports several distinguishable certification
+claims.
+
+At the primary level, a feasible candidate and its first-order gap supply an
+approximate enclosure of optimized diversity.
+
+At the comparative level, interval propagation determines whether the sign
+of a specified contrast is resolved.
+
+At the compositional level, combinations of primary intervals supply bounds
+for factorial interactions, contextual effects, and normalized historical
+quantities.
+
+At the dependency level, experimental scripts check selected properties of
+prerequisite artifacts before accepting them as inputs.
+
+The latter checks are discussed further in the provenance appendix.
+
+None of these levels establishes semantic correctness merely by establishing
+numerical consistency.
+
+The central role of the certification architecture is to make the numerical
+contribution to uncertainty explicit.
+
+This permits unresolved comparisons to remain unresolved, while preventing
+the numerical success of an optimization procedure from being mistaken for
+the verification of a representational property outside its objective.
