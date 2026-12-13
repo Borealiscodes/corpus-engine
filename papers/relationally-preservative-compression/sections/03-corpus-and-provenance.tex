@@ -16,26 +16,21 @@ repository at the historical revision
 \end{center}
 
 This revision contains the sixty original manuscripts associated with the
-initial programme.
-
-The use of a historical repository revision is important because the
-manuscripts subsequently underwent further development. Substituting later
-versions would alter both the textual objects under investigation and their
-relationship to the surrounding chronological corpus.
-
-The historical revision establishes the existence of the recovered source
-versions at a particular recorded point in the repository history. It does
-not necessarily establish their original dates of composition.
-
-The historical reconstruction therefore distinguishes manuscript identity,
+initial programme. The use of a historical repository revision is important
+because the manuscripts subsequently underwent further development.
+Substituting later versions would alter both the textual objects under
+investigation and their relationship to the surrounding chronological
+corpus. The historical revision establishes the existence of the recovered
+source versions at a particular recorded point in the repository history. It
+does not necessarily establish their original dates of composition. The
+historical reconstruction therefore distinguishes manuscript identity,
 source version, repository observation, and chronological membership.
 
 \subsection{Structural regularity}
 
 The manuscripts exhibit a recurrent argumentative architecture despite
-substantial variation in their individual objects of investigation.
-
-The structural inventory identifies an abstract, an introduction, and a
+substantial variation in their individual objects of investigation. The
+structural inventory identifies an abstract, an introduction, and a
 conclusion in every manuscript. Fifty-six manuscripts contain a section
 explicitly designated as objections, and fifty-three contain a section
 explicitly designated as theoretical framing.
@@ -58,113 +53,80 @@ Theoretical framing  & 53 & 88.33\\
 \end{table}
 
 The theoretical framing section commonly occurs after the individual
-investigations and before the objections and conclusion.
-
-This recurrent position suggests an argumentative function in which the
-specific object of investigation is subsequently interpreted through a more
-general theoretical framework.
-
-The structural classification does not establish that theoretical material
-is confined exclusively to the designated theoretical section. Theoretical
-statements may also occur in introductions, investigative passages,
-objections, and conclusions.
-
-The experiments therefore concern explicit structural components rather than
-an exhaustive semantic partition into mutually exclusive kinds of knowledge.
+investigations and before the objections and conclusion. This recurrent
+position suggests an argumentative function in which the specific object of
+investigation is subsequently interpreted through a more general theoretical
+framework. The structural classification does not establish that theoretical
+material is confined exclusively to the designated theoretical section.
+Theoretical statements may also occur in introductions, investigative
+passages, objections, and conclusions. The experiments therefore concern
+explicit structural components rather than an exhaustive semantic partition
+into mutually exclusive kinds of knowledge.
 
 \subsection{Text extraction and component construction}
 
 The historical LaTeX sources were converted into normalized textual
 representations while retaining the correspondence between extracted text
-and its structural origin.
-
-The component inventory distinguishes manuscript titles, abstracts, section
-headings, and section bodies. Section bodies are assigned to structural
-categories according to their position and designated argumentative
-function.
-
-The extraction process suppresses document-generation commands and
-normalizes whitespace while preserving the ordering of retained textual
-material.
-
-The resulting component representation supports two complementary
-operations.
+and its structural origin. The component inventory distinguishes manuscript
+titles, abstracts, section headings, and section bodies. Section bodies are
+assigned to structural categories according to their position and designated
+argumentative function. The extraction process suppresses
+document-generation commands and normalizes whitespace while preserving the
+ordering of retained textual material. The resulting component
+representation supports two complementary operations.
 
 A subtractive intervention removes specified components from an otherwise
-complete manuscript.
-
-A constructive intervention assembles specified components into a partial
-manuscript representation.
-
-Both operations preserve the historical identity of the underlying
-manuscript.
-
-The experimental records associate generated representations with source
+complete manuscript. A constructive intervention assembles specified
+components into a partial manuscript representation. Both operations
+preserve the historical identity of the underlying manuscript. The
+experimental records associate generated representations with source
 identities, component membership, textual hashes, token counts, and
-embedding identities.
-
-This permits exact textual identity to be distinguished from approximate
-semantic similarity. Where two logical experimental conditions produce
-exactly the same text, their embeddings may be reused without treating them
-as independently generated representations.
+embedding identities. This permits exact textual identity to be
+distinguished from approximate semantic similarity. Where two logical
+experimental conditions produce exactly the same text, their embeddings may
+be reused without treating them as independently generated representations.
 
 \subsection{Structural populations}
 
-The initial structural inventory contains sixty historical manuscripts.
-
-Not every manuscript contains every targeted component. Consequently, the
-eligible population depends upon the intervention.
-
-The complete factorial experiment requires the presence of investigative
-material, explicit theoretical framing, and remaining manuscript material.
-Its common population therefore consists of the fifty-three manuscripts
-containing all three components.
+The initial structural inventory contains sixty historical manuscripts. Not
+every manuscript contains every targeted component. Consequently, the
+eligible population depends upon the intervention. The complete factorial
+experiment requires the presence of investigative material, explicit
+theoretical framing, and remaining manuscript material. Its common
+population therefore consists of the fifty-three manuscripts containing all
+three components.
 
 The subsequent manuscript-specific length controls, chronological
 augmentation comparisons, and uniform-budget experiments retain this same
-fifty-three-manuscript population.
-
-The restriction is structural rather than geometric. Manuscripts are not
-selected according to their observed diversity, relational sufficiency, or
-response to theoretical augmentation.
-
+fifty-three-manuscript population. The restriction is structural rather than
+geometric. Manuscripts are not selected according to their observed
+diversity, relational sufficiency, or response to theoretical augmentation.
 Nevertheless, the restricted population should not be treated as a random
 sample of the larger programme or of scientific writing in general.
 
 \subsection{Embedding configuration}
 
-The textual representations are embedded using
-a common local language embedding model,
-\texttt{nomic-embed-text}.
-
-The embedding pipeline uses a clustering-oriented input prefix, a nominal
-chunk budget of 512 tokens, and an overlap of 64 tokens.
-
-Manuscript-level representations are constructed from passage embeddings
-through the established aggregation procedure and normalized before
-geometric comparison.
-
-The distinction between source tokens and model input tokens is retained in
-the experimental records. Input prefixes and chunk overlap can increase the
-number of tokens processed by the model relative to the number of tokens in
-the underlying source representation.
+The textual representations are embedded using a common local language
+embedding model, \texttt{nomic-embed-text}. The embedding pipeline uses a
+clustering-oriented input prefix, a nominal chunk budget of 512 tokens, and
+an overlap of 64 tokens. Manuscript-level representations are constructed
+from passage embeddings through the established aggregation procedure and
+normalized before geometric comparison. The distinction between source
+tokens and model input tokens is retained in the experimental records. Input
+prefixes and chunk overlap can increase the number of tokens processed by
+the model relative to the number of tokens in the underlying source
+representation.
 
 Consequently, source-token equivalence does not automatically establish
-equivalence of inference workload or chunk structure.
-
-This distinction motivates the explicit chunk-count audits introduced in the
-later length-controlled experiments.
-
-The Nomic embedding model family is described by
-\citet{nussbaum2024nomic}, whose technical report documents
-the architecture, training procedure, and reproducibility
-objectives of the original long-context text embedding
-model.
-
-The present experiment uses the locally installed model through its recorded
-inference pipeline. The technical report supplies model-family context but
-does not, by itself, establish the exact identity of the locally deployed
-weights.
+equivalence of inference workload or chunk structure. This distinction
+motivates the explicit chunk-count audits introduced in the later
+length-controlled experiments. The Nomic embedding model family is described
+by \citet{nussbaum2024nomic}, whose technical report documents the
+architecture, training procedure, and reproducibility objectives of the
+original long-context text embedding model. The present experiment uses the
+locally installed model through its recorded inference pipeline. The
+technical report supplies model-family context but does not, by itself,
+establish the exact identity of the locally deployed weights.
 
 The distinction between model-family provenance and execution-specific
 artifact identity is therefore retained. The latter requires the recorded
@@ -174,19 +136,16 @@ associated dependency evidence.
 \subsection{Frozen representational geometries}
 
 Three geometric representations are evaluated throughout the experimental
-programme.
-
-Let \(v_i\in\R^{768}\) denote the normalized
-manuscript embedding before the additional
-geometric transformations.
+programme. Let \(v_i\in\R^{768}\) denote the normalized manuscript embedding
+before the additional geometric transformations.
 
 The original representation is
 \[
 x_i^{(1)}=v_i.
 \]
 
-Let \(\mu\) denote the mean embedding estimated
-from the preceding historical corpus.
+Let \(\mu\) denote the mean embedding estimated from the preceding
+historical corpus.
 
 The centred representation is
 \[
@@ -195,9 +154,8 @@ x_i^{(2)}
 \frac{v_i-\mu}{\|v_i-\mu\|_2}.
 \]
 
-Let \(U_{200}\) denote the matrix whose rows
-are the retained principal directions estimated
-from the centred preceding corpus.
+Let \(U_{200}\) denote the matrix whose rows are the retained principal
+directions estimated from the centred preceding corpus.
 
 The projected representation is
 \[
@@ -225,19 +183,13 @@ R3 & Centring, projection, normalization & 200\\
 \end{table}
 
 The mean and principal directions are estimated from a preceding corpus
-population of 863 manuscripts.
-
-They are subsequently held fixed.
-
-In particular, preprocessing is not refitted after a component is removed,
+population of 863 manuscripts. They are subsequently held fixed. In
+particular, preprocessing is not refitted after a component is removed,
 after a partial manuscript is reconstructed, or after a different sampling
-budget is imposed.
-
-This prevents an intervention from simultaneously changing the
-representation of the manuscripts and the coordinate transformation through
-which their geometric properties are evaluated.
-
-The three representations nevertheless share a common embedding model and
+budget is imposed. This prevents an intervention from simultaneously
+changing the representation of the manuscripts and the coordinate
+transformation through which their geometric properties are evaluated. The
+three representations nevertheless share a common embedding model and
 underlying textual population. They constitute geometric sensitivity
 conditions rather than independent replications.
 
@@ -247,72 +199,51 @@ conditions rather than independent replications.
 The geometric sensitivity conditions employed here are motivated in part by
 the established dependence of language embedding geometry upon model
 architecture, training objectives, and representational transformations.
-
-\citet{ethayarajh2019contextual} documents anisotropy
-in contextual word representations across several
-language model architectures. Such anisotropy makes
-the geometric distribution of representations a
-property requiring empirical characterization rather
-than an assumption of isotropic semantic coordinates.
-
-Sentence embedding methods explicitly construct
-representations intended for efficient geometric
-comparison \citep{reimers2019sentence}. Contrastive
-sentence embedding methods further demonstrate that
-training objectives can modify distributional
-uniformity while improving performance on specified
-semantic similarity tasks \citep{gao2021simcse}.
+\citet{ethayarajh2019contextual} documents anisotropy in contextual word
+representations across several language model architectures. Such anisotropy
+makes the geometric distribution of representations a property requiring
+empirical characterization rather than an assumption of isotropic semantic
+coordinates. Sentence embedding methods explicitly construct representations
+intended for efficient geometric comparison \citep{reimers2019sentence}.
+Contrastive sentence embedding methods further demonstrate that training
+objectives can modify distributional uniformity while improving performance
+on specified semantic similarity tasks \citep{gao2021simcse}.
 
 These findings motivate the distinction between properties of an embedding
 distribution and the adequacy of that distribution for a specified
-representational purpose.
-
-They do not imply that every increase in uniformity constitutes an
-improvement in semantic representation, nor that every concentrated region
-of an embedding space is necessarily an undesirable artefact.
-
-In the present experimental setting, recurrent theoretical material may
-contribute both to geometric concentration and to the recovery of
-relationships among complete manuscripts.
-
-Consequently, removing a source of concentration cannot be presumed to
-improve representational adequacy merely because the resulting population
-becomes more dispersed.
-
-The original, centred, and projected representations permit the sensitivity
-of the experimental findings to common geometric transformations to be
-examined.
+representational purpose. They do not imply that every increase in
+uniformity constitutes an improvement in semantic representation, nor that
+every concentrated region of an embedding space is necessarily an
+undesirable artefact. In the present experimental setting, recurrent
+theoretical material may contribute both to geometric concentration and to
+the recovery of relationships among complete manuscripts. Consequently,
+removing a source of concentration cannot be presumed to improve
+representational adequacy merely because the resulting population becomes
+more dispersed. The original, centred, and projected representations permit
+the sensitivity of the experimental findings to common geometric
+transformations to be examined.
 
 Centring modifies the contribution of the common embedding mean. Projection
 restricts the representation to a retained principal subspace, after which
-the vectors are normalized again.
-
-Neither transformation is treated as an independently validated correction
-of semantic geometry.
-
-The use of frozen preprocessing is especially important in this context.
-Refitting the geometric transformation after every textual intervention
-would introduce an additional adaptive response into the measurement
-procedure.
+the vectors are normalized again. Neither transformation is treated as an
+independently validated correction of semantic geometry. The use of frozen
+preprocessing is especially important in this context. Refitting the
+geometric transformation after every textual intervention would introduce an
+additional adaptive response into the measurement procedure.
 
 The resulting comparison would then combine changes in textual construction
 with changes in the coordinate system through which those constructions are
-evaluated.
-
-The present design instead asks whether the principal response directions
-survive several fixed geometric conditions derived from the same preceding
-corpus.
-
-The three conditions therefore provide evidence of geometric robustness
-within the specified embedding pipeline, rather than evidence of invariance
-across all embedding models or all possible definitions of semantic
-similarity.
+evaluated. The present design instead asks whether the principal response
+directions survive several fixed geometric conditions derived from the same
+preceding corpus. The three conditions therefore provide evidence of
+geometric robustness within the specified embedding pipeline, rather than
+evidence of invariance across all embedding models or all possible
+definitions of semantic similarity.
 
 \subsection{Frozen similarity bandwidths}
 
-For each geometric representation, let \(m_r\)
-denote the median pairwise dissimilarity of the
-preceding corpus.
+For each geometric representation, let \(m_r\) denote the median pairwise
+dissimilarity of the preceding corpus.
 
 The absolute kernel bandwidth is defined by
 \[
@@ -324,11 +255,9 @@ s\in\left\{0.1,10^{-1/2}\right\}.
 \]
 
 The preceding corpus median is held fixed throughout the component
-interventions.
-
-Recalibrating the bandwidth after each intervention would partly absorb the
-geometric contraction or expansion that the experiment is intended to
-measure.
+interventions. Recalibrating the bandwidth after each intervention would
+partly absorb the geometric contraction or expansion that the experiment is
+intended to measure.
 
 For example, uniform contraction of all
 dissimilarities by a factor \(a\), accompanied
@@ -342,54 +271,40 @@ unchanged:
 \]
 
 Frozen bandwidths therefore permit changes in absolute geometric
-differentiation to remain observable.
-
-The two relative bandwidths provide sensitivity conditions for the diversity
-functional without introducing an intervention-specific rescaling.
+differentiation to remain observable. The two relative bandwidths provide
+sensitivity conditions for the diversity functional without introducing an
+intervention-specific rescaling.
 
 \subsection{Reference correspondence}
 
 For the constructive component experiments, the complete LaTeX-derived
-manuscript population provides the relational reference.
-
-Within each geometric representation, every partial manuscript retains the
-index of its complete counterpart.
-
-This permits pairwise relational correspondence to be evaluated without
-solving a separate matching or alignment problem.
-
-The complete representation is not an independent semantic ground truth. It
+manuscript population provides the relational reference. Within each
+geometric representation, every partial manuscript retains the index of its
+complete counterpart. This permits pairwise relational correspondence to be
+evaluated without solving a separate matching or alignment problem. The
+complete representation is not an independent semantic ground truth. It
 contains the material whose contribution is being evaluated.
 
 The experiment therefore measures the recovery of complete-manuscript
-geometry rather than semantic correctness in an external sense.
-
-The use of a common extraction medium also reduces the possibility that
-differences between partial and complete representations are primarily
-consequences of comparing LaTeX-derived text with PDF-derived text.
-
-Extraction-medium discrepancies are examined separately in the initial
-ablation analysis.
+geometry rather than semantic correctness in an external sense. The use of a
+common extraction medium also reduces the possibility that differences
+between partial and complete representations are primarily consequences of
+comparing LaTeX-derived text with PDF-derived text. Extraction-medium
+discrepancies are examined separately in the initial ablation analysis.
 
 \subsection{Experimental dependence}
 
 The experimental population is repeatedly transformed under different
-structural, geometric, and sampling conditions.
-
-The resulting comparisons share manuscripts, textual components, embedding
-parameters, preprocessing transformations, and reference geometries.
-
-The chronological backgrounds are nested, and several logical experimental
-conditions reuse exactly identical embeddings.
-
-Accordingly, counts of consistent response directions describe robustness
-across the specified experimental grid.
-
-They are not counts of independent statistical trials.
+structural, geometric, and sampling conditions. The resulting comparisons
+share manuscripts, textual components, embedding parameters, preprocessing
+transformations, and reference geometries. The chronological backgrounds are
+nested, and several logical experimental conditions reuse exactly identical
+embeddings. Accordingly, counts of consistent response directions describe
+robustness across the specified experimental grid. They are not counts of
+independent statistical trials.
 
 The purpose of the experimental grid is to determine whether an observed
 relationship survives controlled changes in representation, sampling
-topology, bandwidth, and historical context.
-
-This distinction remains essential when interpreting the numerical
-classifications reported in the following sections.
+topology, bandwidth, and historical context. This distinction remains
+essential when interpreting the numerical classifications reported in the
+following sections.

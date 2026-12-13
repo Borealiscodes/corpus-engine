@@ -4,24 +4,17 @@
 \subsection{Differentiation as an optimization target}
 
 Similarity-sensitive diversity provides a mathematically specified measure
-of population differentiation.
-
-Its optimization can identify weight distributions that emphasize
-comparatively distinctive members of a representational population.
-
-The preceding experiments do not invalidate this interpretation.
-
-They instead establish limitations upon the properties that can be inferred
-from an increase in optimized diversity.
-
-A population can become more differentiated while preserving less of the
-relational organization of its reference.
+of population differentiation. Its optimization can identify weight
+distributions that emphasize comparatively distinctive members of a
+representational population. The preceding experiments do not invalidate
+this interpretation. They instead establish limitations upon the properties
+that can be inferred from an increase in optimized diversity. A population
+can become more differentiated while preserving less of the relational
+organization of its reference.
 
 When differentiation is used as a selection criterion, this possibility
-becomes an operational concern.
-
-The criterion can favour a representation precisely when its measured
-relational integrity has deteriorated.
+becomes an operational concern. The criterion can favour a representation
+precisely when its measured relational integrity has deteriorated.
 
 \subsection{Two levels of optimization}
 
@@ -41,19 +34,11 @@ p^\top K_h(X)p
 }.
 \]
 
-This is an inner optimization over admissible population weights.
-
-The representational population and its similarity matrix remain fixed.
-
-Now let \(\mathcal{C}\)
-denote a collection of
-alternative representational
-constructions.
-
-Each construction \(c\)
-produces a population \(X_c\)
-and hence an optimized
-diversity value.
+This is an inner optimization over admissible population weights. The
+representational population and its similarity matrix remain fixed. Now let
+\(\mathcal{C}\) denote a collection of alternative representational
+constructions. Each construction \(c\) produces a population \(X_c\) and
+hence an optimized diversity value.
 
 An outer optimization
 may then be defined by
@@ -63,16 +48,12 @@ D_h^*(X_c).
 \]
 
 The outer problem selects among representations, rather than among weight
-distributions within a single representation.
-
-Numerical certification of the inner problem does not certify the semantic
-appropriateness of the outer objective.
-
-A certified optimum can be used as an input to an inadequately specified
-selection procedure.
-
-The distinction between these two optimization levels is essential to the
-interpretation of the uniform-budget experiment.
+distributions within a single representation. Numerical certification of the
+inner problem does not certify the semantic appropriateness of the outer
+objective. A certified optimum can be used as an input to an inadequately
+specified selection procedure. The distinction between these two
+optimization levels is essential to the interpretation of the uniform-budget
+experiment.
 
 \subsection{A sufficient condition for selection failure}
 
@@ -127,25 +108,17 @@ The two preferences
 therefore disagree.
 \end{proof}
 
-The proposition is elementary, but its application is not vacuous.
-
-The uniform-budget experiment provides observed instances of its hypotheses.
-
-The resulting disagreement cannot be eliminated by a strictly increasing
-rescaling of diversity.
-
-Changing the numerical units of the differentiation measure preserves the
-underlying preference reversal.
+The proposition is elementary, but its application is not vacuous. The
+uniform-budget experiment provides observed instances of its hypotheses. The
+resulting disagreement cannot be eliminated by a strictly increasing
+rescaling of diversity. Changing the numerical units of the differentiation
+measure preserves the underlying preference reversal.
 
 \subsection{A limitation on universal surrogate objectives}
 
-Let \(\mathcal{X}\) denote
-a class of admissible
-representations of a
-common reference.
-
-Suppose that optimized diversity is proposed as an order-preserving
-surrogate for global relational sufficiency.
+Let \(\mathcal{X}\) denote a class of admissible representations of a common
+reference. Suppose that optimized diversity is proposed as an
+order-preserving surrogate for global relational sufficiency.
 
 Such a surrogate would
 require
@@ -168,17 +141,12 @@ is sufficient to refute
 this universal implication.
 
 The uniform-budget experiment supplies such counterexamples within the
-investigated corpus and embedding configuration.
-
-This result does not establish that diversity and relational sufficiency are
-generally negatively correlated.
-
-Nor does it establish that diversity is uninformative about relational
-organization.
-
-It establishes that the former cannot be treated as a universally
-order-preserving surrogate for the latter on a representation class
-containing the observed counterexamples.
+investigated corpus and embedding configuration. This result does not
+establish that diversity and relational sufficiency are generally negatively
+correlated. Nor does it establish that diversity is uninformative about
+relational organization. It establishes that the former cannot be treated as
+a universally order-preserving surrogate for the latter on a representation
+class containing the observed counterexamples.
 
 \subsection{An exact geometric counterexample}
 
@@ -187,10 +155,9 @@ dissimilarity to points in Euclidean space with Gaussian similarity. This
 extension retains the minimum-energy definition of optimized diversity while
 permitting unbounded separation between population members. A subsequent
 construction establishes the corresponding preference reversal entirely
-within the normalized-vector framework.
-
-The possibility of diversification through relational impoverishment can
-also be demonstrated independently of the empirical corpus.
+within the normalized-vector framework. The possibility of diversification
+through relational impoverishment can also be demonstrated independently of
+the empirical corpus.
 
 Consider a three-object
 reference population
@@ -246,12 +213,8 @@ Consequently,
 \]
 
 Now evaluate optimized diversity using a Gaussian similarity kernel with
-fixed positive bandwidth.
-
-Every off-diagonal
-similarity of \(Y_M\)
-converges to zero as
-\(M\) tends to infinity.
+fixed positive bandwidth. Every off-diagonal similarity of \(Y_M\) converges
+to zero as \(M\) tends to infinity.
 
 Thus
 \[
@@ -273,11 +236,8 @@ It follows that
 D_h^*(Y_M)\longrightarrow 3.
 \]
 
-For the finite reference
-representation \(X\),
-every off-diagonal Gaussian
-similarity is strictly
-positive.
+For the finite reference representation \(X\), every off-diagonal Gaussian
+similarity is strictly positive.
 
 For every admissible
 weight vector,
@@ -287,20 +247,10 @@ p^\top K_h(X)p
 \frac{1}{3}.
 \]
 
-Indeed, a nonuniform
-weight vector already
-has squared Euclidean
-norm greater than
-\(1/3\), while the
-uniform vector receives
-a strictly positive
-off-diagonal contribution.
-
-Continuity and compactness
-of the simplex imply
-that the minimum energy
-is strictly greater
-than \(1/3\).
+Indeed, a nonuniform weight vector already has squared Euclidean norm
+greater than \(1/3\), while the uniform vector receives a strictly positive
+off-diagonal contribution. Continuity and compactness of the simplex imply
+that the minimum energy is strictly greater than \(1/3\).
 
 Therefore,
 \[
@@ -319,11 +269,8 @@ while
 
 The construction establishes that optimized diversity can approach its
 maximal three-object value while global pairwise rank correspondence is
-completely reversed.
-
-This example is a mathematical counterexample, not a model of the specific
-textual restriction mechanism observed in the corpus.
-
+completely reversed. This example is a mathematical counterexample, not a
+model of the specific textual restriction mechanism observed in the corpus.
 Its purpose is to demonstrate the absence of a universal implication from
 optimized geometric differentiation to relational preservation.
 
@@ -333,11 +280,10 @@ optimized geometric differentiation to relational preservation.
 The preceding Euclidean construction demonstrates the possibility of
 approaching maximal optimized diversity while reversing relational rank
 correspondence. Its use of unbounded distances, however, is not necessary
-for establishing a strict preference reversal.
-
-We now construct an example entirely within the normalized-vector framework
-introduced in Section 2. In this setting, cosine dissimilarity is bounded,
-and every population member lies on the unit sphere.
+for establishing a strict preference reversal. We now construct an example
+entirely within the normalized-vector framework introduced in Section 2. In
+this setting, cosine dissimilarity is bounded, and every population member
+lies on the unit sphere.
 
 Consider the indexed reference population
 \[
@@ -400,10 +346,9 @@ The ordinary mean pairwise dispersions are
 
 The transformed population therefore exhibits greater geometric dispersion
 while completely reversing the indexed relational ordering of the reference
-population.
-
-The corresponding optimized diversity inequality can be established without
-selecting a particular bandwidth or introducing a numerical approximation.
+population. The corresponding optimized diversity inequality can be
+established without selecting a particular bandwidth or introducing a
+numerical approximation.
 
 \begin{proposition}[Bandwidth-independent spherical preference reversal]
 \label{prop:spherical-preference-reversal}
@@ -517,10 +462,9 @@ The two inequalities establish the asserted preference reversal.
 \subsection{Numerical corroboration and scale sensitivity}
 \label{sec:spherical-numerical-corroboration}
 
-Although Proposition~\ref{prop:spherical-preference-reversal}
-establishes the diversity preference reversal analytically,
-a separate numerical implementation provides a computational
-regression test of the construction.
+Although Proposition~\ref{prop:spherical-preference-reversal} establishes
+the diversity preference reversal analytically, a separate numerical
+implementation provides a computational regression test of the construction.
 
 The minimum-energy problems were evaluated using sequential
 least-squares programming rather than the projected-gradient
@@ -531,19 +475,15 @@ were evaluated over the interval
 h\in[10^{-2},10^3].
 \]
 
-The resulting energies were subjected to the
-Frank--Wolfe gap calculation described in
-Appendix~\ref{app:optimization-certification}.
-
-Twenty-five diversity contrasts were numerically classified as positive, one
-remained unresolved, and none was classified as negative. The unresolved
-contrast occurred at the smallest evaluated bandwidth, where both diversity
-estimates approached the population cardinality of three.
-
-This unresolved classification does not contradict the analytical result.
-Rather, it distinguishes a mathematically established strict inequality from
-the ability of a finite-precision numerical procedure to resolve its
-magnitude.
+The resulting energies were subjected to the Frank--Wolfe gap calculation
+described in Appendix~\ref{app:optimization-certification}. Twenty-five
+diversity contrasts were numerically classified as positive, one remained
+unresolved, and none was classified as negative. The unresolved contrast
+occurred at the smallest evaluated bandwidth, where both diversity estimates
+approached the population cardinality of three. This unresolved
+classification does not contradict the analytical result. Rather, it
+distinguishes a mathematically established strict inequality from the
+ability of a finite-precision numerical procedure to resolve its magnitude.
 
 \begin{table}[htbp]
 \centering
@@ -568,11 +508,9 @@ Bandwidth & $D_h^*(X)$ & $D_h^*(Y)$
 \end{table}
 
 The zero displayed in the first row of
-Table~\ref{tab:spherical-counterexample} is a consequence
-of rounding and does not denote exact equality.
-
-The construction also distinguishes scale sensitivity of magnitude from
-scale invariance of direction.
+Table~\ref{tab:spherical-counterexample} is a consequence of rounding and
+does not denote exact equality. The construction also distinguishes scale
+sensitivity of magnitude from scale invariance of direction.
 
 Because all three vectors within each population are
 distinct, the similarity kernels approach the identity
@@ -617,54 +555,41 @@ whereas the limiting arguments establish
 
 The minimum-energy functional is continuous in the bandwidth because its
 objective is continuous and its feasible simplex is compact. Its strictly
-positive reciprocal is therefore continuous as well.
+positive reciprocal is therefore continuous as well. It follows that
+$\delta(h)$ attains a strictly positive global maximum at some finite
+positive bandwidth. The existence of this maximum does not require
+unimodality or uniqueness. Among the twenty-six sampled bandwidths, the
+largest observed contrast is approximately $0.55934$, occurring at a
+bandwidth of approximately $0.39811$.
 
-It follows that $\delta(h)$ attains a strictly positive
-global maximum at some finite positive bandwidth.
-The existence of this maximum does not require
-unimodality or uniqueness.
-
-Among the twenty-six sampled bandwidths, the largest
-observed contrast is approximately $0.55934$, occurring
-at a bandwidth of approximately $0.39811$.
-This observation is a finite-grid maximum rather than
-a numerical certification of the global maximizer.
-
-Thus bandwidth selection can amplify or attenuate the magnitude of the
-preference reversal without eliminating its direction.
-
-The numerical regression test and its machine-readable
+This observation is a finite-grid maximum rather than a numerical
+certification of the global maximizer. Thus bandwidth selection can amplify
+or attenuate the magnitude of the preference reversal without eliminating
+its direction. The numerical regression test and its machine-readable
 results are retained in the publication audit as
 \texttt{verify\_spherical\_counterexample.py} and
-\texttt{spherical-counterexample.json}.
-
-These evaluations constitute computational corroboration of an analytical
-construction. They are not additional corpus experiments, and their
-fifty-two optimization evaluations are not included in the inventory of 1488
-principal experimental solves.
+\texttt{spherical-counterexample.json}. These evaluations constitute
+computational corroboration of an analytical construction. They are not
+additional corpus experiments, and their fifty-two optimization evaluations
+are not included in the inventory of 1488 principal experimental solves.
 
 \subsection{Consequences for bandwidth selection}
 
-Proposition~\ref{prop:spherical-preference-reversal} strengthens
-the preceding counterexample in two respects. First, it operates
-entirely within the normalized cosine-dissimilarity framework
-used by the empirical investigation. Second, the preference
-reversal persists across every finite positive bandwidth.
-
-The latter property is particularly consequential. It establishes that the
-incompatibility between diversity preference and relational preference
-cannot generally be eliminated by selecting a more appropriate similarity
-scale.
+Proposition~\ref{prop:spherical-preference-reversal} strengthens the
+preceding counterexample in two respects. First, it operates entirely within
+the normalized cosine-dissimilarity framework used by the empirical
+investigation. Second, the preference reversal persists across every finite
+positive bandwidth. The latter property is particularly consequential. It
+establishes that the incompatibility between diversity preference and
+relational preference cannot generally be eliminated by selecting a more
+appropriate similarity scale.
 
 This does not imply that bandwidth selection is empirically irrelevant.
 Different bandwidths can substantially alter the magnitude of optimized
 diversity contrasts, the allocation of optimal weights, and the sensitivity
-of the diversity functional to particular regions of a population.
-
-Rather, the proposition establishes that bandwidth selection alone cannot
-guarantee agreement between diversity ordering and indexed relational
-preservation.
-
+of the diversity functional to particular regions of a population. Rather,
+the proposition establishes that bandwidth selection alone cannot guarantee
+agreement between diversity ordering and indexed relational preservation.
 The obstruction also extends to other strictly decreasing, positive
 similarity functions of pairwise dissimilarity, provided the diagonal
 remains normalized to unity and the resulting minimum-energy diversity is
@@ -680,11 +605,8 @@ the possibility of a preference reversal does not.
 \subsection{Permutation invariance and indexed integrity}
 
 A more general obstruction arises from the distinction between
-population-level diversity and indexed relational correspondence.
-
-Let \(P\) be a permutation
-matrix acting on the
-objects of a representation.
+population-level diversity and indexed relational correspondence. Let \(P\)
+be a permutation matrix acting on the objects of a representation.
 
 The permuted similarity
 matrix is
@@ -708,32 +630,23 @@ p^\top PKP^\top p
 \]
 
 Hence optimized diversity is invariant under permutation of object indices.
-
 Indexed relational integrity is not generally invariant under permutation of
-the representation while the reference correspondence is held fixed.
-
-The same unlabelled population geometry can therefore possess different
-integrity values relative to a fixed indexed reference.
-
-This yields a structural reason why optimized diversity alone cannot recover
-relational integrity.
-
-The diversity functional is insensitive to information that the integrity
-functional explicitly requires.
+the representation while the reference correspondence is held fixed. The
+same unlabelled population geometry can therefore possess different
+integrity values relative to a fixed indexed reference. This yields a
+structural reason why optimized diversity alone cannot recover relational
+integrity. The diversity functional is insensitive to information that the
+integrity functional explicitly requires.
 
 A scalar summary of an unlabelled geometry cannot generally recover the
 correspondence between that geometry and an independently indexed reference.
-
 The obstruction persists even if the diversity functional is evaluated
 without numerical error.
 
 \subsection{Selection regret relative to integrity}
 
-Suppose that a finite
-nonempty collection
-\(\mathcal{C}\) of
-representational constructions
-is available.
+Suppose that a finite nonempty collection \(\mathcal{C}\) of
+representational constructions is available.
 
 Let
 \[
@@ -762,14 +675,10 @@ By construction,
 \]
 
 The regret is zero when the selected diversity maximizer also maximizes
-global relational sufficiency.
-
-It is positive when another available construction preserves more of the
-reference rank structure.
-
-The quantity depends upon the available construction class.
-
-It does not measure an absolute amount of lost semantic information.
+global relational sufficiency. It is positive when another available
+construction preserves more of the reference rank structure. The quantity
+depends upon the available construction class. It does not measure an
+absolute amount of lost semantic information.
 
 For a two-element
 class consisting of
@@ -788,13 +697,10 @@ proposition gives
 
 The observed uniform-budget comparisons can therefore be interpreted as
 pairwise instances of positive integrity regret under hypothetical
-diversity-only selection.
-
-The experiment did not itself implement a diversity-maximizing outer
-selection procedure.
-
-The regret interpretation describes what such a procedure would select from
-the specified paired alternatives.
+diversity-only selection. The experiment did not itself implement a
+diversity-maximizing outer selection procedure. The regret interpretation
+describes what such a procedure would select from the specified paired
+alternatives.
 
 \subsection{Repeated selection and directional pressure}
 
@@ -832,52 +738,37 @@ loss is
 \]
 
 An acceptance rule based solely upon increasing optimized diversity would
-accept every transition in this sequence.
-
-This observation does not establish that arbitrarily long sequences of such
-transitions exist in a particular representational system.
-
-It identifies the directional pressure that a diversity-only acceptance rule
-would exert whenever such transitions are available.
-
-The distinction is important for iterative compression, model selection,
-corpus curation, and automated representational refinement.
-
-A locally successful optimization rule can accumulate losses in properties
+accept every transition in this sequence. This observation does not
+establish that arbitrarily long sequences of such transitions exist in a
+particular representational system. It identifies the directional pressure
+that a diversity-only acceptance rule would exert whenever such transitions
+are available. The distinction is important for iterative compression, model
+selection, corpus curation, and automated representational refinement. A
+locally successful optimization rule can accumulate losses in properties
 that are absent from its acceptance criterion.
 
 \subsection{Historical differentiation and representational selection}
 
-The historical experiment provides a complementary perspective.
-
-An unchanged focal representation can contribute less optimized
-differentiation as the surrounding corpus expands.
-
-Its intrinsic relational integrity need not change.
+The historical experiment provides a complementary perspective. An unchanged
+focal representation can contribute less optimized differentiation as the
+surrounding corpus expands. Its intrinsic relational integrity need not
+change.
 
 Conversely, the uniform-budget experiment demonstrates that a changed
 representation can exhibit greater intrinsic differentiation while
-preserving less of its reference organization.
-
-The two effects must be distinguished.
-
-Contextual absorption changes the marginal differentiation attributed to a
-representation through a change in its surrounding population.
-
-Relational impoverishment changes the correspondence between a
+preserving less of its reference organization. The two effects must be
+distinguished. Contextual absorption changes the marginal differentiation
+attributed to a representation through a change in its surrounding
+population. Relational impoverishment changes the correspondence between a
 representation and its reference through a change in the representation
-itself.
-
-A selection procedure that rewards contextual novelty without an integrity
-constraint could consequently favour representational changes that
+itself. A selection procedure that rewards contextual novelty without an
+integrity constraint could consequently favour representational changes that
 compensate for contextual absorption by increasing geometric
 differentiation.
 
 Whether this occurs in a particular iterative system requires an additional
-experiment.
-
-The present results establish the constituent possibilities, not the
-operation of the combined selection mechanism.
+experiment. The present results establish the constituent possibilities, not
+the operation of the combined selection mechanism.
 
 \subsection{Preservation-constrained differentiation}
 
@@ -906,45 +797,29 @@ can then optimize
 D_h^*(X_c).
 \]
 
-The diversity functional remains unchanged.
-
-What changes is the admissible class over which representational selection
-occurs.
-
-The formulation does not treat relational integrity as an optional
-contribution to a weighted scalar reward.
-
-Instead, the specified integrity thresholds determine which representations
-are eligible for selection.
-
-When the feasible class is empty, the procedure must report infeasibility
-rather than silently exchange preservation for differentiation.
-
-This separates the optimization of a desired property from the preservation
-of properties that are not intended to be sacrificed.
+The diversity functional remains unchanged. What changes is the admissible
+class over which representational selection occurs. The formulation does not
+treat relational integrity as an optional contribution to a weighted scalar
+reward. Instead, the specified integrity thresholds determine which
+representations are eligible for selection. When the feasible class is
+empty, the procedure must report infeasibility rather than silently exchange
+preservation for differentiation. This separates the optimization of a
+desired property from the preservation of properties that are not intended
+to be sacrificed.
 
 \subsection{Optimization without verification}
 
 The experimental findings support a distinction between numerical
-verification and representational verification.
-
-Numerical verification establishes that the computed diversity value
-satisfies the specified optimization certificate.
-
-Representational verification establishes that a construction satisfies
-independently specified preservation requirements.
-
-The first does not entail the second.
-
-A numerically certified increase in optimized diversity can coexist with a
-verified decrease in relational correspondence.
+verification and representational verification. Numerical verification
+establishes that the computed diversity value satisfies the specified
+optimization certificate. Representational verification establishes that a
+construction satisfies independently specified preservation requirements.
+The first does not entail the second. A numerically certified increase in
+optimized diversity can coexist with a verified decrease in relational
+correspondence.
 
 Consequently, the adequacy of a representational selection procedure cannot
 be established solely by certifying the optimization of its differentiation
-objective.
-
-The relevant preservation requirements must be specified and evaluated
-independently.
-
-This distinction provides the basis for the implications for semantic
-computation developed in the following section.
+objective. The relevant preservation requirements must be specified and
+evaluated independently. This distinction provides the basis for the
+implications for semantic computation developed in the following section.

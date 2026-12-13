@@ -1,61 +1,49 @@
 \section{Provenance and Reproducibility}
 \label{app:provenance-and-reproducibility}
 
-The distinction between reproducibility and independent
-replication is central to the evaluation of computational
-research. As discussed by \citet{peng2011reproducible},
-reproducibility can provide an important evidential
-standard when independent replication is unavailable.
-
-The present appendix distinguishes several obligations within that broader
-standard: source identity, dependency identity, construction correspondence,
-numerical certification, result reconciliation, and independent execution.
-
+The distinction between reproducibility and independent replication is
+central to the evaluation of computational research. As discussed by
+\citet{peng2011reproducible}, reproducibility can provide an important
+evidential standard when independent replication is unavailable. The present
+appendix distinguishes several obligations within that broader standard:
+source identity, dependency identity, construction correspondence, numerical
+certification, result reconciliation, and independent execution.
 Cryptographic verification of recorded dependencies addresses only part of
 this hierarchy. It establishes agreement between particular artifact
 contents and their recorded identities, but does not independently establish
-the correctness of the procedures that produced those artifacts.
-
-The audit therefore retains unresolved dependency obligations explicitly and
-does not substitute successful hash verification for independent
-experimental replication.
-
+the correctness of the procedures that produced those artifacts. The audit
+therefore retains unresolved dependency obligations explicitly and does not
+substitute successful hash verification for independent experimental
+replication.
 
 \subsection{Reproducibility as an evidential property}
 
 The preceding appendices establish the numerical certification procedures
 and supplementary experimental inventories underlying the principal results.
 Neither form of documentation is sufficient, by itself, to establish the
-reproducibility of the investigation.
-
-A numerical certificate establishes a property of an optimization problem
-relative to its supplied inputs. It does not independently establish that
-those inputs were constructed from the intended manuscripts, that the
-textual interventions satisfy their declared constraints, or that the
-representational transformations correspond to the experimental
-specification.
-
-Similarly, a complete inventory of experimental configurations establishes
-the scope of an investigation without necessarily establishing the identity
-of the artifacts used to evaluate those configurations.
+reproducibility of the investigation. A numerical certificate establishes a
+property of an optimization problem relative to its supplied inputs. It does
+not independently establish that those inputs were constructed from the
+intended manuscripts, that the textual interventions satisfy their declared
+constraints, or that the representational transformations correspond to the
+experimental specification. Similarly, a complete inventory of experimental
+configurations establishes the scope of an investigation without necessarily
+establishing the identity of the artifacts used to evaluate those
+configurations.
 
 Reproducibility therefore requires a further distinction between the
 preservation of computational artifacts, the reconstruction of experimental
 procedures, the verification of numerical results, and the independent
-evaluation of scientific conclusions.
-
-The present appendix documents the provenance architecture of the
-experimental programme and reports a retrospective audit of its recorded
-artifact dependencies.
-
-Its principal concern is the preservation of evidential continuity across
-successive stages of the investigation.
+evaluation of scientific conclusions. The present appendix documents the
+provenance architecture of the experimental programme and reports a
+retrospective audit of its recorded artifact dependencies. Its principal
+concern is the preservation of evidential continuity across successive
+stages of the investigation.
 
 \subsection{Repository organization}
 
-The experimental materials associated with this
-investigation are maintained within the
-\texttt{corpus-engine} repository.
+The experimental materials associated with this investigation are maintained
+within the \texttt{corpus-engine} repository.
 
 The principal experimental directory is
 \begin{center}
@@ -81,60 +69,43 @@ procedures are maintained under
 
 A repository location identifies the organizational context of the
 investigation, but it does not uniquely identify a historical repository
-state.
-
-For exact reproduction, a repository revision must be associated with the
-relevant artifact inventory, including any artifacts that are not
-represented directly by the revision identifier.
-
-A version-controlled source tree and a collection of content-addressed
-experimental dependencies provide complementary forms of provenance.
-
-The former identifies a historical state of the source organization. The
-latter identifies particular artifact contents independently of their
-filenames.
+state. For exact reproduction, a repository revision must be associated with
+the relevant artifact inventory, including any artifacts that are not
+represented directly by the revision identifier. A version-controlled source
+tree and a collection of content-addressed experimental dependencies provide
+complementary forms of provenance. The former identifies a historical state
+of the source organization. The latter identifies particular artifact
+contents independently of their filenames.
 
 \subsection{The experimental dependency architecture}
 
 The experimental programme is organized as a sequence of dependent
 constructions rather than as a collection of unrelated numerical
-experiments.
-
-The initial representational geometry supplies the coordinate
-transformations used by the subsequent structural interventions.
-
-Structural extraction identifies the textual components from which the
-ablation and factorial constructions are assembled.
-
-The factorial experiment extends the structural ablation experiment while
-preserving eligible baseline and theoretical-ablation representations.
-
-The manuscript-specific length-control experiment extends the factorial
-construction by introducing explicit source-token constraints.
+experiments. The initial representational geometry supplies the coordinate
+transformations used by the subsequent structural interventions. Structural
+extraction identifies the textual components from which the ablation and
+factorial constructions are assembled. The factorial experiment extends the
+structural ablation experiment while preserving eligible baseline and
+theoretical-ablation representations. The manuscript-specific length-control
+experiment extends the factorial construction by introducing explicit
+source-token constraints.
 
 The historical contextual experiment evaluates the resulting augmentation
-contrasts within two background populations.
-
-The uniform-budget experiment introduces a more restrictive construction
-regime while retaining the established manuscript population and
-representational transformations.
-
+contrasts within two background populations. The uniform-budget experiment
+introduces a more restrictive construction regime while retaining the
+established manuscript population and representational transformations.
 These dependencies are methodologically significant. A later experiment is
 not merely intended to produce a qualitatively similar construction. Where
 reuse is specified, it is intended to preserve the identity of an earlier
-construction.
-
-This distinction reduces the number of uncontrolled changes introduced
-between successive experimental stages.
+construction. This distinction reduces the number of uncontrolled changes
+introduced between successive experimental stages.
 
 \subsection{Recorded experimental stages}
 
-Table~\ref{tab:provenance-stages} identifies the
-17 summary artifacts discovered by the provenance
-audit.
-
-The table distinguishes summary artifacts from experimental directories
-because a single directory can contain more than one relevant summary.
+Table~\ref{tab:provenance-stages} identifies the 17 summary artifacts
+discovered by the provenance audit. The table distinguishes summary
+artifacts from experimental directories because a single directory can
+contain more than one relevant summary.
 
 \begin{longtable}{p{0.57\textwidth}p{0.34\textwidth}}
 \caption{Experimental summary artifacts included
@@ -207,12 +178,9 @@ Experimental directory & Summary artifact \\
 \end{longtable}
 
 The inventory includes prerequisite stages whose results are not
-independently emphasized in the principal empirical argument.
-
-In particular, structural extraction, attribution refinement, and length
-feasibility contribute to the construction and interpretation of the later
-experiments.
-
+independently emphasized in the principal empirical argument. In particular,
+structural extraction, attribution refinement, and length feasibility
+contribute to the construction and interpretation of the later experiments.
 Their inclusion in the provenance inventory does not imply that every stage
 contributes an independent empirical replication.
 
@@ -245,45 +213,32 @@ X_c=(x_1^{(c)},\ldots,x_n^{(c)}).
 \]
 
 The manuscript index is part of the experimental object rather than an
-incidental property of its storage representation.
-
-A permutation of vector rows can preserve the unlabelled geometry of a
-population while altering its correspondence to a fixed reference
-population.
-
-Consequently, vector identity and manuscript identity must be preserved
-jointly.
-
-The experimental manifests and population-order artifacts provide the
-recorded correspondence between constructed representations and manuscript
-identities.
-
-This correspondence is particularly important for the relational integrity
+incidental property of its storage representation. A permutation of vector
+rows can preserve the unlabelled geometry of a population while altering its
+correspondence to a fixed reference population. Consequently, vector
+identity and manuscript identity must be preserved jointly. The experimental
+manifests and population-order artifacts provide the recorded correspondence
+between constructed representations and manuscript identities. This
+correspondence is particularly important for the relational integrity
 observables, whose interpretation depends upon comparing relations between
 corresponding manuscript pairs.
 
 The initial structural ablation population contains 60 manuscripts.
 Condition S5 uses 56 eligible manuscripts, while condition T1 and the
-subsequent factorial and length-controlled experiments use 53.
-
-These populations are not interchangeable. A result associated with the
-factorial population must retain its population restriction when compared
-with the earlier ablation results.
+subsequent factorial and length-controlled experiments use 53. These
+populations are not interchangeable. A result associated with the factorial
+population must retain its population restriction when compared with the
+earlier ablation results.
 
 \subsection{Chronological provenance}
 
 The historical design distinguishes the population used to fit the
 representational transformations from the populations subsequently evaluated
-under those transformations.
-
-The preceding-corpus transformations were fitted using 863 manuscripts
-associated with the cutoff of 29 August 2026.
-
+under those transformations. The preceding-corpus transformations were
+fitted using 863 manuscripts associated with the cutoff of 29 August 2026.
 The transformations were subsequently applied to a larger population of 1425
-manuscripts.
-
-The historical contextual analyses use background populations associated
-with the cutoffs of 29 August 2026 and 13 December 2026.
+manuscripts. The historical contextual analyses use background populations
+associated with the cutoffs of 29 August 2026 and 13 December 2026.
 
 The chronology artifact is maintained at
 \begin{center}
@@ -292,31 +247,21 @@ The chronology artifact is maintained at
 relative to the experimental results directory.
 
 The artifact supplies recorded historical membership information for the
-downstream analyses.
-
-The provenance audit verifies the identity of this artifact against the
-recorded dependency digests.
-
-This establishes continuity of the recorded chronological specification.
-
-It does not independently establish the historical accuracy of every
-underlying manuscript date.
-
-In particular, the recorded membership of a manuscript in a historical
-population must be distinguished from an independently authenticated date of
-its intellectual composition.
-
-The historical conclusions of the investigation are conditional upon the
-recorded chronological construction.
+downstream analyses. The provenance audit verifies the identity of this
+artifact against the recorded dependency digests. This establishes
+continuity of the recorded chronological specification. It does not
+independently establish the historical accuracy of every underlying
+manuscript date. In particular, the recorded membership of a manuscript in a
+historical population must be distinguished from an independently
+authenticated date of its intellectual composition. The historical
+conclusions of the investigation are conditional upon the recorded
+chronological construction.
 
 \subsection{Structural extraction and component provenance}
 
-The factorial experiment distinguishes three
-textual components, denoted by \(I\), \(T\),
-and \(O\).
-
-These components are constructed from the recorded structural extraction of
-the focal manuscripts.
+The factorial experiment distinguishes three textual components, denoted by
+\(I\), \(T\), and \(O\). These components are constructed from the recorded
+structural extraction of the focal manuscripts.
 
 The extraction artifact is
 \begin{center}
@@ -324,68 +269,44 @@ The extraction artifact is
 \end{center}
 
 Its recorded digest is referenced by both the structural ablation and
-factorial construction summaries.
-
-The preservation of this dependency ensures that the later factorial
-constructions refer to the same recorded component extraction artifact as
-the earlier structural interventions.
-
-The distinction between a verified extraction artifact and a verified
-semantic partition must nevertheless be maintained.
-
-Artifact identity establishes that the recorded extraction has been
-preserved.
-
-It does not establish that every extracted passage has been assigned to the
-most appropriate semantic category.
+factorial construction summaries. The preservation of this dependency
+ensures that the later factorial constructions refer to the same recorded
+component extraction artifact as the earlier structural interventions. The
+distinction between a verified extraction artifact and a verified semantic
+partition must nevertheless be maintained. Artifact identity establishes
+that the recorded extraction has been preserved. It does not establish that
+every extracted passage has been assigned to the most appropriate semantic
+category.
 
 The categories are operational textual constructions used by the
-investigation.
-
-They should not be interpreted as an exhaustive or uniquely correct
-decomposition of scientific reasoning.
-
-An independent replication could preserve the manuscript population while
-varying the extraction rules.
-
+investigation. They should not be interpreted as an exhaustive or uniquely
+correct decomposition of scientific reasoning. An independent replication
+could preserve the manuscript population while varying the extraction rules.
 Such a replication would test sensitivity to the operational definition of
 the textual components rather than merely repeat the recorded construction.
 
 \subsection{Construction manifests and source-token accounting}
 
 The construction manifests record the textual variants associated with the
-experimental interventions.
-
-Their function is to preserve the identity of the constructed texts and the
-conditions under which those texts were assembled.
-
-The relevant construction constraints include component membership,
-source-token budgets, sampling family, construction seed, and the
-eligibility of the underlying manuscript.
-
-The distinction between source-token accounting and embedding evaluation is
-important.
-
-A source-token constraint concerns the text supplied to the representational
+experimental interventions. Their function is to preserve the identity of
+the constructed texts and the conditions under which those texts were
+assembled. The relevant construction constraints include component
+membership, source-token budgets, sampling family, construction seed, and
+the eligibility of the underlying manuscript. The distinction between
+source-token accounting and embedding evaluation is important. A
+source-token constraint concerns the text supplied to the representational
 procedure.
 
 It does not establish an equivalent quantity of semantic information, nor
-does it guarantee an equivalent geometric response.
-
-The initial structural ablation experiment permits small residual
-token-count differences.
-
-The later manuscript-specific and uniform budget experiments strengthen the
-construction requirements by imposing exact source-token matching.
-
-The uniform-budget construction additionally uses a common budget of 68
-source tokens across the 53 eligible manuscripts.
-
-The construction inventory records 1590 logical variants, all satisfying the
-specified token-count requirement.
-
-These requirements concern the validity of the textual construction
-independently of the subsequent numerical evaluation.
+does it guarantee an equivalent geometric response. The initial structural
+ablation experiment permits small residual token-count differences. The
+later manuscript-specific and uniform budget experiments strengthen the
+construction requirements by imposing exact source-token matching. The
+uniform-budget construction additionally uses a common budget of 68 source
+tokens across the 53 eligible manuscripts. The construction inventory
+records 1590 logical variants, all satisfying the specified token-count
+requirement. These requirements concern the validity of the textual
+construction independently of the subsequent numerical evaluation.
 
 \subsection{Tokenizer identity}
 
@@ -420,57 +341,36 @@ b_i=68
 for every eligible manuscript.
 
 The same tokenizer digest is recorded in five of the inspected experimental
-summaries.
-
-This agreement establishes consistency of the recorded tokenizer identifier
-across those stages.
-
-The provenance audit did not, however, resolve that digest to an
-independently verified local tokenizer artifact.
-
+summaries. This agreement establishes consistency of the recorded tokenizer
+identifier across those stages. The provenance audit did not, however,
+resolve that digest to an independently verified local tokenizer artifact.
 Accordingly, the tokenizer identity remains an explicit unresolved item in
-the present audit.
-
-This qualification does not contradict the recorded exact matching results.
-
-It identifies an additional requirement for independently reconstructing
-those results from their original textual inputs.
+the present audit. This qualification does not contradict the recorded exact
+matching results. It identifies an additional requirement for independently
+reconstructing those results from their original textual inputs.
 
 \subsection{Embedding provenance and representation reuse}
 
 The embedding artifacts are maintained separately from the textual
-construction manifests.
-
-The recorded dependencies include embedding arrays, manuscript indexes,
-embedding run manifests, and embedding audit records.
-
+construction manifests. The recorded dependencies include embedding arrays,
+manuscript indexes, embedding run manifests, and embedding audit records.
 These artifacts distinguish the identity of a textual construction from the
-identity of its computed representation.
-
-This distinction permits subsequent experimental stages to reuse existing
-representations when the required construction has already been evaluated.
-
-The factorial construction contains 371 logical representations, of which
-106 reuse existing baseline or theoretical-ablation representations.
+identity of its computed representation. This distinction permits subsequent
+experimental stages to reuse existing representations when the required
+construction has already been evaluated. The factorial construction contains
+371 logical representations, of which 106 reuse existing baseline or
+theoretical-ablation representations.
 
 The manuscript-specific length-control construction likewise reuses eligible
-factorial representations.
-
-The uniform-budget construction contains 1590 logical variants, of which ten
-reuse existing representations.
-
-Reuse is not merely a computational convenience.
-
-It also preserves an experimentally important identity relation between
-successive stages.
-
-If a representation is intended to be identical across two experiments,
-independently recomputing it can introduce unnecessary uncertainty
-associated with changes in model configuration, numerical execution, or
-preprocessing.
-
-The recorded reuse procedures instead permit the relevant comparison to
-inherit an existing representation.
+factorial representations. The uniform-budget construction contains 1590
+logical variants, of which ten reuse existing representations. Reuse is not
+merely a computational convenience. It also preserves an experimentally
+important identity relation between successive stages. If a representation
+is intended to be identical across two experiments, independently
+recomputing it can introduce unnecessary uncertainty associated with changes
+in model configuration, numerical execution, or preprocessing. The recorded
+reuse procedures instead permit the relevant comparison to inherit an
+existing representation.
 
 The factorial and manuscript-specific
 length geometry summaries report maximum
@@ -480,20 +380,17 @@ reuse discrepancies of
 \]
 
 These values are consistent with the scale of double-precision numerical
-rounding.
-
-They provide a numerical check on the recorded reuse procedure without
-constituting a formal proof of bitwise equality of every intermediate
-floating-point operation.
+rounding. They provide a numerical check on the recorded reuse procedure
+without constituting a formal proof of bitwise equality of every
+intermediate floating-point operation.
 
 \subsection{Frozen preprocessing}
 
 The experimental programme distinguishes three representational
 constructions: the original representation, the centred representation, and
-the 200-dimensional projected representation.
-
-The centred and projected constructions use transformations fitted to the
-preceding manuscript population.
+the 200-dimensional projected representation. The centred and projected
+constructions use transformations fitted to the preceding manuscript
+population.
 
 The fitted transformations are stored
 in the artifact
@@ -502,17 +399,11 @@ in the artifact
 \end{center}
 
 The same recorded artifact digest appears in multiple downstream
-experimental summaries.
-
-The provenance audit verifies this artifact against those recorded
-dependencies.
-
-The preservation of the preprocessing artifact is necessary because
-refitting a transformation after a textual intervention would change the
-coordinate construction in which the intervention is evaluated.
-
-Let \(L\) denote a fitted representational
-transformation.
+experimental summaries. The provenance audit verifies this artifact against
+those recorded dependencies. The preservation of the preprocessing artifact
+is necessary because refitting a transformation after a textual intervention
+would change the coordinate construction in which the intervention is
+evaluated. Let \(L\) denote a fitted representational transformation.
 
 A comparison between
 \[
@@ -532,23 +423,15 @@ does not.
 
 In the second case, a difference between the resulting geometries can arise
 from the textual construction, the fitted transformation, or their
-interaction.
-
-The frozen preprocessing design removes this particular source of variation
-from the principal programme comparisons.
-
-It does not establish invariance under all possible representational
-transformations.
+interaction. The frozen preprocessing design removes this particular source
+of variation from the principal programme comparisons. It does not establish
+invariance under all possible representational transformations.
 
 \subsection{Artifact identity and content digests}
 
 The provenance records use SHA-256 digests to identify experimental
-artifacts.
-
-Let \(B(a)\) denote the byte sequence
-associated with artifact \(a\), and
-let \(H\) denote the SHA-256 hash
-function.
+artifacts. Let \(B(a)\) denote the byte sequence associated with artifact
+\(a\), and let \(H\) denote the SHA-256 hash function.
 
 The recorded identity condition is
 \[
@@ -558,105 +441,63 @@ where \(h_a\) is the digest recorded
 by the dependent experimental stage.
 
 A successful comparison establishes agreement between the locally computed
-digest and the recorded digest.
+digest and the recorded digest. Under the ordinary cryptographic assumptions
+associated with SHA-256, such agreement provides strong evidence of
+byte-level identity. It does not establish the correctness of the artifact's
+contents. For example, a numerical array can be preserved exactly while
+containing an incorrectly ordered population. A construction manifest can be
+preserved exactly while encoding an inadequately specified intervention.
 
-Under the ordinary cryptographic assumptions associated with SHA-256, such
-agreement provides strong evidence of byte-level identity.
-
-It does not establish the correctness of the artifact's contents.
-
-For example, a numerical array can be preserved exactly while containing an
-incorrectly ordered population.
-
-A construction manifest can be preserved exactly while encoding an
-inadequately specified intervention.
-
-A digest verifies identity relative to a recorded artifact specification.
-
-It does not verify the scientific adequacy of that specification.
+A digest verifies identity relative to a recorded artifact specification. It
+does not verify the scientific adequacy of that specification.
 
 \subsection{Explicit dependency references}
 
 The experimental summaries contain recorded digest references to
 construction artifacts, numerical arrays, executable procedures, and derived
-results.
-
-Many of these references are represented as mappings from artifact paths to
-recorded SHA-256 digests.
-
-The retrospective provenance audit recursively inspects the selected summary
-artifacts for digest-valued fields.
-
-When the corresponding field identifies an artifact path, the audit resolves
-that path relative to the repository and computes the digest of the local
-file.
-
-Machine-specific absolute paths are normalized to repository-relative paths
-where the repository location can be identified.
+results. Many of these references are represented as mappings from artifact
+paths to recorded SHA-256 digests. The retrospective provenance audit
+recursively inspects the selected summary artifacts for digest-valued
+fields. When the corresponding field identifies an artifact path, the audit
+resolves that path relative to the repository and computes the digest of the
+local file. Machine-specific absolute paths are normalized to
+repository-relative paths where the repository location can be identified.
 
 This normalization allows the recorded dependency references to be evaluated
-after relocation of the repository.
-
-Path normalization does not modify the artifact bytes.
-
-The audit also retains the original summary location and recorded field
-associated with each dependency reference.
-
-Consequently, a verified artifact can be traced back to the experimental
-summaries that identify it.
+after relocation of the repository. Path normalization does not modify the
+artifact bytes. The audit also retains the original summary location and
+recorded field associated with each dependency reference. Consequently, a
+verified artifact can be traced back to the experimental summaries that
+identify it.
 
 \subsection{Dependency audit classification}
 
-The audit distinguishes four artifact-path statuses.
+The audit distinguishes four artifact-path statuses. An artifact is
+classified as \emph{verified} when its local digest agrees with the recorded
+digest. An artifact is classified as \emph{missing} when its recorded path
+cannot be resolved to a local file. An artifact is classified as a
+\emph{hash mismatch} when the local file exists but its digest differs from
+the recorded digest. An artifact is classified as having \emph{conflicting
+recorded hashes} when multiple inspected summaries identify the same
+normalized path with different digests.
 
-An artifact is classified as
-\emph{verified} when its local
-digest agrees with the recorded
-digest.
-
-An artifact is classified as
-\emph{missing} when its recorded
-path cannot be resolved to a
-local file.
-
-An artifact is classified as
-a \emph{hash mismatch} when the
-local file exists but its digest
-differs from the recorded digest.
-
-An artifact is classified as
-having \emph{conflicting recorded
-hashes} when multiple inspected
-summaries identify the same
-normalized path with different
-digests.
-
-These classifications concern the recorded identity of the artifact.
-
-A mismatch can arise because an artifact has been regenerated, replaced, or
-otherwise modified since the dependent summary was constructed.
-
-Such a mismatch does not, by itself, establish that the historical
-experiment was incorrect.
-
-It establishes that the current artifact cannot be identified with the
-recorded dependency through the available digest comparison.
-
-The distinction is important for preserving historical experimental results
+These classifications concern the recorded identity of the artifact. A
+mismatch can arise because an artifact has been regenerated, replaced, or
+otherwise modified since the dependent summary was constructed. Such a
+mismatch does not, by itself, establish that the historical experiment was
+incorrect. It establishes that the current artifact cannot be identified
+with the recorded dependency through the available digest comparison. The
+distinction is important for preserving historical experimental results
 after subsequent repository development.
 
 \subsection{Observed dependency audit results}
 
-The provenance audit inspected 17 experimental summary artifacts.
-
-It identified 210 explicit dependency references associated with 106
-distinct normalized artifact paths.
-
-Every one of these 106 artifact paths was successfully verified against its
-recorded SHA-256 digest.
-
-No missing artifacts, digest mismatches, or conflicting recorded hashes were
-identified within the resolved artifact inventory.
+The provenance audit inspected 17 experimental summary artifacts. It
+identified 210 explicit dependency references associated with 106 distinct
+normalized artifact paths. Every one of these 106 artifact paths was
+successfully verified against its recorded SHA-256 digest. No missing
+artifacts, digest mismatches, or conflicting recorded hashes were identified
+within the resolved artifact inventory.
 
 \begin{table}[htbp]
 \centering
@@ -686,36 +527,25 @@ inventory is therefore
 \]
 
 This equality is conditional upon the audit's artifact discovery and
-path-resolution procedures.
-
-It should not be interpreted as a claim that every possible dependency of
-the experimental programme has been identified and independently verified.
-
-In particular, some recorded digests occur in fields that do not directly
-identify an artifact path.
-
-These fields require a separate resolution procedure.
+path-resolution procedures. It should not be interpreted as a claim that
+every possible dependency of the experimental programme has been identified
+and independently verified. In particular, some recorded digests occur in
+fields that do not directly identify an artifact path. These fields require
+a separate resolution procedure.
 
 \subsection{Digest alias resolution}
 
 A recorded digest need not appear in an explicit mapping from a filename to
-an artifact identifier.
-
-Some summary fields identify artifacts by their functional role, such as a
-preprocessing digest, a registry digest, or a tokenizer digest.
-
-The initial audit identified 19 digest-valued references whose field names
-did not directly resolve to artifact paths.
-
-A subsequent alias-resolution procedure compared these digests with the
-locally computed digests of the 106 verified artifacts.
-
-Nine of the 19 references matched digests already present in the verified
-artifact inventory.
-
-These matches include the chronology artifact, the frozen preprocessing
-artifact, the three preceding-geometry artifacts, the structural ablation
-diversity results, and three construction registries.
+an artifact identifier. Some summary fields identify artifacts by their
+functional role, such as a preprocessing digest, a registry digest, or a
+tokenizer digest. The initial audit identified 19 digest-valued references
+whose field names did not directly resolve to artifact paths. A subsequent
+alias-resolution procedure compared these digests with the locally computed
+digests of the 106 verified artifacts. Nine of the 19 references matched
+digests already present in the verified artifact inventory. These matches
+include the chronology artifact, the frozen preprocessing artifact, the
+three preceding-geometry artifacts, the structural ablation diversity
+results, and three construction registries.
 
 \begin{table}[htbp]
 \centering
@@ -734,36 +564,23 @@ Distinct remaining digests & 5 \\
 \end{table}
 
 A digest match identifies a verified artifact with the same recorded content
-identifier.
-
-It does not necessarily establish that the matching path was the unique
-historical location of the referenced artifact.
-
-For this reason, alias resolution is recorded separately from direct
-path-based verification.
+identifier. It does not necessarily establish that the matching path was the
+unique historical location of the referenced artifact. For this reason,
+alias resolution is recorded separately from direct path-based verification.
 
 \subsection{Unresolved digest references after alias resolution}
 
-The inventory in this subsection describes
-the intermediate state following the initial
-dependency audit and subsequent alias resolution.
-The supplementary content-addressed recovery
-reported in
-Section~\ref{sec:final-content-addressed-recovery}
-updates this inventory without superseding
-its historical accounting.
-
-The ten remaining unresolved references correspond to five distinct digests.
-
-Five references identify the same tokenizer digest.
-
-Two references identify the same original retrospective geometry digest,
-once as the source geometry and once as the retrospective original
-representation.
-
-The remaining three references identify the centred retrospective geometry,
-the projected retrospective geometry, and the original structural ablation
-registry.
+The inventory in this subsection describes the intermediate state following
+the initial dependency audit and subsequent alias resolution. The
+supplementary content-addressed recovery reported in
+Section~\ref{sec:final-content-addressed-recovery} updates this inventory
+without superseding its historical accounting. The ten remaining unresolved
+references correspond to five distinct digests. Five references identify the
+same tokenizer digest. Two references identify the same original
+retrospective geometry digest, once as the source geometry and once as the
+retrospective original representation. The remaining three references
+identify the centred retrospective geometry, the projected retrospective
+geometry, and the original structural ablation registry.
 
 \begin{table}[htbp]
 \centering
@@ -786,19 +603,13 @@ Total & 10 & 5 \\
 \end{table}
 
 The unresolved status of these references is not equivalent to a recorded
-digest mismatch.
-
-No local artifact was identified through the available alias resolution
-procedure whose verified digest established the corresponding identity.
-
-The unresolved references could require additional path resolution,
-inspection of the original construction implementation, or access to
-artifacts outside the presently resolved inventory.
-
-The present audit therefore establishes complete agreement within its 106
-resolved artifact paths while retaining five distinct unresolved content
-identifiers.
-
+digest mismatch. No local artifact was identified through the available
+alias resolution procedure whose verified digest established the
+corresponding identity. The unresolved references could require additional
+path resolution, inspection of the original construction implementation, or
+access to artifacts outside the presently resolved inventory. The present
+audit therefore establishes complete agreement within its 106 resolved
+artifact paths while retaining five distinct unresolved content identifiers.
 This is a more precise claim than an unqualified assertion of complete
 provenance verification.
 
@@ -824,10 +635,8 @@ accounting is
 \]
 
 At this intermediate audit checkpoint, 219 references were associated with
-verified artifact digests, while ten remained unresolved.
-
-The supplementary recovery reported in
-Section~\ref{sec:final-content-addressed-recovery}
+verified artifact digests, while ten remained unresolved. The supplementary
+recovery reported in Section~\ref{sec:final-content-addressed-recovery}
 subsequently improved this resolution.
 
 The corresponding descriptive
@@ -838,18 +647,11 @@ reference-resolution fraction is
 \]
 
 This fraction must be distinguished from the artifact-path verification
-rate.
-
-The former concerns recorded reference occurrences, including repeated
-references to the same digest.
-
-The latter concerns distinct resolved artifact paths.
-
-Neither quantity is a probability that an experimental conclusion is
-correct.
-
-They describe different aspects of the coverage and outcome of the
-provenance audit.
+rate. The former concerns recorded reference occurrences, including repeated
+references to the same digest. The latter concerns distinct resolved
+artifact paths. Neither quantity is a probability that an experimental
+conclusion is correct. They describe different aspects of the coverage and
+outcome of the provenance audit.
 
 \subsection{A formal dependency representation}
 
@@ -882,18 +684,13 @@ denote the immediate
 predecessors of \(v\).
 
 The distinction between artifact vertices and computational-stage vertices
-is useful.
-
-An artifact vertex can be associated with a content identity requirement.
-
-A computational-stage vertex can additionally be associated with
-construction, execution, and numerical verification requirements.
-
-The graph representation permits these requirements to be propagated through
-the dependency structure without identifying them with one another.
+is useful. An artifact vertex can be associated with a content identity
+requirement. A computational-stage vertex can additionally be associated
+with construction, execution, and numerical verification requirements. The
+graph representation permits these requirements to be propagated through the
+dependency structure without identifying them with one another.
 
 The following formalization describes a general verification architecture.
-
 The retrospective digest audit implements only part of this architecture. It
 does not establish that every vertex and dependency of the full experimental
 programme has been exhaustively enumerated.
@@ -928,16 +725,12 @@ P_r(v).
 \]
 
 Requirements that do not apply to a particular vertex are excluded from its
-requirement set.
-
-For example, a source manifest need not satisfy a numerical optimization
-criterion merely because a downstream experiment uses that manifest.
-
-Conversely, an optimization result cannot be fully verified merely by
-establishing the identity of its stored bytes.
-
-The local verification predicate expresses the conjunction of the
-requirements applicable to the particular experimental object.
+requirement set. For example, a source manifest need not satisfy a numerical
+optimization criterion merely because a downstream experiment uses that
+manifest. Conversely, an optimization result cannot be fully verified merely
+by establishing the identity of its stored bytes. The local verification
+predicate expresses the conjunction of the requirements applicable to the
+particular experimental object.
 
 \subsection{Recursive experimental admissibility}
 
@@ -964,14 +757,10 @@ so that \(A(v)=P(v)\).
 \end{definition}
 
 The definition distinguishes the local verification of an experimental stage
-from the verification of its dependency closure.
-
-A downstream numerical result can satisfy its local optimization
-requirements while depending upon an incorrectly constructed population.
-
-Likewise, a correctly constructed population can be processed by an
-inadequately verified numerical procedure.
-
+from the verification of its dependency closure. A downstream numerical
+result can satisfy its local optimization requirements while depending upon
+an incorrectly constructed population. Likewise, a correctly constructed
+population can be processed by an inadequately verified numerical procedure.
 Recursive admissibility requires both the local requirements and the
 applicable requirements of the dependencies.
 
@@ -1037,41 +826,32 @@ therefore follows.
 \end{proof}
 
 The proposition establishes that recursive admissibility is a property of
-the entire relevant dependency closure.
-
-A local verification result cannot substitute for verification of an
-unresolved ancestor.
+the entire relevant dependency closure. A local verification result cannot
+substitute for verification of an unresolved ancestor.
 
 \subsection{Supplementary content-addressed recovery}
 \label{sec:final-content-addressed-recovery}
 
 The preceding dependency and alias audits establish an initial provenance
-checkpoint rather than the terminal state of artifact recovery.
-
-A supplementary content-addressed search was subsequently performed to
+checkpoint rather than the terminal state of artifact recovery. A
+supplementary content-addressed search was subsequently performed to
 determine whether the remaining recorded digests corresponded to artifacts
-present elsewhere in the available experimental filesystem.
+present elsewhere in the available experimental filesystem. Unlike the
+preceding path-based audit, this procedure did not require an anticipated
+filename or an existing association between a digest and a particular
+artifact location. The search computed SHA-256 digests directly from
+accessible file contents and compared the resulting values against the
+outstanding recorded digests. The supplementary search examined 146,512
+files, corresponding to approximately 6.664 GiB of file contents, with 0
+recorded read errors.
 
-Unlike the preceding path-based audit, this procedure did not require an
-anticipated filename or an existing association between a digest and a
-particular artifact location.
-
-The search computed SHA-256 digests directly from accessible file contents
-and compared the resulting values against the outstanding recorded digests.
-
-The supplementary search examined 146,512 files, corresponding to
-approximately 6.664 GiB of file contents, with 0 recorded read errors.
-
-Four of the five previously unresolved distinct digests were recovered.
-
-The recovered artifacts include the original, centred, and projected
+Four of the five previously unresolved distinct digests were recovered. The
+recovered artifacts include the original, centred, and projected
 retrospective geometry representations. Their content identity is
 established by agreement with the recorded SHA-256 digests rather than
-inferred from their directory names.
-
-The resulting reconciliation distinguishes the number of distinct recovered
-digests from the number of recorded dependency references discharged through
-their recovery.
+inferred from their directory names. The resulting reconciliation
+distinguishes the number of distinct recovered digests from the number of
+recorded dependency references discharged through their recovery.
 
 \begin{table}[htbp]
 \centering
@@ -1104,43 +884,29 @@ and the resolved fraction is
 
 This fraction describes the resolution of recorded dependency-reference
 occurrences within the audited inventory. It is not an estimate of the
-completeness of all historical computational dependencies.
-
-The supplementary search is restricted to the accessible filesystem
-locations recorded in its machine-readable report. Several anticipated model
-and tokenizer cache directories were unavailable.
-
-Consequently, failure to recover the remaining digest does not establish
-that its associated artifact has been destroyed or that it is unrecoverable
-from another environment.
+completeness of all historical computational dependencies. The supplementary
+search is restricted to the accessible filesystem locations recorded in its
+machine-readable report. Several anticipated model and tokenizer cache
+directories were unavailable. Consequently, failure to recover the remaining
+digest does not establish that its associated artifact has been destroyed or
+that it is unrecoverable from another environment.
 
 Conversely, successful digest recovery establishes content identity but does
 not independently establish the historical execution of the recovered
-artifact.
-
-The final reconciliation therefore strengthens the artifact-identity
-evidence without eliminating the distinction between provenance verification
-and independent experimental replication.
-
-The supplementary search and reconciliation
-are recorded respectively in
-\path{audit/remaining-digest-resolution.json}
-and
-\path{audit/final-provenance-reconciliation.json}.
-
-The unresolved dependency remains an explicit qualification of the final
-provenance status.
+artifact. The final reconciliation therefore strengthens the
+artifact-identity evidence without eliminating the distinction between
+provenance verification and independent experimental replication. The
+supplementary search and reconciliation are recorded respectively in
+\path{audit/remaining-digest-resolution.json} and
+\path{audit/final-provenance-reconciliation.json}. The unresolved dependency
+remains an explicit qualification of the final provenance status.
 
 \subsection{Evidential status and unresolved requirements}
 
 The binary admissibility predicate describes whether the specified
-requirements are satisfied.
-
-An actual audit need not possess sufficient evidence to determine every
-predicate.
-
-It is therefore useful to distinguish the admissibility predicate from its
-evidential status.
+requirements are satisfied. An actual audit need not possess sufficient
+evidence to determine every predicate. It is therefore useful to distinguish
+the admissibility predicate from its evidential status.
 
 Let
 \[
@@ -1151,10 +917,8 @@ Let
 \mathrm{verified}\}.
 \]
 
-Associate each applicable
-local requirement with
-an evidential status
-in \(\mathbb S\).
+Associate each applicable local requirement with an evidential status in
+\(\mathbb S\).
 
 Equip these statuses
 with the conservative
@@ -1198,98 +962,56 @@ u\in\operatorname{Pred}(v)\}
 \]
 
 Under this convention, a failed applicable requirement prevents recursive
-verification.
-
-An unresolved applicable requirement likewise prevents recursive
-verification, but does not establish failure.
-
-This distinction is particularly relevant to the present provenance audit.
-
-The unresolved tokenizer and retrospective geometry digests should not be
-silently promoted to verified identities.
-
-Nor should they be treated as observed identity violations.
-
-Their appropriate status under the available evidence is unresolved.
+verification. An unresolved applicable requirement likewise prevents
+recursive verification, but does not establish failure. This distinction is
+particularly relevant to the present provenance audit. The unresolved
+tokenizer and retrospective geometry digests should not be silently promoted
+to verified identities. Nor should they be treated as observed identity
+violations. Their appropriate status under the available evidence is
+unresolved.
 
 \subsection{Relative completeness of verification}
 
 Verification is necessarily relative to a specified requirement set and
-dependency inventory.
-
-Let \(\mathcal G_0\)
-denote the dependency
-graph reconstructed
-by an audit, and
-let \(\mathcal G_*\)
-denote a more complete
-dependency specification.
-
-Even if every vertex
-in \(\mathcal G_0\)
-satisfies its recorded
-requirements, it does
-not follow that every
-applicable requirement
-in \(\mathcal G_*\)
-has been satisfied.
-
-The implication would require additional conditions concerning dependency
-coverage.
-
-This limitation is not peculiar to cryptographic provenance verification.
+dependency inventory. Let \(\mathcal G_0\) denote the dependency graph
+reconstructed by an audit, and let \(\mathcal G_*\) denote a more complete
+dependency specification. Even if every vertex in \(\mathcal G_0\) satisfies
+its recorded requirements, it does not follow that every applicable
+requirement in \(\mathcal G_*\) has been satisfied. The implication would
+require additional conditions concerning dependency coverage. This
+limitation is not peculiar to cryptographic provenance verification.
 
 It also applies to numerical verification, software testing, and
-experimental controls.
-
-A successful test establishes satisfaction of the property actually tested.
-
-It does not establish satisfaction of an unrepresented property.
-
-The present audit should therefore be interpreted as a verified resolved
-subinventory with explicitly documented unresolved references.
-
-It is not an exhaustive proof of recursive experimental admissibility.
+experimental controls. A successful test establishes satisfaction of the
+property actually tested. It does not establish satisfaction of an
+unrepresented property. The present audit should therefore be interpreted as
+a verified resolved subinventory with explicitly documented unresolved
+references. It is not an exhaustive proof of recursive experimental
+admissibility.
 
 \subsection{Numerical certification and provenance}
 
-Appendix~\ref{app:optimization-certification}
-establishes the numerical
-certification procedure
-for the optimized
-diversity evaluations.
+Appendix~\ref{app:optimization-certification} establishes the numerical
+certification procedure for the optimized diversity evaluations. The five
+principal programme diversity analyses report 1488 optimization solves and
+zero uncertified solves. These numerical certification records and the
+artifact identity audit establish complementary properties. The numerical
+certificates concern the optimization problems defined by the supplied
+kernel matrices. The provenance audit concerns the identity of recorded
+artifacts used or produced by the experimental stages.
 
-The five principal programme diversity analyses report 1488 optimization
-solves and zero uncertified solves.
-
-These numerical certification records and the artifact identity audit
-establish complementary properties.
-
-The numerical certificates concern the optimization problems defined by the
-supplied kernel matrices.
-
-The provenance audit concerns the identity of recorded artifacts used or
-produced by the experimental stages.
-
-Neither property subsumes the other.
-
-In particular, the numerical certification of a diversity evaluation does
-not establish the semantic validity of the underlying textual construction.
-
-Likewise, the successful verification of an embedding array's digest does
-not establish that a subsequent optimizer has attained its specified
-tolerance.
-
-The experimental argument depends upon maintaining these verification
-requirements as distinct constraints.
+Neither property subsumes the other. In particular, the numerical
+certification of a diversity evaluation does not establish the semantic
+validity of the underlying textual construction. Likewise, the successful
+verification of an embedding array's digest does not establish that a
+subsequent optimizer has attained its specified tolerance. The experimental
+argument depends upon maintaining these verification requirements as
+distinct constraints.
 
 \subsection{Recorded verification layers}
 
-Table~\ref{tab:provenance-verification-layers}
-summarizes the different
-verification layers
-associated with the
-investigation.
+Table~\ref{tab:provenance-verification-layers} summarizes the different
+verification layers associated with the investigation.
 
 \begin{table}[htbp]
 \centering
@@ -1339,13 +1061,10 @@ independent experimental procedure. \\
 \end{table}
 
 These layers are not successive approximations to a single scalar
-verification score.
-
-They concern different properties of the experimental process.
-
-A complete evaluation must preserve the distinction between them, especially
-when an unresolved requirement at one layer coexists with successful
-verification at another.
+verification score. They concern different properties of the experimental
+process. A complete evaluation must preserve the distinction between them,
+especially when an unresolved requirement at one layer coexists with
+successful verification at another.
 
 \subsection{Machine-readable provenance ledger}
 
@@ -1361,10 +1080,9 @@ manuscript directory.
 
 The ledger records the inspected summary artifacts, their computed digests,
 the resolved artifact paths, the recorded dependency references, the locally
-computed artifact digests, and the resulting verification statuses.
-
-It also preserves digest-valued fields that could not be resolved directly
-to artifact paths.
+computed artifact digests, and the resulting verification statuses. It also
+preserves digest-valued fields that could not be resolved directly to
+artifact paths.
 
 The subsequent
 alias-resolution
@@ -1375,23 +1093,15 @@ procedure produces
 
 This report records the digest references matched to previously verified
 artifacts and those that remained unresolved at the alias-resolution
-checkpoint.
-
-The subsequent content-addressed
-recovery and final reconciliation
-are recorded separately in
-\path{audit/remaining-digest-resolution.json}
-and
-\path{audit/final-provenance-reconciliation.json}.
-
-The separation between the two reports preserves the distinction between
-direct path verification and content-identifier matching.
-
-The reports are intended to be retained alongside the manuscript.
-
-Their machine-readable form permits subsequent inspection without requiring
-the transcription of the complete artifact inventory into the printed
-appendix.
+checkpoint. The subsequent content-addressed recovery and final
+reconciliation are recorded separately in
+\path{audit/remaining-digest-resolution.json} and
+\path{audit/final-provenance-reconciliation.json}. The separation between
+the two reports preserves the distinction between direct path verification
+and content-identifier matching. The reports are intended to be retained
+alongside the manuscript. Their machine-readable form permits subsequent
+inspection without requiring the transcription of the complete artifact
+inventory into the printed appendix.
 
 \subsection{Reproducing the dependency audit}
 
@@ -1411,108 +1121,75 @@ python papers/relationally-preservative-compression/\
 audit/audit_hash_aliases.py
 \end{verbatim}
 
-The audit computes SHA-256 digests of existing experimental artifacts.
-
-It does not perform embedding evaluation, refit representational
-transformations, or solve diversity optimization problems.
-
-The audit writes its results to the manuscript's audit directory without
-modifying the experimental input artifacts.
-
-The recorded verification counts in this appendix describe the observed
-execution of this audit against the available repository state.
-
-A later execution can produce different results if the repository or its
-experimental artifacts have changed.
-
-Such a difference should be interpreted through the individual artifact
-statuses rather than through the aggregate verification count alone.
+The audit computes SHA-256 digests of existing experimental artifacts. It
+does not perform embedding evaluation, refit representational
+transformations, or solve diversity optimization problems. The audit writes
+its results to the manuscript's audit directory without modifying the
+experimental input artifacts. The recorded verification counts in this
+appendix describe the observed execution of this audit against the available
+repository state. A later execution can produce different results if the
+repository or its experimental artifacts have changed. Such a difference
+should be interpreted through the individual artifact statuses rather than
+through the aggregate verification count alone.
 
 \subsection{Computational environment}
 
 Exact computational reproduction requires more than the preservation of
-analysis scripts and numerical arrays.
-
-Relevant environmental dependencies can include the Python interpreter,
-numerical libraries, embedding runtime, tokenizer implementation, hardware
-architecture, and floating-point execution configuration.
-
-The computational environment should therefore be recorded alongside the
-repository revision and experimental artifact inventory.
-
-An environment record produced during a retrospective audit must be
-distinguished from a contemporaneous record of the environment in which an
-earlier experiment was executed.
-
-The former describes the available reproduction environment.
+analysis scripts and numerical arrays. Relevant environmental dependencies
+can include the Python interpreter, numerical libraries, embedding runtime,
+tokenizer implementation, hardware architecture, and floating-point
+execution configuration. The computational environment should therefore be
+recorded alongside the repository revision and experimental artifact
+inventory. An environment record produced during a retrospective audit must
+be distinguished from a contemporaneous record of the environment in which
+an earlier experiment was executed. The former describes the available
+reproduction environment.
 
 It does not independently establish the historical execution environment of
-every recorded experimental stage.
-
-The present appendix does not claim that all such historical environmental
-dependencies have been independently reconstructed.
+every recorded experimental stage. The present appendix does not claim that
+all such historical environmental dependencies have been independently
+reconstructed.
 
 \subsection{Levels of experimental reproduction}
 
 Several distinct reproduction procedures are possible within the recorded
-experimental architecture.
-
-The least computationally demanding procedure is artifact verification.
-
-It establishes whether the available artifacts agree with their recorded
-content identifiers.
-
-A stronger procedure recomputes derived geometric observables from the
-preserved embedding arrays.
-
-This evaluates the downstream geometric analysis without repeating the
-embedding construction.
+experimental architecture. The least computationally demanding procedure is
+artifact verification. It establishes whether the available artifacts agree
+with their recorded content identifiers. A stronger procedure recomputes
+derived geometric observables from the preserved embedding arrays. This
+evaluates the downstream geometric analysis without repeating the embedding
+construction.
 
 A further procedure recomputes the optimized diversity evaluations from the
-preserved representations and bandwidth specifications.
-
-The resulting numerical intervals can be compared with the recorded
-certificates and derived contrasts.
-
-A more extensive procedure reconstructs the textual variants from the
-recorded manuscripts, structural extraction rules, tokenization procedure,
-sampling families, and construction seeds.
-
-The embedding representations can then be regenerated under the specified
-model and execution configuration.
+preserved representations and bandwidth specifications. The resulting
+numerical intervals can be compared with the recorded certificates and
+derived contrasts. A more extensive procedure reconstructs the textual
+variants from the recorded manuscripts, structural extraction rules,
+tokenization procedure, sampling families, and construction seeds. The
+embedding representations can then be regenerated under the specified model
+and execution configuration.
 
 Finally, an independent scientific replication can vary the corpus,
-embedding model, structural partition, or experimental implementation.
+embedding model, structural partition, or experimental implementation. These
+procedures answer different questions. Recomputing a derived observable from
+preserved vectors tests the corresponding analysis procedure. Reconstructing
+the vectors from their textual inputs tests additional stages of the
+dependency architecture. Repeating the investigation under independent
+experimental choices tests the external robustness of the scientific
+conclusion.
 
-These procedures answer different questions.
-
-Recomputing a derived observable from preserved vectors tests the
-corresponding analysis procedure.
-
-Reconstructing the vectors from their textual inputs tests additional stages
-of the dependency architecture.
-
-Repeating the investigation under independent experimental choices tests the
-external robustness of the scientific conclusion.
-
-The retrospective audit reported here concerns artifact verification.
-
-It should not be represented as a completed execution of every stronger
+The retrospective audit reported here concerns artifact verification. It
+should not be represented as a completed execution of every stronger
 reproduction procedure.
 
 \subsection{Numerical reproduction criteria}
 
 A numerical reproduction need not require bitwise equality of every
-intermediate floating-point array.
-
-The appropriate comparison depends upon the property being reproduced.
-
-For a content-addressed artifact, byte-level identity is the specified
-requirement.
-
-For an independently recomputed numerical quantity, an appropriate
-comparison may instead concern a certified interval or a declared numerical
-tolerance.
+intermediate floating-point array. The appropriate comparison depends upon
+the property being reproduced. For a content-addressed artifact, byte-level
+identity is the specified requirement. For an independently recomputed
+numerical quantity, an appropriate comparison may instead concern a
+certified interval or a declared numerical tolerance.
 
 Suppose an original
 diversity evaluation
@@ -1541,53 +1218,35 @@ must be nonempty:
 \]
 
 Disjoint intervals would indicate that at least one of the assumptions
-underlying the comparison requires investigation.
-
-Possible explanations include different kernel matrices, different
-population constructions, inadequate numerical certification, or unaccounted
-floating-point effects.
-
+underlying the comparison requires investigation. Possible explanations
+include different kernel matrices, different population constructions,
+inadequate numerical certification, or unaccounted floating-point effects.
 Agreement of intervals is a necessary consistency condition under the
-specified assumptions.
-
-It is not a sufficient proof that the two implementations are identical.
-
-For derived directional contrasts, reproduction can additionally concern
-agreement of numerically resolved sign classifications.
-
-This is particularly relevant when the scientific conclusion depends upon a
-persistent directional regularity rather than upon exact agreement of point
-estimates.
+specified assumptions. It is not a sufficient proof that the two
+implementations are identical. For derived directional contrasts,
+reproduction can additionally concern agreement of numerically resolved sign
+classifications. This is particularly relevant when the scientific
+conclusion depends upon a persistent directional regularity rather than upon
+exact agreement of point estimates.
 
 \subsection{Independent replication requirements}
 
 The principal empirical conclusions would benefit from independent
-replication at several levels.
-
-Replication using the same corpus and independently implemented analysis
-procedures would test implementation dependence.
-
-Replication using alternative embedding models would test representational
-dependence.
-
-Replication using alternative structural partitions would test sensitivity
-to the operational definition of the investigative, theoretical, and
-remaining components.
-
-Replication using independent manuscript corpora would test whether the
-observed regularities extend beyond the particular research programme
-evaluated here.
+replication at several levels. Replication using the same corpus and
+independently implemented analysis procedures would test implementation
+dependence. Replication using alternative embedding models would test
+representational dependence. Replication using alternative structural
+partitions would test sensitivity to the operational definition of the
+investigative, theoretical, and remaining components. Replication using
+independent manuscript corpora would test whether the observed regularities
+extend beyond the particular research programme evaluated here.
 
 The most informative independent replications would preserve the distinction
-between optimized diversity and relational integrity.
-
-They would evaluate both quantities under explicitly controlled textual
-interventions, rather than treating agreement with a diversity objective as
-sufficient evidence of organizational preservation.
-
-The present investigation supplies a recorded experimental construction
-against which such replications can be compared.
-
+between optimized diversity and relational integrity. They would evaluate
+both quantities under explicitly controlled textual interventions, rather
+than treating agreement with a diversity objective as sufficient evidence of
+organizational preservation. The present investigation supplies a recorded
+experimental construction against which such replications can be compared.
 It does not claim that these independent replications have already been
 completed.
 
@@ -1595,108 +1254,70 @@ completed.
 
 The dependency audit is restricted to the summary artifacts discovered by
 its selection procedure and the digest-valued fields recognized by its
-implementation.
-
-Dependencies not represented in those summaries are not necessarily included
-in the resolved inventory.
-
-The audit's path normalization procedure also depends upon the recorded
-repository organization.
-
-Digest alias resolution establishes content-identifier agreement without
-necessarily reconstructing the unique historical path of the corresponding
-artifact.
-
-Following supplementary content-addressed recovery, one distinct recorded
-digest remains unresolved, accounting for five recorded dependency reference
-occurrences.
+implementation. Dependencies not represented in those summaries are not
+necessarily included in the resolved inventory. The audit's path
+normalization procedure also depends upon the recorded repository
+organization. Digest alias resolution establishes content-identifier
+agreement without necessarily reconstructing the unique historical path of
+the corresponding artifact. Following supplementary content-addressed
+recovery, one distinct recorded digest remains unresolved, accounting for
+five recorded dependency reference occurrences.
 
 The audit does not independently verify every manuscript date, every
 structural extraction decision, every embedding execution, or every
-historical environmental dependency.
-
-Nor does it independently reproduce the 1488 reported optimization solves.
-
-These limitations are retained explicitly because successful verification of
-a resolved subinventory should not be generalized to properties outside the
-scope of the verification procedure.
+historical environmental dependency. Nor does it independently reproduce the
+1488 reported optimization solves. These limitations are retained explicitly
+because successful verification of a resolved subinventory should not be
+generalized to properties outside the scope of the verification procedure.
 
 \subsection{Provenance and relational preservation}
 
 The provenance architecture has a methodological relationship to the
-principal argument of the manuscript.
-
-The experimental results distinguish the optimization of a geometric
-quantity from the preservation of independently specified relational
-properties.
-
-The provenance audit makes an analogous distinction between the successful
-verification of artifact identity and the preservation of the complete
-evidential structure of an investigation.
-
-In both cases, the satisfaction of one well-defined objective does not
-establish satisfaction of every relevant constraint.
-
-A representation can exhibit greater optimized diversity while preserving
-less of the reference relational structure.
+principal argument of the manuscript. The experimental results distinguish
+the optimization of a geometric quantity from the preservation of
+independently specified relational properties. The provenance audit makes an
+analogous distinction between the successful verification of artifact
+identity and the preservation of the complete evidential structure of an
+investigation. In both cases, the satisfaction of one well-defined objective
+does not establish satisfaction of every relevant constraint. A
+representation can exhibit greater optimized diversity while preserving less
+of the reference relational structure.
 
 An experimental artifact can exhibit perfect digest agreement while
-remaining dependent upon an unresolved construction requirement.
-
-The analogy does not identify cryptographic identity with semantic
-integrity.
-
-Rather, it illustrates the more general importance of maintaining distinct
-verification requirements when evaluating a structured process.
-
-The preservation of evidential continuity requires that the relevant
-dependency relations remain available for inspection.
-
-It also requires that unresolved requirements remain visible rather than
-being absorbed into an aggregate success classification.
+remaining dependent upon an unresolved construction requirement. The analogy
+does not identify cryptographic identity with semantic integrity. Rather, it
+illustrates the more general importance of maintaining distinct verification
+requirements when evaluating a structured process. The preservation of
+evidential continuity requires that the relevant dependency relations remain
+available for inspection. It also requires that unresolved requirements
+remain visible rather than being absorbed into an aggregate success
+classification.
 
 \subsection{Summary of reproducibility status}
 
 The retrospective provenance audit inspected 17 experimental summary
 artifacts and identified 210 explicit dependency references associated with
-106 distinct artifact paths.
-
-All 106 resolved artifact paths agreed with their recorded SHA-256 digests.
-
-A subsequent alias-resolution procedure matched nine additional digest
-references to previously verified artifacts.
-
+106 distinct artifact paths. All 106 resolved artifact paths agreed with
+their recorded SHA-256 digests. A subsequent alias-resolution procedure
+matched nine additional digest references to previously verified artifacts.
 At the alias-resolution checkpoint, ten references corresponding to five
-distinct digests remained unresolved.
+distinct digests remained unresolved. Supplementary content-addressed
+recovery subsequently resolved four of these distinct digests, discharging
+five additional reference occurrences.
 
-Supplementary content-addressed recovery subsequently resolved four of these
-distinct digests, discharging five additional reference occurrences.
-
-The final inventory therefore
-contains 224 resolved references
-out of 229 recorded occurrences,
-corresponding to approximately
-97.82\%.
-
-The five remaining unresolved references correspond to a single distinct
-digest.
-
-This residual obligation is retained explicitly rather than treated as
-discharged through the successful verification of other artifacts.
-
-The numerical certification inventories separately record 1488 certified
-optimization solves across the five principal programme diversity analyses.
-
-Together, these records establish substantial artifact continuity and
-recorded numerical certification within the specified experimental
-programme.
+The final inventory therefore contains 224 resolved references out of 229
+recorded occurrences, corresponding to approximately 97.82\%. The five
+remaining unresolved references correspond to a single distinct digest. This
+residual obligation is retained explicitly rather than treated as discharged
+through the successful verification of other artifacts. The numerical
+certification inventories separately record 1488 certified optimization
+solves across the five principal programme diversity analyses. Together,
+these records establish substantial artifact continuity and recorded
+numerical certification within the specified experimental programme.
 
 They do not establish exhaustive dependency coverage or independent
-experimental replication.
-
-The reproducibility claim of the manuscript is therefore conditional and
-explicitly delimited.
-
-The recorded experimental artifacts provide a verifiable basis for further
-computational inspection, reconstruction, and independent evaluation of the
-reported distinction between optimized diversity and relational integrity.
+experimental replication. The reproducibility claim of the manuscript is
+therefore conditional and explicitly delimited. The recorded experimental
+artifacts provide a verifiable basis for further computational inspection,
+reconstruction, and independent evaluation of the reported distinction
+between optimized diversity and relational integrity.
