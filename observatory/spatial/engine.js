@@ -1,11 +1,26 @@
+import {overscanDimensions} from "./js/overscan.js";
+import {cycleCameraProfile, cameraProfile, stopCamera} from "./js/camera.js";
+import {initialiseCamera, resetCamera, updateCamera, CAMERA, clamp} from "./js/camera.js";
+import {objectHeight} from "./js/geometry.js";
+import {browseShelf} from "./js/shelf-reader.js";
+import {Discovery} from "./js/discovery.js";
+import {ArchiveSession} from "./js/session.js";
+import {doorwayArrival} from "./js/arrival.js";
+let atmosphere = null;
+import {ArchiveTerminal} from "./js/terminal.js";
+import {buildArchitecture} from "./js/architecture.js";
+import {renderAutomap} from "./js/automap.js";
+import {Raycaster} from "./js/raycaster.js";
+
 const $ = id => document.getElementById(id);
 const canvas = $("screen");
 const ctx = canvas.getContext("2d");
+const renderer = new Raycaster(canvas);
 
 const base = "../shared/";
 
 const [world, index] = await Promise.all([
-    fetch(base+"world.json").then(r=>r.json()),
+    fetch(base+"world-v3.json").then(r=>r.json()),
     fetch(base+"index.json").then(r=>r.json())
 ]);
 
@@ -15,6 +30,7 @@ const cache = new Map();
 
 const keys = new Set();
 const player = {x:2.5,y:2.5,angle:0};
+initialiseCamera(player);
 const history = [];
 
 let room;
@@ -22,98 +38,110 @@ let grid;
 let objects;
 let size;
 let target = null;
+let mapMode = false;
 let generation = 0;
 
 const FOV = Math.PI/3;
 
+let viewportWidth=0;
+let viewportHeight=0;
+
 function resize() {
-    canvas.width = Math.min(960,window.innerWidth);
-    canvas.height = Math.round(
-        canvas.width*window.innerHeight/window.innerWidth
+    viewportWidth=Math.max(
+        1,Math.min(960,window.innerWidth)
     );
+
+    viewportHeight=Math.max(
+        1,Math.round(
+            viewportWidth*
+            window.innerHeight/
+            window.innerWidth
+        )
+    );
+
+    configureRenderSurface();
+}
+
+function configureRenderSurface() {
+    const dimensions=mapMode
+        ? {
+            width:viewportWidth,
+            height:viewportHeight
+        }
+        : overscanDimensions(
+            viewportWidth,
+            viewportHeight,
+            CAMERA.maxRoll
+        );
+
+    const W=dimensions.width;
+    const H=dimensions.height;
+
+    if(canvas.width!==W)
+        canvas.width=W;
+
+    if(canvas.height!==H)
+        canvas.height=H;
+
+    renderer.viewportWidth=viewportWidth;
+
+    canvas.style.width=
+        (100*W/viewportWidth)+"vw";
+
+    canvas.style.height=
+        (100*H/viewportHeight)+"vh";
 }
 
 resize();
 window.addEventListener("resize",resize);
 
+
 function enterRoom(id, remember=true) {
     if (!rooms[id]) return;
 
-    if (room && remember) history.push(room.id);
+    if (room && remember)
+        history.push(room.id);
+
+    const previousRoom = room?.id || null;
 
     room = rooms[id];
 
-    const entries = room.doors.map(id=>({
-        type:"door",
-        id,
-        label:rooms[id].title
-    }));
-
-    if (room.parent) entries.push({
-        type:"door",
-        id:room.parent,
-        label:"Return: "+rooms[room.parent].title
-    });
-
-    for (const id of room.manuscripts) {
-        entries.push({
-            type:"book",
-            id,
-            label:manuscripts.get(id)?.title || id
-        });
-    }
-
-    size = Math.max(
-        10,
-        Math.ceil(entries.length/4)*2+6
+    const architecture = buildArchitecture(
+        room,
+        rooms,
+        manuscripts
     );
 
-    grid = Array.from({length:size},(_,y)=>
-        Array.from({length:size},(_,x)=>
-            x===0 || y===0 ||
-            x===size-1 || y===size-1 ? 1:0
-        )
+    grid = architecture.grid;
+    atmosphere = architecture.style;
+    objects = architecture.objects;
+    size = architecture.width;
+
+    Object.assign(
+        player,
+        doorwayArrival(architecture,previousRoom)
     );
-
-    objects = [];
-
-    // Distribute objects along the four interior walls.
-    entries.forEach((entry,i)=>{
-        const side = i%4;
-        const slot = Math.floor(i/4);
-        const p = 2+slot*2;
-
-        let x,y;
-
-        if (side===0) {x=size-2;y=p;}
-        if (side===1) {x=p;y=size-2;}
-        if (side===2) {x=1;y=p;}
-        if (side===3) {x=p;y=1;}
-
-        grid[y][x] = entry.type==="door" ? 2:3;
-
-        objects.push({
-            ...entry,
-            x:x+0.5,
-            y:y+0.5
-        });
-    });
-
-    player.x = size/2;
-    player.y = size/2;
-    player.angle = 0;
 
     $("room").textContent = room.title;
+
     $("status").textContent =
-        `${room.manuscripts.length} manuscripts · `+
-        `${room.doors.length} onward connections`;
+        architecture.style.name + " · " +
+        room.display_manuscripts.length + " manuscripts · " +
+        objects.filter(o=>o.type==="shelf").length +
+        " shelves · " +
+        room.doors.length + " connections";
 
     target = null;
 }
 
+
 function wall(x,y) {
-    return grid[Math.floor(y)]?.[Math.floor(x)] ?? 1;
+    const ix=Math.floor(x);
+    const iy=Math.floor(y);
+
+    return (grid[iy]?.[ix] ?? 1)!==0;
 }
+
 
 function move(dx,dy) {
     const radius = 0.2;
@@ -132,157 +160,193 @@ function move(dx,dy) {
         player.y += dy;
 }
 
-function cast(angle) {
-    const dx = Math.cos(angle);
-    const dy = Math.sin(angle);
-
-    let mx = Math.floor(player.x);
-    let my = Math.floor(player.y);
-
-    const deltaX = Math.abs(1/(dx || 1e-10));
-    const deltaY = Math.abs(1/(dy || 1e-10));
-
-    const sx = dx<0 ? -1:1;
-    const sy = dy<0 ? -1:1;
-
-    let sideX = (
-        dx<0 ? player.x-mx : mx+1-player.x
-    )*deltaX;
-
-    let sideY = (
-        dy<0 ? player.y-my : my+1-player.y
-    )*deltaY;
-
-    let distance = 0;
-    let side = 0;
-    let cell = 0;
-
-    for (let i=0;i<256;i++) {
-        if (sideX<sideY) {
-            distance=sideX;
-            sideX+=deltaX;
-            mx+=sx;
-            side=0;
-        } else {
-            distance=sideY;
-            sideY+=deltaY;
-            my+=sy;
-            side=1;
-        }
-
-        cell=grid[my]?.[mx] ?? 1;
-
-        if (cell) break;
-    }
-
-    return {distance,side,cell};
-}
-
-function angleDifference(a,b) {
-    return Math.atan2(
-        Math.sin(a-b),
-        Math.cos(a-b)
-    );
-}
 
 function render() {
-    const W=canvas.width;
-    const H=canvas.height;
+    const W = canvas.width;
+    const H = canvas.height;
 
-    ctx.fillStyle="#111a15";
-    ctx.fillRect(0,0,W,H/2);
+    const depth = renderer.render(grid, player, atmosphere);
 
-    ctx.fillStyle="#171914";
-    ctx.fillRect(0,H/2,W,H/2);
+    target = null;
+    let best = Infinity;
 
-    const depth = new Float32Array(W);
+    ctx.textAlign = "center";
+    ctx.font = "12px monospace";
 
-    for (let x=0;x<W;x++) {
-        const offset = (x/W-0.5)*FOV;
-        const hit = cast(player.angle+offset);
-
-        const d=Math.max(
-            0.01,
-            hit.distance*Math.cos(offset)
-        );
-
-        depth[x]=d;
-
-        const h=Math.min(H*3,H/d);
-        const shade=Math.max(
-            0.18,
-            1/(1+d*0.16)
-        )*(hit.side ? 0.72:1);
-
-        const colour =
-            hit.cell===2 ? [90,155,125]:
-            hit.cell===3 ? [145,120,76]:
-                           [83,103,89];
-
-        ctx.fillStyle=`rgb(${
-            colour.map(c=>Math.floor(c*shade)).join(",")
-        })`;
-
-        ctx.fillRect(x,(H-h)/2,1,h);
-    }
-
-    target=null;
-    let best=Infinity;
-
-    ctx.textAlign="center";
-    ctx.font="12px monospace";
+    const visible = [];
 
     for (const obj of objects) {
-        const dx=obj.x-player.x;
-        const dy=obj.y-player.y;
-        const distance=Math.hypot(dx,dy);
+        const projection = renderer.project(player, obj);
 
-        const angle=angleDifference(
-            Math.atan2(dy,dx),
-            player.angle
-        );
+        if (!projection) continue;
 
-        if (Math.abs(angle)>FOV/2) continue;
+        const column = Math.floor(projection.x);
 
-        const x=Math.round(W*(0.5+angle/FOV));
-        const corrected=distance*Math.cos(angle);
+        if (
+            projection.depth >
+            depth[column] + 0.85
+        ) continue;
 
-        if (corrected>depth[x]+0.85) continue;
+        visible.push({obj, projection});
+
+        const elevation=objectHeight(obj);
+
+        const objectTop=
+            renderer.horizon -
+            projection.scale*(
+                elevation -
+                renderer.geometry.eyeHeight
+            );
+
+        const objectBottom=
+            renderer.horizon +
+            projection.scale*
+                renderer.geometry.eyeHeight;
+
+        const verticallyAligned=
+            H/2>=objectTop &&
+            H/2<=objectBottom;
+
+
+        if (
+            verticallyAligned &&
+            projection.distance < 2.5 &&
+            Math.abs(projection.angle) < 0.35 &&
+            projection.distance < best
+        ) {
+            best = projection.distance;
+            target = obj;
+        }
+    }
+
+    // Draw distant labels before nearer labels.
+    visible.sort((a,b)=>{
+        if (a.obj === target) return -1;
+        if (b.obj === target) return 1;
+
+        return a.projection.depth -
+               b.projection.depth;
+    });
+
+    const occupiedLabels=[];
+
+    for (const {obj, projection:p} of visible) {
+        const door=obj.type==="door";
+        const selected=obj===target;
+
+        if (!door && p.distance>9 && !selected)
+            continue;
 
         const label=obj.label.length>55
             ? obj.label.slice(0,52)+"..."
             : obj.label;
 
-        const y=Math.max(
-            24,
-            H/2-H/(corrected+0.1)*0.35
+        const fontSize=Math.max(
+            10,Math.min(16,p.scale*0.12)
         );
 
-        const width=ctx.measureText(label).width+12;
+        ctx.font=door
+            ? `bold ${fontSize}px Georgia`
+            : `${fontSize}px Georgia`;
 
-        ctx.fillStyle="#080c09dd";
-        ctx.fillRect(x-width/2,y-14,width,20);
+        const elevation=objectHeight(obj);
 
-        ctx.fillStyle=obj.type==="door"
-            ? "#a7d9b7":"#e1c795";
+        const y=Math.max(
+            28,
+            renderer.horizon -
+            p.scale*(
+                elevation -
+                renderer.geometry.eyeHeight
+            ) - 10
+        );
 
-        ctx.fillText(label,x,y);
+        const width=ctx.measureText(label).width+20;
+        const height=fontSize+12;
 
-        if (distance<2.5 &&
-            Math.abs(angle)<0.35 &&
-            distance<best) {
-            best=distance;
-            target=obj;
-        }
+        const bounds={
+            left:p.x-width/2,
+            right:p.x+width/2,
+            top:y-height/2,
+            bottom:y+height/2
+        };
+
+        const overlaps=occupiedLabels.some(other=>
+            bounds.left < other.right+4 &&
+            bounds.right > other.left-4 &&
+            bounds.top < other.bottom+4 &&
+            bounds.bottom > other.top-4
+        );
+
+        if (overlaps && !selected)
+            continue;
+
+        occupiedLabels.push(bounds);
+
+
+        ctx.fillStyle=door
+            ? "#14291fed"
+            : "#30261bed";
+
+        ctx.fillRect(
+            p.x-width/2,
+            y-height/2,
+            width,height
+        );
+
+        ctx.strokeStyle=selected
+            ? "#f3dfa2"
+            : door ? "#829f87" : "#a28a5e";
+
+        ctx.lineWidth=selected?2:1;
+
+        ctx.strokeRect(
+            p.x-width/2,
+            y-height/2,
+            width,height
+        );
+
+        ctx.fillStyle=door
+            ? "#d0e5d3"
+            : "#e5d4ad";
+
+        ctx.textBaseline="middle";
+        ctx.fillText(label,p.x,y);
+        ctx.textBaseline="alphabetic";
+        ctx.lineWidth=1;
     }
 
-    $("hint").textContent=target
-        ? "Enter — "+target.label
-        : "WASD / arrows: move and turn · Enter: inspect · Backspace: return";
+    $("hint").textContent = target
+        ? (
+            target.type==="door" &&
+            target.destination
+                ? "Enter — "+target.label+
+                  " · "+
+                  target.destination.manuscripts+
+                  " manuscripts · "+
+                  target.destination.connections+
+                  " connections"
+                : "Enter — "+target.label
+        )
+        : "WASD move · JKL; look · Q/E tilt · R/F height · Z reset";
 }
 
 async function inspect(obj) {
     if (!obj) return;
+
+    if (obj.type === "shelf") {
+        generation++;
+
+        if (document.pointerLockElement)
+            document.exitPointerLock();
+
+        keys.clear(); stopCamera(player);
+
+        browseShelf(obj,manuscripts,inspect);
+        return;
+    }
+
+    if (obj.type === "book")
+        session.read(obj.id);
 
     if (obj.type==="door") {
         enterRoom(obj.id);
@@ -297,11 +361,21 @@ async function inspect(obj) {
     if (document.pointerLockElement)
         document.exitPointerLock();
 
-    keys.clear();
+    keys.clear(); stopCamera(player);
 
     $("title").textContent=entry.title;
     $("content").textContent="Loading manuscript…";
     $("directory").replaceChildren();
+
+    if (obj.shelf) {
+        const backButton=document.createElement("button");
+
+        backButton.textContent="Return to bookshelf";
+
+        backButton.onclick=()=>inspect(obj.shelf);
+
+        $("directory").append(backButton);
+    }
 
     if (!$("reader").open)
         $("reader").showModal();
@@ -354,8 +428,44 @@ function back() {
         enterRoom(room.parent,false);
 }
 
+
+const terminal = new ArchiveTerminal({
+    rooms,
+    manuscripts,
+    currentRoom: () => room,
+    enterRoom,
+    inspect,
+    entrance: world.entrance,
+    getSession: () => session,
+    clearKeys: () => keys.clear()
+});
+
 window.addEventListener("keydown",e=>{
-    if ($("reader").open) return;
+
+    if ($("reader").open || discovery.active) return;
+
+    if (e.key === "Tab") {
+        e.preventDefault();
+
+        if (terminal.active) {
+            terminal.close();
+            mapMode = false;
+        } else if (mapMode) {
+            mapMode = false;
+            terminal.open();
+        } else {
+            mapMode = true;
+
+            if (document.pointerLockElement)
+                document.exitPointerLock();
+        }
+
+        keys.clear(); stopCamera(player);
+        return;
+    }
+
+    if (terminal.active) return;
+
 
     const key=e.key.toLowerCase();
 
@@ -366,6 +476,30 @@ window.addEventListener("keydown",e=>{
     ].includes(key)) e.preventDefault();
 
     keys.add(key);
+
+    if (!e.repeat && key==="c") {
+        const profile=cycleCameraProfile(player);
+
+        const notice=document.getElementById(
+            "camera-profile"
+        );
+
+        if(notice)
+            notice.textContent=profile.name;
+    }
+
+
+    if (!e.repeat && key==="z")
+        resetCamera(player);
+
+
+    if (!e.repeat && key === "m") {
+        mapMode = !mapMode;
+
+        if (document.pointerLockElement)
+            document.exitPointerLock();
+    }
+
 
     if (!e.repeat && key==="enter")
         inspect(target);
@@ -386,15 +520,22 @@ canvas.addEventListener("click",()=>{
 });
 
 document.addEventListener("mousemove",e=>{
-    if (document.pointerLockElement===canvas)
+    if (document.pointerLockElement===canvas) {
         player.angle+=e.movementX*0.0025;
+
+        player.pitch=clamp(
+            player.pitch-e.movementY*0.0025,
+            -CAMERA.maxPitch,
+            CAMERA.maxPitch
+        );
+    }
 });
 
 $("close").onclick=()=>$("reader").close();
 
 $("reader").addEventListener("close",()=>{
     generation++;
-    keys.clear();
+    keys.clear(); stopCamera(player);
 });
 
 $("home").onclick=()=>{
@@ -415,7 +556,7 @@ $("list").onclick=()=>{
     if (document.pointerLockElement)
         document.exitPointerLock();
 
-    keys.clear();
+    keys.clear(); stopCamera(player);
 
     $("title").textContent=room.title;
     $("content").textContent="";
@@ -425,7 +566,9 @@ $("list").onclick=()=>{
         const button=document.createElement("button");
 
         button.textContent=
-            (obj.type==="door" ? "Door: ":"Book: ")+obj.label;
+            (obj.type==="door" ? "Door: " :
+             obj.type==="shelf" ? "Shelf: " :
+             "Book: ")+obj.label;
 
         button.onclick=()=>{
             if (obj.type==="door") {
@@ -442,39 +585,182 @@ $("list").onclick=()=>{
     $("reader").showModal();
 };
 
+
+const session = new ArchiveSession(
+    world.version + ":architecture-v8"
+);
+
+let lastSessionSave = 0;
+
+function saveExploration() {
+    if (!room) return;
+
+    session.visit(room.id,player);
+    session.save();
+}
+
+window.addEventListener(
+    "pagehide",
+    saveExploration
+);
+
+document.addEventListener(
+    "visibilitychange",
+    () => {
+        if (document.visibilityState === "hidden")
+            saveExploration();
+    }
+);
+
+
+function focusBook(id) {
+    const object=objects.find(
+        entry=>
+            (entry.type==="book" &&
+             entry.id===id) ||
+            (entry.type==="shelf" &&
+             entry.manuscripts.includes(id))
+    );
+
+    if (!object) return;
+
+    const x=Math.floor(object.x);
+    const y=Math.floor(object.y);
+
+    const approaches=[
+        [x+1.5,y+0.5],
+        [x-0.5,y+0.5],
+        [x+0.5,y+1.5],
+        [x+0.5,y-0.5]
+    ].filter(([px,py])=>{
+        const r=0.22;
+
+        return [
+            [-r,-r],[-r,r],[r,-r],[r,r]
+        ].every(([dx,dy])=>
+            !wall(px+dx,py+dy)
+        );
+    });
+
+    approaches.sort((a,b)=>
+        Math.hypot(a[0]-player.x,a[1]-player.y)-
+        Math.hypot(b[0]-player.x,b[1]-player.y)
+    );
+
+    if (approaches.length) {
+        player.x=approaches[0][0];
+        player.y=approaches[0][1];
+    }
+
+    player.angle=Math.atan2(
+        object.y-player.y,
+        object.x-player.x
+    );
+}
+
+const discovery = new Discovery({
+    rooms,
+    manuscripts,
+    currentRoom: () => room,
+    enterRoom,
+    inspect,
+    focusBook,
+    clearKeys: () => keys.clear()
+});
+
+$("search").onclick=()=>{
+    if (!$("reader").open && !terminal.active)
+        discovery.open();
+};
+
+window.addEventListener("keydown",event=>{
+    if (
+        event.key==="/" &&
+        !event.repeat &&
+        !$("reader").open &&
+        !terminal.active &&
+        !discovery.active
+    ) {
+        event.preventDefault();
+        discovery.open();
+    }
+});
+
 let last=performance.now();
 
 function loop(now) {
     const dt=Math.min((now-last)/1000,0.05);
     last=now;
 
-    if (!$("reader").open) {
-        const speed=3*dt;
-        const turn=1.8*dt;
-
-        if (keys.has("a") || keys.has("arrowleft"))
-            player.angle-=turn;
-
-        if (keys.has("d") || keys.has("arrowright"))
-            player.angle+=turn;
-
-        let forward=0;
-
-        if (keys.has("w") || keys.has("arrowup"))
-            forward+=speed;
-
-        if (keys.has("s") || keys.has("arrowdown"))
-            forward-=speed;
-
-        move(
-            Math.cos(player.angle)*forward,
-            Math.sin(player.angle)*forward
+    if (!$("reader").open && !terminal.active && !discovery.active) {
+        updateCamera(
+            player,
+            keys,
+            dt,
+            move,
+            atmosphere || {}
         );
     }
 
-    render();
+    if (!terminal.active) {
+        configureRenderSurface();
+        render();
+
+        const roll=mapMode ? 0 : player.roll;
+
+        canvas.style.transform=
+            `translate(-50%,-50%) rotate(${-roll}rad)`;
+    } else {
+        canvas.style.transform="translate(-50%,-50%)";
+    }
+
+    if (mapMode && !terminal.active) {
+        renderAutomap(
+            ctx,grid,player,objects,target
+        );
+
+        $("hint").textContent =
+            "Automap · M first-person · Directory lists objects";
+    }
+
+
+    if (now-lastSessionSave >= 5000) {
+        saveExploration();
+        lastSessionSave=now;
+    }
+
     requestAnimationFrame(loop);
 }
 
-enterRoom(world.entrance,false);
+
+const restored = session.restore(rooms);
+
+enterRoom(
+    restored?.room || world.entrance,
+    false
+);
+
+if (restored) {
+    const candidate=restored.player;
+    const radius=0.22;
+
+    const safe=[
+        [-radius,-radius],
+        [-radius,radius],
+        [radius,-radius],
+        [radius,radius],
+        [0,0]
+    ].every(([dx,dy]) =>
+        !wall(
+            candidate.x+dx,
+            candidate.y+dy
+        )
+    );
+
+    if (safe)
+        Object.assign(player,candidate);
+}
+
+saveExploration();
 requestAnimationFrame(loop);
+

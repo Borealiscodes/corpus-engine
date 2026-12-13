@@ -1,0 +1,48 @@
+#archive-terminal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: #080f0a;
+    color: #a9d7b5;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    font: 15px/1.55 monospace;
+}
+
+#archive-terminal[hidden] {
+    display: none;
+}
+
+.terminal-output {
+    flex: 1;
+    min-height: 0;
+    margin: 0;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font: inherit;
+}
+
+.terminal-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-top: 1px solid #354e3d;
+    padding-top: 12px;
+}
+
+.terminal-form span {
+    white-space: nowrap;
+}
+
+.terminal-form input {
+    flex: 1;
+    min-width: 0;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    outline: none;
+    font: inherit;
+    caret-color: #d9eacb;
+}
