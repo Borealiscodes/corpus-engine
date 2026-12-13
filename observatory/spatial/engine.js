@@ -1,3 +1,6 @@
+import {Discovery} from "./js/discovery.js";
+import {ArchiveSession} from "./js/session.js";
+import {doorwayArrival} from "./js/arrival.js";
 let atmosphere = null;
 import {ArchiveTerminal} from "./js/terminal.js";
 import {buildArchitecture} from "./js/architecture.js";
@@ -51,6 +54,8 @@ function enterRoom(id, remember=true) {
     if (room && remember)
         history.push(room.id);
 
+    const previousRoom = room?.id || null;
+
     room = rooms[id];
 
     const architecture = buildArchitecture(
@@ -64,7 +69,10 @@ function enterRoom(id, remember=true) {
     objects = architecture.objects;
     size = architecture.width;
 
-    Object.assign(player,architecture.spawn);
+    Object.assign(
+        player,
+        doorwayArrival(architecture,previousRoom)
+    );
 
     $("room").textContent = room.title;
 
@@ -180,6 +188,9 @@ function render() {
 }
 
 async function inspect(obj) {
+    if (obj.type === "book")
+        session.read(obj.id);
+
     if (!obj) return;
 
     if (obj.type==="door") {
@@ -260,12 +271,13 @@ const terminal = new ArchiveTerminal({
     enterRoom,
     inspect,
     entrance: world.entrance,
+    getSession: () => session,
     clearKeys: () => keys.clear()
 });
 
 window.addEventListener("keydown",e=>{
 
-    if ($("reader").open) return;
+    if ($("reader").open || discovery.active) return;
 
     if (e.key === "Tab") {
         e.preventDefault();
@@ -383,13 +395,107 @@ $("list").onclick=()=>{
     $("reader").showModal();
 };
 
+
+const session = new ArchiveSession(
+    world.version + ":architecture-v7"
+);
+
+let lastSessionSave = 0;
+
+function saveExploration() {
+    if (!room) return;
+
+    session.visit(room.id,player);
+    session.save();
+}
+
+window.addEventListener(
+    "pagehide",
+    saveExploration
+);
+
+document.addEventListener(
+    "visibilitychange",
+    () => {
+        if (document.visibilityState === "hidden")
+            saveExploration();
+    }
+);
+
+
+function focusBook(id) {
+    const object=objects.find(
+        entry=>
+            entry.type==="book" &&
+            entry.id===id
+    );
+
+    if (!object) return;
+
+    const x=Math.floor(object.x);
+    const y=Math.floor(object.y);
+
+    const approaches=[
+        [x+1.5,y+0.5],
+        [x-0.5,y+0.5],
+        [x+0.5,y+1.5],
+        [x+0.5,y-0.5]
+    ].filter(([px,py])=>{
+        const r=0.22;
+
+        return [
+            [-r,-r],[-r,r],[r,-r],[r,r]
+        ].every(([dx,dy])=>
+            !wall(px+dx,py+dy)
+        );
+    });
+
+    approaches.sort((a,b)=>
+        Math.hypot(a[0]-player.x,a[1]-player.y)-
+        Math.hypot(b[0]-player.x,b[1]-player.y)
+    );
+
+    if (approaches.length) {
+        player.x=approaches[0][0];
+        player.y=approaches[0][1];
+    }
+
+    player.angle=Math.atan2(
+        object.y-player.y,
+        object.x-player.x
+    );
+}
+
+const discovery = new Discovery({
+    rooms,
+    manuscripts,
+    currentRoom: () => room,
+    enterRoom,
+    inspect,
+    focusBook,
+    clearKeys: () => keys.clear()
+});
+
+window.addEventListener("keydown",event=>{
+    if (
+        event.key==="/" &&
+        !event.repeat &&
+        !$("reader").open &&
+        !terminal.active &&
+        !discovery.active
+    ) {
+        event.preventDefault();
+        discovery.open();
+    }
+});
+
 let last=performance.now();
 
 function loop(now) {
     const dt=Math.min((now-last)/1000,0.05);
     last=now;
 
-    if (!$("reader").open && !terminal.active) {
+    if (!$("reader").open && !terminal.active && !discovery.active) {
         const speed=(keys.has("shift") ? 5 : 3)*dt;
         const turn=1.8*dt;
 
@@ -438,8 +544,44 @@ function loop(now) {
             "Automap · M first-person · Directory lists objects";
     }
 
+
+    if (now-lastSessionSave >= 5000) {
+        saveExploration();
+        lastSessionSave=now;
+    }
+
     requestAnimationFrame(loop);
 }
 
-enterRoom(world.entrance,false);
+
+const restored = session.restore(rooms);
+
+enterRoom(
+    restored?.room || world.entrance,
+    false
+);
+
+if (restored) {
+    const candidate=restored.player;
+    const radius=0.22;
+
+    const safe=[
+        [-radius,-radius],
+        [-radius,radius],
+        [radius,-radius],
+        [radius,radius],
+        [0,0]
+    ].every(([dx,dy]) =>
+        !wall(
+            candidate.x+dx,
+            candidate.y+dy
+        )
+    );
+
+    if (safe)
+        Object.assign(player,candidate);
+}
+
+saveExploration();
 requestAnimationFrame(loop);
+

@@ -1,3 +1,4 @@
+import {FloorRenderer} from "./floors.js";
 import {createTextures} from "./textures.js";
 
 export const FOV = Math.PI / 3;
@@ -83,6 +84,7 @@ export class Raycaster {
         this.canvas = canvas;
         this.ctx = canvas.getContext("2d");
         this.textures = createTextures();
+        this.floor = new FloorRenderer();
         this.depth = new Float32Array(canvas.width);
     }
 
@@ -116,6 +118,10 @@ export class Raycaster {
 
         ctx.fillStyle = floor;
         ctx.fillRect(0, H/2, W, H/2);
+
+        this.floor.render(
+            ctx,player,FOV,atmosphere || {}
+        );
 
         const focal = W / (2*Math.tan(FOV/2));
 

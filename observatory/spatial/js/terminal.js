@@ -144,6 +144,76 @@ export class ArchiveTerminal {
         );
 
         switch (verb.toLowerCase()) {
+
+        case "stats": {
+            const state =
+                this.options.getSession().state;
+
+            const total =
+                Object.keys(rooms).length;
+
+            this.write("EXPLORATION STATISTICS");
+            this.write("");
+
+            this.write(
+                `Rooms visited: ${state.visited.length}`
+            );
+
+            this.write(
+                `Total rooms: ${total}`
+            );
+
+            this.write(
+                `Coverage: ${
+                    (100*state.visited.length/total)
+                        .toFixed(2)
+                }%`
+            );
+
+            this.write(
+                `Recent manuscripts: ${
+                    state.reading.length
+                }`
+            );
+
+            break;
+        }
+
+        case "visited": {
+            const state =
+                this.options.getSession().state;
+
+            this.roomResults=state.visited
+                .map(id=>rooms[id])
+                .filter(Boolean)
+                .reverse();
+
+            this.roomResults.forEach((entry,i)=>{
+                this.write(
+                    `${i+1}. ${entry.title}`
+                );
+            });
+
+            break;
+        }
+
+        case "recent": {
+            const state =
+                this.options.getSession().state;
+
+            this.bookResults=state.reading
+                .map(id=>manuscripts.get(id))
+                .filter(Boolean);
+
+            this.bookResults.forEach((entry,i)=>{
+                this.write(
+                    `${i+1}. ${entry.title}`
+                );
+            });
+
+            break;
+        }
+
         case "help":
             this.write(
 `ls                 List local connections
@@ -157,6 +227,9 @@ goto N             Travel to room result N
 locate N           Locate manuscript result N
 read N             Read manuscript result N
 home               Return to entrance
+stats              Exploration statistics
+visited            Previously visited rooms
+recent             Recently inspected manuscripts
 clear              Clear terminal
 exit               Close terminal`
             );

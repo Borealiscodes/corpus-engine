@@ -1,3 +1,5 @@
+import {extendShelving} from "./shelving.js";
+import {architecturalIdentity} from "./identity.js";
 function hash(text) {
     let h = 2166136261;
 
@@ -201,7 +203,10 @@ export function buildArchitecture(
     manuscripts
 ) {
     const kind=classify(room);
-    const style=STYLES[kind];
+    const style={
+        ...STYLES[kind],
+        ...architecturalIdentity(room,kind)
+    };
     const seed=hash(room.id);
 
     const destinations=[...new Set([
@@ -346,6 +351,10 @@ export function buildArchitecture(
             nearest.x-cx
         );
     }
+
+    extendShelving(
+        grid,objects,spawn,style
+    );
 
     return {
         kind,

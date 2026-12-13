@@ -1,0 +1,67 @@
+#manuscript-discovery {
+    width: min(850px, 90vw);
+    max-height: 85vh;
+    box-sizing: border-box;
+    padding: 24px;
+    background: #111a14;
+    color: #deded0;
+    border: 1px solid #718475;
+    font: 16px/1.5 Georgia, serif;
+}
+
+#manuscript-discovery::backdrop {
+    background: #050906cc;
+}
+
+#manuscript-discovery h2 {
+    margin-top: 0;
+    font-weight: normal;
+    color: #e4d4a8;
+}
+
+#manuscript-discovery input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    background: #080f0a;
+    color: #e1e6da;
+    border: 1px solid #657b6b;
+    font: inherit;
+}
+
+.discovery-results {
+    max-height: 55vh;
+    overflow-y: auto;
+    margin-bottom: 16px;
+}
+
+.discovery-results article {
+    padding: 14px 0;
+    border-bottom: 1px solid #35463a;
+}
+
+.discovery-results h3 {
+    font-size: 17px;
+    font-weight: normal;
+    margin: 0 0 6px;
+    color: #e3d3a8;
+}
+
+.discovery-results p {
+    font-size: 13px;
+    color: #9fb3a4;
+    margin: 4px 0 10px;
+}
+
+#manuscript-discovery button {
+    background: #26392c;
+    color: #d8e4d5;
+    border: 1px solid #536c5b;
+    padding: 7px 12px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+#manuscript-discovery button:hover {
+    background: #3a5141;
+}
