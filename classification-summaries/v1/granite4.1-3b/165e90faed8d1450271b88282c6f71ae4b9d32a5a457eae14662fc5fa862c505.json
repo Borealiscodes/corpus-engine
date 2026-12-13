@@ -1,0 +1,21 @@
+{
+  "id": "165e90faed8d1450271b88282c6f71ae4b9d32a5a457eae14662fc5fa862c505",
+  "manuscript_id": "165e90faed8d1450271b88282c6f71ae4b9d32a5a457eae14662fc5fa862c505",
+  "title": "Interlude: Iteration Without Materialization",
+  "date": "2026-08-30",
+  "source_type": "opening_excerpt",
+  "identity_status": "registry_native_passage",
+  "registry_status": "fulltext_candidate",
+  "representation": "latex_document_text",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/source-cache/0bdd2513483de8bd822ecb9c8d5403a10f66be9814d45e6bb413db6848229bb3.txt",
+  "text_sha256": "0bdd2513483de8bd822ecb9c8d5403a10f66be9814d45e6bb413db6848229bb3",
+  "passage_sha256": "2ad700b814ff10ad32ce6e77bb617fda46359ccc4302a1852e83017659a393f4",
+  "source_sha256": "498d114e924749ebf01de9154ba32768b0001c9389542abd8133224d53642280",
+  "original_abstract_id": null,
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "prompt_version": "manuscript-summary-v1",
+  "prompt_sha256": "2c15824c540987586194c3ad95ee9921dc27562e3dc08de54e898b582ec42091",
+  "summary": "Principal subject: The conceptual distinction between different ways Rust handles iteration over collections, focusing on observation versus mutation-in-place versus consuming transfer.\n\nConceptual distinctions: Three distinct approaches to iteration in Rust—borrowing (observation), mutable borrowing (mutation-in-place), and consuming (transfer)—each with unique implications for memory management and data manipulation.\n\nExplicitly described frameworks: The iterator pattern as a rule for producing the next item, along with state needed to define \"next,\" and adapter chains that reshape future production without immediate execution.\n\nSearch keywords: Rust iteration, iterator pattern, borrowing, mutable borrowing, consuming transfer, lazy evaluation.",
+  "elapsed_seconds": 1.47
+}

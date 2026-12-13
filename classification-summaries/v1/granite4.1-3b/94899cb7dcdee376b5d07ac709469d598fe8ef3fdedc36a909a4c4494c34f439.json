@@ -1,0 +1,21 @@
+{
+  "id": "94899cb7dcdee376b5d07ac709469d598fe8ef3fdedc36a909a4c4494c34f439",
+  "manuscript_id": "94899cb7dcdee376b5d07ac709469d598fe8ef3fdedc36a909a4c4494c34f439",
+  "title": "Interlude: Scope and Drop as Continuation Closure",
+  "date": "2026-08-30",
+  "source_type": "opening_excerpt",
+  "identity_status": "registry_native_passage",
+  "registry_status": "fulltext_candidate",
+  "representation": "latex_document_text",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/source-cache/99a04dac18663f51abf55a1056e9babb5a62d14ed8fc586c4c5f58ba5ab8f3d1.txt",
+  "text_sha256": "99a04dac18663f51abf55a1056e9babb5a62d14ed8fc586c4c5f58ba5ab8f3d1",
+  "passage_sha256": "2eecb4a60cb5a4b5e8571a9cf2e30abebd8bc5a73e571a2ea3928a479c9b9366",
+  "source_sha256": "0c69c5f4421fd195010a975ece992e6d44adc797182749d6b62038af04ee8ccb",
+  "original_abstract_id": null,
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "prompt_version": "manuscript-summary-v1",
+  "prompt_sha256": "2c15824c540987586194c3ad95ee9921dc27562e3dc08de54e898b582ec42091",
+  "summary": "Principal subject: Scope and drop as continuation closure in programming languages, particularly focusing on Rust's handling of variable scope and resource release.\n\nConceptual distinctions:\n- Differentiating between the termination of name reachability (lexical scope) and actual resource release.\n- Separating scoping rules from resource management consequences.\n\nExplicitly described frameworks:\n- Reachability set $R(v)$ as defined in Chapter 5, illustrating how scope closures affect program state deterministically.\n- The trait mechanism allowing types to define final actions upon dropping their ownership.\n\nSearch keywords: Scope closure, Rust programming language, reachability set, resource release, lexical boundaries.",
+  "elapsed_seconds": 1.55
+}

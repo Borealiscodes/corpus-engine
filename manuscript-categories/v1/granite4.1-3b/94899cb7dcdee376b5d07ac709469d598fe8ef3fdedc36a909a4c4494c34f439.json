@@ -1,0 +1,55 @@
+{
+  "id": "94899cb7dcdee376b5d07ac709469d598fe8ef3fdedc36a909a4c4494c34f439",
+  "manuscript_id": "94899cb7dcdee376b5d07ac709469d598fe8ef3fdedc36a909a4c4494c34f439",
+  "title": "Interlude: Scope and Drop as Continuation Closure",
+  "date": "2026-08-30",
+  "source_type": "opening_excerpt",
+  "identity_status": "registry_native_passage",
+  "registry_status": "fulltext_candidate",
+  "representation": "latex_document_text",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/source-cache/99a04dac18663f51abf55a1056e9babb5a62d14ed8fc586c4c5f58ba5ab8f3d1.txt",
+  "text_sha256": "99a04dac18663f51abf55a1056e9babb5a62d14ed8fc586c4c5f58ba5ab8f3d1",
+  "passage_sha256": "2eecb4a60cb5a4b5e8571a9cf2e30abebd8bc5a73e571a2ea3928a479c9b9366",
+  "source_sha256": "0c69c5f4421fd195010a975ece992e6d44adc797182749d6b62038af04ee8ccb",
+  "original_abstract_id": null,
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "prompt_version": "manuscript-category-v1",
+  "prompt_sha256": "d998eda5ceabfee8cd92c9bb17118f41377c523e35cc4a0570ded8e366202f11",
+  "summary_sha256": "696a921c7f9a648d6f7c9ff4bf17a60063cf5c12dc2307bc1a3931903e3d0237",
+  "classification_origin": "manuscript_passage",
+  "summary_path": "classification-summaries/v1/granite4.1-3b/94899cb7dcdee376b5d07ac709469d598fe8ef3fdedc36a909a4c4494c34f439.json",
+  "elapsed_seconds": 2.46,
+  "domains": [
+    "Computer Science",
+    "Programming Languages",
+    "Software Engineering"
+  ],
+  "conceptual_families": [
+    "Scoping and Lifetime Analysis",
+    "Resource Management in Programming Languages",
+    "Garbage Collection vs Deterministic Deallocation"
+  ],
+  "formal_frameworks": [
+    "Reachability Set $R(v)$ as described in Chapter 5",
+    "Trait Mechanism for Final Actions Upon Dropping Ownership"
+  ],
+  "methodologies": [
+    "Static Analysis",
+    "Type System Design (Traits)"
+  ],
+  "distinctive_terminology": [
+    "Scope",
+    "Drop",
+    "Continuation Closure",
+    "Reachability Set $R(v)$",
+    "Trait"
+  ],
+  "research_questions": [
+    "How does the concept of scope closure affect program state deterministically?",
+    "What is the distinction between name reachability and actual resource release?"
+  ],
+  "central_claims": [],
+  "document_type": "opening_excerpt",
+  "epistemic_status": "theoretical proposal"
+}

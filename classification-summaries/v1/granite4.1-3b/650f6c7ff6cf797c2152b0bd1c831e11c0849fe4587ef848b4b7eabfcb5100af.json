@@ -1,0 +1,21 @@
+{
+  "id": "650f6c7ff6cf797c2152b0bd1c831e11c0849fe4587ef848b4b7eabfcb5100af",
+  "manuscript_id": "650f6c7ff6cf797c2152b0bd1c831e11c0849fe4587ef848b4b7eabfcb5100af",
+  "title": "Spherepop Experiment Spec: Multi-Timescale Continuation",
+  "date": "2026-01-01",
+  "source_type": "opening_excerpt",
+  "identity_status": "registry_native_passage",
+  "registry_status": "fulltext_candidate",
+  "representation": "latex_document_text",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/source-cache/2a7803ea1e03c019af2afefd1035f7f8f17576b73653a8c92bf822a264ec05ae.txt",
+  "text_sha256": "2a7803ea1e03c019af2afefd1035f7f8f17576b73653a8c92bf822a264ec05ae",
+  "passage_sha256": "2a7803ea1e03c019af2afefd1035f7f8f17576b73653a8c92bf822a264ec05ae",
+  "source_sha256": "87b646bc282957760e89f3ff7377a55046f45fbf2ff06eb85026221f9381a0e5",
+  "original_abstract_id": null,
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "prompt_version": "manuscript-summary-v1",
+  "prompt_sha256": "2c15824c540987586194c3ad95ee9921dc27562e3dc08de54e898b582ec42091",
+  "summary": "**Summary:**  \nThis excerpt outlines an experimental framework for extending Spherepop by modeling boredom as a scope-selection problem across multiple temporal horizons. It introduces a new formalization of EMCG-based scheduling and differentiates between local saturation (LocalSat) and field saturation (FieldSat). The document defines a portfolio structure with scopes having distinct option spaces and time horizons, and proposes four scheduling policies—Novelty-only, Shortest-task-first, Max-EMCG, and EMCG/cost + anti-starvation—to manage scope transitions. It also specifies event semantics for operations like POP (resolve ready local scope), REFUSE (remove continuation branch), BIND (tighten constraints), and COLLAPSE (merge distinctions). Key metrics include time-to-saturation, recovery latency, starvation rate, and compression stability across horizons.\n\n**Search Keywords:** Spherepop, boredom modeling, EMCG scheduling, multi-timescale, scope selection, novelty-only policy, shortest-task-first, Max-EMCG, anti-starvation, personal workflow, education, research, AI agents.",
+  "elapsed_seconds": 2.33
+}

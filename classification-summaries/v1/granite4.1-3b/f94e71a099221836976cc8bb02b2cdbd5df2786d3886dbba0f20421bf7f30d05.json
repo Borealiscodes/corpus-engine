@@ -1,0 +1,21 @@
+{
+  "id": "f94e71a099221836976cc8bb02b2cdbd5df2786d3886dbba0f20421bf7f30d05",
+  "manuscript_id": "f94e71a099221836976cc8bb02b2cdbd5df2786d3886dbba0f20421bf7f30d05",
+  "title": "The Obligations of an Operating System Contracts, Conformance, and the Cost of General Use",
+  "date": "2026-11-27",
+  "source_type": "outline_excerpt",
+  "identity_status": "registry_native_passage",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/b8f6b173c30b64df879f0c1a007e25a105b013e4388d498e7ee0ee6e49740389.txt",
+  "text_sha256": "115d0f29dc198bae47037f053c668aefac224de3ed5a8307b5cce377ddbcc538",
+  "passage_sha256": "ef371e7ba724b37047786a6b0bf5f41ceae9d2625e2996bb3c5aa9bafd06aa64",
+  "source_sha256": "0604975b21e503a32ac7efe430ca1e1ff18e78e76d3897a5743e8248a3ea81ff",
+  "original_abstract_id": null,
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "prompt_version": "manuscript-summary-v1",
+  "prompt_sha256": "2c15824c540987586194c3ad95ee9921dc27562e3dc08de54e898b582ec42091",
+  "summary": "Principal subject: The obligations inherent in operating systems, focusing on contracts, conformance, and the cost implications of general use.\n\nConceptual distinctions:\n- Distinguishes between demonstration (starting, drawing interface, accepting commands) and actual user reliance.\n- Differentiates between individual stated obligations versus implied ones.\n- Highlights that finite testing cannot refute unbounded promises.\n\nExplicitly described frameworks:\n- Assume-guarantee contracts for each obligation with specified beneficiaries, assumptions, required behavior on failure, and supporting evidence.\n- Analysis of dependency resolution in package models (NP-complete), atomic installation assumptions about storage hardware.\n- Examination of various system components (processor sharing, memory isolation, deadlock) showing capacity constraints forcing promises to carry stated loads and failures.\n\nSearch keywords: operating systems, specification, assume-guarantee contracts, conformance, crash consistency, package dependencies, bidirectional text, clipboard, scheduling, memory exhaustion, filesystems, deletion, device drivers, networking, clocks, graphics, accessibility, security, capabilities, compatibility, evidence.",
+  "elapsed_seconds": 2.39
+}

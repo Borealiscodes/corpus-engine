@@ -1,0 +1,60 @@
+{
+  "id": "69352c35b7c000684ddedb1fce9742a03a1b582af0b38dc29d9173987cf9d15c",
+  "manuscript_id": "69352c35b7c000684ddedb1fce9742a03a1b582af0b38dc29d9173987cf9d15c",
+  "title": "MAGI as a Geometric Generalization of Momentum-Based Optimization",
+  "date": "2025-11-28",
+  "source_type": "introduction_excerpt",
+  "identity_status": "registry_native_passage",
+  "registry_status": "fulltext_candidate",
+  "representation": "pdf_fulltext",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/6d1f83d1de098ea487b96990c75dcac01ecf9e7844cd67ef9e0c9b5c10aaf688.txt",
+  "text_sha256": "bc2c99ea4449e9a6683356c14cf07f058a1d58447ab489f9ad4611e70e32a2c4",
+  "passage_sha256": "4362ec948d5396eafba25341b9d68e96e11554aad2b296585ddfbf2efd97306f",
+  "source_sha256": "320d1ba7bd8742f0600af6bebd425189d7bb41c742746737144c9e9bbdcf8b23",
+  "original_abstract_id": null,
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "prompt_version": "manuscript-category-v1",
+  "prompt_sha256": "d998eda5ceabfee8cd92c9bb17118f41377c523e35cc4a0570ded8e366202f11",
+  "summary_sha256": "7739081e8ee9209eaef99bfa31fd4dd166deb51d1f986fbb92496e63af7c5f23",
+  "classification_origin": "manuscript_passage",
+  "summary_path": "classification-summaries/v1/granite4.1-3b/69352c35b7c000684ddedb1fce9742a03a1b582af0b38dc29d9173987cf9d15c.json",
+  "elapsed_seconds": 3.06,
+  "domains": [
+    "Machine Learning",
+    "Optimization Theory",
+    "Differential Geometry"
+  ],
+  "conceptual_families": [
+    "Geometric Optimization",
+    "Manifold-Based Learning",
+    "Subspace Projection Methods"
+  ],
+  "formal_frameworks": [
+    "Riemannian Manifolds",
+    "Whitney Stratification",
+    "Heavy-Ball Dynamics (Gradient Descent with Momentum)"
+  ],
+  "methodologies": [
+    "Gradient Descent",
+    "Momentum-Based Optimization",
+    "Differential Geometry Techniques"
+  ],
+  "distinctive_terminology": [
+    "MAGI",
+    "SGDM",
+    "Riemannian Metric",
+    "Tangent Space",
+    "Whitney-Stratified Manifold"
+  ],
+  "research_questions": [
+    "How does treating parameter spaces as stratified Riemannian manifolds improve optimization stability?",
+    "What are the theoretical implications of viewing SGD with Momentum as a degenerate case of MAGI?"
+  ],
+  "central_claims": [
+    "SGDM arises naturally as a boundary case of MAGI when geometric structure is suppressed.",
+    "MAGI provides enhanced stability properties by suppressing motion orthogonal to semantic manifolds."
+  ],
+  "document_type": "introduction_excerpt",
+  "epistemic_status": "theoretical proposal"
+}

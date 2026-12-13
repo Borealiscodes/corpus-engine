@@ -1,0 +1,21 @@
+{
+  "id": "2d29a4c99bcd5877ff978fbea068634abfc5b06263d6617e54442766c38ec488",
+  "manuscript_id": "2d29a4c99bcd5877ff978fbea068634abfc5b06263d6617e54442766c38ec488",
+  "title": "Interlude: Move, Copy, and Clone — Three Kinds of Apparent Duplication",
+  "date": "2026-08-30",
+  "source_type": "opening_excerpt",
+  "identity_status": "registry_native_passage",
+  "registry_status": "fulltext_candidate",
+  "representation": "latex_document_text",
+  "text_path": "experiments/comprehensive-topic-geometry/texts/source-cache/eb24ddccae5c9c2eb5eec89a3daf8d3993430c7dffc3c5e02e861f8a6473d435.txt",
+  "text_sha256": "eb24ddccae5c9c2eb5eec89a3daf8d3993430c7dffc3c5e02e861f8a6473d435",
+  "passage_sha256": "028be81ed8744c018dd08b103b97e7a40f078990dfc2b9500847d7f669873d3f",
+  "source_sha256": "7e792a5c515e8a4211058f4ef3d37969fdd6dbdda21f9db5bbbf35f7d05edf20",
+  "original_abstract_id": null,
+  "publication_url": null,
+  "model": "granite4.1:3b",
+  "prompt_version": "manuscript-summary-v1",
+  "prompt_sha256": "2c15824c540987586194c3ad95ee9921dc27562e3dc08de54e898b582ec42091",
+  "summary": "Principal subject: The distinction between move, copy, and clone operations in programming languages, particularly focusing on how assignment affects value ownership and validity.\n\nConceptual distinctions:\n- Move transfers ownership authority from one variable to another without duplicating the underlying resource.\n- Copy creates an independent duplicate of a value when applicable (e.g., simple scalar types), preserving both original and copied variables' validity.\n- Clone explicitly requests reconstruction, allocating new storage for a second independent instance with equal contents.\n\nExplicitly described framework: The discussion is grounded in Chapter 5's concept of ownership uniqueness, where only one path in the program can have authority over a resource-owning value at any moment. This framework explains why certain values (like those containing pointers or handles to external allocations) cannot be copied and must be moved instead.\n\nSearch keywords: move, copy, clone, assignment, ownership, programming languages, value semantics\n\nNote: The passage does not establish a central thesis but outlines the scope of discussing apparent duplication in programming contexts, focusing on how different mechanisms (move, copy, clone) handle assignments differently based on the nature of the values involved.",
+  "elapsed_seconds": 2.46
+}
