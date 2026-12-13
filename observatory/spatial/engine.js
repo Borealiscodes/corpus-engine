@@ -5,7 +5,7 @@ const ctx = canvas.getContext("2d");
 const base = "../shared/";
 
 const [world, index] = await Promise.all([
-    fetch(base+"world.json").then(r=>r.json()),
+    fetch(base+"world-v2.json").then(r=>r.json()),
     fetch(base+"index.json").then(r=>r.json())
 ]);
 
