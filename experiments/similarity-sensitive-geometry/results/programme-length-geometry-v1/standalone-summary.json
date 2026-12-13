@@ -1,0 +1,393 @@
+[
+  {
+    "representation": "R1-original",
+    "family": "contiguous",
+    "relational_ranks": {
+      "I": {
+        "mean": 0.5661729571981576,
+        "std": 0.03587939534075506,
+        "minimum": 0.5101889596331756,
+        "maximum": 0.6232252014490587,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "T": {
+        "mean": 0.47777677413220554,
+        "std": 0.0013761577853261707,
+        "minimum": 0.475527783487918,
+        "maximum": 0.47944703205918887,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O": {
+        "mean": 0.6535802515148644,
+        "std": 0.021982281092589318,
+        "minimum": 0.6241497293909447,
+        "maximum": 0.6805337947103723,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    },
+    "orderings": {
+      "O>I>T": 5
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.08839618306595215,
+        "std": 0.0354843999216959,
+        "minimum": 0.031917671877783826,
+        "maximum": 0.14377816938986981,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.17580347738265897,
+        "std": 0.022052963003934473,
+        "minimum": 0.14587844163555297,
+        "maximum": 0.20108676265118347,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.08740729431670684,
+        "std": 0.023985369031579367,
+        "minimum": 0.057308593261313656,
+        "maximum": 0.11433517060091025,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "family": "distributed",
+    "relational_ranks": {
+      "I": {
+        "mean": 0.5945329524781572,
+        "std": 0.028122552618908146,
+        "minimum": 0.5675512549262528,
+        "maximum": 0.6382538549110378,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "T": {
+        "mean": 0.4867188457344911,
+        "std": 0.002893272450175659,
+        "minimum": 0.4827760673267921,
+        "maximum": 0.48987272891338873,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O": {
+        "mean": 0.6338710940602803,
+        "std": 0.022723150578232015,
+        "minimum": 0.6011442421691608,
+        "maximum": 0.6598086259996039,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    },
+    "orderings": {
+      "O>I>T": 4,
+      "I>O>T": 1
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.10781410674366612,
+        "std": 0.028532022453323275,
+        "minimum": 0.07875754245552041,
+        "maximum": 0.14980832054923438,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.14715224832578927,
+        "std": 0.02307044853105496,
+        "minimum": 0.11235052969842846,
+        "maximum": 0.17136309163780045,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.03933814158212316,
+        "std": 0.029897016317757798,
+        "minimum": -0.003577206527115462,
+        "maximum": 0.07850909603615275,
+        "positive": 4,
+        "negative": 1,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "family": "contiguous",
+    "relational_ranks": {
+      "I": {
+        "mean": 0.5570852031276715,
+        "std": 0.039184815551577386,
+        "minimum": 0.4977076260478233,
+        "maximum": 0.5939713750606329,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "T": {
+        "mean": 0.45536681446809507,
+        "std": 0.001611778377073142,
+        "minimum": 0.4537541273204411,
+        "maximum": 0.4583692001338497,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O": {
+        "mean": 0.6994597646687541,
+        "std": 0.02150126193507753,
+        "minimum": 0.6739873611144674,
+        "maximum": 0.7312643614383926,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    },
+    "orderings": {
+      "O>I>T": 5
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.10171838865957639,
+        "std": 0.03835256061467001,
+        "minimum": 0.04395349872738219,
+        "maximum": 0.13973816233009345,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.24409295020065908,
+        "std": 0.020757922844309832,
+        "minimum": 0.22023323379402632,
+        "maximum": 0.2761932594324128,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.14237456154108266,
+        "std": 0.042631325634095114,
+        "minimum": 0.10149047925461041,
+        "maximum": 0.2078700400925566,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "family": "distributed",
+    "relational_ranks": {
+      "I": {
+        "mean": 0.5884022212196772,
+        "std": 0.031827765381711955,
+        "minimum": 0.5644284015242398,
+        "maximum": 0.6492389150631261,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "T": {
+        "mean": 0.4634385802123848,
+        "std": 0.0027491578998315226,
+        "minimum": 0.45937041971341136,
+        "maximum": 0.46635448130121276,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O": {
+        "mean": 0.6850209768918255,
+        "std": 0.0131504727178897,
+        "minimum": 0.6633678600021693,
+        "maximum": 0.7041909109155315,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    },
+    "orderings": {
+      "O>I>T": 5
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.12496364100729243,
+        "std": 0.032055499027060515,
+        "minimum": 0.09807392022302702,
+        "maximum": 0.18450873448986088,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.22158239667944063,
+        "std": 0.011751403894459386,
+        "minimum": 0.20235043887274629,
+        "maximum": 0.23783642961431878,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.09661875567214814,
+        "std": 0.033258582946060045,
+        "minimum": 0.04036785396470355,
+        "maximum": 0.13976250939129176,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "family": "contiguous",
+    "relational_ranks": {
+      "I": {
+        "mean": 0.5571438268520472,
+        "std": 0.03670225640805431,
+        "minimum": 0.5083467460578059,
+        "maximum": 0.5986181646333648,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "T": {
+        "mean": 0.45298056583317736,
+        "std": 0.0013888328481282196,
+        "minimum": 0.4512842741150825,
+        "maximum": 0.4553269548114531,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O": {
+        "mean": 0.7109765749100498,
+        "std": 0.020979152378132238,
+        "minimum": 0.6876831906832415,
+        "maximum": 0.7359855404780108,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    },
+    "orderings": {
+      "O>I>T": 5
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.10416326101886983,
+        "std": 0.03581840605082669,
+        "minimum": 0.05706247194272346,
+        "maximum": 0.14329120982191174,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.2579960090768724,
+        "std": 0.02025798032014393,
+        "minimum": 0.23487119236343162,
+        "maximum": 0.28317012558999743,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.15383274805800257,
+        "std": 0.03883658402812376,
+        "minimum": 0.1151409441352369,
+        "maximum": 0.21740266436233135,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "family": "distributed",
+    "relational_ranks": {
+      "I": {
+        "mean": 0.5855533967659806,
+        "std": 0.029731573228236333,
+        "minimum": 0.5543319196789396,
+        "maximum": 0.6422732891856314,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "T": {
+        "mean": 0.4602631318384261,
+        "std": 0.002756002373937738,
+        "minimum": 0.4562006653140588,
+        "maximum": 0.4636200114489889,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O": {
+        "mean": 0.6964471485595787,
+        "std": 0.013856579270628219,
+        "minimum": 0.6805053019073538,
+        "maximum": 0.7177885221739484,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    },
+    "orderings": {
+      "O>I>T": 5
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.12529026492755455,
+        "std": 0.03024802757861657,
+        "minimum": 0.09071190822995068,
+        "maximum": 0.18150048058159185,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.23618401672115258,
+        "std": 0.011826074332709869,
+        "minimum": 0.2223720513494425,
+        "maximum": 0.2541685107249595,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.11089375179359803,
+        "std": 0.03191564420638989,
+        "minimum": 0.06418922225949952,
+        "maximum": 0.16345660249500882,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  }
+]

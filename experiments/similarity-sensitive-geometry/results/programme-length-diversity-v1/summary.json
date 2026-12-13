@@ -1,0 +1,44 @@
+{
+  "experiment": "programme-length-diversity-v1",
+  "population": 53,
+  "embedding_calls": 0,
+  "optimization_solves": 240,
+  "reused_evaluations": 0,
+  "uncertified_solves": 0,
+  "logical_evaluations": 240,
+  "standalone_component_comparisons": 60,
+  "augmentation_comparisons": 60,
+  "differential_compression_classifications": {
+    "positive": 60
+  },
+  "standalone_classifications": {
+    "I-T": {
+      "positive": 60
+    },
+    "O-T": {
+      "positive": 60
+    },
+    "O-I": {
+      "negative": 48,
+      "positive": 12
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_diversity.py": "aabd765c40f3f468ac4b2b90133cb09aaddab396f11d429247b292a3d50d6fb3"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/diversity-evaluations.json": "a2db8908979783763f5e25735b35c1cb180b8fd0677b58e4f61686ddb2f9c68f",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/standalone-comparisons.json": "395ff5129e7d18015ef8adab6bf04e63a46e8c682dbf47246e3fb91a76a95048",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/augmentation-comparisons.json": "e083e23350e7e102b427a2e8a818fa38cab00e890068733a99597ce83f1da3f2",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/controlled-diversity-summary.json": "bbc9fc133bd444061bc750ede914b5d80c6748174208af7961c3f6691157d838"
+  },
+  "elapsed_seconds": 0.8773971519985935
+}

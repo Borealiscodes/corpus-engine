@@ -1,0 +1,133 @@
+=== Chunk-count equivalence ===
+augmentation-IO True 530
+matched-I True 530
+matched-O True 530
+matched-T True 530
+
+=== R1-original ===
+
+contiguous: matched sufficiency
+I full=0.67088647 matched=0.56617296 range=[0.51018896,0.62322520]
+T full=0.48875114 matched=0.47777677 range=[0.47552778,0.47944703]
+O full=0.85086324 matched=0.65358025 range=[0.62414973,0.68053379]
+Orderings: {'O>I>T': 5}
+
+contiguous: theoretical augmentation
+differential_compression         mean=+0.03450167 range=[+0.03046216,+0.03681673] positive=5/5
+differential_rank_recovery       mean=+0.05150287 range=[+0.04825821,+0.05821301] positive=5/5
+differential_nearest_recovery    mean=-0.01132075 range=[-0.01886792,+0.00000000] positive=0/5
+differential_coordination        mean=+0.28142670 range=[+0.27697211,+0.28682644] positive=5/5
+
+distributed: matched sufficiency
+I full=0.67088647 matched=0.59453295 range=[0.56755125,0.63825385]
+T full=0.48875114 matched=0.48671885 range=[0.48277607,0.48987273]
+O full=0.85086324 matched=0.63387109 range=[0.60114424,0.65980863]
+Orderings: {'O>I>T': 4, 'I>O>T': 1}
+
+distributed: theoretical augmentation
+differential_compression         mean=+0.02436648 range=[+0.02157713,+0.02811361] positive=5/5
+differential_rank_recovery       mean=+0.04678995 range=[+0.02610640,+0.06006808] positive=5/5
+differential_nearest_recovery    mean=+0.01132075 range=[-0.01886792,+0.03773585] positive=2/5
+differential_coordination        mean=+0.25029305 range=[+0.24675817,+0.25378714] positive=5/5
+
+=== R2-centred ===
+
+contiguous: matched sufficiency
+I full=0.75255146 matched=0.55708520 range=[0.49770763,0.59397138]
+T full=0.46572450 matched=0.45536681 range=[0.45375413,0.45836920]
+O full=0.89116173 matched=0.69945976 range=[0.67398736,0.73126436]
+Orderings: {'O>I>T': 5}
+
+contiguous: theoretical augmentation
+differential_compression         mean=+0.04810893 range=[+0.04260579,+0.05509729] positive=5/5
+differential_rank_recovery       mean=+0.03083670 range=[+0.02128141,+0.04109783] positive=5/5
+differential_nearest_recovery    mean=+0.06037736 range=[+0.01886792,+0.09433962] positive=5/5
+differential_coordination        mean=+0.30079422 range=[+0.29598974,+0.30660572] positive=5/5
+
+distributed: matched sufficiency
+I full=0.75255146 matched=0.58840222 range=[0.56442840,0.64923892]
+T full=0.46572450 matched=0.46343858 range=[0.45937042,0.46635448]
+O full=0.89116173 matched=0.68502098 range=[0.66336786,0.70419091]
+Orderings: {'O>I>T': 5}
+
+distributed: theoretical augmentation
+differential_compression         mean=+0.04236115 range=[+0.03856373,+0.04930823] positive=5/5
+differential_rank_recovery       mean=+0.04778372 range=[+0.01896471,+0.05942676] positive=5/5
+differential_nearest_recovery    mean=+0.09811321 range=[+0.05660377,+0.15094340] positive=5/5
+differential_coordination        mean=+0.26857088 range=[+0.26468754,+0.27228953] positive=5/5
+
+=== R3-pca200 ===
+
+contiguous: matched sufficiency
+I full=0.75494885 matched=0.55714383 range=[0.50834675,0.59861816]
+T full=0.46246669 matched=0.45298057 range=[0.45128427,0.45532695]
+O full=0.89241388 matched=0.71097657 range=[0.68768319,0.73598554]
+Orderings: {'O>I>T': 5}
+
+contiguous: theoretical augmentation
+differential_compression         mean=+0.05141275 range=[+0.04476133,+0.05963316] positive=5/5
+differential_rank_recovery       mean=+0.02479497 range=[+0.01428742,+0.03470587] positive=5/5
+differential_nearest_recovery    mean=+0.04528302 range=[+0.03773585,+0.05660377] positive=5/5
+differential_coordination        mean=+0.35467143 range=[+0.34934349,+0.36126764] positive=5/5
+
+distributed: matched sufficiency
+I full=0.75494885 matched=0.58555340 range=[0.55433192,0.64227329]
+T full=0.46246669 matched=0.46026313 range=[0.45620067,0.46362001]
+O full=0.89241388 matched=0.69644715 range=[0.68050530,0.71778852]
+Orderings: {'O>I>T': 5}
+
+distributed: theoretical augmentation
+differential_compression         mean=+0.04585355 range=[+0.04189757,+0.05380234] positive=5/5
+differential_rank_recovery       mean=+0.04216853 range=[+0.01518156,+0.05219215] positive=5/5
+differential_nearest_recovery    mean=+0.04528302 range=[+0.01886792,+0.05660377] positive=5/5
+differential_coordination        mean=+0.32199284 range=[+0.31731077,+0.32653194] positive=5/5
+
+=== Final summary ===
+{
+  "experiment": "programme-length-geometry-v1",
+  "population": 53,
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "preprocessing_refitted": false,
+  "training_population": 863,
+  "standalone_geometries": 90,
+  "augmentation_geometries": 30,
+  "chunk_count_matches": 2120,
+  "chunk_count_mismatches": 0,
+  "maximum_factorial_reuse_error": 2.220446049250313e-16,
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/construction-summary.json": "adbb154c3bf70173bdab4b7261363b2cb98ad8cb46317a448224d5785dfdca6d",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/length-control-manifest.json": "d814fa1d594f445928f4faa7c0c0954e629de7edb7360d379698b7a1376719f1",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/audit.json": "a305e4635a753acd30d6a3c7200af1a9e7a3df08d50831931664604637804eb6",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/manuscript-index.json": "9af0043c0358bbf7b4e66561585f5de47f8f4bda2c07a3a3cabb1963b224be8d",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/full/manuscript-embeddings.npz": "85ea01ffe6d373e085bf6a324c57935f356a6a47aaa54a5506319569cf0ebb86",
+    "experiments/similarity-sensitive-geometry/results/programme-length-controls-v1/embeddings/programme-length-controls-fulltext-v1/a6faf76ae3b11c40/run-manifest.json": "6b4b9edeb098c40ba2c5f11e35d9dfb87893895ed2e02a391781537f2f19f230",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json": "e500f6816ab4e65f19522d750c73bda973f0a0167e591f36bc4b93568e3465c9",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_controls.py": "905d59ce0ee53eefe6280b0ce512cfb0338acd10d845563f9c51cc66f73c4950"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/chunk-equivalence.json": "22cf74e97baa8f389d5e8bfaf82a1e176837a2feac2096f14f444e15cc9a6d85",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-sufficiency.json": "5c285741d2b5c371e45c28a4c767275b1d71a09fd9ab10ba7f69953fb1d5cf2a",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-comparisons.json": "e3fa95bf2798712cd1932bffc28419c8431942a1ae1df62f885d208c0d080a25",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-summary.json": "bab09a7282f569a41ccea7a692880e704c009c7ab172663a7d3c25658bb3414e",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/augmentation-summary.json": "5b02b2b9b8ccabfb9ee9eaf81bf6923069c4acfcac63ba5ca1d6b0602b977fa5",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27"
+  },
+  "elapsed_seconds": 2.1877465620054863
+}

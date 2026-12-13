@@ -1,0 +1,50 @@
+llama_context: n_ctx_seq (512) > n_ctx_train (0) -- possible training context overflow
+Original embedding configuration verified.
+Registry population: 1590
+Available texts: 1590
+Coverage: {'fulltext_candidate': 1590}
+llama_context: n_ctx_seq (512) > n_ctx_train (0) -- possible training context overflow
+50/1590 manuscripts | 68 chunks
+100/1590 manuscripts | 135 chunks
+150/1590 manuscripts | 202 chunks
+200/1590 manuscripts | 267 chunks
+250/1590 manuscripts | 330 chunks
+300/1590 manuscripts | 391 chunks
+350/1590 manuscripts | 449 chunks
+400/1590 manuscripts | 513 chunks
+450/1590 manuscripts | 579 chunks
+500/1590 manuscripts | 635 chunks
+550/1590 manuscripts | 697 chunks
+600/1590 manuscripts | 762 chunks
+650/1590 manuscripts | 826 chunks
+700/1590 manuscripts | 892 chunks
+750/1590 manuscripts | 956 chunks
+800/1590 manuscripts | 1,024 chunks
+850/1590 manuscripts | 1,090 chunks
+900/1590 manuscripts | 1,152 chunks
+950/1590 manuscripts | 1,219 chunks
+1000/1590 manuscripts | 1,285 chunks
+1050/1590 manuscripts | 1,352 chunks
+1100/1590 manuscripts | 1,418 chunks
+1150/1590 manuscripts | 1,482 chunks
+1200/1590 manuscripts | 1,547 chunks
+1250/1590 manuscripts | 1,609 chunks
+1300/1590 manuscripts | 1,677 chunks
+1350/1590 manuscripts | 1,739 chunks
+1400/1590 manuscripts | 1,803 chunks
+1450/1590 manuscripts | 1,867 chunks
+1500/1590 manuscripts | 1,929 chunks
+1550/1590 manuscripts | 1,993 chunks
+1590/1590 manuscripts | 2,040 chunks
+{
+  "registry_sha256": "6411cd9892e4bd9c564b91f490c2193c96b9c32d5a6f9b2c3950d910b773ea8d",
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "chunk_size": 512,
+  "overlap": 64,
+  "manuscripts": 1590,
+  "source_tokens": 447400,
+  "embedding_input_tokens": 482343,
+  "chunks": 2040,
+  "float32_matrix_mib": 5.9765625,
+  "elapsed_seconds": 5.349823876997107
+}

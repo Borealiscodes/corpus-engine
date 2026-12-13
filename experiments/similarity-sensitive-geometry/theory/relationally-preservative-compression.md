@@ -356,3 +356,183 @@ component length and chunking.
 
 The remaining length-related confound is deferred
 to a separately specified experiment.
+
+## Exact length-controlled organizational complementarity
+
+Experiment E8c distinguishes standalone representational
+sufficiency from contextual organizational efficacy through
+exact manuscript-specific token matching.
+
+For each of 53 historical manuscripts, the investigative
+component I, theoretical component T, and remaining
+component O were reduced to the common budget
+
+    m_i = min(|I_i|, |T_i|, |O_i|).
+
+Two sampling families, contiguous and distributed, were
+evaluated using five frozen seeds. A complementary
+augmentation experiment retained the entire investigative
+component and compared the complete theoretical addition
+with equally long samples of remaining manuscript material.
+
+All 2,120 logical representations satisfied exact token
+matching and exact chunk-count equivalence. Of these,
+530 reused existing factorial representations and 1,590
+required new embeddings. All preprocessing remained frozen.
+
+### Standalone-contextual inversion
+
+Under the common standalone budget, theory exhibited the
+lowest relational rank correspondence with complete manuscript
+geometry in all 30 population comparisons. The ordering
+
+    O > I > T
+
+held in 29 comparisons, with the remaining comparison
+exchanging I and O.
+
+Nevertheless, theoretical augmentation exceeded its
+length-matched alternative in all 30 comparisons for each
+of three distinct observables:
+
+1. Geometric compression.
+2. Global relational rank recovery.
+3. Collective displacement coordination.
+
+Local nearest-neighbour recovery was positive in all 20
+centred and PCA-reduced comparisons, but was not uniformly
+positive in the original embedding representation.
+
+The relative usefulness of a component therefore depends
+upon the representational context in which it participates.
+Standalone sufficiency does not determine augmentation
+efficacy.
+
+We designate this phenomenon contextual organizational
+complementarity.
+
+### Relationally preservative compression
+
+Theoretical augmentation simultaneously reduced mean
+pairwise cosine distance and improved relational rank
+correspondence relative to equally long alternative
+augmentations.
+
+Consequently, geometric contraction need not imply
+relational impoverishment. An organizing component can
+reduce population dispersion while improving the
+correspondence of its relational structure with a
+complete reference representation.
+
+The result is robust across the two sampled control
+families, five frozen seeds, and three geometric
+representations.
+
+### Interpretive limitations
+
+The complete manuscript geometry is an endogenous
+reference containing the evaluated components. Relational
+correspondence is therefore not an independent measure of
+semantic correctness or theoretical validity.
+
+Exact token and chunk-count matching controls textual
+quantity but does not independently control discourse
+continuity, rhetorical function, component position,
+lexical composition, or the preservation of complete
+argumentative units.
+
+The theoretical component is almost entirely retained
+under the common standalone budget, whereas the other
+components undergo substantial subsampling.
+
+The sampling realizations and geometric representations
+are dependent robustness comparisons rather than
+independent statistical trials.
+
+The observed complementarity is an empirical property of
+this manuscript population and embedding pipeline, not
+a universal theorem about theoretical discourse.
+
+
+## Certified diversity under exact length control
+
+Experiment E8c.6 extends the length-controlled geometric
+analysis to optimized similarity-sensitive diversity.
+
+Across three frozen geometric representations, two
+bandwidth scales, two sampling families, and five seeds,
+all 60 differential augmentation contrasts were
+certified positive:
+
+    D*(I + O_m) - D*(I + T) > 0.
+
+All 240 optimization solves satisfied the numerical
+certification criterion.
+
+The theoretical organizing effect therefore survives
+adaptive redistribution of population weights. It is
+not restricted to ordinary mean pairwise contraction.
+
+The mean control-relative excess accounts for between
+51.3 and 97.8 percent of the original theoretical
+contraction across the twelve tested configurations.
+This normalization is descriptive rather than causal.
+
+### Diversification through representational impoverishment
+
+Length-controlled subsampling of investigative and
+remaining manuscript material increases optimized
+diversity while reducing relational sufficiency.
+
+The diversity of a population can consequently increase
+as its representations become less faithful to their
+complete counterparts.
+
+This observation distinguishes effective differentiation
+from the preservation of meaningful relational structure.
+
+Unconstrained diversity maximization may reward the
+destruction of contextual organization. Diversity should
+therefore be evaluated jointly with preservation criteria,
+rather than treated as an unconditional measure of
+representational quality.
+
+### Non-equivalence of representational observables
+
+The matched standalone relational sufficiency ordering
+
+    O > I > T
+
+holds in 29 of 30 geometric comparisons.
+
+The matched optimized diversity ordering
+
+    I > O > T
+
+holds in 48 of 60 certified comparisons.
+
+Theory exhibits the lowest standalone diversity in all
+60 comparisons, while theoretical augmentation produces
+greater controlled compression in all 60 comparisons.
+
+Together with the preceding geometric results, these
+findings distinguish three representational properties:
+
+    Differentiation.
+    Relational sufficiency.
+    Contextual organizational complementarity.
+
+None of these properties can generally be inferred from
+either of the others alone.
+
+The results provide empirical support for a multivariate
+account of representational quality and for the
+possibility of relationally preservative compression.
+
+The conclusions remain conditional upon the historical
+manuscript population, the embedding pipeline, the
+endogenous complete-manuscript reference, and the
+specified sampling controls. Numerical certification
+establishes optimization accuracy, not independent
+semantic validity or statistical generalizability.
+
