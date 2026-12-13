@@ -22,7 +22,6 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -36,11 +35,9 @@ jobs:
 
       - name: Assemble public website
         run: |
-          mkdir -p _site
-          cp -a catalogue/. _site/
-          if [ -d observatory ]; then
-            cp -a observatory _site/
-          fi
+          mkdir -p _site/catalogue
+          cp -a observatory/. _site/
+          cp -a catalogue/. _site/catalogue/
           touch _site/.nojekyll
 
       - name: Upload website

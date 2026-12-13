@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Icepick — Research Archive</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #080b09;
+    color: #b7d5be;
+    font: 14px monospace;
+}
+canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    image-rendering: pixelated;
+}
+#hud {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    right: 16px;
+    pointer-events: none;
+    text-shadow: 1px 1px #000;
+}
+#room { font-size: 18px; }
+#hint {
+    position: fixed;
+    bottom: 18px;
+    left: 16px;
+    right: 16px;
+    text-align: center;
+    pointer-events: none;
+}
+#crosshair {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    pointer-events: none;
+}
+#menu {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+}
+button, a {
+    color: #b7d5be;
+    font: inherit;
+}
+button {
+    background: #101b14;
+    border: 1px solid #55725c;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+dialog {
+    width: min(760px,90vw);
+    max-height: 85vh;
+    background: #111914;
+    color: #d5e3d7;
+    border: 1px solid #55725c;
+    padding: 24px;
+    line-height: 1.6;
+    overflow: auto;
+}
+dialog::backdrop { background: #000b; }
+#content { white-space: pre-wrap; }
+#directory button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 6px 0;
+}
+</style>
+</head>
+<body>
+
+<canvas id="screen"></canvas>
+
+<div id="hud">
+    <div id="room">Loading archive…</div>
+    <div id="status"></div>
+</div>
+
+<div id="crosshair">+</div>
+
+<div id="menu">
+    <button id="list">Directory</button>
+    <button id="home">Entrance</button>
+    <button id="full">Fullscreen</button>
+    <a href="../library/">Library</a>
+    <a href="../">Observatory</a>
+</div>
+
+<div id="hint">
+WASD / arrows: move and turn · Enter: inspect · Backspace: return
+</div>
+
+<dialog id="reader">
+    <button id="close">Close</button>
+    <h2 id="title"></h2>
+    <div id="content"></div>
+    <div id="directory"></div>
+</dialog>
+
+<script type="module" src="engine.js"></script>
+</body>
+</html>

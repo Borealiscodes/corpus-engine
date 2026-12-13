@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flyxion — Research Library</title>
+<style>
+:root {
+    color-scheme: dark;
+    --bg: #111315;
+    --fg: #d8d8d4;
+    --muted: #929793;
+    --line: #303532;
+    --accent: #a6c5b3;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 18px/1.65 Georgia, serif;
+}
+main, header {
+    max-width: 900px;
+    margin: auto;
+    padding: 24px;
+}
+header h1 {
+    font-weight: normal;
+    font-size: 2rem;
+    margin: 12px 0;
+}
+nav, .controls, button, input, select, small {
+    font-family: system-ui, sans-serif;
+    font-size: 13px;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+a { color: var(--accent); }
+button, input, select {
+    background: #1b201e;
+    color: var(--fg);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 10px;
+}
+button { cursor: pointer; }
+input, select { min-width: 0; }
+.controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 8px;
+    margin: 18px 0;
+}
+[hidden] { display: none !important; }
+article {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+}
+article h2 {
+    font-size: 1.45rem;
+    font-weight: normal;
+    line-height: 1.35;
+    margin: 8px 0 14px;
+}
+small, .muted { color: var(--muted); }
+.tags {
+    font: 12px/1.8 system-ui,sans-serif;
+    color: var(--accent);
+}
+.details {
+    font-size: 16px;
+    white-space: pre-wrap;
+}
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+#sentinel { padding: 30px 0; text-align: center; }
+body.reading nav,
+body.reading #controls,
+body.reading .tags,
+body.reading #count { display: none; }
+</style>
+</head>
+<body>
+<header>
+<nav>
+    <a href="../">Observatory</a>
+    <a href="../catalogue/">Catalogue</a>
+    <a href="../spatial/">Spatial archive</a>
+</nav>
+<h1>Research Library</h1>
+<div class="muted">Flyxion</div>
+<div class="toolbar">
+    <button id="toggle">Show filters</button>
+    <button id="reading">Reading mode</button>
+    <button id="reset">Clear filters</button>
+</div>
+<div id="controls" class="controls" hidden>
+    <input id="search" placeholder="Search titles and concepts">
+    <select id="programme"><option value="">All programmes</option></select>
+    <select id="concept"><option value="">All concepts</option></select>
+    <select id="domain"><option value="">All disciplines</option></select>
+    <select id="year"><option value="">All years</option></select>
+</div>
+<small id="count">Loading library…</small>
+</header>
+
+<main>
+<div id="records"></div>
+<div id="sentinel">Loading…</div>
+</main>
+
+<script type="module">
+const $ = id => document.getElementById(id);
+const base = "../shared/";
+const index = await fetch(base + "index.json").then(r => {
+    if (!r.ok) throw new Error("Index unavailable");
+    return r.json();
+});
+
+const cache = new Map();
+let filtered = [];
+let cursor = 0;
+const batchSize = 30;
+
+function element(tag, text, className) {
+    const el = document.createElement(tag);
+    if (text !== undefined) el.textContent = text;
+    if (className) el.className = className;
+    return el;
+}
+
+function populate(id, values) {
+    for (const value of [...new Set(values)].sort()) {
+        const option = element("option", value);
+        option.value = value;
+        $(id).append(option);
+    }
+}
+
+populate("programme", index.flatMap(r => r.programmes));
+populate("concept", index.flatMap(r => r.structural_concepts));
+populate("domain", index.flatMap(r => r.domains));
+populate("year", index.map(r =>
+    String(r.date || "Unknown").slice(0,4)
+));
+
+async function loadRecord(entry) {
+    if (!cache.has(entry.record_file)) {
+        const request = fetch(base + entry.record_file)
+            .then(r => {
+                if (!r.ok) throw new Error("Record unavailable");
+                return r.json();
+            })
+            .catch(error => {
+                cache.delete(entry.record_file);
+                throw error;
+            });
+        cache.set(entry.record_file, request);
+    }
+    const batch = await cache.get(entry.record_file);
+    return batch.find(r => r.id === entry.id);
+}
+
+function render(entry) {
+    const article = element("article");
+    article.id = entry.id;
+
+    article.append(
+        element("small", entry.date || "Undated"),
+        element("h2", entry.title),
+        element("div",
+            [...entry.programmes,
+             ...entry.structural_concepts,
+             ...entry.domains].join(" · "),
+            "tags")
+    );
+
+    const button = element("button", "Read manuscript record");
+    const details = element("div", "", "details");
+    details.hidden = true;
+
+    let loaded = false;
+
+    button.onclick = async () => {
+        if (!details.hidden) {
+            details.hidden = true;
+            button.textContent = "Read manuscript record";
+            return;
+        }
+
+        details.hidden = false;
+        button.textContent = "Close manuscript record";
+
+        if (loaded) return;
+
+        details.textContent = "Loading…";
+
+        try {
+            const record = await loadRecord(entry);
+            details.replaceChildren();
+
+            details.append(element("p",
+                record.summary ||
+                record.passage ||
+                "No classification evidence available."
+            ));
+
+            for (const field of [
+                "research_questions",
+                "central_claims"
+            ]) {
+                const values = record[field] || [];
+                if (!values.length) continue;
+
+                details.append(element("h3",
+                    field.replaceAll("_"," ")));
+
+                for (const value of values)
+                    details.append(element("p",value));
+            }
+
+            if (/^https?:\/\//i.test(record.publication_url || "")) {
+                const link = element("a", "Read publication");
+                link.href = record.publication_url;
+                details.append(link);
+            }
+
+            loaded = true;
+        } catch (error) {
+            details.textContent = error.message;
+        }
+    };
+
+    article.append(button, details);
+    return article;
+}
+
+function appendBatch() {
+    const fragment = document.createDocumentFragment();
+
+    for (const entry of filtered.slice(cursor,cursor+batchSize))
+        fragment.append(render(entry));
+
+    cursor = Math.min(cursor+batchSize,filtered.length);
+    $("records").append(fragment);
+
+    $("count").textContent =
+        `${filtered.length.toLocaleString()} manuscripts · ` +
+        `${cursor.toLocaleString()} displayed`;
+
+    $("sentinel").textContent =
+        cursor < filtered.length
+        ? "Scroll to continue"
+        : "End of collection";
+}
+
+function applyFilters() {
+    const tokens = $("search").value.toLowerCase()
+        .trim().split(/\s+/).filter(Boolean);
+
+    filtered = index.filter(r => {
+        const haystack = [
+            r.title,
+            ...r.programmes,
+            ...r.structural_concepts,
+            ...r.domains
+        ].join(" ").toLowerCase();
+
+        return tokens.every(t => haystack.includes(t))
+            && (!$("programme").value ||
+                r.programmes.includes($("programme").value))
+            && (!$("concept").value ||
+                r.structural_concepts.includes($("concept").value))
+            && (!$("domain").value ||
+                r.domains.includes($("domain").value))
+            && (!$("year").value ||
+                String(r.date || "Unknown").slice(0,4)
+                === $("year").value);
+    });
+
+    cursor = 0;
+    $("records").replaceChildren();
+    appendBatch();
+}
+
+const observer = new IntersectionObserver(entries => {
+    if (entries.some(e => e.isIntersecting)
+        && cursor < filtered.length)
+        appendBatch();
+}, {rootMargin:"800px"});
+
+observer.observe($("sentinel"));
+
+$("toggle").onclick = () => {
+    $("controls").hidden = !$("controls").hidden;
+    $("toggle").textContent =
+        $("controls").hidden ? "Show filters" : "Hide filters";
+};
+
+$("reading").onclick = () => {
+    const active = document.body.classList.toggle("reading");
+    $("reading").textContent =
+        active ? "Exit reading mode" : "Reading mode";
+    $("toggle").hidden = active;
+    $("reset").hidden = active;
+};
+
+$("reset").onclick = () => {
+    for (const id of [
+        "search","programme","concept","domain","year"
+    ]) $(id).value = "";
+
+    applyFilters();
+};
+
+$("search").addEventListener("input",applyFilters);
+
+for (const id of ["programme","concept","domain","year"])
+    $(id).addEventListener("change",applyFilters);
+
+applyFilters();
+</script>
+</body>
+</html>
