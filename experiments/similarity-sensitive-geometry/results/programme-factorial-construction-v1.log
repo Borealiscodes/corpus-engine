@@ -1,0 +1,232 @@
+[ 1/53] adamski-contactee              variants=  7 new_unique=  5
+[ 2/53] alcubierre                     variants= 14 new_unique= 10
+[ 3/53] bearden-scalar                 variants= 21 new_unique= 15
+[ 4/53] bedini-motor                   variants= 28 new_unique= 20
+[ 5/53] callahan-paramagnetism         variants= 35 new_unique= 25
+[ 6/53] chernetsky-generator           variants= 42 new_unique= 30
+[ 7/53] cold-fusion-antigravity        variants= 49 new_unique= 35
+[ 8/53] coral-castle                   variants= 56 new_unique= 40
+[ 9/53] dean-drive                     variants= 63 new_unique= 45
+[10/53] depalma-n-machine              variants= 70 new_unique= 50
+[11/53] depalma-spinning-ball          variants= 77 new_unique= 55
+[12/53] die-glocke                     variants= 84 new_unique= 60
+[13/53] grasp-program                  variants= 91 new_unique= 65
+[14/53] grebennikov-cavity             variants= 98 new_unique= 70
+[15/53] hamel-spinning-wheel           variants=105 new_unique= 75
+[16/53] heins-perepiteia               variants=112 new_unique= 80
+[17/53] hendershot-generator           variants=119 new_unique= 85
+[18/53] hutchison-effect               variants=126 new_unique= 90
+[19/53] hydrino-blacklight             variants=133 new_unique= 95
+[20/53] joe-newman-machine             variants=140 new_unique=100
+[21/53] kanarev-electrolysis           variants=147 new_unique=105
+[22/53] kecksburg-incident             variants=154 new_unique=110
+[23/53] kozyrev-mirrors                variants=161 new_unique=115
+[24/53] lifters                        variants=168 new_unique=120
+[25/53] mach-effect-thruster           variants=175 new_unique=125
+[26/53] marinov-motor                  variants=182 new_unique=130
+[27/53] mitogenetic-radiation          variants=189 new_unique=135
+[28/53] moray-radiant-energy           variants=196 new_unique=140
+[29/53] n-rays-blondlot                variants=203 new_unique=145
+[30/53] nassikas-thruster              variants=210 new_unique=150
+[31/53] otis-carr-otcx1                variants=217 new_unique=155
+[32/53] pais-patents                   variants=224 new_unique=160
+[33/53] papp-engine                    variants=231 new_unique=165
+[34/53] perendev-motor                 variants=238 new_unique=170
+[35/53] philadelphia-experiment        variants=245 new_unique=175
+[36/53] reich-cloudbuster              variants=252 new_unique=180
+[37/53] reich-orgone                   variants=259 new_unique=185
+[38/53] rife-machine                   variants=266 new_unique=190
+[39/53] rodin-coil                     variants=273 new_unique=195
+[40/53] rossi-ecat                     variants=280 new_unique=200
+[41/53] searl-effect                   variants=287 new_unique=205
+[42/53] shipov-vacuum                  variants=294 new_unique=210
+[43/53] stanley-meyer                  variants=301 new_unique=215
+[44/53] steorn-orbo                    variants=308 new_unique=220
+[45/53] tesla-suppression              variants=315 new_unique=225
+[46/53] tesla-teleforce                variants=322 new_unique=230
+[47/53] tewari-generator               variants=329 new_unique=235
+[48/53] torsion-fields                 variants=336 new_unique=240
+[49/53] ufo-reverse-engineering        variants=343 new_unique=245
+[50/53] walking-through-walls          variants=350 new_unique=250
+[51/53] wilbert-smith-project-magnet   variants=357 new_unique=255
+[52/53] yildiz-motor                   variants=364 new_unique=260
+[53/53] zero-point-energy              variants=371 new_unique=265
+
+=== Component combinations ===
+I   n=53 unique=53 reused= 0 mean_tokens=  499.28 fraction=0.419323
+T   n=53 unique=53 reused= 0 mean_tokens=  115.28 fraction=0.099105
+O   n=53 unique=53 reused= 0 mean_tokens=  570.55 fraction=0.481572
+IT  n=53 unique=53 reused= 0 mean_tokens=  614.57 fraction=0.518428
+IO  n=53 unique=53 reused=53 mean_tokens= 1069.83 fraction=0.900895
+TO  n=53 unique=53 reused= 0 mean_tokens=  685.83 fraction=0.580677
+ITO n=53 unique=53 reused=53 mean_tokens= 1185.11 fraction=1.000000
+
+=== Construction summary ===
+{
+  "experiment": "programme-factorial-v1",
+  "population": 53,
+  "combinations": [
+    "I",
+    "T",
+    "O",
+    "IT",
+    "IO",
+    "TO",
+    "ITO"
+  ],
+  "constructed_variants": 371,
+  "reused_representations": 106,
+  "new_representations": 265,
+  "new_unique_texts": 265,
+  "total_unique_texts": 371,
+  "baseline_identity_checks": 53,
+  "theoretical_ablation_identity_checks": 53,
+  "embedding_calls": 0,
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "registry_sha256": "ee593b165ef5d5a8966e8a93ebbcaa6bb14b093f9e28f1064853f60d282be6bc",
+  "combination_summary": {
+    "I": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 154.0,
+        "median": 525.0,
+        "mean": 499.2830188679245,
+        "maximum": 671.0,
+        "total": 26462.0
+      },
+      "token_fraction": {
+        "minimum": 0.15942028985507245,
+        "median": 0.4244139046079224,
+        "mean": 0.41932332894743013,
+        "maximum": 0.5032021957913998,
+        "total": 22.224136434213797
+      }
+    },
+    "T": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 68.0,
+        "median": 111.0,
+        "mean": 115.28301886792453,
+        "maximum": 180.0,
+        "total": 6110.0
+      },
+      "token_fraction": {
+        "minimum": 0.06022304832713755,
+        "median": 0.09335576114381834,
+        "mean": 0.0991047401923581,
+        "maximum": 0.18633540372670807,
+        "total": 5.252551230194979
+      }
+    },
+    "O": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 356.0,
+        "median": 589.0,
+        "mean": 570.5471698113207,
+        "maximum": 695.0,
+        "total": 30239.0
+      },
+      "token_fraction": {
+        "minimum": 0.385,
+        "median": 0.4829136690647482,
+        "mean": 0.4815719308602117,
+        "maximum": 0.6542443064182195,
+        "total": 25.52331233559122
+      }
+    },
+    "IT": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 334.0,
+        "median": 639.0,
+        "mean": 614.566037735849,
+        "maximum": 752.0,
+        "total": 32572.0
+      },
+      "token_fraction": {
+        "minimum": 0.34575569358178054,
+        "median": 0.5170863309352518,
+        "mean": 0.5184280691397882,
+        "maximum": 0.615,
+        "total": 27.47668766440878
+      }
+    },
+    "IO": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 53,
+      "source_tokens": {
+        "minimum": 738.0,
+        "median": 1092.0,
+        "mean": 1069.8301886792453,
+        "maximum": 1304.0,
+        "total": 56701.0
+      },
+      "token_fraction": {
+        "minimum": 0.8136645962732919,
+        "median": 0.9066442388561816,
+        "mean": 0.900895259807642,
+        "maximum": 0.9397769516728625,
+        "total": 47.747448769805025
+      }
+    },
+    "TO": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 479.0,
+        "median": 686.0,
+        "mean": 685.8301886792453,
+        "maximum": 864.0,
+        "total": 36349.0
+      },
+      "token_fraction": {
+        "minimum": 0.4967978042086002,
+        "median": 0.5755860953920776,
+        "mean": 0.5806766710525699,
+        "maximum": 0.8405797101449275,
+        "total": 30.775863565786207
+      }
+    },
+    "ITO": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 53,
+      "source_tokens": {
+        "minimum": 871.0,
+        "median": 1200.0,
+        "mean": 1185.1132075471698,
+        "maximum": 1392.0,
+        "total": 62811.0
+      },
+      "token_fraction": {
+        "minimum": 1.0,
+        "median": 1.0,
+        "mean": 1.0,
+        "maximum": 1.0,
+        "total": 53.0
+      }
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+    "experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+    "experiments/similarity-sensitive-geometry/scripts/freeze_programme_factorial.py": "b25368de96dbeef746aaebef1722a148ac44de125cc2317f14fc90fecaae790e"
+  },
+  "elapsed_seconds": 2.239960388993495
+}

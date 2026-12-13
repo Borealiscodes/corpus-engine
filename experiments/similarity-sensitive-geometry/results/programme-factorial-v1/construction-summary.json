@@ -1,0 +1,168 @@
+{
+  "experiment": "programme-factorial-v1",
+  "population": 53,
+  "combinations": [
+    "I",
+    "T",
+    "O",
+    "IT",
+    "IO",
+    "TO",
+    "ITO"
+  ],
+  "constructed_variants": 371,
+  "reused_representations": 106,
+  "new_representations": 265,
+  "new_unique_texts": 265,
+  "total_unique_texts": 371,
+  "baseline_identity_checks": 53,
+  "theoretical_ablation_identity_checks": 53,
+  "embedding_calls": 0,
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "registry_sha256": "ee593b165ef5d5a8966e8a93ebbcaa6bb14b093f9e28f1064853f60d282be6bc",
+  "combination_summary": {
+    "I": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 154.0,
+        "median": 525.0,
+        "mean": 499.2830188679245,
+        "maximum": 671.0,
+        "total": 26462.0
+      },
+      "token_fraction": {
+        "minimum": 0.15942028985507245,
+        "median": 0.4244139046079224,
+        "mean": 0.41932332894743013,
+        "maximum": 0.5032021957913998,
+        "total": 22.224136434213797
+      }
+    },
+    "T": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 68.0,
+        "median": 111.0,
+        "mean": 115.28301886792453,
+        "maximum": 180.0,
+        "total": 6110.0
+      },
+      "token_fraction": {
+        "minimum": 0.06022304832713755,
+        "median": 0.09335576114381834,
+        "mean": 0.0991047401923581,
+        "maximum": 0.18633540372670807,
+        "total": 5.252551230194979
+      }
+    },
+    "O": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 356.0,
+        "median": 589.0,
+        "mean": 570.5471698113207,
+        "maximum": 695.0,
+        "total": 30239.0
+      },
+      "token_fraction": {
+        "minimum": 0.385,
+        "median": 0.4829136690647482,
+        "mean": 0.4815719308602117,
+        "maximum": 0.6542443064182195,
+        "total": 25.52331233559122
+      }
+    },
+    "IT": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 334.0,
+        "median": 639.0,
+        "mean": 614.566037735849,
+        "maximum": 752.0,
+        "total": 32572.0
+      },
+      "token_fraction": {
+        "minimum": 0.34575569358178054,
+        "median": 0.5170863309352518,
+        "mean": 0.5184280691397882,
+        "maximum": 0.615,
+        "total": 27.47668766440878
+      }
+    },
+    "IO": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 53,
+      "source_tokens": {
+        "minimum": 738.0,
+        "median": 1092.0,
+        "mean": 1069.8301886792453,
+        "maximum": 1304.0,
+        "total": 56701.0
+      },
+      "token_fraction": {
+        "minimum": 0.8136645962732919,
+        "median": 0.9066442388561816,
+        "mean": 0.900895259807642,
+        "maximum": 0.9397769516728625,
+        "total": 47.747448769805025
+      }
+    },
+    "TO": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 0,
+      "source_tokens": {
+        "minimum": 479.0,
+        "median": 686.0,
+        "mean": 685.8301886792453,
+        "maximum": 864.0,
+        "total": 36349.0
+      },
+      "token_fraction": {
+        "minimum": 0.4967978042086002,
+        "median": 0.5755860953920776,
+        "mean": 0.5806766710525699,
+        "maximum": 0.8405797101449275,
+        "total": 30.775863565786207
+      }
+    },
+    "ITO": {
+      "population": 53,
+      "unique_texts": 53,
+      "reused_representations": 53,
+      "source_tokens": {
+        "minimum": 871.0,
+        "median": 1200.0,
+        "mean": 1185.1132075471698,
+        "maximum": 1392.0,
+        "total": 62811.0
+      },
+      "token_fraction": {
+        "minimum": 1.0,
+        "median": 1.0,
+        "mean": 1.0,
+        "maximum": 1.0,
+        "total": 53.0
+      }
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+    "experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/variant-manifest.json": "89e5bef343882ffed7fdd8625d10f74a67b13e357de46b50a8b1224250895117",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+    "experiments/similarity-sensitive-geometry/scripts/freeze_programme_factorial.py": "b25368de96dbeef746aaebef1722a148ac44de125cc2317f14fc90fecaae790e"
+  },
+  "elapsed_seconds": 2.239960388993495
+}
