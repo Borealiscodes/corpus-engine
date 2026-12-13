@@ -643,3 +643,155 @@ corpus snapshots. The experiment does not independently
 identify intellectual influence, causal assimilation,
 or semantic correctness.
 
+
+## Uniform fixed-budget sensitivity
+
+Experiment E8e imposes an identical budget of 68 source
+tokens on every component of every manuscript in the
+53-manuscript factorial population.
+
+This is the largest uniform budget that retains the
+entire population.
+
+Construction produced 1,590 logical representations,
+containing exactly 108,120 source tokens, with no
+matching failures.
+
+Ten logical representations reused one complete
+theoretical component whose original length was
+exactly 68 tokens. The remaining 1,580 representations
+were unique new texts.
+
+All 1,590 logical representations occupied exactly
+one embedding chunk.
+
+The geometric analysis reused the frozen preprocessing
+trained on 863 preceding manuscripts. Reconstruction
+of the preceding matched geometry yielded maximum
+discrepancy 0.0.
+
+All 180 optimized diversity evaluations were certified.
+
+### Persistence of the component hierarchy
+
+The theoretical component exhibited the lowest
+relational sufficiency in all 30 geometric comparisons.
+
+The complete ordering was:
+
+    O > I > T: 27
+    I > O > T: 3
+
+Certified optimized diversity contrasts were:
+
+    I - T: positive 60/60
+    O - T: positive 60/60
+    O - I: negative 50/60, positive 10/60
+
+The theoretical component therefore retains the
+lowest standalone differentiation and relational
+sufficiency even after substantial truncation.
+
+### Diversification through representational impoverishment
+
+Relative to manuscript-specific length controls,
+the uniform fixed-budget representations exhibit
+the following certified diversity changes:
+
+    Investigation: positive 58, negative 2
+    Theory: positive 60, negative 0
+    Other material: positive 53, negative 7
+
+The conjunction of certified diversity increase
+and relational sufficiency loss occurs in:
+
+    Investigation: 56/60
+    Theory: 60/60
+    Other material: 53/60
+
+Across all components, diversity increases in
+171/180 comparisons, while diversification with
+relational sufficiency loss occurs in 169/180.
+
+The theoretical component exhibits this conjunction
+in every tested configuration.
+
+The diversity evaluations share geometric
+realizations across two bandwidths and must not
+be treated as independent statistical observations.
+
+### Organizational integrity
+
+Theoretical material exhibits the greatest mean
+additional relational sufficiency loss in all six
+representation-sampling configurations.
+
+Its characteristic geometry is therefore sensitive
+to partial textual removal, despite its comparatively
+high fractional retention under the fixed budget.
+
+We distinguish organizational integrity, concerning
+the preservation of a component's characteristic
+relational structure, from organizational efficacy,
+concerning its contribution when combined with
+other representational material.
+
+The experiments establish that these properties
+cannot be inferred from standalone optimized
+diversity alone.
+
+### Selection-induced differentiation
+
+Textual subsampling can increase the differentiation
+of a population without introducing new textual
+content.
+
+Such increases may reflect differences in which
+portions of a shared organization remain represented,
+rather than differences in the underlying organization.
+
+We designate this phenomenon selection-induced
+differentiation.
+
+The specific semantic mechanism remains a hypothesis.
+The experiments directly establish geometric and
+diversity responses, not semantic correctness or
+the causal role of discourse continuity.
+
+### Complementary intervention responses
+
+The preceding controlled augmentation experiments
+established greater compression accompanied by
+greater relational recovery.
+
+The fixed-budget experiment establishes the
+complementary phenomenon of increased differentiation
+accompanied by reduced relational sufficiency.
+
+These interventions are not strictly inverse
+operations, since their sampling designs differ
+and their retained texts are not necessarily nested.
+
+Nevertheless, their complementary response profiles
+demonstrate that representational differentiation
+and relational information preservation are
+distinct empirical observables.
+
+### Limitations
+
+Uniform token budgets do not imply uniform
+fractional retention, fragmentation, rhetorical
+function, or semantic content.
+
+The complete manuscript representation is an
+endogenous relational reference, not an independent
+semantic ground truth.
+
+The experimental population belongs to one
+historically situated manuscript programme.
+
+The optimization certificates establish numerical
+properties of the supplied similarity kernels.
+They do not establish statistical generalization
+to independent corpora or embedding models.
+

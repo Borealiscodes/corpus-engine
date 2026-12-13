@@ -1,0 +1,93 @@
+{
+  "experiment": "programme-fixed-budget-v1",
+  "population": 53,
+  "fixed_token_budget": 68,
+  "logical_source_tokens": 108120,
+  "repeated_selections": 8,
+  "complete_component_selections": 10,
+  "expected_variants": 1590,
+  "constructed_variants": 1590,
+  "matching_failures": 0,
+  "exact_matches": 1590,
+  "reused_logical_variants": 10,
+  "new_logical_variants": 1580,
+  "new_unique_texts": 1580,
+  "deduplicated_new_variants": 0,
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "maximum_matching_attempts": 256,
+  "seeds": [
+    42,
+    137,
+    271,
+    577,
+    997
+  ],
+  "counts": [
+    {
+      "condition": "matched-I",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-I",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-O",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-O",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 265
+    },
+    {
+      "condition": "matched-T",
+      "family": "contiguous",
+      "embedding_source": "factorial",
+      "variants": 5
+    },
+    {
+      "condition": "matched-T",
+      "family": "contiguous",
+      "embedding_source": "new",
+      "variants": 260
+    },
+    {
+      "condition": "matched-T",
+      "family": "distributed",
+      "embedding_source": "factorial",
+      "variants": 5
+    },
+    {
+      "condition": "matched-T",
+      "family": "distributed",
+      "embedding_source": "new",
+      "variants": 260
+    }
+  ],
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "registry_sha256": "19f14f5b4fff9d4afcbdf790b73b62b225225d60268f4c4f7f51474de64e1bc3",
+  "inputs": {
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+    "/home/bonobo/corpus-engine/experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/summary.json": "7d1f192674fe948190c368127142ea07ec5983fd903ce8dc2d821678093e0c81",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-length-feasibility-v1/manuscript-token-budgets.json": "a39b07a2e3ffbca9db89a3decd5d0e47d4fc3a5cb74f43fb24b713d3e89b7787",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/freeze_programme_fixed_budget.py": "e04531dfddc6416491722d1c63ea96ca51e92193b90a9b7e8b52c387153d08be",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/freeze_programme_length_controls.py": "67f53f42fe8772b1b2c09cb622fa22d30fb53c0072b52761328d042056f19af7"
+  },
+  "outputs": {
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-registry.jsonl": "19f14f5b4fff9d4afcbdf790b73b62b225225d60268f4c4f7f51474de64e1bc3",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-manifest.json": "dd375b9789c98945a7b310b1d169b2e901cca7aef966cb14e685ebe841bd503f",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/matching-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "elapsed_seconds": 10.535256019007647
+}

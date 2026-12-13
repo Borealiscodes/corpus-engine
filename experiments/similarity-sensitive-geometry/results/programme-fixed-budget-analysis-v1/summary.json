@@ -1,0 +1,102 @@
+{
+  "experiment": "programme-fixed-budget-analysis-v1",
+  "population": 53,
+  "fixed_token_budget": 68,
+  "embedding_calls": 0,
+  "optimization_solves": 180,
+  "reused_optimization_evaluations": 0,
+  "uncertified_solves": 0,
+  "logical_diversity_evaluations": 180,
+  "standalone_geometries": 90,
+  "paired_diversity_contrasts": 180,
+  "chunk_count_matches": 1590,
+  "preprocessing_refitted": false,
+  "training_population": 863,
+  "maximum_matched_geometry_error": 0.0,
+  "rank_orderings": {
+    "O>I>T": 27,
+    "I>O>T": 3
+  },
+  "diversity_contrast_classifications": {
+    "I-T": {
+      "positive": 60
+    },
+    "O-T": {
+      "positive": 60
+    },
+    "O-I": {
+      "negative": 50,
+      "positive": 10
+    }
+  },
+  "component_responses": {
+    "I": {
+      "diversity_change_classifications": {
+        "positive": 58,
+        "negative": 2
+      },
+      "diversification_with_rank_loss": 56,
+      "comparisons": 60
+    },
+    "T": {
+      "diversity_change_classifications": {
+        "positive": 60
+      },
+      "diversification_with_rank_loss": 60,
+      "comparisons": 60
+    },
+    "O": {
+      "diversity_change_classifications": {
+        "positive": 53,
+        "negative": 7
+      },
+      "diversification_with_rank_loss": 53,
+      "comparisons": 60
+    }
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/construction-summary.json": "98c23cdf0046455da829be6ee6e3c6f4ddd9cf550558b972f3d14d2a8e3e46f4",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/length-control-manifest.json": "dd375b9789c98945a7b310b1d169b2e901cca7aef966cb14e685ebe841bd503f",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/audit.json": "af75bf26c4e4694e394a2c43bfd445f4726fb236f6d285290ead0e940bf9b22b",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/manuscript-index.json": "e28e116f0c4e7ceb96dae089fcc6222e3397e01113fbe7d434d5e60a59f0cf1a",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/full/manuscript-embeddings.npz": "5010c1bbcb95b6b060e4dad520313faa610a2dd6a7bda4516b4ecfef8ce0c90b",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-v1/embeddings/programme-fixed-budget-fulltext-v1/3c003e0e1fabf45e/run-manifest.json": "f36f223d88e82cb70c13a5db5eba20726c4b70be2a1cf468967da0b49e0f94a0",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/construction-summary.json": "e500f6816ab4e65f19522d750c73bda973f0a0167e591f36bc4b93568e3465c9",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/summary.json": "f6a80a9adf7c68b5e6e745373c214106eaa27f6f9ff3fef81ea426375ccfc4f7",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/summary.json": "0c6d5c4f8173b65bd80a39e728076e49ff306a14912f2c7630ddaa56b5adb006",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/summary.json": "2ca077a499b220f01d859467d7c156a2c67b3793a28782a9561e35a3e88a4ef5",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/summary.json": "d345686a2dbe16ccb0b657c62f64b09b45ae89a91f36022cc30353b611245abe",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/population-order.json": "abd8507ca5f65d9a486ce1bb80b745ced34ea9452ee3ddc80022c9c38429be4d",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/transformed-length-control-vectors.npz": "cfbc1ae249862631b7ffab40b4960a904a92b61e7aef4700e2b2ce57019e7b27",
+    "experiments/similarity-sensitive-geometry/results/programme-length-geometry-v1/standalone-sufficiency.json": "5c285741d2b5c371e45c28a4c767275b1d71a09fd9ab10ba7f69953fb1d5cf2a",
+    "experiments/similarity-sensitive-geometry/results/programme-length-diversity-v1/standalone-comparisons.json": "395ff5129e7d18015ef8adab6bf04e63a46e8c682dbf47246e3fb91a76a95048",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-diversity-v1/component-diversities.json": "bf8b4a95726a0d950995139bcb2de428303e84e14771d5d07cf199bad1ab0fdb",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_fixed_budget.py": "c0982eae712eb6134762ea3af1600cf13b5b46a175dc8d8f1c2f3438eed5c993",
+    "/home/bonobo/corpus-engine/experiments/similarity-sensitive-geometry/scripts/analyze_programme_length_controls.py": "905d59ce0ee53eefe6280b0ce512cfb0338acd10d845563f9c51cc66f73c4950"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/chunk-equivalence.json": "27608e1949b1adfe78031f3e6e761496dfa79b2bd97f94b31d51f7b90c066859",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/standalone-sufficiency.json": "3588b16b18aa2dbc2d7eca36e9b05f080294160257da5c354bddaf4a3b23c064",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/standalone-diversity.json": "513b939a0cbd5b63ee69be6d8a852783daaed78ae5aaead9eb258253ec96d8e2",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/paired-diversity-contrasts.json": "9e9874a3db58ff43cf954e76c4b36e884ac29741b02ff232305d30e205c03666",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/geometry-summary.json": "64125a22d5927eb8e62f8cb3dd3f83b438845baeb2f43ca5f847e50cebebfad6",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/diversity-summary.json": "a653356ac9175251a458741e29c52af4052b932df22582a1f5a35b8604abf0b5",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/population-order.json": "3f866242eab2df3093cc08856d3eba5d414435ad8d247eb2e76295b1703381e1",
+    "experiments/similarity-sensitive-geometry/results/programme-fixed-budget-analysis-v1/transformed-fixed-budget-vectors.npz": "4e4842c662e61fec12a2d45873e1348578055db2ed211d3c91a439cc80dc376d"
+  },
+  "elapsed_seconds": 2.658073703001719
+}

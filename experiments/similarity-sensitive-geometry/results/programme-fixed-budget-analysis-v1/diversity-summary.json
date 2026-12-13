@@ -1,0 +1,2575 @@
+[
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "family": "contiguous",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 52.901289459823275,
+            "lower": 52.901289459823275,
+            "upper": 52.90128945982328,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.90128945982327,
+          "maximum_estimate": 52.90128945982327,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 52.99462378401584,
+            "lower": 52.99462378401584,
+            "upper": 52.99462378401586,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.9916518612145,
+          "maximum_estimate": 52.997072589063386,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 52.998018360884835,
+            "lower": 52.998018360884835,
+            "upper": 52.99801836088486,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.996999241665506,
+          "maximum_estimate": 52.99896295416506,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.0033945768689846996,
+            "lower": 0.0033945768689775946,
+            "upper": 0.003394576869015964,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0011413080499451667,
+          "maximum_estimate": 0.006964492373832343,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 4
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 52.192435458556375,
+            "lower": 52.192435458556375,
+            "upper": 52.192435458556375,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.192435458556375,
+          "maximum_estimate": 52.192435458556375,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 52.22376665448331,
+            "lower": 52.22376665448331,
+            "upper": 52.22376665448333,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.22228087621241,
+          "maximum_estimate": 52.22474656214723,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 52.879519933022536,
+            "lower": 52.879519933022536,
+            "upper": 52.879519933022536,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.83781447144154,
+          "maximum_estimate": 52.92705890466251,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.6557532785392213,
+            "lower": 0.6557532785392055,
+            "upper": 0.6557532785392255,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.6142823548614942,
+          "maximum_estimate": 0.7027584600690275,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 52.93902474873387,
+            "lower": 52.93902474873387,
+            "upper": 52.939024748733885,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.939024748733864,
+          "maximum_estimate": 52.939024748733864,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 52.99158359453426,
+            "lower": 52.99158359453426,
+            "upper": 52.99158359453426,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.9835908749473,
+          "maximum_estimate": 52.99543467052407,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 52.99526472362847,
+            "lower": 52.99526472362847,
+            "upper": 52.99526472362848,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.989698672743636,
+          "maximum_estimate": 52.99781256441189,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.0036811290942054603,
+            "lower": 0.0036811290942054603,
+            "upper": 0.0036811290942097234,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.0033572863829292032,
+          "maximum_estimate": 0.01295981508395272,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        },
+        "diversification_with_rank_loss": 4
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 0.11849842786230341,
+          "lower": 0.11849842786229914,
+          "upper": 0.11849842786233467,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.07115499245082191,
+        "maximum_estimate": 0.16080188214679225,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 0.11574479060593605,
+          "lower": 0.11574479060593178,
+          "upper": 0.11574479060594031,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.068867416679538,
+        "maximum_estimate": 0.1518842013020958,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -0.00275363725636737,
+          "lower": -0.0027536372563986334,
+          "upper": -0.0027536372563631063,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.008917680844696463,
+        "maximum_estimate": 0.0008133227463815729,
+        "classifications": {
+          "negative": 4,
+          "positive": 1
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.1,
+    "family": "distributed",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 52.901289459823275,
+            "lower": 52.901289459823275,
+            "upper": 52.90128945982328,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.90128945982327,
+          "maximum_estimate": 52.90128945982327,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 52.996195172231545,
+            "lower": 52.996195172231545,
+            "upper": 52.99619517223156,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.99529641979581,
+          "maximum_estimate": 52.99709982268558,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 52.99836270224718,
+            "lower": 52.99836270224718,
+            "upper": 52.99836270224719,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.998035077080104,
+          "maximum_estimate": 52.9987240289844,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.00216753001563319,
+            "lower": 0.002167530015627506,
+            "upper": 0.002167530015641717,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.0009352543945269076,
+          "maximum_estimate": 0.0034276091885914184,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 52.192435458556375,
+            "lower": 52.192435458556375,
+            "upper": 52.192435458556375,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.192435458556375,
+          "maximum_estimate": 52.192435458556375,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 52.19571192979417,
+            "lower": 52.19571192979417,
+            "upper": 52.195711929794186,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.173537087670624,
+          "maximum_estimate": 52.22178580689817,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 52.783094475792,
+            "lower": 52.783094475792,
+            "upper": 52.78309447579201,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.676842650426316,
+          "maximum_estimate": 52.85763319770805,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.5873825459978235,
+            "lower": 0.587382545997805,
+            "upper": 0.5873825459978462,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.4930457932351544,
+          "maximum_estimate": 0.6587082963413238,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 52.93902474873387,
+            "lower": 52.93902474873387,
+            "upper": 52.939024748733885,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.939024748733864,
+          "maximum_estimate": 52.939024748733864,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 52.996683131613494,
+            "lower": 52.996683131613494,
+            "upper": 52.996683131613494,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.99585500554586,
+          "maximum_estimate": 52.997647500889464,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 52.99825064293662,
+            "lower": 52.99825064293662,
+            "upper": 52.99825064293663,
+            "classification": "positive"
+          },
+          "minimum_estimate": 52.99753442563681,
+          "maximum_estimate": 52.998751174979525,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.0015675113231310434,
+            "lower": 0.0015675113231225168,
+            "upper": 0.0015675113231424119,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.00029523224065286513,
+          "maximum_estimate": 0.002806954508940862,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 0.2152682264551885,
+          "lower": 0.21526822645516577,
+          "upper": 0.21526822645519705,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.14040187937205673,
+        "maximum_estimate": 0.32140432488858295,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 0.2151561671446331,
+          "lower": 0.21515616714461033,
+          "upper": 0.21515616714464447,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.1403095354220696,
+        "maximum_estimate": 0.3218193096284878,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -0.00011205931055542353,
+          "lower": -0.00011205931056395004,
+          "upper": -0.00011205931054405483,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.0007758326027698104,
+        "maximum_estimate": 0.00041498473990486673,
+        "classifications": {
+          "positive": 2,
+          "negative": 3
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "family": "contiguous",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 29.229108752013822,
+            "lower": 29.229108752013822,
+            "upper": 29.229129809932836,
+            "classification": "positive"
+          },
+          "minimum_estimate": 29.229108752013822,
+          "maximum_estimate": 29.229108752013822,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 40.24002436211498,
+            "lower": 40.24002436211498,
+            "upper": 40.240024362799964,
+            "classification": "positive"
+          },
+          "minimum_estimate": 39.35421719330312,
+          "maximum_estimate": 41.54711528196223,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 42.72933026743739,
+            "lower": 42.72933026743739,
+            "upper": 42.72933026813071,
+            "classification": "positive"
+          },
+          "minimum_estimate": 41.60805000775618,
+          "maximum_estimate": 43.872523634872294,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 2.48930590532241,
+            "lower": 2.489305904637421,
+            "upper": 2.489305906015737,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.1400725175619755,
+          "maximum_estimate": 4.301770840261732,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 4
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 15.086065959235977,
+            "lower": 15.086065959235977,
+            "upper": 15.086070378862486,
+            "classification": "positive"
+          },
+          "minimum_estimate": 15.086065959235976,
+          "maximum_estimate": 15.086065959235976,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 15.402882941583028,
+            "lower": 15.402882941583028,
+            "upper": 15.402885612366799,
+            "classification": "positive"
+          },
+          "minimum_estimate": 15.359429517168694,
+          "maximum_estimate": 15.430488624605063,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 26.894059434194215,
+            "lower": 26.894059434194215,
+            "upper": 26.894063358435695,
+            "classification": "positive"
+          },
+          "minimum_estimate": 25.100574957196216,
+          "maximum_estimate": 28.2354484354369,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 11.491176492611187,
+            "lower": 11.49117382182742,
+            "upper": 11.491180416852664,
+            "classification": "positive"
+          },
+          "minimum_estimate": 9.682284227321736,
+          "maximum_estimate": 12.804959810831837,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 29.524522817668117,
+            "lower": 29.524522817668117,
+            "upper": 29.524543183301034,
+            "classification": "positive"
+          },
+          "minimum_estimate": 29.524522817668114,
+          "maximum_estimate": 29.524522817668114,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 39.20180637752195,
+            "lower": 39.20180637752195,
+            "upper": 39.201806417347115,
+            "classification": "positive"
+          },
+          "minimum_estimate": 37.90713887147544,
+          "maximum_estimate": 39.780327199811374,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 40.70813982146319,
+            "lower": 40.70813982146319,
+            "upper": 40.708139822229114,
+            "classification": "positive"
+          },
+          "minimum_estimate": 39.89926800538108,
+          "maximum_estimate": 41.300580587842475,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.5063334439412501,
+            "lower": 1.5063334041160787,
+            "upper": 1.506333444707177,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.42913097131070543,
+          "maximum_estimate": 2.007340032276538,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 15.835270833243174,
+          "lower": 15.835266909001698,
+          "upper": 15.835270833936502,
+          "classification": "positive"
+        },
+        "minimum_estimate": 13.372601572319276,
+        "maximum_estimate": 18.22620329388492,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 13.814080387268978,
+          "lower": 13.814076463027503,
+          "upper": 13.814080388034906,
+          "classification": "positive"
+        },
+        "minimum_estimate": 11.936289957413837,
+        "maximum_estimate": 15.560025615285966,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -2.0211904459741943,
+          "lower": -2.0211904466675223,
+          "upper": -2.021190445208268,
+          "classification": "negative"
+        },
+        "minimum_estimate": -3.973255629491213,
+        "maximum_estimate": -0.4913573952069257,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "scale": 0.31622776601683794,
+    "family": "distributed",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 29.229108752013822,
+            "lower": 29.229108752013822,
+            "upper": 29.229129809932836,
+            "classification": "positive"
+          },
+          "minimum_estimate": 29.229108752013822,
+          "maximum_estimate": 29.229108752013822,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 38.41050285083796,
+            "lower": 38.41050285083796,
+            "upper": 38.410502852305555,
+            "classification": "positive"
+          },
+          "minimum_estimate": 37.99916399412521,
+          "maximum_estimate": 38.964742051395405,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 40.69613469392482,
+            "lower": 40.69613469392482,
+            "upper": 40.69613469448705,
+            "classification": "positive"
+          },
+          "minimum_estimate": 39.74486654325559,
+          "maximum_estimate": 41.411981145190346,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 2.2856318430868567,
+            "lower": 2.2856318416192636,
+            "upper": 2.2856318436490928,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.7801244918601853,
+          "maximum_estimate": 3.412817151065134,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 15.086065959235977,
+            "lower": 15.086065959235977,
+            "upper": 15.086070378862486,
+            "classification": "positive"
+          },
+          "minimum_estimate": 15.086065959235976,
+          "maximum_estimate": 15.086065959235976,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 15.136232693260354,
+            "lower": 15.136232693260354,
+            "upper": 15.136236815810237,
+            "classification": "positive"
+          },
+          "minimum_estimate": 15.037871717422293,
+          "maximum_estimate": 15.348904762104203,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 22.537353757799064,
+            "lower": 22.537353757799064,
+            "upper": 22.537353896196883,
+            "classification": "positive"
+          },
+          "minimum_estimate": 21.664600551765428,
+          "maximum_estimate": 23.711049713721625,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 7.401121064538712,
+            "lower": 7.401116941988829,
+            "upper": 7.4011212029365305,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.345529843814676,
+          "maximum_estimate": 8.598116220795843,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 29.524522817668117,
+            "lower": 29.524522817668117,
+            "upper": 29.524543183301034,
+            "classification": "positive"
+          },
+          "minimum_estimate": 29.524522817668114,
+          "maximum_estimate": 29.524522817668114,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 39.06674043069343,
+            "lower": 39.06674043069343,
+            "upper": 39.066740431240206,
+            "classification": "positive"
+          },
+          "minimum_estimate": 38.40129265800829,
+          "maximum_estimate": 39.3287936401864,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 40.38360906333951,
+            "lower": 40.38360906333951,
+            "upper": 40.3836090638619,
+            "classification": "positive"
+          },
+          "minimum_estimate": 39.40477543428514,
+          "maximum_estimate": 41.053578177942356,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.3168686326460814,
+            "lower": 1.316868632099302,
+            "upper": 1.3168686331684683,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.3224888942026567,
+          "maximum_estimate": 2.6402782864330803,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 18.158780936125748,
+          "lower": 18.15878079772793,
+          "upper": 18.158780936687982,
+          "classification": "positive"
+        },
+        "minimum_estimate": 16.051964906448973,
+        "maximum_estimate": 19.747380593424918,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 17.846255305540442,
+          "lower": 17.846255167142626,
+          "upper": 17.84625530606283,
+          "classification": "positive"
+        },
+        "minimum_estimate": 16.055426115285663,
+        "maximum_estimate": 19.37697039267594,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -0.3125256305853043,
+          "lower": -0.3125256311475397,
+          "upper": -0.31252563006291756,
+          "classification": "negative"
+        },
+        "minimum_estimate": -1.071748578338159,
+        "maximum_estimate": 0.34538603465419726,
+        "classifications": {
+          "positive": 2,
+          "negative": 3
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "family": "contiguous",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 40.421202689264426,
+            "lower": 40.421202689264426,
+            "upper": 40.42120271382991,
+            "classification": "positive"
+          },
+          "minimum_estimate": 40.421202689264426,
+          "maximum_estimate": 40.421202689264426,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 45.277037813909566,
+            "lower": 45.277037813909566,
+            "upper": 45.27703781414948,
+            "classification": "positive"
+          },
+          "minimum_estimate": 44.521878526123146,
+          "maximum_estimate": 45.994235703632704,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 46.278409642053326,
+            "lower": 46.278409642053326,
+            "upper": 46.278409642119335,
+            "classification": "positive"
+          },
+          "minimum_estimate": 45.2834759533982,
+          "maximum_estimate": 47.298026368301514,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.001371828143759,
+            "lower": 1.0013718279038444,
+            "upper": 1.0013718282097714,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.17288587482639883,
+          "maximum_estimate": 2.3321028939615687,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 22.21708406798845,
+            "lower": 22.21708406798845,
+            "upper": 22.217084084274518,
+            "classification": "positive"
+          },
+          "minimum_estimate": 22.21708406798845,
+          "maximum_estimate": 22.21708406798845,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 22.593665145544193,
+            "lower": 22.593665145544193,
+            "upper": 22.593665169342426,
+            "classification": "positive"
+          },
+          "minimum_estimate": 22.552953998873736,
+          "maximum_estimate": 22.6595420314101,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 36.12263787321382,
+            "lower": 36.12263787321382,
+            "upper": 36.12263839844633,
+            "classification": "positive"
+          },
+          "minimum_estimate": 34.123950661601555,
+          "maximum_estimate": 37.54304524129036,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 13.528972727669629,
+            "lower": 13.528972703871391,
+            "upper": 13.528973252902137,
+            "classification": "positive"
+          },
+          "minimum_estimate": 11.525706669534713,
+          "maximum_estimate": 14.956012986252034,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 38.68578814839269,
+            "lower": 38.68578814839269,
+            "upper": 38.68578828856519,
+            "classification": "positive"
+          },
+          "minimum_estimate": 38.68578814839269,
+          "maximum_estimate": 38.68578814839269,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 43.57736069786603,
+            "lower": 43.57736069786603,
+            "upper": 43.57736069828222,
+            "classification": "positive"
+          },
+          "minimum_estimate": 42.81181542609367,
+          "maximum_estimate": 44.10302388854691,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 44.531268590711015,
+            "lower": 44.531268590711015,
+            "upper": 44.53126859101731,
+            "classification": "positive"
+          },
+          "minimum_estimate": 43.63829659041584,
+          "maximum_estimate": 44.97805391060791,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.9539078928449882,
+            "lower": 0.9539078924287892,
+            "upper": 0.9539078931512777,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.4647272981310664,
+          "maximum_estimate": 2.0468429893475815,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        },
+        "diversification_with_rank_loss": 4
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 10.1557717688395,
+          "lower": 10.155771243606992,
+          "upper": 10.155771768905511,
+          "classification": "positive"
+        },
+        "minimum_estimate": 7.914430425497251,
+        "maximum_estimate": 12.229265573788737,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 8.408630717497193,
+          "lower": 8.408630192264685,
+          "upper": 8.408630717803483,
+          "classification": "positive"
+        },
+        "minimum_estimate": 7.146982542507885,
+        "maximum_estimate": 9.514345928814286,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -1.747141051342307,
+          "lower": -1.747141051408319,
+          "upper": -1.747141051036017,
+          "classification": "negative"
+        },
+        "minimum_estimate": -2.714919644974451,
+        "maximum_estimate": -0.3054220427902905,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.1,
+    "family": "distributed",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 40.421202689264426,
+            "lower": 40.421202689264426,
+            "upper": 40.42120271382991,
+            "classification": "positive"
+          },
+          "minimum_estimate": 40.421202689264426,
+          "maximum_estimate": 40.421202689264426,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 45.21000675139959,
+            "lower": 45.21000675139959,
+            "upper": 45.21000675149071,
+            "classification": "positive"
+          },
+          "minimum_estimate": 44.753758169475326,
+          "maximum_estimate": 45.55770690180149,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 46.33824069206513,
+            "lower": 46.33824069206513,
+            "upper": 46.338240692134214,
+            "classification": "positive"
+          },
+          "minimum_estimate": 45.909216904984696,
+          "maximum_estimate": 46.64762925378806,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.128233940665544,
+            "lower": 1.1282339405744268,
+            "upper": 1.12823394073463,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.7058002477288454,
+          "maximum_estimate": 1.4179553861045449,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 22.21708406798845,
+            "lower": 22.21708406798845,
+            "upper": 22.217084084274518,
+            "classification": "positive"
+          },
+          "minimum_estimate": 22.21708406798845,
+          "maximum_estimate": 22.21708406798845,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 22.267628268505575,
+            "lower": 22.267628268505575,
+            "upper": 22.267628284810257,
+            "classification": "positive"
+          },
+          "minimum_estimate": 22.130442126646766,
+          "maximum_estimate": 22.55086541264074,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 31.942136396341393,
+            "lower": 31.942136396341393,
+            "upper": 31.942137128011705,
+            "classification": "positive"
+          },
+          "minimum_estimate": 30.562370292632895,
+          "maximum_estimate": 33.20798596148638,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 9.674508127835816,
+            "lower": 9.674508111531134,
+            "upper": 9.674508859506128,
+            "classification": "positive"
+          },
+          "minimum_estimate": 8.431928165986129,
+          "maximum_estimate": 11.008372895577693,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 38.68578814839269,
+            "lower": 38.68578814839269,
+            "upper": 38.68578828856519,
+            "classification": "positive"
+          },
+          "minimum_estimate": 38.68578814839269,
+          "maximum_estimate": 38.68578814839269,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 44.26069602414574,
+            "lower": 44.26069602414574,
+            "upper": 44.26069602449481,
+            "classification": "positive"
+          },
+          "minimum_estimate": 43.81795532268214,
+          "maximum_estimate": 44.74863922523654,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 45.0704522733621,
+            "lower": 45.0704522733621,
+            "upper": 45.07045227345951,
+            "classification": "positive"
+          },
+          "minimum_estimate": 44.257470277840575,
+          "maximum_estimate": 46.2170652299572,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.8097562492163619,
+            "lower": 0.8097562488672836,
+            "upper": 0.809756249313766,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.04069272339417296,
+          "maximum_estimate": 2.3991099072750615,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        },
+        "diversification_with_rank_loss": 4
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 14.396104295723736,
+          "lower": 14.396103564053425,
+          "upper": 14.396104295792824,
+          "classification": "positive"
+        },
+        "minimum_estimate": 12.701230943498317,
+        "maximum_estimate": 15.609343262946975,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 13.128315877020707,
+          "lower": 13.128315145350395,
+          "upper": 13.128315877118112,
+          "classification": "positive"
+        },
+        "minimum_estimate": 11.226992639685577,
+        "maximum_estimate": 15.654694937324305,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -1.2677884187030302,
+          "lower": -1.2677884187721162,
+          "upper": -1.2677884186056263,
+          "classification": "negative"
+        },
+        "minimum_estimate": -2.328387990565389,
+        "maximum_estimate": 0.04535167437732923,
+        "classifications": {
+          "negative": 4,
+          "positive": 1
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "family": "contiguous",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 6.022111009863553,
+            "lower": 6.022111009863553,
+            "upper": 6.022116778169434,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.022111009863552,
+          "maximum_estimate": 6.022111009863552,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 6.840995087835472,
+            "lower": 6.840995087835472,
+            "upper": 6.840995653278473,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.605546927878074,
+          "maximum_estimate": 7.056429615182721,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 7.027782022938032,
+            "lower": 7.027782022938032,
+            "upper": 7.027783819629964,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.550111431878081,
+          "maximum_estimate": 7.1895903800147405,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.18678693510255986,
+            "lower": 0.18678636965956097,
+            "upper": 0.18678873179449124,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.31691532487094953,
+          "maximum_estimate": 0.5626286045842077,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        },
+        "diversification_with_rank_loss": 4
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 3.520127298201636,
+            "lower": 3.520127298201636,
+            "upper": 3.5201284060513105,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.5201272982016354,
+          "maximum_estimate": 3.5201272982016354,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 3.594714616632404,
+            "lower": 3.594714616632404,
+            "upper": 3.594716298436242,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.583576899762889,
+          "maximum_estimate": 3.6171697980467323,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 5.610116171985661,
+            "lower": 5.610116171985661,
+            "upper": 5.61011772546357,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.245556109085016,
+          "maximum_estimate": 5.9149638059197684,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 2.0154015553532574,
+            "lower": 2.0153998735494194,
+            "upper": 2.0154031088311646,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.6510427060900743,
+          "maximum_estimate": 2.297794007873036,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 5.4947219242609515,
+            "lower": 5.4947219242609515,
+            "upper": 5.494723947445388,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.494721924260951,
+          "maximum_estimate": 5.494721924260951,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 6.352951876669026,
+            "lower": 6.352951876669026,
+            "upper": 6.352952658406074,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.278135035639993,
+          "maximum_estimate": 6.395796843375935,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 6.593448956429379,
+            "lower": 6.593448956429379,
+            "upper": 6.593450146504687,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.230749183858023,
+          "maximum_estimate": 6.780552153194505,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.24049707976035273,
+            "lower": 0.24049629802330585,
+            "upper": 0.24049826983566053,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.127454148795902,
+          "maximum_estimate": 0.39411110410347483,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        },
+        "diversification_with_rank_loss": 4
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 1.417665850952371,
+          "lower": 1.4176642974744638,
+          "upper": 1.4176676476443024,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.6351476259583126,
+        "maximum_estimate": 1.9321960195935333,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 0.983332784443718,
+          "lower": 0.9833312309658107,
+          "upper": 0.9833339745190259,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.7540820555361689,
+        "maximum_estimate": 1.5279808223642082,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -0.434333066508653,
+          "lower": -0.43433486320058445,
+          "upper": -0.43433187643334514,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.947743077119279,
+        "maximum_estimate": 0.23044072131642412,
+        "classifications": {
+          "negative": 4,
+          "positive": 1
+        }
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "scale": 0.31622776601683794,
+    "family": "distributed",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 6.022111009863553,
+            "lower": 6.022111009863553,
+            "upper": 6.022116778169434,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.022111009863552,
+          "maximum_estimate": 6.022111009863552,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 6.502734890971921,
+            "lower": 6.502734890971921,
+            "upper": 6.502737814691128,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.474944385164569,
+          "maximum_estimate": 6.575432081889491,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 6.797328424772101,
+            "lower": 6.797328424772101,
+            "upper": 6.797329821952529,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.656937418312924,
+          "maximum_estimate": 7.090290998887205,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.2945935338001796,
+            "lower": 0.29459061008097276,
+            "upper": 0.29459493098060663,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.169446859002516,
+          "maximum_estimate": 0.5148589169977145,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 3.520127298201636,
+            "lower": 3.520127298201636,
+            "upper": 3.5201284060513105,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.5201272982016354,
+          "maximum_estimate": 3.5201272982016354,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 3.5326040518354556,
+            "lower": 3.5326040518354556,
+            "upper": 3.5326051491929724,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.519487369604243,
+          "maximum_estimate": 3.5796643074693906,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 4.864240890671905,
+            "lower": 4.864240890671905,
+            "upper": 4.864242406297654,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.6260200745977205,
+          "maximum_estimate": 5.039409703237768,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.3316368388364495,
+            "lower": 1.3316357414789328,
+            "upper": 1.331638354462198,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.1065327049934774,
+          "maximum_estimate": 1.5198423924030666,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 5.4947219242609515,
+            "lower": 5.4947219242609515,
+            "upper": 5.494723947445388,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.494721924260951,
+          "maximum_estimate": 5.494721924260951,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 6.279720288092629,
+            "lower": 6.279720288092629,
+            "upper": 6.27972498877328,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.15388143327293,
+          "maximum_estimate": 6.389625393147821,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 6.560174119099826,
+            "lower": 6.560174119099826,
+            "upper": 6.560175542958314,
+            "classification": "positive"
+          },
+          "minimum_estimate": 6.3037826684996325,
+          "maximum_estimate": 6.71341125406033,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.28045383100719673,
+            "lower": 0.2804491303265465,
+            "upper": 0.2804552548656844,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.019106706720585898,
+          "maximum_estimate": 0.5118618125651775,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 1.9330875341001958,
+          "lower": 1.9330860184744476,
+          "upper": 1.933088931280623,
+          "classification": "positive"
+        },
+        "minimum_estimate": 1.6382408626101181,
+        "maximum_estimate": 2.088813533817837,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 1.6959332284279207,
+          "lower": 1.6959317128021725,
+          "upper": 1.6959346522864083,
+          "classification": "positive"
+        },
+        "minimum_estimate": 1.4757601222271157,
+        "maximum_estimate": 2.0397231712403867,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -0.2371543056722752,
+          "lower": -0.23715570285270218,
+          "upper": -0.23715288181378755,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.454019728226549,
+        "maximum_estimate": 0.05647383574740594,
+        "classifications": {
+          "negative": 4,
+          "positive": 1
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "family": "contiguous",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 34.08792084395074,
+            "lower": 34.08792084395074,
+            "upper": 34.08792225938331,
+            "classification": "positive"
+          },
+          "minimum_estimate": 34.08792084395074,
+          "maximum_estimate": 34.08792084395074,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 40.33311284595022,
+            "lower": 40.33311284595022,
+            "upper": 40.33311302982096,
+            "classification": "positive"
+          },
+          "minimum_estimate": 39.404366724537496,
+          "maximum_estimate": 41.50122764023693,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 41.97664801493439,
+            "lower": 41.97664801493439,
+            "upper": 41.976648015653396,
+            "classification": "positive"
+          },
+          "minimum_estimate": 40.416344677964055,
+          "maximum_estimate": 43.388812109650914,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.6435351689841653,
+            "lower": 1.643534985113433,
+            "upper": 1.6435351697031735,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.3810550244505535,
+          "maximum_estimate": 3.766947126948601,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 15.99553291587811,
+            "lower": 15.99553291587811,
+            "upper": 15.995536409144533,
+            "classification": "positive"
+          },
+          "minimum_estimate": 15.99553291587811,
+          "maximum_estimate": 15.99553291587811,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 16.338602669561244,
+            "lower": 16.338602669561244,
+            "upper": 16.338609604292646,
+            "classification": "positive"
+          },
+          "minimum_estimate": 16.300683948804796,
+          "maximum_estimate": 16.411141618024363,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 29.360339187141705,
+            "lower": 29.360339187141705,
+            "upper": 29.360341449961634,
+            "classification": "positive"
+          },
+          "minimum_estimate": 27.371976314356182,
+          "maximum_estimate": 31.038523687875784,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 13.021736517580461,
+            "lower": 13.021729582849062,
+            "upper": 13.021738780400389,
+            "classification": "positive"
+          },
+          "minimum_estimate": 11.027423248072981,
+          "maximum_estimate": 14.627382069851421,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 32.122547390488506,
+            "lower": 32.122547390488506,
+            "upper": 32.12256049829158,
+            "classification": "positive"
+          },
+          "minimum_estimate": 32.122547390488506,
+          "maximum_estimate": 32.122547390488506,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 37.88211888889744,
+            "lower": 37.88211888889744,
+            "upper": 37.88211899260913,
+            "classification": "positive"
+          },
+          "minimum_estimate": 36.82463343602424,
+          "maximum_estimate": 38.2716394228841,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 39.25713991883943,
+            "lower": 39.25713991883943,
+            "upper": 39.25714013665366,
+            "classification": "positive"
+          },
+          "minimum_estimate": 37.8359883645307,
+          "maximum_estimate": 39.79032593715826,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.3750210299419936,
+            "lower": 1.3750209262302975,
+            "upper": 1.3750212477562203,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.43565105835340034,
+          "maximum_estimate": 2.965692501134015,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        },
+        "diversification_with_rank_loss": 4
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 12.616308827792682,
+          "lower": 12.616306564972755,
+          "upper": 12.616308828511691,
+          "classification": "positive"
+        },
+        "minimum_estimate": 9.37782099008827,
+        "maximum_estimate": 14.711818734117386,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 9.896800731697725,
+          "lower": 9.896798468877797,
+          "upper": 9.89680094951195,
+          "classification": "positive"
+        },
+        "minimum_estimate": 8.609183861625834,
+        "maximum_estimate": 11.267799493439451,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -2.719508096094958,
+          "lower": -2.7195080968139664,
+          "upper": -2.7195078782807314,
+          "classification": "negative"
+        },
+        "minimum_estimate": -4.247806683942869,
+        "maximum_estimate": -0.7686371284624371,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.1,
+    "family": "distributed",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 34.08792084395074,
+            "lower": 34.08792084395074,
+            "upper": 34.08792225938331,
+            "classification": "positive"
+          },
+          "minimum_estimate": 34.08792084395074,
+          "maximum_estimate": 34.08792084395074,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 40.81176542773359,
+            "lower": 40.81176542773359,
+            "upper": 40.81176542839728,
+            "classification": "positive"
+          },
+          "minimum_estimate": 40.140913145886906,
+          "maximum_estimate": 41.24091440869305,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 42.692809285586414,
+            "lower": 42.692809285586414,
+            "upper": 42.69280928614444,
+            "classification": "positive"
+          },
+          "minimum_estimate": 42.09739793057158,
+          "maximum_estimate": 43.50727797639228,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.8810438578528208,
+            "lower": 1.8810438571891281,
+            "upper": 1.8810438584108484,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.4959785062275586,
+          "maximum_estimate": 2.27224005238039,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 15.99553291587811,
+            "lower": 15.99553291587811,
+            "upper": 15.995536409144533,
+            "classification": "positive"
+          },
+          "minimum_estimate": 15.99553291587811,
+          "maximum_estimate": 15.99553291587811,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 16.036681810707933,
+            "lower": 16.036681810707933,
+            "upper": 16.036686148381182,
+            "classification": "positive"
+          },
+          "minimum_estimate": 15.930239616277733,
+          "maximum_estimate": 16.293858056226806,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 25.370299154559902,
+            "lower": 25.370299154559902,
+            "upper": 25.370299412287704,
+            "classification": "positive"
+          },
+          "minimum_estimate": 23.671068523425923,
+          "maximum_estimate": 26.56898648784809,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 9.333617343851971,
+            "lower": 9.33361300617872,
+            "upper": 9.33361760157977,
+            "classification": "positive"
+          },
+          "minimum_estimate": 7.74082890714819,
+          "maximum_estimate": 10.606862547081278,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 32.122547390488506,
+            "lower": 32.122547390488506,
+            "upper": 32.12256049829158,
+            "classification": "positive"
+          },
+          "minimum_estimate": 32.122547390488506,
+          "maximum_estimate": 32.122547390488506,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 39.43007645945261,
+            "lower": 39.43007645945261,
+            "upper": 39.43007647582023,
+            "classification": "positive"
+          },
+          "minimum_estimate": 38.34512865316134,
+          "maximum_estimate": 40.210618504658854,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 40.67673590460006,
+            "lower": 40.67673590460006,
+            "upper": 40.6767359052149,
+            "classification": "positive"
+          },
+          "minimum_estimate": 39.48640227868983,
+          "maximum_estimate": 42.28346244919663,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.246659445147452,
+            "lower": 1.2466594287798247,
+            "upper": 1.2466594457622933,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.21618667334868746,
+          "maximum_estimate": 3.9383337960352875,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        },
+        "diversification_with_rank_loss": 4
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 17.32251013102651,
+          "lower": 17.32250987329871,
+          "upper": 17.322510131584536,
+          "classification": "positive"
+        },
+        "minimum_estimate": 15.528411442723492,
+        "maximum_estimate": 18.740042785136133,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 15.306436750040156,
+          "lower": 15.306436492312356,
+          "upper": 15.306436750654997,
+          "classification": "positive"
+        },
+        "minimum_estimate": 13.396711856569492,
+        "maximum_estimate": 18.612393925770704,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -2.016073380986356,
+          "lower": -2.016073381544383,
+          "upper": -2.0160733803715147,
+          "classification": "negative"
+        },
+        "minimum_estimate": -3.456005208877798,
+        "maximum_estimate": -0.12764885936542925,
+        "classifications": {
+          "negative": 5
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "family": "contiguous",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 5.274678318710791,
+            "lower": 5.274678318710791,
+            "upper": 5.274679735870995,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.27467831871079,
+          "maximum_estimate": 5.27467831871079,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 6.019662644046024,
+            "lower": 6.019662644046024,
+            "upper": 6.019663872939386,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.737999432180534,
+          "maximum_estimate": 6.294351689332074,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 6.225657855380036,
+            "lower": 6.225657855380036,
+            "upper": 6.225658972742671,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.691509522125786,
+          "maximum_estimate": 6.41721339481141,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.20599521133401275,
+            "lower": 0.20599398244065026,
+            "upper": 0.20599632869664825,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.37082694106783176,
+          "maximum_estimate": 0.5961290466365243,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        },
+        "diversification_with_rank_loss": 4
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 3.0497878733527353,
+            "lower": 3.0497878733527353,
+            "upper": 3.049789331223616,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.049787873352735,
+          "maximum_estimate": 3.049787873352735,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 3.1190931110452147,
+            "lower": 3.1190931110452147,
+            "upper": 3.119094985810471,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.1038331176847582,
+          "maximum_estimate": 3.141664299574185,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 4.984590662432513,
+            "lower": 4.984590662432513,
+            "upper": 4.984591976792558,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.58652258280406,
+          "maximum_estimate": 5.303903552739443,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.8654975513872984,
+            "lower": 1.8654956766220427,
+            "upper": 1.865498865747343,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.4665944690122892,
+          "maximum_estimate": 2.1622392531652577,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 4.778435213071344,
+            "lower": 4.778435213071344,
+            "upper": 4.778436596981504,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.778435213071344,
+          "maximum_estimate": 4.778435213071344,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 5.562223750599328,
+            "lower": 5.562223750599328,
+            "upper": 5.562224543884186,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.50698344691947,
+          "maximum_estimate": 5.6321452061251405,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 5.797107316479309,
+            "lower": 5.797107316479309,
+            "upper": 5.797108168088441,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.4264874414502735,
+          "maximum_estimate": 6.032794491084371,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.23488356587998105,
+            "lower": 0.2348827725951228,
+            "upper": 0.23488441748911165,
+            "classification": "positive"
+          },
+          "minimum_estimate": -0.09690302060312206,
+          "maximum_estimate": 0.4698337063320075,
+          "classifications": {
+            "positive": 4,
+            "negative": 1
+          }
+        },
+        "diversification_with_rank_loss": 4
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 1.2410671929475228,
+          "lower": 1.241065878587478,
+          "upper": 1.2410683103101583,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.3876059693863434,
+        "maximum_estimate": 1.83069081200735,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 0.8125166540467961,
+          "lower": 0.8125153396867515,
+          "upper": 0.8125175056559266,
+          "classification": "positive"
+        },
+        "minimum_estimate": 0.5640833496616668,
+        "maximum_estimate": 1.404115548033726,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -0.42855053890072664,
+          "lower": -0.4285516562633621,
+          "upper": -0.428549687291596,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.9907259533611361,
+        "maximum_estimate": 0.2654057993313428,
+        "classifications": {
+          "negative": 4,
+          "positive": 1
+        }
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "scale": 0.31622776601683794,
+    "family": "distributed",
+    "components": {
+      "I": {
+        "full": {
+          "mean": {
+            "estimate": 5.274678318710791,
+            "lower": 5.274678318710791,
+            "upper": 5.274679735870995,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.27467831871079,
+          "maximum_estimate": 5.27467831871079,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 5.824673645524002,
+            "lower": 5.824673645524002,
+            "upper": 5.824676129089205,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.805518719796611,
+          "maximum_estimate": 5.864140055449512,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 6.169244998858866,
+            "lower": 6.169244998858866,
+            "upper": 6.16924594456092,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.992409589911033,
+          "maximum_estimate": 6.535989338783186,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.34457135333486394,
+            "lower": 0.34456886976966083,
+            "upper": 0.34457229903691805,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.1796247115459435,
+          "maximum_estimate": 0.7039436832136605,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "T": {
+        "full": {
+          "mean": {
+            "estimate": 3.0497878733527353,
+            "lower": 3.0497878733527353,
+            "upper": 3.049789331223616,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.049787873352735,
+          "maximum_estimate": 3.049787873352735,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 3.061241047718609,
+            "lower": 3.061241047718609,
+            "upper": 3.061242360722707,
+            "classification": "positive"
+          },
+          "minimum_estimate": 3.0485296173380134,
+          "maximum_estimate": 3.106676048351871,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 4.316018168592885,
+            "lower": 4.316018168592885,
+            "upper": 4.316019312057428,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.080774602730179,
+          "maximum_estimate": 4.509206220219585,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 1.254777120874276,
+            "lower": 1.254775807870178,
+            "upper": 1.254778264338819,
+            "classification": "positive"
+          },
+          "minimum_estimate": 1.0259191021217502,
+          "maximum_estimate": 1.4600182105248232,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      },
+      "O": {
+        "full": {
+          "mean": {
+            "estimate": 4.778435213071344,
+            "lower": 4.778435213071344,
+            "upper": 4.778436596981504,
+            "classification": "positive"
+          },
+          "minimum_estimate": 4.778435213071344,
+          "maximum_estimate": 4.778435213071344,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched": {
+          "mean": {
+            "estimate": 5.585182059067187,
+            "lower": 5.585182059067187,
+            "upper": 5.585184157371575,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.423189070000658,
+          "maximum_estimate": 5.686800644707665,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "fixed": {
+          "mean": {
+            "estimate": 5.898396873009905,
+            "lower": 5.898396873009905,
+            "upper": 5.898397906791857,
+            "classification": "positive"
+          },
+          "minimum_estimate": 5.649724250506476,
+          "maximum_estimate": 6.055499391613324,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "matched_to_fixed_change": {
+          "mean": {
+            "estimate": 0.31321481394271855,
+            "lower": 0.3132127156383298,
+            "upper": 0.31321584772467026,
+            "classification": "positive"
+          },
+          "minimum_estimate": 0.028574779376265624,
+          "maximum_estimate": 0.5737387345809299,
+          "classifications": {
+            "positive": 5
+          }
+        },
+        "diversification_with_rank_loss": 5
+      }
+    },
+    "paired_contrasts": {
+      "I-T": {
+        "mean": {
+          "estimate": 1.8532268302659807,
+          "lower": 1.8532256868014376,
+          "upper": 1.8532277759680347,
+          "classification": "positive"
+        },
+        "minimum_estimate": 1.5563171325990819,
+        "maximum_estimate": 2.0267831185636016,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-T": {
+        "mean": {
+          "estimate": 1.58237870441702,
+          "lower": 1.582377560952477,
+          "upper": 1.5823797381989722,
+          "classification": "positive"
+        },
+        "minimum_estimate": 1.374190963166428,
+        "maximum_estimate": 1.9161532018514098,
+        "classifications": {
+          "positive": 5
+        }
+      },
+      "O-I": {
+        "mean": {
+          "estimate": -0.27084812584896045,
+          "lower": -0.27084907155101445,
+          "upper": -0.27084709206700863,
+          "classification": "negative"
+        },
+        "minimum_estimate": -0.48416383019289544,
+        "maximum_estimate": 0.0018099530415867093,
+        "classifications": {
+          "negative": 4,
+          "positive": 1
+        }
+      }
+    }
+  }
+]

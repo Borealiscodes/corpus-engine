@@ -1,0 +1,916 @@
+[
+  {
+    "representation": "R1-original",
+    "family": "contiguous",
+    "relational_ranks": {
+      "I": {
+        "full": {
+          "mean": 0.6708864700549066,
+          "std": 0.0,
+          "minimum": 0.6708864700549066,
+          "maximum": 0.6708864700549066,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.5661729571981576,
+          "std": 0.03587939534075506,
+          "minimum": 0.5101889596331756,
+          "maximum": 0.6232252014490587,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.43740485605643886,
+          "std": 0.07345341340483721,
+          "minimum": 0.3899849824400662,
+          "maximum": 0.5829591428728316,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.12876810114171872,
+          "std": 0.08086955893162953,
+          "minimum": -0.012567435690080009,
+          "maximum": 0.2332402190089925,
+          "positive": 4,
+          "negative": 1,
+          "zero": 0
+        }
+      },
+      "T": {
+        "full": {
+          "mean": 0.4887511406551165,
+          "std": 5.551115123125783e-17,
+          "minimum": 0.48875114065511654,
+          "maximum": 0.48875114065511654,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.47777677413220554,
+          "std": 0.0013761577853261707,
+          "minimum": 0.475527783487918,
+          "maximum": 0.47944703205918887,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.22099923801586369,
+          "std": 0.059872965767299446,
+          "minimum": 0.13214239516092507,
+          "maximum": 0.30886205121826005,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.25677753611634185,
+          "std": 0.059759216232030773,
+          "minimum": 0.17058498084092882,
+          "maximum": 0.34612889259446666,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "O": {
+        "full": {
+          "mean": 0.8508632391796616,
+          "std": 0.0,
+          "minimum": 0.8508632391796616,
+          "maximum": 0.8508632391796616,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.6535802515148644,
+          "std": 0.021982281092589318,
+          "minimum": 0.6241497293909447,
+          "maximum": 0.6805337947103723,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.5474468862886696,
+          "std": 0.0339490314645096,
+          "minimum": 0.48429991177755927,
+          "maximum": 0.5872818996139391,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.10613336522619492,
+          "std": 0.02354321232503225,
+          "minimum": 0.07858735608500389,
+          "maximum": 0.13984981761338544,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      }
+    },
+    "orderings": {
+      "O>I>T": 4,
+      "I>O>T": 1
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.2164056180405752,
+        "std": 0.09910314026050414,
+        "minimum": 0.08112293122180614,
+        "maximum": 0.36758838041113234,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.3264476482728059,
+        "std": 0.05158985367940715,
+        "minimum": 0.24420276649891803,
+        "maximum": 0.39654847823999984,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.11004203023223065,
+        "std": 0.07430968963085838,
+        "minimum": -0.026992741551297494,
+        "maximum": 0.16789273426850398,
+        "positive": 4,
+        "negative": 1,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R1-original",
+    "family": "distributed",
+    "relational_ranks": {
+      "I": {
+        "full": {
+          "mean": 0.6708864700549066,
+          "std": 0.0,
+          "minimum": 0.6708864700549066,
+          "maximum": 0.6708864700549066,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.5945329524781572,
+          "std": 0.028122552618908146,
+          "minimum": 0.5675512549262528,
+          "maximum": 0.6382538549110378,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.46223274626120875,
+          "std": 0.025035924522735384,
+          "minimum": 0.4403864763251119,
+          "maximum": 0.4939013489411524,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.13230020621694846,
+          "std": 0.03273217768862996,
+          "minimum": 0.07578374773313279,
+          "maximum": 0.17709838149620233,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "T": {
+        "full": {
+          "mean": 0.4887511406551165,
+          "std": 5.551115123125783e-17,
+          "minimum": 0.48875114065511654,
+          "maximum": 0.48875114065511654,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.4867188457344911,
+          "std": 0.002893272450175659,
+          "minimum": 0.4827760673267921,
+          "maximum": 0.48987272891338873,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.22169748916792525,
+          "std": 0.07291319132248429,
+          "minimum": 0.13285691651523185,
+          "maximum": 0.33938214033088876,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.26502135656656584,
+          "std": 0.07144844360146253,
+          "minimum": 0.14906339403091468,
+          "maximum": 0.3499191508115603,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "O": {
+        "full": {
+          "mean": 0.8508632391796616,
+          "std": 0.0,
+          "minimum": 0.8508632391796616,
+          "maximum": 0.8508632391796616,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.6338710940602803,
+          "std": 0.022723150578232015,
+          "minimum": 0.6011442421691608,
+          "maximum": 0.6598086259996039,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.47300946729444104,
+          "std": 0.034926706896669414,
+          "minimum": 0.4340822017458806,
+          "maximum": 0.5257777743566235,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.16086162676583923,
+          "std": 0.017348836827726116,
+          "minimum": 0.13403085164298034,
+          "maximum": 0.1798254495483182,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      }
+    },
+    "orderings": {
+      "O>I>T": 3,
+      "I>O>T": 2
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.2405352570932834,
+        "std": 0.06792002238092132,
+        "minimum": 0.15451920861026364,
+        "maximum": 0.33016683269926983,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.25131197812651584,
+        "std": 0.06656203295533197,
+        "minimum": 0.18639563402573478,
+        "maximum": 0.36792329581503486,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.010776721033232416,
+        "std": 0.03668574022406111,
+        "minimum": -0.04857956876300845,
+        "maximum": 0.06010153458279338,
+        "positive": 3,
+        "negative": 2,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "family": "contiguous",
+    "relational_ranks": {
+      "I": {
+        "full": {
+          "mean": 0.7525514570197015,
+          "std": 0.0,
+          "minimum": 0.7525514570197015,
+          "maximum": 0.7525514570197015,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.5570852031276715,
+          "std": 0.039184815551577386,
+          "minimum": 0.4977076260478233,
+          "maximum": 0.5939713750606329,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.4255108878702517,
+          "std": 0.06393015260728138,
+          "minimum": 0.36999748978542985,
+          "maximum": 0.5474090719869522,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.13157431525741975,
+          "std": 0.07527203494769165,
+          "minimum": 0.03153580961656588,
+          "maximum": 0.22397388527520307,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "T": {
+        "full": {
+          "mean": 0.465724498226456,
+          "std": 5.551115123125783e-17,
+          "minimum": 0.46572449822645595,
+          "maximum": 0.46572449822645595,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.45536681446809507,
+          "std": 0.001611778377073142,
+          "minimum": 0.4537541273204411,
+          "maximum": 0.4583692001338497,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.28807327838973446,
+          "std": 0.04999207713808534,
+          "minimum": 0.22981768671554975,
+          "maximum": 0.3767416211513859,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.1672935360783606,
+          "std": 0.04879860665460842,
+          "minimum": 0.08162757898246381,
+          "maximum": 0.22525341529043003,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "O": {
+        "full": {
+          "mean": 0.8911617253448384,
+          "std": 1.1102230246251565e-16,
+          "minimum": 0.8911617253448383,
+          "maximum": 0.8911617253448383,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.6994597646687541,
+          "std": 0.02150126193507753,
+          "minimum": 0.6739873611144674,
+          "maximum": 0.7312643614383926,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.576546359004654,
+          "std": 0.04798114762216035,
+          "minimum": 0.4865557685774365,
+          "maximum": 0.6299644578995779,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.12291340566410006,
+          "std": 0.043942021224748586,
+          "minimum": 0.06562692333156062,
+          "maximum": 0.18743159253703096,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      }
+    },
+    "orderings": {
+      "O>I>T": 5
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.13743760948051725,
+        "std": 0.09476598350099334,
+        "minimum": 0.0060124262786842575,
+        "maximum": 0.28252524719507266,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.28847308061491955,
+        "std": 0.058912523186137385,
+        "minimum": 0.2136186201719703,
+        "maximum": 0.3507136382058212,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.15103547113440233,
+        "std": 0.08374273521182322,
+        "minimum": 0.047910930314576494,
+        "maximum": 0.25996696811414804,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R2-centred",
+    "family": "distributed",
+    "relational_ranks": {
+      "I": {
+        "full": {
+          "mean": 0.7525514570197015,
+          "std": 0.0,
+          "minimum": 0.7525514570197015,
+          "maximum": 0.7525514570197015,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.5884022212196772,
+          "std": 0.031827765381711955,
+          "minimum": 0.5644284015242398,
+          "maximum": 0.6492389150631261,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.46130494299984487,
+          "std": 0.07187665207306967,
+          "minimum": 0.38126595541650443,
+          "maximum": 0.5803159664746058,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.12709727821983235,
+          "std": 0.044919165336920516,
+          "minimum": 0.06892294858852033,
+          "maximum": 0.1925513360410852,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "T": {
+        "full": {
+          "mean": 0.465724498226456,
+          "std": 5.551115123125783e-17,
+          "minimum": 0.46572449822645595,
+          "maximum": 0.46572449822645595,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.4634385802123848,
+          "std": 0.0027491578998315226,
+          "minimum": 0.45937041971341136,
+          "maximum": 0.46635448130121276,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.2448907399717836,
+          "std": 0.07121456630860928,
+          "minimum": 0.15124906901669327,
+          "maximum": 0.331372837708156,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.21854784024060123,
+          "std": 0.07018859499593044,
+          "minimum": 0.13335734286510925,
+          "maximum": 0.31447132932791844,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "O": {
+        "full": {
+          "mean": 0.8911617253448384,
+          "std": 1.1102230246251565e-16,
+          "minimum": 0.8911617253448383,
+          "maximum": 0.8911617253448383,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.6850209768918255,
+          "std": 0.0131504727178897,
+          "minimum": 0.6633678600021693,
+          "maximum": 0.7041909109155315,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.5087450647127711,
+          "std": 0.06583130918530719,
+          "minimum": 0.41350869656136785,
+          "maximum": 0.6142075342625211,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.1762759121790542,
+          "std": 0.05811194172521157,
+          "minimum": 0.07539923476530863,
+          "maximum": 0.24985916344080145,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      }
+    },
+    "orderings": {
+      "O>I>T": 5
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.2164142030280613,
+        "std": 0.08376010618177511,
+        "minimum": 0.08606194514688742,
+        "maximum": 0.31036314224199085,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.2638543247409876,
+        "std": 0.06169262877817418,
+        "minimum": 0.18658232081557544,
+        "maximum": 0.3310292845777952,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.047440121712926296,
+        "std": 0.03171552326818189,
+        "minimum": 0.020666142335804327,
+        "maximum": 0.10952770601666079,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "family": "contiguous",
+    "relational_ranks": {
+      "I": {
+        "full": {
+          "mean": 0.7549488514631587,
+          "std": 0.0,
+          "minimum": 0.7549488514631587,
+          "maximum": 0.7549488514631587,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.5571438268520472,
+          "std": 0.03670225640805431,
+          "minimum": 0.5083467460578059,
+          "maximum": 0.5986181646333648,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.4247726257236277,
+          "std": 0.07296174928040043,
+          "minimum": 0.351073090989822,
+          "maximum": 0.5612787429663207,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.13237120112841955,
+          "std": 0.08403895682690485,
+          "minimum": 0.0119367509576922,
+          "maximum": 0.2358827625395511,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "T": {
+        "full": {
+          "mean": 0.46246669267340035,
+          "std": 5.551115123125783e-17,
+          "minimum": 0.4624666926734004,
+          "maximum": 0.4624666926734004,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.45298056583317736,
+          "std": 0.0013888328481282196,
+          "minimum": 0.4512842741150825,
+          "maximum": 0.4553269548114531,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.27609549467721717,
+          "std": 0.05566535814432973,
+          "minimum": 0.22095070165178393,
+          "maximum": 0.37066881104245114,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.17688507115596022,
+          "std": 0.054785981904961735,
+          "minimum": 0.08465814376900194,
+          "maximum": 0.23186471323622942,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "O": {
+        "full": {
+          "mean": 0.8924138815404582,
+          "std": 1.1102230246251565e-16,
+          "minimum": 0.8924138815404583,
+          "maximum": 0.8924138815404583,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.7109765749100498,
+          "std": 0.020979152378132238,
+          "minimum": 0.6876831906832415,
+          "maximum": 0.7359855404780108,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.5811517892995326,
+          "std": 0.048384568810638226,
+          "minimum": 0.49172412365593093,
+          "maximum": 0.6382741479503679,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.1298247856105172,
+          "std": 0.042058629489620504,
+          "minimum": 0.0708578910351334,
+          "maximum": 0.19595906702731053,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      }
+    },
+    "orderings": {
+      "O>I>T": 5
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.1486771310464105,
+        "std": 0.11048220049029582,
+        "minimum": 0.012488519843573742,
+        "maximum": 0.31809983482406107,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.3050562946223154,
+        "std": 0.05426070295332058,
+        "minimum": 0.22875071539556008,
+        "maximum": 0.3697520999334551,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.15637916357590492,
+        "std": 0.0987521813699848,
+        "minimum": 0.02435960390179337,
+        "maximum": 0.2872010569605459,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  },
+  {
+    "representation": "R3-pca200",
+    "family": "distributed",
+    "relational_ranks": {
+      "I": {
+        "full": {
+          "mean": 0.7549488514631587,
+          "std": 0.0,
+          "minimum": 0.7549488514631587,
+          "maximum": 0.7549488514631587,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.5855533967659806,
+          "std": 0.029731573228236333,
+          "minimum": 0.5543319196789396,
+          "maximum": 0.6422732891856314,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.4558729618499643,
+          "std": 0.08235043586568956,
+          "minimum": 0.3364436073439606,
+          "maximum": 0.574604078961899,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.12968043491601638,
+          "std": 0.06431480686640191,
+          "minimum": 0.0655501170439452,
+          "maximum": 0.24147516188508422,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "T": {
+        "full": {
+          "mean": 0.46246669267340035,
+          "std": 5.551115123125783e-17,
+          "minimum": 0.4624666926734004,
+          "maximum": 0.4624666926734004,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.4602631318384261,
+          "std": 0.002756002373937738,
+          "minimum": 0.4562006653140588,
+          "maximum": 0.4636200114489889,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.25092225225523246,
+          "std": 0.07187130430252509,
+          "minimum": 0.15089497038487726,
+          "maximum": 0.34008928281507533,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.20934087958319356,
+          "std": 0.07113098482388878,
+          "minimum": 0.12068352578896424,
+          "maximum": 0.31169395288225465,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      },
+      "O": {
+        "full": {
+          "mean": 0.8924138815404582,
+          "std": 1.1102230246251565e-16,
+          "minimum": 0.8924138815404583,
+          "maximum": 0.8924138815404583,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched": {
+          "mean": 0.6964471485595787,
+          "std": 0.013856579270628219,
+          "minimum": 0.6805053019073538,
+          "maximum": 0.7177885221739484,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "mean": 0.5130368036005877,
+          "std": 0.06301319223621998,
+          "minimum": 0.41561883328786436,
+          "maximum": 0.6039367432348722,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        },
+        "matched_to_fixed_loss": {
+          "mean": 0.18341034495899092,
+          "std": 0.056488643956438385,
+          "minimum": 0.10252576821025872,
+          "maximum": 0.26488646861948945,
+          "positive": 5,
+          "negative": 0,
+          "zero": 0
+        }
+      }
+    },
+    "orderings": {
+      "O>I>T": 5
+    },
+    "paired_rank_differences": {
+      "I-T": {
+        "mean": 0.2049507095947317,
+        "std": 0.09587579010175944,
+        "minimum": 0.08614136545312845,
+        "maximum": 0.3119532451859195,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-T": {
+        "mean": 0.2621145513453552,
+        "std": 0.06658230093224118,
+        "minimum": 0.17685030195664186,
+        "maximum": 0.3420566046976634,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      },
+      "O-I": {
+        "mean": 0.05716384175062352,
+        "std": 0.0333826070773115,
+        "minimum": 0.029332664272973208,
+        "maximum": 0.11259173941360112,
+        "positive": 5,
+        "negative": 0,
+        "zero": 0
+      }
+    }
+  }
+]
