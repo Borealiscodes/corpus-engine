@@ -1,3 +1,6 @@
+import {overscanDimensions} from "./js/overscan.js";
+import {cycleCameraProfile, cameraProfile, stopCamera} from "./js/camera.js";
+import {initialiseCamera, resetCamera, updateCamera, CAMERA, clamp} from "./js/camera.js";
 import {objectHeight} from "./js/geometry.js";
 import {browseShelf} from "./js/shelf-reader.js";
 import {Discovery} from "./js/discovery.js";
@@ -27,6 +30,7 @@ const cache = new Map();
 
 const keys = new Set();
 const player = {x:2.5,y:2.5,angle:0};
+initialiseCamera(player);
 const history = [];
 
 let room;
@@ -39,11 +43,53 @@ let generation = 0;
 
 const FOV = Math.PI/3;
 
+let viewportWidth=0;
+let viewportHeight=0;
+
 function resize() {
-    canvas.width = Math.min(960,window.innerWidth);
-    canvas.height = Math.round(
-        canvas.width*window.innerHeight/window.innerWidth
+    viewportWidth=Math.max(
+        1,Math.min(960,window.innerWidth)
     );
+
+    viewportHeight=Math.max(
+        1,Math.round(
+            viewportWidth*
+            window.innerHeight/
+            window.innerWidth
+        )
+    );
+
+    configureRenderSurface();
+}
+
+function configureRenderSurface() {
+    const dimensions=mapMode
+        ? {
+            width:viewportWidth,
+            height:viewportHeight
+        }
+        : overscanDimensions(
+            viewportWidth,
+            viewportHeight,
+            CAMERA.maxRoll
+        );
+
+    const W=dimensions.width;
+    const H=dimensions.height;
+
+    if(canvas.width!==W)
+        canvas.width=W;
+
+    if(canvas.height!==H)
+        canvas.height=H;
+
+    renderer.viewportWidth=viewportWidth;
+
+    canvas.style.width=
+        (100*W/viewportWidth)+"vw";
+
+    canvas.style.height=
+        (100*H/viewportHeight)+"vh";
 }
 
 resize();
@@ -143,7 +189,27 @@ function render() {
 
         visible.push({obj, projection});
 
+        const elevation=objectHeight(obj);
+
+        const objectTop=
+            renderer.horizon -
+            projection.scale*(
+                elevation -
+                renderer.geometry.eyeHeight
+            );
+
+        const objectBottom=
+            renderer.horizon +
+            projection.scale*
+                renderer.geometry.eyeHeight;
+
+        const verticallyAligned=
+            H/2>=objectTop &&
+            H/2<=objectBottom;
+
+
         if (
+            verticallyAligned &&
             projection.distance < 2.5 &&
             Math.abs(projection.angle) < 0.35 &&
             projection.distance < best
@@ -187,7 +253,7 @@ function render() {
 
         const y=Math.max(
             28,
-            H/2 -
+            renderer.horizon -
             p.scale*(
                 elevation -
                 renderer.geometry.eyeHeight
@@ -261,7 +327,7 @@ function render() {
                   " connections"
                 : "Enter — "+target.label
         )
-        : "WASD / arrows · Q/E strafe · Enter inspect · M map · / search";
+        : "WASD move · JKL; look · Q/E tilt · R/F height · Z reset";
 }
 
 async function inspect(obj) {
@@ -273,7 +339,7 @@ async function inspect(obj) {
         if (document.pointerLockElement)
             document.exitPointerLock();
 
-        keys.clear();
+        keys.clear(); stopCamera(player);
 
         browseShelf(obj,manuscripts,inspect);
         return;
@@ -295,7 +361,7 @@ async function inspect(obj) {
     if (document.pointerLockElement)
         document.exitPointerLock();
 
-    keys.clear();
+    keys.clear(); stopCamera(player);
 
     $("title").textContent=entry.title;
     $("content").textContent="Loading manuscript…";
@@ -394,7 +460,7 @@ window.addEventListener("keydown",e=>{
                 document.exitPointerLock();
         }
 
-        keys.clear();
+        keys.clear(); stopCamera(player);
         return;
     }
 
@@ -410,6 +476,22 @@ window.addEventListener("keydown",e=>{
     ].includes(key)) e.preventDefault();
 
     keys.add(key);
+
+    if (!e.repeat && key==="c") {
+        const profile=cycleCameraProfile(player);
+
+        const notice=document.getElementById(
+            "camera-profile"
+        );
+
+        if(notice)
+            notice.textContent=profile.name;
+    }
+
+
+    if (!e.repeat && key==="z")
+        resetCamera(player);
+
 
     if (!e.repeat && key === "m") {
         mapMode = !mapMode;
@@ -438,15 +520,22 @@ canvas.addEventListener("click",()=>{
 });
 
 document.addEventListener("mousemove",e=>{
-    if (document.pointerLockElement===canvas)
+    if (document.pointerLockElement===canvas) {
         player.angle+=e.movementX*0.0025;
+
+        player.pitch=clamp(
+            player.pitch-e.movementY*0.0025,
+            -CAMERA.maxPitch,
+            CAMERA.maxPitch
+        );
+    }
 });
 
 $("close").onclick=()=>$("reader").close();
 
 $("reader").addEventListener("close",()=>{
     generation++;
-    keys.clear();
+    keys.clear(); stopCamera(player);
 });
 
 $("home").onclick=()=>{
@@ -467,7 +556,7 @@ $("list").onclick=()=>{
     if (document.pointerLockElement)
         document.exitPointerLock();
 
-    keys.clear();
+    keys.clear(); stopCamera(player);
 
     $("title").textContent=room.title;
     $("content").textContent="";
@@ -604,44 +693,26 @@ function loop(now) {
     last=now;
 
     if (!$("reader").open && !terminal.active && !discovery.active) {
-        const speed=(keys.has("shift") ? 5 : 3)*dt;
-        const turn=1.8*dt;
-
-        if (keys.has("a") || keys.has("arrowleft"))
-            player.angle-=turn;
-
-        if (keys.has("d") || keys.has("arrowright"))
-            player.angle+=turn;
-
-        let forward=0;
-
-        if (keys.has("w") || keys.has("arrowup"))
-            forward+=speed;
-
-        if (keys.has("s") || keys.has("arrowdown"))
-            forward-=speed;
-
-        let lateral=0;
-
-        if (keys.has("q")) lateral-=speed;
-        if (keys.has("e")) lateral+=speed;
-
-        if (forward && lateral) {
-            forward *= Math.SQRT1_2;
-            lateral *= Math.SQRT1_2;
-        }
-
-        move(
-            Math.cos(player.angle)*forward
-                - Math.sin(player.angle)*lateral,
-
-            Math.sin(player.angle)*forward
-                + Math.cos(player.angle)*lateral
+        updateCamera(
+            player,
+            keys,
+            dt,
+            move,
+            atmosphere || {}
         );
     }
 
-    if (!terminal.active)
+    if (!terminal.active) {
+        configureRenderSurface();
         render();
+
+        const roll=mapMode ? 0 : player.roll;
+
+        canvas.style.transform=
+            `translate(-50%,-50%) rotate(${-roll}rad)`;
+    } else {
+        canvas.style.transform="translate(-50%,-50%)";
+    }
 
     if (mapMode && !terminal.active) {
         renderAutomap(

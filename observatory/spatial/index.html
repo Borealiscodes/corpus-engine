@@ -76,14 +76,34 @@ dialog::backdrop { background: #000b; }
     text-align: left;
     margin: 6px 0;
 }
+#viewport {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    background: #080b09;
+}
+
+#screen {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: 50% 50%;
+    transform: translate(-50%,-50%);
+    max-width: none;
+    max-height: none;
+}
+
 </style>
 <link rel="stylesheet" href="js/terminal.css">
 <link rel="stylesheet" href="js/discovery.css">
 <link rel="stylesheet" href="js/shelf-reader.css">
+<link rel="stylesheet" href="camera.css">
 </head>
 <body>
 
-<canvas id="screen"></canvas>
+<div id="viewport">
+    <canvas id="screen"></canvas>
+</div>
 
 <div id="hud">
     <div id="room">Loading archive…</div>
@@ -102,7 +122,7 @@ dialog::backdrop { background: #000b; }
 </div>
 
 <div id="hint">
-WASD / arrows: move and turn · Enter: inspect · Backspace: return
+WASD move · JKL; / arrows look · Q/E tilt · R/F height · Z reset
 </div>
 
 <dialog id="reader">
@@ -113,5 +133,6 @@ WASD / arrows: move and turn · Enter: inspect · Backspace: return
 </dialog>
 
 <script type="module" src="engine.js"></script>
+<div id="camera-profile">Exploration</div>
 </body>
 </html>

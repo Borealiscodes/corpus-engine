@@ -40,6 +40,21 @@ export class Raycaster {
         };
     }
 
+    get focalLength() {
+        const width=
+            this.viewportWidth ||
+            this.canvas.width;
+
+        return width/(2*Math.tan(FOV/2));
+    }
+
+    get renderFOV() {
+        return 2*Math.atan(
+            this.canvas.width/
+            (2*this.focalLength)
+        );
+    }
+
     drawPlanes(player,atmosphere) {
         const ctx = this.ctx;
         const W = this.canvas.width;
@@ -50,9 +65,10 @@ export class Raycaster {
         this.floor.render(
             ctx,
             player,
-            FOV,
+            this.renderFOV,
             atmosphere,
-            geometry.eyeHeight
+            geometry.eyeHeight,
+            this.horizon
         );
 
         ctx.save();
@@ -63,25 +79,29 @@ export class Raycaster {
         this.ceiling.render(
             ctx,
             player,
-            FOV,
+            this.renderFOV,
             {
                 floor:
                     atmosphere.ceilingMaterial ||
                     "limestone"
             },
             geometry.ceilingHeight -
-                geometry.eyeHeight
+                geometry.eyeHeight,
+            H-this.horizon
         );
 
         ctx.restore();
 
-        // Subdue the ceiling illumination.
         ctx.fillStyle = "rgba(0,0,0,0.35)";
-        ctx.fillRect(0,0,W,H/2);
+
+        ctx.fillRect(
+            0,0,W,
+            Math.max(0,Math.min(H,this.horizon))
+        );
     }
 
     projectHeight(height,distance,focal) {
-        return this.canvas.height/2 -
+        return this.horizon -
             focal*(
                 height-this.geometry.eyeHeight
             )/distance;
@@ -315,7 +335,9 @@ export class Raycaster {
 
         this.geometry = {
             eyeHeight:
-                atmosphere.eyeHeight || EYE_HEIGHT,
+                player.eyeHeight ??
+                atmosphere.eyeHeight ??
+                EYE_HEIGHT,
 
             ceilingHeight:
                 atmosphere.ceilingHeight || 2.65
@@ -326,6 +348,14 @@ export class Raycaster {
 
         this.depth.fill(Infinity);
 
+        const cameraFocal =
+            this.focalLength;
+
+        this.horizon =
+            H/2 +
+            Math.tan(player.pitch || 0)*
+            cameraFocal;
+
         ctx.imageSmoothingEnabled = false;
 
         ctx.fillStyle = "#171c17";
@@ -333,7 +363,7 @@ export class Raycaster {
 
         this.drawPlanes(player,atmosphere);
 
-        const focal = W/(2*Math.tan(FOV/2));
+        const focal = this.focalLength;
 
         for (let x=0; x<W; x++) {
             const offset = Math.atan(
@@ -432,8 +462,7 @@ export class Raycaster {
 
         if (forward <= 0) return null;
 
-        const focal = this.canvas.width /
-            (2*Math.tan(FOV/2));
+        const focal = this.focalLength;
 
         const x = this.canvas.width/2 +
             lateral*focal/forward;

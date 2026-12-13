@@ -110,14 +110,25 @@ export class FloorRenderer {
 
     render(
         ctx,player,fov,atmosphere={},
-        planeHeight=0.625
+        planeHeight=0.625,
+        horizon=ctx.canvas.height/2
     ) {
         const W=ctx.canvas.width;
         const H=ctx.canvas.height;
 
+        const top=Math.max(
+            0,Math.min(H,Math.floor(horizon))
+        );
+
+        const visibleHeight=H-top;
+
+        if(visibleHeight<=0) return;
+
         const width=Math.min(480,W);
+        const ratio=width/W;
+
         const height=Math.max(
-            1,Math.round(width*H/W/2)
+            1,Math.ceil(visibleHeight*ratio)
         );
 
         if(
@@ -134,6 +145,7 @@ export class FloorRenderer {
         }
 
         const pixels=this.image.data;
+
         const texture=this.texture(
             atmosphere.floor || "limestone"
         );
@@ -146,11 +158,14 @@ export class FloorRenderer {
         const rightX=-directionY*plane;
         const rightY=directionX*plane;
 
-        const focal=width/(2*plane);
-        const eyeHeight=planeHeight;
+        const focal=W/(2*plane);
 
         for(let y=0;y<height;y++) {
-            const distance=eyeHeight*focal/(y+0.5);
+            const screenY=top+
+                (y+0.5)*visibleHeight/height;
+
+            const distance=planeHeight*focal/
+                Math.max(0.5,screenY-horizon);
 
             const stepX=2*distance*rightX/width;
             const stepY=2*distance*rightY/width;
@@ -189,7 +204,7 @@ export class FloorRenderer {
 
         ctx.drawImage(
             this.canvas,
-            0,H/2,W,H/2
+            0,top,W,visibleHeight
         );
     }
 }
