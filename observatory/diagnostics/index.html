@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Observatory Diagnostics</title>
+<style>
+:root { color-scheme: dark; }
+body {
+    background: #101412;
+    color: #c7d8ce;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    font: 15px/1.6 monospace;
+}
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    font: inherit;
+}
+button {
+    padding: 8px;
+    font: inherit;
+    cursor: pointer;
+}
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+article {
+    border-top: 1px solid #35443a;
+    padding: 15px 0;
+}
+a { color: #b3d7be; }
+</style>
+</head>
+<body>
+
+<a href="../">Research Observatory</a>
+
+<h1>Corpus Diagnostics</h1>
+
+<pre id="status">Initializing...</pre>
+
+<input id="query"
+       placeholder="Search manuscripts">
+
+<div id="results"></div>
+
+<h2>Selected manuscript</h2>
+<pre id="record"></pre>
+
+<h2>Related manuscripts</h2>
+<div id="related"></div>
+
+<script type="module">
+import {corpus} from "../shared/js/corpus.js";
+
+const $ = id => document.getElementById(id);
+
+let generation = 0;
+
+function element(tag, text) {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    return el;
+}
+
+async function inspect(id) {
+    const request = ++generation;
+
+    $("record").textContent = "Loading...";
+    $("related").replaceChildren();
+
+    try {
+        const record = await corpus.getRecord(id);
+
+        if (request !== generation) return;
+
+        $("record").textContent =
+            JSON.stringify(record, null, 2);
+
+        for (const result of corpus.related(id)) {
+            const article = document.createElement("article");
+
+            const button = element(
+                "button",
+                result.manuscript.title
+            );
+
+            button.onclick = () => inspect(result.id);
+
+            article.append(
+                button,
+                element(
+                    "p",
+                    `Association score: ${result.score.toFixed(3)}`
+                ),
+                element(
+                    "pre",
+                    result.evidence.map(
+                        e => `${e.field}: ${e.label}`
+                    ).join("\n")
+                )
+            );
+
+            $("related").append(article);
+        }
+    } catch (error) {
+        if (request === generation)
+            $("record").textContent = error.message;
+    }
+}
+
+function search() {
+    const results = corpus.search($("query").value);
+
+    $("results").replaceChildren(
+        element("p", `${results.length} matches`)
+    );
+
+    for (const entry of results.slice(0, 20)) {
+        const article = document.createElement("article");
+
+        const button = element("button", entry.title);
+        button.onclick = () => inspect(entry.id);
+
+        article.append(
+            button,
+            element("p", entry.date || "Undated")
+        );
+
+        $("results").append(article);
+    }
+}
+
+try {
+    await corpus.initialize();
+
+    const world = await corpus.getWorld();
+
+    $("status").textContent = JSON.stringify({
+        ...corpus.manifest,
+        indexed_manuscripts: corpus.byId.size,
+        indexed_collections: corpus.collections.size,
+        loaded_rooms: Object.keys(world.rooms).length
+    }, null, 2);
+
+    $("query").addEventListener("input", search);
+    search();
+} catch (error) {
+    $("status").textContent = error.stack || error.message;
+}
+</script>
+</body>
+</html>
