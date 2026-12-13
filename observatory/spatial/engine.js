@@ -1,3 +1,4 @@
+import {buildVestibule} from "./js/vestibules.js";
 import {overscanDimensions} from "./js/overscan.js";
 import {cycleCameraProfile, cameraProfile, stopCamera} from "./js/camera.js";
 import {initialiseCamera, resetCamera, updateCamera, CAMERA, clamp} from "./js/camera.js";
@@ -40,6 +41,7 @@ let size;
 let target = null;
 let mapMode = false;
 let generation = 0;
+let vestibule = null;
 
 const FOV = Math.PI/3;
 
@@ -96,13 +98,20 @@ resize();
 window.addEventListener("resize",resize);
 
 
-function enterRoom(id, remember=true) {
+function enterRoom(
+    id,
+    remember=true,
+    arrivalFrom=null
+) {
     if (!rooms[id]) return;
 
     if (room && remember)
         history.push(room.id);
 
-    const previousRoom = room?.id || null;
+    const previousRoom =
+        arrivalFrom ?? room?.id ?? null;
+
+    vestibule = null;
 
     room = rooms[id];
 
@@ -132,6 +141,101 @@ function enterRoom(id, remember=true) {
         room.doors.length + " connections";
 
     target = null;
+}
+
+
+function enterVestibule(destination) {
+    if(vestibule || !room)
+        return;
+
+    if(!rooms[destination])
+        return;
+
+    const origin=room.id;
+
+    if(origin===destination)
+        return;
+
+    const architecture=
+        buildVestibule(origin,destination);
+
+    vestibule={
+        ...architecture,
+        origin,
+        destination
+    };
+
+    grid=architecture.grid;
+    atmosphere=architecture.style;
+
+    objects=architecture.objects.map(
+        object=>({
+            ...object,
+            label:rooms[object.id].title,
+            destination:rooms[object.id].title,
+            manuscripts:
+                rooms[object.id].display_manuscripts
+                    ?.length ?? 0,
+            connections:
+                rooms[object.id].doors?.length ?? 0
+        })
+    );
+
+    size=architecture.width;
+
+    Object.assign(
+        player,
+        architecture.arrivals[origin]
+    );
+
+    keys.clear();
+    stopCamera(player);
+
+    $("room").textContent=
+        "Connecting Vestibule";
+
+    $("status").textContent=
+        rooms[origin].title +
+        " ↔ " +
+        rooms[destination].title;
+
+    target=null;
+}
+
+
+function leaveVestibule(destination) {
+    if(!vestibule)
+        return;
+
+    const passage=vestibule;
+
+    if(!passage.endpoints.includes(destination))
+        return;
+
+    const returning=
+        destination===passage.origin;
+
+    const arrivalFrom=returning
+        ? passage.destination
+        : passage.origin;
+
+    keys.clear();
+    stopCamera(player);
+
+    enterRoom(
+        destination,
+        !returning,
+        arrivalFrom
+    );
+}
+
+
+function activateDoor(destination) {
+    if(vestibule) {
+        leaveVestibule(destination);
+    } else {
+        enterVestibule(destination);
+    }
 }
 
 
@@ -349,7 +453,7 @@ async function inspect(obj) {
         session.read(obj.id);
 
     if (obj.type==="door") {
-        enterRoom(obj.id);
+        activateDoor(obj.id);
         return;
     }
 
@@ -422,6 +526,11 @@ async function inspect(obj) {
 }
 
 function back() {
+    if (vestibule) {
+        leaveVestibule(vestibule.origin);
+        return;
+    }
+
     if (history.length)
         enterRoom(history.pop(),false);
     else if (room.parent)
@@ -593,6 +702,9 @@ const session = new ArchiveSession(
 let lastSessionSave = 0;
 
 function saveExploration() {
+    if (vestibule)
+        return;
+
     if (!room) return;
 
     session.visit(room.id,player);
