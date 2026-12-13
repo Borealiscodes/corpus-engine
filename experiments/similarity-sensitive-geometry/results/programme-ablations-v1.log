@@ -1,0 +1,177 @@
+Original tokenizer verified.
+[ 1/60] adamski-contactee              variants=   56 failures=  0
+[ 2/60] alcubierre                     variants=  112 failures=  0
+[ 3/60] bearden-scalar                 variants=  168 failures=  0
+[ 4/60] bedini-motor                   variants=  224 failures=  0
+[ 5/60] biefeld-brown                  variants=  269 failures=  0
+[ 6/60] bob-lazar-element115           variants=  314 failures=  0
+[ 7/60] callahan-paramagnetism         variants=  370 failures=  0
+[ 8/60] chernetsky-generator           variants=  426 failures=  0
+[ 9/60] cold-fusion-antigravity        variants=  482 failures=  0
+[10/60] coral-castle                   variants=  538 failures=  0
+[11/60] dean-drive                     variants=  594 failures=  0
+[12/60] depalma-n-machine              variants=  650 failures=  0
+[13/60] depalma-spinning-ball          variants=  695 failures=  0
+[14/60] die-glocke                     variants=  751 failures=  0
+[15/60] emdrive                        variants=  796 failures=  0
+[16/60] grasp-program                  variants=  852 failures=  0
+[17/60] grebennikov-cavity             variants=  908 failures=  0
+[18/60] hamel-spinning-wheel           variants=  964 failures=  0
+[19/60] heins-perepiteia               variants= 1020 failures=  0
+[20/60] hendershot-generator           variants= 1076 failures=  0
+[21/60] hutchison-effect               variants= 1121 failures=  0
+[22/60] hydrino-blacklight             variants= 1177 failures=  0
+[23/60] joe-newman-machine             variants= 1233 failures=  0
+[24/60] kanarev-electrolysis           variants= 1289 failures=  0
+[25/60] kecksburg-incident             variants= 1345 failures=  0
+[26/60] kozyrev-mirrors                variants= 1401 failures=  0
+[27/60] lifters                        variants= 1457 failures=  0
+[28/60] lightweight-body-engineering-critique variants= 1491 failures=  0
+[29/60] mach-effect-thruster           variants= 1536 failures=  0
+[30/60] marinov-motor                  variants= 1592 failures=  0
+[31/60] mitogenetic-radiation          variants= 1648 failures=  0
+[32/60] moray-radiant-energy           variants= 1704 failures=  0
+[33/60] n-rays-blondlot                variants= 1760 failures=  0
+[34/60] nassikas-thruster              variants= 1816 failures=  0
+[35/60] otis-carr-otcx1                variants= 1872 failures=  0
+[36/60] pais-patents                   variants= 1928 failures=  0
+[37/60] papp-engine                    variants= 1984 failures=  0
+[38/60] patent-antigravity             variants= 2029 failures=  0
+[39/60] perendev-motor                 variants= 2085 failures=  0
+[40/60] philadelphia-experiment        variants= 2141 failures=  0
+[41/60] podkletnov                     variants= 2186 failures=  0
+[42/60] reich-cloudbuster              variants= 2242 failures=  0
+[43/60] reich-orgone                   variants= 2298 failures=  0
+[44/60] rife-machine                   variants= 2354 failures=  0
+[45/60] rodin-coil                     variants= 2410 failures=  0
+[46/60] rossi-ecat                     variants= 2466 failures=  0
+[47/60] schauberger-vortex             variants= 2511 failures=  0
+[48/60] searl-effect                   variants= 2567 failures=  0
+[49/60] shipov-vacuum                  variants= 2623 failures=  0
+[50/60] stanley-meyer                  variants= 2679 failures=  0
+[51/60] steorn-orbo                    variants= 2735 failures=  0
+[52/60] tesla-suppression              variants= 2791 failures=  0
+[53/60] tesla-teleforce                variants= 2847 failures=  0
+[54/60] tewari-generator               variants= 2903 failures=  0
+[55/60] torsion-fields                 variants= 2959 failures=  0
+[56/60] ufo-reverse-engineering        variants= 3015 failures=  0
+[57/60] walking-through-walls          variants= 3071 failures=  0
+[58/60] wilbert-smith-project-magnet   variants= 3127 failures=  0
+[59/60] yildiz-motor                   variants= 3183 failures=  0
+[60/60] zero-point-energy              variants= 3239 failures=  0
+
+=== Construction summary ===
+{
+  "experiment": "programme-ablations-v1",
+  "population": 60,
+  "expected_variants": 3239,
+  "constructed_variants": 3239,
+  "unique_texts": 3239,
+  "deduplicated_variants": 0,
+  "matching_failures": 0,
+  "embedding_calls": 0,
+  "seeds": [
+    42,
+    137,
+    271,
+    577,
+    997
+  ],
+  "maximum_matching_attempts": 128,
+  "counts": [
+    {
+      "condition": "S0",
+      "family": "baseline",
+      "variants": 60
+    },
+    {
+      "condition": "S1",
+      "family": "contiguous",
+      "variants": 300
+    },
+    {
+      "condition": "S1",
+      "family": "distributed",
+      "variants": 300
+    },
+    {
+      "condition": "S1",
+      "family": "targeted",
+      "variants": 60
+    },
+    {
+      "condition": "S2",
+      "family": "contiguous",
+      "variants": 300
+    },
+    {
+      "condition": "S2",
+      "family": "distributed",
+      "variants": 300
+    },
+    {
+      "condition": "S2",
+      "family": "targeted",
+      "variants": 60
+    },
+    {
+      "condition": "S3",
+      "family": "contiguous",
+      "variants": 300
+    },
+    {
+      "condition": "S3",
+      "family": "distributed",
+      "variants": 300
+    },
+    {
+      "condition": "S3",
+      "family": "targeted",
+      "variants": 60
+    },
+    {
+      "condition": "S5",
+      "family": "contiguous",
+      "variants": 280
+    },
+    {
+      "condition": "S5",
+      "family": "distributed",
+      "variants": 280
+    },
+    {
+      "condition": "S5",
+      "family": "targeted",
+      "variants": 56
+    },
+    {
+      "condition": "T1",
+      "family": "contiguous",
+      "variants": 265
+    },
+    {
+      "condition": "T1",
+      "family": "distributed",
+      "variants": 265
+    },
+    {
+      "condition": "T1",
+      "family": "targeted",
+      "variants": 53
+    }
+  ],
+  "token_matching": {
+    "exact_matches": 2328,
+    "median_error": 0.0,
+    "maximum_error": 2,
+    "mean_error": 0.19792387543252596
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+    "experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+    "experiments/similarity-sensitive-geometry/scripts/freeze_programme_ablations.py": "324950e92fd4589448a2397997e7bd797941b8b4a1a4874fba9075f254616d7c"
+  },
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "registry_sha256": "b72cee6a08340f32453bddf82ebd06b54673ab9034f7bb98584e4e76d26506b2",
+  "elapsed_seconds": 65.99861581699224
+}

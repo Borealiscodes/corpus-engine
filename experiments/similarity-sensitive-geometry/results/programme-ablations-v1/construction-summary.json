@@ -1,0 +1,114 @@
+{
+  "experiment": "programme-ablations-v1",
+  "population": 60,
+  "expected_variants": 3239,
+  "constructed_variants": 3239,
+  "unique_texts": 3239,
+  "deduplicated_variants": 0,
+  "matching_failures": 0,
+  "embedding_calls": 0,
+  "seeds": [
+    42,
+    137,
+    271,
+    577,
+    997
+  ],
+  "maximum_matching_attempts": 128,
+  "counts": [
+    {
+      "condition": "S0",
+      "family": "baseline",
+      "variants": 60
+    },
+    {
+      "condition": "S1",
+      "family": "contiguous",
+      "variants": 300
+    },
+    {
+      "condition": "S1",
+      "family": "distributed",
+      "variants": 300
+    },
+    {
+      "condition": "S1",
+      "family": "targeted",
+      "variants": 60
+    },
+    {
+      "condition": "S2",
+      "family": "contiguous",
+      "variants": 300
+    },
+    {
+      "condition": "S2",
+      "family": "distributed",
+      "variants": 300
+    },
+    {
+      "condition": "S2",
+      "family": "targeted",
+      "variants": 60
+    },
+    {
+      "condition": "S3",
+      "family": "contiguous",
+      "variants": 300
+    },
+    {
+      "condition": "S3",
+      "family": "distributed",
+      "variants": 300
+    },
+    {
+      "condition": "S3",
+      "family": "targeted",
+      "variants": 60
+    },
+    {
+      "condition": "S5",
+      "family": "contiguous",
+      "variants": 280
+    },
+    {
+      "condition": "S5",
+      "family": "distributed",
+      "variants": 280
+    },
+    {
+      "condition": "S5",
+      "family": "targeted",
+      "variants": 56
+    },
+    {
+      "condition": "T1",
+      "family": "contiguous",
+      "variants": 265
+    },
+    {
+      "condition": "T1",
+      "family": "distributed",
+      "variants": 265
+    },
+    {
+      "condition": "T1",
+      "family": "targeted",
+      "variants": 53
+    }
+  ],
+  "token_matching": {
+    "exact_matches": 2328,
+    "median_error": 0.0,
+    "maximum_error": 2,
+    "mean_error": 0.19792387543252596
+  },
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-text-components-v1/text-components.json": "386afd772fdfd1ac8ea3f8b6fbfccee18ca1a6ac45894d8b8d7c93cfa01ed186",
+    "experiments/comprehensive-topic-geometry/embeddings/comprehensive-fulltext-geometry-v1/a57dfb4a3a984491/run-manifest.json": "138a2bfcfa2406f8ed5fa043597f34d6431eda0e3aff14fa32395c4a6c8a5074",
+    "experiments/similarity-sensitive-geometry/scripts/freeze_programme_ablations.py": "324950e92fd4589448a2397997e7bd797941b8b4a1a4874fba9075f254616d7c"
+  },
+  "tokenizer_sha256": "970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+  "registry_sha256": "b72cee6a08340f32453bddf82ebd06b54673ab9034f7bb98584e4e76d26506b2",
+  "elapsed_seconds": 65.99861581699224
+}
