@@ -7,3 +7,15 @@
 /results/programme-factorial-v1/texts/
 /results/programme-factorial-v1/embeddings/
 /results/programme-factorial-v1/embedding-cache/
+
+# Programme experiments: generated inference artifacts
+/results/programme-*/embedding-cache/
+/results/programme-*/embeddings/
+/results/programme-*/registry/
+/results/programme-*/texts/
+
+# Resumable optimization state
+/results/programme-*/checkpoint.json
+
+# Generated numerical matrices
+/results/**/*.npz

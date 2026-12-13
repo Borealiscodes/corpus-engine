@@ -1,0 +1,90 @@
+
+=== R1-original ===
+IT|O pairwise_mean          phi_I=-0.01437665 phi_T=-0.01906598 width=0.00422397 signs=negative/negative
+IT|O relational_rank        phi_I=+0.10918207 phi_T=+0.03995469 width=0.07320202 signs=positive/positive
+IT|O nearest_preservation   phi_I=+0.31132075 phi_T=+0.12264151 width=0.28301887 signs=positive/order_dependent_sign
+IO|T pairwise_mean          phi_I=+0.01180357 phi_O=+0.03072697 width=0.04813647 signs=order_dependent_sign/positive
+IO|T relational_rank        phi_I=+0.23595939 phi_O=+0.27528947 width=0.18035263 signs=positive/positive
+IO|T nearest_preservation   phi_I=+0.37735849 phi_O=+0.43396226 width=0.15094340 signs=positive/positive
+TO|I pairwise_mean          phi_T=-0.02806332 phi_O=-0.00445059 width=0.02221866 signs=negative/order_dependent_sign
+TO|I relational_rank        phi_T=+0.11027804 phi_O=+0.21883549 width=0.06744467 signs=positive/positive
+TO|I nearest_preservation   phi_T=+0.14150943 phi_O=+0.38679245 width=0.24528302 signs=positive/positive
+
+=== R2-centred ===
+IT|O pairwise_mean          phi_I=-0.01045293 phi_T=-0.02572579 width=0.00123430 signs=negative/negative
+IT|O relational_rank        phi_I=+0.07782842 phi_T=+0.03100985 width=0.04577234 signs=positive/positive
+IT|O nearest_preservation   phi_I=+0.25471698 phi_T=+0.12264151 width=0.35849057 signs=positive/order_dependent_sign
+IO|T pairwise_mean          phi_I=+0.06264104 phi_O=+0.07377760 width=0.14495365 signs=order_dependent_sign/positive
+IO|T relational_rank        phi_I=+0.24672427 phi_O=+0.28755123 width=0.29201935 signs=positive/positive
+IO|T nearest_preservation   phi_I=+0.40566038 phi_O=+0.40566038 width=0.05660377 signs=positive/positive
+TO|I pairwise_mean          phi_T=-0.04336491 phi_O=-0.01695549 width=0.03651253 signs=negative/order_dependent_sign
+TO|I relational_rank        phi_T=+0.07990150 phi_O=+0.16754704 width=0.05201097 signs=positive/positive
+TO|I nearest_preservation   phi_T=+0.16981132 phi_O=+0.30188679 width=0.26415094 signs=positive/positive
+
+=== R3-pca200 ===
+IT|O pairwise_mean          phi_I=-0.01039452 phi_T=-0.02671712 width=0.00112831 signs=negative/negative
+IT|O relational_rank        phi_I=+0.07636351 phi_T=+0.03122261 width=0.04394725 signs=positive/positive
+IT|O nearest_preservation   phi_I=+0.21698113 phi_T=+0.17924528 width=0.39622642 signs=positive/order_dependent_sign
+IO|T pairwise_mean          phi_I=+0.06353178 phi_O=+0.07582927 width=0.14672430 signs=order_dependent_sign/positive
+IO|T relational_rank        phi_I=+0.24572705 phi_O=+0.29180626 width=0.29477984 signs=positive/positive
+IO|T nearest_preservation   phi_I=+0.38679245 phi_O=+0.46226415 width=0.05660377 signs=positive/positive
+TO|I pairwise_mean          phi_T=-0.04465739 phi_O=-0.01603730 width=0.03700884 signs=negative/order_dependent_sign
+TO|I relational_rank        phi_T=+0.07691552 phi_O=+0.16813562 width=0.04743857 signs=positive/positive
+TO|I nearest_preservation   phi_T=+0.20754717 phi_O=+0.32075472 width=0.33962264 signs=positive/positive
+
+=== Theoretical compression audit ===
+R1-original    T|I  compression= 16.8279% global=+0.14400037 local=+0.01886792
+R1-original    T|O  compression=  9.0615% global=+0.00335369 local=-0.01886792
+R1-original    T|IO compression=  7.8048% global=+0.07655570 local=+0.26415094
+R2-centred     T|I  compression= 10.7466% global=+0.10590699 local=+0.03773585
+R2-centred     T|O  compression=  4.7961% global=+0.00812368 local=-0.05660377
+R2-centred     T|IO compression=  4.6654% global=+0.05389602 local=+0.30188679
+R3-pca200      T|I  compression= 12.2814% global=+0.10063481 local=+0.03773585
+R3-pca200      T|O  compression=  5.5596% global=+0.00924898 local=-0.01886792
+R3-pca200      T|IO compression=  5.4514% global=+0.05319624 local=+0.37735849
+
+=== Interaction signature consistency ===
+IO|T centroid_concentration {'positive': 3}
+IO|T mean_displacement      {'positive': 3}
+IO|T nearest_mean           {'negative': 3}
+IO|T nearest_median         {'negative': 3}
+IO|T nearest_preservation   {'positive': 3}
+IO|T pairwise_mean          {'negative': 3}
+IO|T pairwise_std           {'negative': 3}
+IO|T relational_rank        {'negative': 3}
+IT|O centroid_concentration {'negative': 3}
+IT|O mean_displacement      {'negative': 3}
+IT|O nearest_mean           {'positive': 3}
+IT|O nearest_median         {'positive': 3}
+IT|O nearest_preservation   {'positive': 3}
+IT|O pairwise_mean          {'positive': 3}
+IT|O pairwise_std           {'positive': 1, 'negative': 2}
+IT|O relational_rank        {'positive': 3}
+TO|I centroid_concentration {'negative': 3}
+TO|I mean_displacement      {'positive': 3}
+TO|I nearest_mean           {'positive': 3}
+TO|I nearest_median         {'positive': 3}
+TO|I nearest_preservation   {'positive': 3}
+TO|I pairwise_mean          {'positive': 3}
+TO|I pairwise_std           {'positive': 3}
+TO|I relational_rank        {'negative': 3}
+
+=== Attribution classifications ===
+pairwise_mean {'negative': 9, 'order_dependent_sign': 6, 'positive': 3}
+pairwise_std {'negative': 8, 'order_dependent_sign': 5, 'positive': 5}
+nearest_mean {'negative': 12, 'order_dependent_sign': 6}
+nearest_median {'negative': 12, 'order_dependent_sign': 6}
+centroid_concentration {'positive': 9, 'order_dependent_sign': 6, 'negative': 3}
+mean_displacement {'negative': 18}
+relational_rank {'positive': 18}
+nearest_preservation {'positive': 15, 'order_dependent_sign': 3}
+
+=== Final audit ===
+Factorial records: 72
+Conditional allocations: 144
+Consistent interaction signatures: 23 / 24
+Maximum efficiency error: 1.1102230246251565e-16
+Maximum interaction error: 2.7755575615628914e-17
+Nonterminal global recovery: 6 / 6
+Nonterminal local recovery: 3 / 6
+Saved: experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/conditional-attribution-audit.json

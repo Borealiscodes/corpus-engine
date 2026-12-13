@@ -1,0 +1,132 @@
+
+=== R1-original ===
+Set  Mean pair   Pair std    NN median   Concentration  Displacement  Rank rho   NN agreement
+I   0.23278391 0.04890186 0.13695065 0.77160824 0.04732539   0.670886 0.471698
+T   0.15773945 0.02836781 0.09936543 0.84523677 0.12137603   0.488751 0.188679
+O   0.23371262 0.04507377 0.14218078 0.77069705 0.02354928   0.850863 0.566038
+IT  0.19361125 0.03984938 0.11782818 0.81004179 0.03012959   0.814887 0.490566
+IO  0.21722398 0.04341829 0.12363511 0.78687458 0.00870316   0.923444 0.735849
+TO  0.21253466 0.04131552 0.12521972 0.79147543 0.01785580   0.854217 0.547170
+ITO 0.20026999 0.04001051 0.11449996 0.80350869 0.00000000   1.000000 1.000000
+
+=== Conditional component effects ===
+I|T   delta_pair=+0.03587181  delta_rank=+0.32613570  delta_NN=+0.30188679
+I|O   delta_pair=-0.01648864  delta_rank=+0.07258106  delta_NN=+0.16981132
+I|TO  delta_pair=-0.01226467  delta_rank=+0.14578308  delta_NN=+0.45283019
+T|I   delta_pair=-0.03917265  delta_rank=+0.14400037  delta_NN=+0.01886792
+T|O   delta_pair=-0.02117796  delta_rank=+0.00335369  delta_NN=-0.01886792
+T|IO  delta_pair=-0.01695400  delta_rank=+0.07655570  delta_NN=+0.26415094
+O|I   delta_pair=-0.01555992  delta_rank=+0.25255783  delta_NN=+0.26415094
+O|T   delta_pair=+0.05479521  delta_rank=+0.36546578  delta_NN=+0.35849057
+O|IT  delta_pair=+0.00665874  delta_rank=+0.18511316  delta_NN=+0.50943396
+
+=== Conditional factorial interactions ===
+IT|O  J_pair=+0.00422397  J_rank=+0.07320202  J_NN=+0.28301887
+IO|T  J_pair=-0.04813647  J_rank=-0.18035263  J_NN=+0.15094340
+TO|I  J_pair=+0.02221866  J_rank=-0.06744467  J_NN=+0.24528302
+
+=== R2-centred ===
+Set  Mean pair   Pair std    NN median   Concentration  Displacement  Rank rho   NN agreement
+I   0.57340352 0.10779642 0.35074993 0.43741541 0.11953021   0.752551 0.528302
+T   0.37666448 0.06831179 0.24400179 0.63044239 0.29925890   0.465724 0.188679
+O   0.54926185 0.10312805 0.35548780 0.46110158 0.05690317   0.891162 0.622642
+IT  0.51178234 0.09628123 0.30884097 0.49787393 0.07868309   0.858458 0.566038
+IO  0.53819177 0.10314822 0.30659548 0.47196280 0.02161112   0.946104 0.698113
+TO  0.52291891 0.09946081 0.31111322 0.48694749 0.04485750   0.899285 0.566038
+ITO 0.51308312 0.09947975 0.28912205 0.49659769 0.00000000   1.000000 1.000000
+
+=== Conditional component effects ===
+I|T   delta_pair=+0.13511786  delta_rank=+0.39273395  delta_NN=+0.37735849
+I|O   delta_pair=-0.01107008  delta_rank=+0.05494226  delta_NN=+0.07547170
+I|TO  delta_pair=-0.00983579  delta_rank=+0.10071459  delta_NN=+0.43396226
+T|I   delta_pair=-0.06162118  delta_rank=+0.10590699  delta_NN=+0.03773585
+T|O   delta_pair=-0.02634294  delta_rank=+0.00812368  delta_NN=-0.05660377
+T|IO  delta_pair=-0.02510864  delta_rank=+0.05389602  delta_NN=+0.30188679
+O|I   delta_pair=-0.03521176  delta_rank=+0.19355252  delta_NN=+0.16981132
+O|T   delta_pair=+0.14625443  delta_rank=+0.43356091  delta_NN=+0.37735849
+O|IT  delta_pair=+0.00130078  delta_rank=+0.14154156  delta_NN=+0.43396226
+
+=== Conditional factorial interactions ===
+IT|O  J_pair=+0.00123430  J_rank=+0.04577234  J_NN=+0.35849057
+IO|T  J_pair=-0.14495365  J_rank=-0.29201935  J_NN=+0.05660377
+TO|I  J_pair=+0.03651253  J_rank=-0.05201097  J_NN=+0.26415094
+
+=== R3-pca200 ===
+Set  Mean pair   Pair std    NN median   Concentration  Displacement  Rank rho   NN agreement
+I   0.51428866 0.11563870 0.27435212 0.49541490 0.10278286   0.754949 0.471698
+T   0.31423293 0.07154105 0.18074411 0.69169600 0.28154775   0.462467 0.150943
+O   0.49070562 0.10965080 0.28516511 0.51855298 0.04880574   0.892414 0.603774
+IT  0.45112685 0.10304920 0.23883637 0.55738497 0.06585490   0.855584 0.509434
+IO  0.47974694 0.10939097 0.24901606 0.52930489 0.01963285   0.946804 0.622642
+TO  0.46342434 0.10580564 0.24171686 0.54531951 0.03761245   0.901663 0.584906
+ITO 0.45359397 0.10503848 0.23041750 0.55496440 0.00000000   1.000000 1.000000
+
+=== Conditional component effects ===
+I|T   delta_pair=+0.13689393  delta_rank=+0.39311697  delta_NN=+0.35849057
+I|O   delta_pair=-0.01095868  delta_rank=+0.05438988  delta_NN=+0.01886792
+I|TO  delta_pair=-0.00983037  delta_rank=+0.09833713  delta_NN=+0.41509434
+T|I   delta_pair=-0.06316181  delta_rank=+0.10063481  delta_NN=+0.03773585
+T|O   delta_pair=-0.02728128  delta_rank=+0.00924898  delta_NN=-0.01886792
+T|IO  delta_pair=-0.02615297  delta_rank=+0.05319624  delta_NN=+0.37735849
+O|I   delta_pair=-0.03454172  delta_rank=+0.19185491  delta_NN=+0.15094340
+O|T   delta_pair=+0.14919142  delta_rank=+0.43919617  delta_NN=+0.43396226
+O|IT  delta_pair=+0.00246712  delta_rank=+0.14441634  delta_NN=+0.49056604
+
+=== Conditional factorial interactions ===
+IT|O  J_pair=+0.00112831  J_rank=+0.04394725  J_NN=+0.39622642
+IO|T  J_pair=-0.14672430  J_rank=-0.29477984  J_NN=+0.05660377
+TO|I  J_pair=+0.03700884  J_rank=-0.04743857  J_NN=+0.33962264
+
+=== Theoretical compression and recovery ===
+R1-original T|I compression= 0.03917265404246742 relational_recovery= 0.144000374731035
+R1-original T|O compression= 0.02117796292655516 relational_recovery= 0.0033536850046425037
+R1-original T|IO compression= 0.016953995951595302 relational_recovery= 0.07655570412124046
+R2-centred T|I compression= 0.06162117932328981 relational_recovery= 0.10590698754442374
+R2-centred T|O compression= 0.026342939873709836 relational_recovery= 0.00812368198859248
+R2-centred T|IO compression= 0.02510864469836449 relational_recovery= 0.05389601946163469
+R3-pca200 T|I compression= 0.06316180898942314 relational_recovery= 0.10063481006651886
+R3-pca200 T|O compression= 0.027281278419461208 relational_recovery= 0.009248984904911328
+R3-pca200 T|IO compression= 0.026152967128209803 relational_recovery= 0.053196237503577826
+
+=== Final summary ===
+{
+  "experiment": "programme-factorial-geometry-v1",
+  "population": 53,
+  "logical_representations": 371,
+  "embedding_calls": 0,
+  "optimization_solves": 0,
+  "preprocessing_refitted": false,
+  "training_population": 863,
+  "component_geometries": 21,
+  "cross_component_comparisons": 63,
+  "conditional_effects": 27,
+  "factorial_interactions": 9,
+  "individual_comparisons": 1113,
+  "maximum_reuse_discrepancy": 2.220446049250313e-16,
+  "inputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/factorial-manifest.json": "574f8982046d9228b86d9239bcf1b31488c91adbe44b737b004d65362e2b0c29",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/construction-summary.json": "91143bf74c8fd19fa4fa3e19a48353cf1c5343d9bb63de6a36587e86f717e6df",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/preprocessing.npz": "0c233fbf901d55dbf8947e52d85e1f3b53fd6ef41625ed018f7ce4e3c8b76e9f",
+    "experiments/similarity-sensitive-geometry/results/preceding-geometry-v1/summary.json": "1906de6387e7936cce08a105008b5f9f4b2a464180e9de0d26b8af87ec6fec7b",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/transformed-ablation-vectors.npz": "a01ce38b35961938b585add6c83145e64957f4eb5b1825fce60e8ba3f1b20ba4",
+    "experiments/similarity-sensitive-geometry/results/programme-ablation-geometry-v1/summary.json": "c13c5aeb74916840106ecfcb27d27d5ab16db658e4b6f1eb49eac716dbfebffa",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/audit.json": "e7413cce8946edbccf4fb1ca5aecd82d86772e3460eb01e01a044b17dba799e2",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-index.json": "cd61037c3fb2eeba56ff290060762835030f1997d87133b19d77249bbf055c62",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/full/manuscript-embeddings.npz": "322784224dbc1707e4071bef11aeac6d4b20e6bfa705d143b57645c08ef394e3",
+    "experiments/similarity-sensitive-geometry/results/programme-ablations-v1/embeddings/programme-ablations-fulltext-v1/8ee94eb2c8a4571c/run-manifest.json": "42fe4c12337d230da7d1cdb6af9d557b08144f80fca80886dec4c6c37e2c27ac",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/audit.json": "57b782325afe3881dcf007f33cf2a0fb75a5ea6171b50621af8d42ca8237b5f6",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-index.json": "270bc8c1628721b4d1a05679f509b4f2a170041071baab9650cfae12da36c3da",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/full/manuscript-embeddings.npz": "2495848aa6ed188ecfc3230ba8b4ff93a332f492f75a648bbf11ff581424a99f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-v1/embeddings/programme-factorial-fulltext-v1/395b36aa8f4e8b6b/run-manifest.json": "2ffba4e3519ad734faf05448d817ac8ab7e602c3e3512ad80ea9cd2761ed9b1f"
+  },
+  "outputs": {
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/component-geometries.json": "b7c3eda6818f446b6d7e41c64b462e4dbce32d9177493e9b9a771265ac3287b0",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/conditional-component-effects.json": "f1152203a59783bdf38b887cfbf8fa987e46b7d9e97a7dfd09f62b54418a8e54",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/cross-component-correspondence.json": "86fd8566cd52ced3d0e0c2eef416ed790bfeae8cb71ea2cf44305731a13c53a7",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/factorial-interactions.json": "13eb4c5415b9f96f64fe61e9a34776776b7067d1db0c0064bd320cd88ae00b33",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/individual-sufficiency.json": "2a4037904d3b041e09062bfec619688cd11209ecb07261dbab29639a0442497f",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/population-order.json": "a1bb1143871d1b198504c1aa17e10095349fb75b42d3b1063aa27d232d525cc4",
+    "experiments/similarity-sensitive-geometry/results/programme-factorial-geometry-v1/transformed-factorial-vectors.npz": "137af64d89a17372af849302ff4b238e0de194d5b65f85e691d099d27229b557"
+  },
+  "elapsed_seconds": 1.3316034659947036
+}
