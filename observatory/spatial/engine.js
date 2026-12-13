@@ -1,3 +1,4 @@
+import {browseShelf} from "./js/shelf-reader.js";
 import {Discovery} from "./js/discovery.js";
 import {ArchiveSession} from "./js/session.js";
 import {doorwayArrival} from "./js/arrival.js";
@@ -78,7 +79,9 @@ function enterRoom(id, remember=true) {
 
     $("status").textContent =
         architecture.style.name + " · " +
-        room.display_manuscripts.length + " readable manuscripts · " +
+        room.display_manuscripts.length + " manuscripts · " +
+        objects.filter(o=>o.type==="shelf").length +
+        " shelves · " +
         room.doors.length + " connections";
 
     target = null;
@@ -155,43 +158,85 @@ function render() {
     );
 
     for (const {obj, projection:p} of visible) {
-        const label = obj.label.length > 55
+        const door=obj.type==="door";
+        const selected=obj===target;
+
+        if (!door && p.distance>9 && !selected)
+            continue;
+
+        const label=obj.label.length>55
             ? obj.label.slice(0,52)+"..."
             : obj.label;
 
-        const y = Math.max(
-            24,
-            H/2-p.scale*0.65-8
+        const fontSize=Math.max(
+            10,Math.min(16,p.scale*0.12)
         );
 
-        const width = ctx.measureText(label).width+12;
+        ctx.font=door
+            ? `bold ${fontSize}px Georgia`
+            : `${fontSize}px Georgia`;
 
-        ctx.fillStyle = "#080c09e8";
-        ctx.fillRect(p.x-width/2,y-14,width,20);
+        const y=Math.max(
+            28,H/2-p.scale*0.65-8
+        );
 
-        ctx.strokeStyle = obj === target
-            ? "#e5d7a3"
-            : "#62796a";
+        const width=ctx.measureText(label).width+20;
+        const height=fontSize+12;
 
-        ctx.strokeRect(p.x-width/2,y-14,width,20);
+        ctx.fillStyle=door
+            ? "#14291fed"
+            : "#30261bed";
 
-        ctx.fillStyle = obj.type === "door"
-            ? "#b7d9c2"
-            : "#e1c795";
+        ctx.fillRect(
+            p.x-width/2,
+            y-height/2,
+            width,height
+        );
 
+        ctx.strokeStyle=selected
+            ? "#f3dfa2"
+            : door ? "#829f87" : "#a28a5e";
+
+        ctx.lineWidth=selected?2:1;
+
+        ctx.strokeRect(
+            p.x-width/2,
+            y-height/2,
+            width,height
+        );
+
+        ctx.fillStyle=door
+            ? "#d0e5d3"
+            : "#e5d4ad";
+
+        ctx.textBaseline="middle";
         ctx.fillText(label,p.x,y);
+        ctx.textBaseline="alphabetic";
+        ctx.lineWidth=1;
     }
 
     $("hint").textContent = target
         ? "Enter — "+target.label
-        : "WASD / arrows · Q/E strafe · Enter inspect · M map";
+        : "WASD / arrows · Q/E strafe · Enter inspect · M map · / search";
 }
 
 async function inspect(obj) {
+    if (!obj) return;
+
+    if (obj.type === "shelf") {
+        generation++;
+
+        if (document.pointerLockElement)
+            document.exitPointerLock();
+
+        keys.clear();
+
+        browseShelf(obj,manuscripts,inspect);
+        return;
+    }
+
     if (obj.type === "book")
         session.read(obj.id);
-
-    if (!obj) return;
 
     if (obj.type==="door") {
         enterRoom(obj.id);
@@ -211,6 +256,16 @@ async function inspect(obj) {
     $("title").textContent=entry.title;
     $("content").textContent="Loading manuscript…";
     $("directory").replaceChildren();
+
+    if (obj.shelf) {
+        const backButton=document.createElement("button");
+
+        backButton.textContent="Return to bookshelf";
+
+        backButton.onclick=()=>inspect(obj.shelf);
+
+        $("directory").append(backButton);
+    }
 
     if (!$("reader").open)
         $("reader").showModal();
@@ -378,7 +433,9 @@ $("list").onclick=()=>{
         const button=document.createElement("button");
 
         button.textContent=
-            (obj.type==="door" ? "Door: ":"Book: ")+obj.label;
+            (obj.type==="door" ? "Door: " :
+             obj.type==="shelf" ? "Shelf: " :
+             "Book: ")+obj.label;
 
         button.onclick=()=>{
             if (obj.type==="door") {
@@ -397,7 +454,7 @@ $("list").onclick=()=>{
 
 
 const session = new ArchiveSession(
-    world.version + ":architecture-v7"
+    world.version + ":architecture-v8"
 );
 
 let lastSessionSave = 0;
@@ -426,8 +483,10 @@ document.addEventListener(
 function focusBook(id) {
     const object=objects.find(
         entry=>
-            entry.type==="book" &&
-            entry.id===id
+            (entry.type==="book" &&
+             entry.id===id) ||
+            (entry.type==="shelf" &&
+             entry.manuscripts.includes(id))
     );
 
     if (!object) return;
@@ -475,6 +534,11 @@ const discovery = new Discovery({
     focusBook,
     clearKeys: () => keys.clear()
 });
+
+$("search").onclick=()=>{
+    if (!$("reader").open && !terminal.active)
+        discovery.open();
+};
 
 window.addEventListener("keydown",event=>{
     if (

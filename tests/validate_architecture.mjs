@@ -28,7 +28,11 @@ const result = validateArchitecture(
 console.log(JSON.stringify({
     rooms:result.checkedRooms,
     interactive_objects:result.checkedObjects,
-    inaccessible_objects:result.errors.length,
+    bookshelves:result.checkedShelves,
+    manuscript_placements:result.checkedManuscripts,
+    conservation_errors:result.conservationErrors,
+    inaccessible_objects:
+        result.errors.length-result.conservationErrors,
     passed:result.passed
 },null,2));
 

@@ -122,8 +122,8 @@ export function renderAutomap(
 
     const legend = [
         ["#80b49b", "Doorway"],
-        ["#e4d7a0", "Collection manuscript"],
-        ["#d5b878", "Exhibited manuscript"],
+        ["#e4d7a0", "Collection shelf"],
+        ["#d5b878", "Exhibition shelf"],
         ["#796344", "Decorative shelving"],
         ["#829083", "Column"],
         ["#f4df9f", "Observer"]

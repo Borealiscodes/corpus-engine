@@ -1,0 +1,29 @@
+#directory .shelf-entry {
+    padding: 14px 16px;
+    margin: 10px 0;
+    background: #19251c;
+    border-left: 3px solid #a18b58;
+}
+
+#directory .shelf-entry strong {
+    display: block;
+    font: 18px/1.4 Georgia, serif;
+    color: #e3d6b4;
+}
+
+#directory .shelf-entry small {
+    display: block;
+    margin-top: 6px;
+    color: #9eb3a2;
+    font-size: 12px;
+}
+
+#directory .shelf-entry:hover {
+    background: #293a2d;
+}
+
+#reader #title {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    color: #e3d6b4;
+}

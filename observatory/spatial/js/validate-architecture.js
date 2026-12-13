@@ -8,6 +8,10 @@ export function validateArchitecture(
 
     let checkedRooms = 0;
     let checkedObjects = 0;
+    let checkedShelves = 0;
+    let checkedManuscripts = 0;
+    let conservationErrors = 0;
+
 
     for (const room of Object.values(rooms)) {
         const architecture = buildArchitecture(
@@ -73,12 +77,62 @@ export function validateArchitecture(
             }
         }
 
+        const expected=new Set(
+            room.display_manuscripts ||
+            room.manuscripts
+        );
+
+        const actual=new Map();
+
+        for(const object of objects) {
+            if(object.type!=="shelf") continue;
+
+            checkedShelves++;
+
+            for(const id of object.manuscripts) {
+                checkedManuscripts++;
+
+                actual.set(
+                    id,
+                    (actual.get(id)||0)+1
+                );
+            }
+        }
+
+        for(const id of expected) {
+            if(actual.get(id)!==1) {
+                conservationErrors++;
+
+                errors.push({
+                    room:room.id,
+                    manuscript:id,
+                    reason:"Missing or duplicate placement"
+                });
+            }
+        }
+
+        for(const id of actual.keys()) {
+            if(!expected.has(id) ||
+               !manuscripts.has(id)) {
+                conservationErrors++;
+
+                errors.push({
+                    room:room.id,
+                    manuscript:id,
+                    reason:"Unexpected manuscript"
+                });
+            }
+        }
+
         checkedRooms++;
     }
 
     return {
         checkedRooms,
         checkedObjects,
+        checkedShelves,
+        checkedManuscripts,
+        conservationErrors,
         errors,
         passed:errors.length === 0
     };

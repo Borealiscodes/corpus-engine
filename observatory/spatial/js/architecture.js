@@ -1,3 +1,5 @@
+import {composeShelves} from "./collections.js";
+import {furnish} from "./furniture.js";
 import {extendShelving} from "./shelving.js";
 import {architecturalIdentity} from "./identity.js";
 function hash(text) {
@@ -214,15 +216,8 @@ export function buildArchitecture(
         ...(room.parent?[room.parent]:[])
     ])];
 
-    const books=[
-        ...new Set(
-            room.display_manuscripts ||
-            room.manuscripts
-        )
-    ];
-
-    const exhibitions=new Set(
-        room.exhibitions || []
+    const collections=composeShelves(
+        room,manuscripts,6
     );
 
     let w=style.width;
@@ -245,7 +240,7 @@ export function buildArchitecture(
 
         if (
             wallSlots(w,h).length>=destinations.length &&
-            shelves.length>=books.length
+            shelves.length>=collections.length
         ) break;
 
         w+=4;
@@ -297,16 +292,13 @@ export function buildArchitecture(
         Math.hypot(b.x-cx,b.y-cy)
     );
 
-    books.forEach((id,i)=>{
+    collections.forEach((collection,i)=>{
         const slot=shelves[i];
 
         put(grid,slot.x,slot.y,3);
 
         objects.push({
-            type:"book",
-            id,
-            label:manuscripts.get(id)?.title || id,
-            exhibition:exhibitions.has(id),
+            ...collection,
             x:slot.x+0.5,
             y:slot.y+0.5
         });
@@ -339,7 +331,7 @@ export function buildArchitecture(
 
     // Initially face the nearest readable bookshelf.
     const nearest=objects
-        .filter(object=>object.type==="book")
+        .filter(object=>object.type==="shelf")
         .sort((a,b)=>
             Math.hypot(a.x-cx,a.y-cy)-
             Math.hypot(b.x-cx,b.y-cy)
@@ -354,6 +346,10 @@ export function buildArchitecture(
 
     extendShelving(
         grid,objects,spawn,style
+    );
+
+    furnish(
+        grid,objects,spawn,kind,style
     );
 
     return {

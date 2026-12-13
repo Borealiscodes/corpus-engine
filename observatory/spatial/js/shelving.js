@@ -77,7 +77,7 @@ export function extendShelving(
     const vertical=style.shelving%2===0;
 
     const candidates=objects
-        .filter(object=>object.type==="book")
+        .filter(object=>(object.type==="book" || object.type==="shelf"))
         .map(object=>[
             Math.floor(object.x),
             Math.floor(object.y)
