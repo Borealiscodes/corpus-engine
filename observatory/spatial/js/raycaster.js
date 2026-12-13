@@ -34,7 +34,7 @@ export function castRay(grid, player, angle) {
     let side = 0;
     let cell = 0;
 
-    const limit = grid.length*4 + 16;
+    const limit = grid.length + grid[0].length + 16;
 
     for (let i = 0; i < limit; i++) {
         if (sideX < sideY) {
@@ -86,7 +86,7 @@ export class Raycaster {
         this.depth = new Float32Array(canvas.width);
     }
 
-    render(grid, player) {
+    render(grid, player, atmosphere = null) {
         const ctx = this.ctx;
         const W = this.canvas.width;
         const H = this.canvas.height;
@@ -168,6 +168,16 @@ export class Raycaster {
                 `rgba(0,0,0,${1-illumination})`;
 
             ctx.fillRect(x, top, 1, height);
+        }
+
+
+        if (atmosphere?.tint) {
+            ctx.save();
+            ctx.globalCompositeOperation = "soft-light";
+            ctx.globalAlpha = 0.24;
+            ctx.fillStyle = atmosphere.tint;
+            ctx.fillRect(0,0,W,H);
+            ctx.restore();
         }
 
         return this.depth;

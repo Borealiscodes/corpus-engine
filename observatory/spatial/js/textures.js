@@ -196,11 +196,51 @@ function doorway() {
     return canvas;
 }
 
+
+function column() {
+    const {canvas,ctx} = surface();
+    const random = randomGenerator(8192);
+
+    const gradient = ctx.createLinearGradient(
+        0,0,SIZE,0
+    );
+
+    gradient.addColorStop(0,"#303a34");
+    gradient.addColorStop(0.2,"#69776b");
+    gradient.addColorStop(0.5,"#8a9587");
+    gradient.addColorStop(0.8,"#536056");
+    gradient.addColorStop(1,"#26312b");
+
+    ctx.fillStyle = gradient;
+    ctx.fillRect(0,0,SIZE,SIZE);
+
+    for (let x=12;x<SIZE-8;x+=16) {
+        ctx.fillStyle = "#00000035";
+        ctx.fillRect(x,14,4,SIZE-28);
+
+        ctx.fillStyle = "#ffffff18";
+        ctx.fillRect(x+4,14,2,SIZE-28);
+    }
+
+    for (const y of [0,8,112,120]) {
+        ctx.fillStyle = "#59675b";
+        ctx.fillRect(0,y,SIZE,6);
+
+        ctx.fillStyle = "#a1ac98";
+        ctx.fillRect(0,y,SIZE,1);
+    }
+
+    grain(ctx,random,12);
+
+    return canvas;
+}
+
 export function createTextures() {
     return new Map([
         [1, masonry()],
         [2, doorway()],
         [3, bookshelf()],
-        [4, timber()]
+        [4, timber()],
+        [5, column()]
     ]);
 }

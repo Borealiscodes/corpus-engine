@@ -1,3 +1,6 @@
+let atmosphere = null;
+import {ArchiveTerminal} from "./js/terminal.js";
+import {buildArchitecture} from "./js/architecture.js";
 import {renderAutomap} from "./js/automap.js";
 import {Raycaster} from "./js/raycaster.js";
 
@@ -9,7 +12,7 @@ const renderer = new Raycaster(canvas);
 const base = "../shared/";
 
 const [world, index] = await Promise.all([
-    fetch(base+"world-v2.json").then(r=>r.json()),
+    fetch(base+"world-v3.json").then(r=>r.json()),
     fetch(base+"index.json").then(r=>r.json())
 ]);
 
@@ -41,84 +44,46 @@ function resize() {
 resize();
 window.addEventListener("resize",resize);
 
+
 function enterRoom(id, remember=true) {
     if (!rooms[id]) return;
 
-    if (room && remember) history.push(room.id);
+    if (room && remember)
+        history.push(room.id);
 
     room = rooms[id];
 
-    const entries = room.doors.map(id=>({
-        type:"door",
-        id,
-        label:rooms[id].title
-    }));
-
-    if (room.parent) entries.push({
-        type:"door",
-        id:room.parent,
-        label:"Return: "+rooms[room.parent].title
-    });
-
-    for (const id of room.manuscripts) {
-        entries.push({
-            type:"book",
-            id,
-            label:manuscripts.get(id)?.title || id
-        });
-    }
-
-    size = Math.max(
-        10,
-        Math.ceil(entries.length/4)*2+6
+    const architecture = buildArchitecture(
+        room,
+        rooms,
+        manuscripts
     );
 
-    grid = Array.from({length:size},(_,y)=>
-        Array.from({length:size},(_,x)=>
-            x===0 || y===0 ||
-            x===size-1 || y===size-1 ? 1:0
-        )
-    );
+    grid = architecture.grid;
+    atmosphere = architecture.style;
+    objects = architecture.objects;
+    size = architecture.width;
 
-    objects = [];
-
-    // Distribute objects along the four interior walls.
-    entries.forEach((entry,i)=>{
-        const side = i%4;
-        const slot = Math.floor(i/4);
-        const p = 2+slot*2;
-
-        let x,y;
-
-        if (side===0) {x=size-2;y=p;}
-        if (side===1) {x=p;y=size-2;}
-        if (side===2) {x=1;y=p;}
-        if (side===3) {x=p;y=1;}
-
-        grid[y][x] = entry.type==="door" ? 2:3;
-
-        objects.push({
-            ...entry,
-            x:x+0.5,
-            y:y+0.5
-        });
-    });
-
-    player.x = size/2;
-    player.y = size/2;
-    player.angle = 0;
+    Object.assign(player,architecture.spawn);
 
     $("room").textContent = room.title;
+
     $("status").textContent =
-        `${room.manuscripts.length} manuscripts · `+
-        `${room.doors.length} onward connections`;
+        architecture.style.name + " · " +
+        room.display_manuscripts.length + " readable manuscripts · " +
+        room.doors.length + " connections";
 
     target = null;
 }
 
+
 function wall(x,y) {
-    return grid[Math.floor(y)]?.[Math.floor(x)] ?? 1;
+    const ix=Math.floor(x);
+    const iy=Math.floor(y);
+
+    return (grid[iy]?.[ix] ?? 1)!==0;
 }
+
 
 function move(dx,dy) {
     const radius = 0.2;
@@ -142,7 +107,7 @@ function render() {
     const W = canvas.width;
     const H = canvas.height;
 
-    const depth = renderer.render(grid, player);
+    const depth = renderer.render(grid, player, atmosphere);
 
     target = null;
     let best = Infinity;
@@ -287,8 +252,43 @@ function back() {
         enterRoom(room.parent,false);
 }
 
+
+const terminal = new ArchiveTerminal({
+    rooms,
+    manuscripts,
+    currentRoom: () => room,
+    enterRoom,
+    inspect,
+    entrance: world.entrance,
+    clearKeys: () => keys.clear()
+});
+
 window.addEventListener("keydown",e=>{
+
     if ($("reader").open) return;
+
+    if (e.key === "Tab") {
+        e.preventDefault();
+
+        if (terminal.active) {
+            terminal.close();
+            mapMode = false;
+        } else if (mapMode) {
+            mapMode = false;
+            terminal.open();
+        } else {
+            mapMode = true;
+
+            if (document.pointerLockElement)
+                document.exitPointerLock();
+        }
+
+        keys.clear();
+        return;
+    }
+
+    if (terminal.active) return;
+
 
     const key=e.key.toLowerCase();
 
@@ -389,7 +389,7 @@ function loop(now) {
     const dt=Math.min((now-last)/1000,0.05);
     last=now;
 
-    if (!$("reader").open) {
+    if (!$("reader").open && !terminal.active) {
         const speed=(keys.has("shift") ? 5 : 3)*dt;
         const turn=1.8*dt;
 
@@ -426,9 +426,10 @@ function loop(now) {
         );
     }
 
-    render();
+    if (!terminal.active)
+        render();
 
-    if (mapMode) {
+    if (mapMode && !terminal.active) {
         renderAutomap(
             ctx,grid,player,objects,target
         );
