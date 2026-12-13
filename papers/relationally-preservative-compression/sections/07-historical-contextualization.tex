@@ -4,37 +4,25 @@
 \subsection{From intrinsic geometry to contextual contribution}
 
 The preceding experiments evaluate the internal geometry of the manuscript
-programme.
-
-However, the significance of a representational population also depends upon
-the corpus in which it is situated.
-
-A collection of manuscripts may exhibit substantial internal differentiation
-while contributing relatively little additional differentiation to an
-existing intellectual corpus.
+programme. However, the significance of a representational population also
+depends upon the corpus in which it is situated. A collection of manuscripts
+may exhibit substantial internal differentiation while contributing
+relatively little additional differentiation to an existing intellectual
+corpus.
 
 Conversely, a geometrically compact population may introduce a region of
 representational organization that is poorly represented in the surrounding
-corpus.
-
-Experiment E8d therefore evaluates organizational complementarity relative
-to two historically defined corpus backgrounds.
-
-The manuscript population, embedding configuration, geometric
-transformations, and similarity bandwidths remain fixed.
-
-Only the surrounding corpus membership changes.
+corpus. Experiment E8d therefore evaluates organizational complementarity
+relative to two historically defined corpus backgrounds. The manuscript
+population, embedding configuration, geometric transformations, and
+similarity bandwidths remain fixed. Only the surrounding corpus membership
+changes.
 
 \subsection{Nested historical backgrounds}
 
-Let \(B_0\) denote the preceding
-historical corpus associated with
-the initial programme boundary
-of August 29, 2026.
-
-Let \(B_1\) denote the expanded
-historical corpus observed through
-December 13, 2026.
+Let \(B_0\) denote the preceding historical corpus associated with the
+initial programme boundary of August 29, 2026. Let \(B_1\) denote the
+expanded historical corpus observed through December 13, 2026.
 
 The background populations satisfy
 \[
@@ -48,17 +36,13 @@ with
 \]
 
 The two backgrounds are disjoint from the focal 53-manuscript population.
-
 The expanded background contains 436 additional manuscript representations.
-
 The historical membership rules are inherited from the preceding
-chronological corpus analysis.
-
-The dates describe recorded historical membership boundaries, not
-independently verified composition dates for every manuscript.
-
-The frozen centring and principal component transformations continue to be
-those estimated from the preceding 863-manuscript background.
+chronological corpus analysis. The dates describe recorded historical
+membership boundaries, not independently verified composition dates for
+every manuscript. The frozen centring and principal component
+transformations continue to be those estimated from the preceding
+863-manuscript background.
 
 \subsection{Contextual enrichment}
 
@@ -72,10 +56,9 @@ D_h^*(B\cup A)-D_h^*(B).
 \]
 
 The union denotes the combined indexed population evaluated using the same
-similarity kernel and absolute bandwidth.
-
-The optimized diversity of the combined population permits weights to be
-redistributed across both background and additional manuscripts.
+similarity kernel and absolute bandwidth. The optimized diversity of the
+combined population permits weights to be redistributed across both
+background and additional manuscripts.
 
 \begin{proposition}[Nonnegative contextual enrichment]
 \label{prop:nonnegative-enrichment}
@@ -105,21 +88,16 @@ D_h^*(B\cup A)\geq D_h^*(B).
 \]
 \end{proof}
 
-This monotonicity concerns the addition of indexed objects.
-
-It does not imply that replacing existing objects with differently
-constructed representations must increase diversity.
-
-The augmentation experiments compare alternative representations of the same
-focal manuscripts rather than nested populations of unchanged
-representations.
+This monotonicity concerns the addition of indexed objects. It does not
+imply that replacing existing objects with differently constructed
+representations must increase diversity. The augmentation experiments
+compare alternative representations of the same focal manuscripts rather
+than nested populations of unchanged representations.
 
 \subsection{Contextual differential compression}
 
-Retain the theoretical augmentation
-\(P=IT\) and a length-matched
-alternative augmentation \(Q\)
-from the preceding experiment.
+Retain the theoretical augmentation \(P=IT\) and a length-matched
+alternative augmentation \(Q\) from the preceding experiment.
 
 Define the contextual differential
 compression by
@@ -139,36 +117,22 @@ D_h^*(B\cup Q)
 D_h^*(B\cup P).
 \]
 
-The background contribution cancels exactly.
-
-A positive value indicates that the theoretically augmented population
-contributes less optimized differentiation to the background than the
-alternative augmented population.
-
-The interpretation differs from standalone compression.
-
-The contextual optimization can redistribute weight between the focal
-programme and the surrounding corpus.
-
-The magnitude of \(C_B\)
-therefore depends upon both
-the internal geometry of
-the focal populations and
-their similarity relationships
-with the background.
+The background contribution cancels exactly. A positive value indicates that
+the theoretically augmented population contributes less optimized
+differentiation to the background than the alternative augmented population.
+The interpretation differs from standalone compression. The contextual
+optimization can redistribute weight between the focal programme and the
+surrounding corpus. The magnitude of \(C_B\) therefore depends upon both the
+internal geometry of the focal populations and their similarity
+relationships with the background.
 
 \subsection{Contextual persistence}
 
 The contextual experiment evaluates three geometric representations, two
-relative bandwidths, two sampling families, and five seeds.
-
-This gives sixty paired augmentation comparisons for each historical
-background.
-
-The analysis requires 120 additional optimization solves.
-
-All solves satisfy the numerical certification criterion, and no recorded
-bound violations occur.
+relative bandwidths, two sampling families, and five seeds. This gives sixty
+paired augmentation comparisons for each historical background. The analysis
+requires 120 additional optimization solves. All solves satisfy the
+numerical certification criterion, and no recorded bound violations occur.
 
 Every comparison satisfies
 \[
@@ -180,19 +144,14 @@ C_{B_1}>0.
 \]
 
 The controlled theoretical compression advantage therefore persists across
-both historical contexts.
-
-The result is stronger than the observation that the theoretical component
-produces standalone geometric contraction.
-
-It establishes that the differential contraction remains observable after
-the focal populations are embedded within substantially larger historical
-corpora and their population weights are jointly optimized.
-
-Historical persistence here refers to the preservation of the sign of the
-measured organizational advantage.
-
-It does not require its magnitude to remain constant.
+both historical contexts. The result is stronger than the observation that
+the theoretical component produces standalone geometric contraction. It
+establishes that the differential contraction remains observable after the
+focal populations are embedded within substantially larger historical
+corpora and their population weights are jointly optimized. Historical
+persistence here refers to the preservation of the sign of the measured
+organizational advantage. It does not require its magnitude to remain
+constant.
 
 \subsection{Absolute chronological attenuation}
 
@@ -206,34 +165,23 @@ C_{B_1}-C_{B_0}.
 \]
 
 Negative values indicate attenuation of the absolute differential
-compression.
+compression. Positive values indicate amplification. Of the sixty
+chronological comparisons, fifty exhibit certified negative change and ten
+exhibit certified positive change. No absolute chronological comparison
+remains numerically unresolved. The organizational advantage therefore
+remains positive throughout the experimental grid while its magnitude
+usually decreases as the historical background expands.
 
-Positive values indicate amplification.
-
-Of the sixty chronological comparisons, fifty exhibit certified negative
-change and ten exhibit certified positive change.
-
-No absolute chronological comparison remains numerically unresolved.
-
-The organizational advantage therefore remains positive throughout the
-experimental grid while its magnitude usually decreases as the historical
-background expands.
-
-The result distinguishes persistence from invariance.
-
-An effect can retain its direction while becoming progressively less
-consequential under a particular contextual functional.
+The result distinguishes persistence from invariance. An effect can retain
+its direction while becoming progressively less consequential under a
+particular contextual functional.
 
 \subsection{Normalization by available enrichment}
 
 Absolute attenuation alone does not establish that the organizational effect
-has become proportionately less important.
-
-The complete focal programme may itself contribute less additional
-differentiation to the expanded background.
-
-Let \(F=ITO\) denote the
-complete manuscript population.
+has become proportionately less important. The complete focal programme may
+itself contribute less additional differentiation to the expanded
+background. Let \(F=ITO\) denote the complete manuscript population.
 
 Define the normalized
 contextual compression by
@@ -246,19 +194,12 @@ provided that the denominator
 is strictly positive.
 
 The denominator measures the optimized contextual enrichment of the complete
-focal population.
-
-It supplies a common context-dependent scale for the differential
-augmentation effect.
-
-The normalized quantity is not a probability or a fraction of semantic
-information.
-
-In particular, its definition does not impose a universal upper bound of
-unity.
-
-The normalization instead compares the magnitude of the differential
-compression with the available enrichment of the complete programme.
+focal population. It supplies a common context-dependent scale for the
+differential augmentation effect. The normalized quantity is not a
+probability or a fraction of semantic information. In particular, its
+definition does not impose a universal upper bound of unity. The
+normalization instead compares the magnitude of the differential compression
+with the available enrichment of the complete programme.
 
 \subsection{Decomposition of chronological attenuation}
 
@@ -297,20 +238,13 @@ Taking logarithms yields
 \]
 
 This is an exact multiplicative decomposition expressed in additive
-logarithmic coordinates.
-
-The first term measures the change in the overall contextual enrichment
-scale.
-
-The second measures the change in differential compression relative to that
-scale.
-
-The decomposition permits absolute attenuation to be distinguished from
-attenuation that persists after normalization.
-
-It does not identify two independently manipulated causal mechanisms.
-
-Both terms are derived from the same contextual diversity functional.
+logarithmic coordinates. The first term measures the change in the overall
+contextual enrichment scale. The second measures the change in differential
+compression relative to that scale. The decomposition permits absolute
+attenuation to be distinguished from attenuation that persists after
+normalization. It does not identify two independently manipulated causal
+mechanisms. Both terms are derived from the same contextual diversity
+functional.
 
 \subsection{Normalized chronological results}
 
@@ -324,11 +258,8 @@ Define
 \]
 
 The normalized chronological comparisons exhibit forty-two certified
-decreases, seventeen certified increases, and one unresolved comparison.
-
-The joint classifications
-are reported in
-Table~\ref{tab:chronological-joint}.
+decreases, seventeen certified increases, and one unresolved comparison. The
+joint classifications are reported in Table~\ref{tab:chronological-joint}.
 
 \begin{table}[htbp]
 \centering
@@ -350,16 +281,12 @@ Total & & 60\\
 \end{table}
 
 In forty-two comparisons, the differential compression decreases both
-absolutely and relative to the complete-programme enrichment.
-
-In seven comparisons, absolute attenuation coexists with normalized
-amplification.
-
+absolutely and relative to the complete-programme enrichment. In seven
+comparisons, absolute attenuation coexists with normalized amplification.
 These seven comparisons demonstrate why absolute attenuation cannot be
-identified directly with relative organizational attenuation.
-
-The normalized effect can become more pronounced even while its absolute
-magnitude decreases.
+identified directly with relative organizational attenuation. The normalized
+effect can become more pronounced even while its absolute magnitude
+decreases.
 
 \subsection{Configuration-level attenuation}
 
@@ -393,13 +320,9 @@ r_G
 \right).
 \]
 
-Positive values indicate attenuation.
-
-Negative values indicate amplification.
-
-Table~\ref{tab:chronological-reductions}
-reports the configuration-level
-mean percentage reductions.
+Positive values indicate attenuation. Negative values indicate
+amplification. Table~\ref{tab:chronological-reductions} reports the
+configuration-level mean percentage reductions.
 
 \begin{table}[htbp]
 \centering
@@ -432,56 +355,37 @@ R3 & 0.3162 & Distributed & 66.46 & 36.59 & 47.10\\
 \end{table}
 
 The expanded corpus generally reduces the contextual enrichment of the
-complete programme.
-
-The magnitude of this reduction varies considerably with geometric
-representation and bandwidth.
-
-At the narrower bandwidth in the original representation, complete-programme
-enrichment changes very little.
-
-The differential organizational effect instead becomes somewhat larger.
-
-The broader bandwidth conditions generally exhibit more substantial
-attenuation of complete-programme enrichment.
-
-The differential compression frequently attenuates beyond that overall
-enrichment reduction.
+complete programme. The magnitude of this reduction varies considerably with
+geometric representation and bandwidth. At the narrower bandwidth in the
+original representation, complete-programme enrichment changes very little.
+The differential organizational effect instead becomes somewhat larger. The
+broader bandwidth conditions generally exhibit more substantial attenuation
+of complete-programme enrichment. The differential compression frequently
+attenuates beyond that overall enrichment reduction.
 
 \subsection{Sampling-family dependence}
 
 The distributed alternative augmentation exhibits greater mean chronological
 attenuation than the contiguous alternative augmentation in every
-representation-bandwidth configuration.
-
-This ordering occurs for both absolute and normalized compression
-reductions.
-
-The sampling topology therefore affects the historical sensitivity of the
-measured organizational advantage.
-
-One possible interpretation is that distributed samples recover a broader
-range of argumentative material that becomes increasingly represented within
-the expanding background.
-
-The present experiment does not identify this mechanism directly.
+representation-bandwidth configuration. This ordering occurs for both
+absolute and normalized compression reductions. The sampling topology
+therefore affects the historical sensitivity of the measured organizational
+advantage. One possible interpretation is that distributed samples recover a
+broader range of argumentative material that becomes increasingly
+represented within the expanding background. The present experiment does not
+identify this mechanism directly.
 
 Distributed and contiguous sampling differ in several properties, including
-local continuity, positional coverage, and the number of retained spans.
-
-The observed difference should consequently be treated as a reproducible
+local continuity, positional coverage, and the number of retained spans. The
+observed difference should consequently be treated as a reproducible
 configuration-level response rather than a causal identification of the
 effect of textual dispersion.
 
 \subsection{Numerically unresolved comparisons}
 
-The single unresolved
-normalized comparison occurs
-in the centred representation,
-at relative bandwidth
-\(10^{-1/2}\), under
-contiguous sampling with
-seed 42.
+The single unresolved normalized comparison occurs in the centred
+representation, at relative bandwidth \(10^{-1/2}\), under contiguous
+sampling with seed 42.
 
 The absolute contextual
 compression decreases from
@@ -514,23 +418,16 @@ approximately
 \]
 
 Because the interval contains zero, the sign of the normalized change is not
-numerically certified.
-
-The comparison is retained as unresolved.
-
-A positive point estimate is not substituted for a certified positive
-classification.
-
+numerically certified. The comparison is retained as unresolved. A positive
+point estimate is not substituted for a certified positive classification.
 The distinction is important because a ratio of well-resolved positive
 quantities can still produce an unresolved difference when the resulting
 ratios are sufficiently close.
 
 \subsection{Historical attenuation of factorial interactions}
 
-The historical analysis also
-extends the conditional
-factorial interactions of
-Section~\ref{sec:factorial}.
+The historical analysis also extends the conditional factorial interactions
+of Section~\ref{sec:factorial}.
 
 For a historical background
 \(B_t\), define
@@ -553,35 +450,16 @@ where \(H\) denotes the
 fixed nonempty structural
 component background.
 
-The use of \(H\)
-distinguishes the structural
-background from the
-historical corpus \(B_t\).
+The use of \(H\) distinguishes the structural background from the historical
+corpus \(B_t\). The factorial interaction analysis evaluates the three
+conditional interactions across three representations and two bandwidths.
+The interaction \(IO\mid T\) is negative throughout the standalone and
+historical contexts. The interaction \(TO\mid I\) is positive throughout
+those contexts. The interaction \(IT\mid O\) is positive in five of the six
+representation-bandwidth configurations and negative in the remaining
+configuration, with the same sign pattern across contexts.
 
-The factorial interaction analysis evaluates the three conditional
-interactions across three representations and two bandwidths.
-
-The interaction
-\(IO\mid T\) is negative
-throughout the standalone
-and historical contexts.
-
-The interaction
-\(TO\mid I\) is positive
-throughout those contexts.
-
-The interaction
-\(IT\mid O\) is positive
-in five of the six
-representation-bandwidth
-configurations and negative
-in the remaining configuration,
-with the same sign pattern
-across contexts.
-
-No chronological sign reversal occurs.
-
-The magnitudes nevertheless change.
+No chronological sign reversal occurs. The magnitudes nevertheless change.
 
 \subsection{Historical attribution widths}
 
@@ -616,60 +494,35 @@ decomposition applies:
 
 Among the eighteen chronological factorial interaction comparisons, fifteen
 exhibit contraction of absolute attribution width and three exhibit
-expansion.
-
-After normalization, fourteen exhibit contraction and four exhibit
-expansion.
-
-The interaction \(IO\mid T\)
-exhibits contraction in
-all six configurations,
-both absolutely and after
-normalization.
-
-The historical background can therefore attenuate not only the marginal
-contribution of a component, but also the magnitude of the dependence of
-that contribution upon construction order.
-
-These are distinct observables.
+expansion. After normalization, fourteen exhibit contraction and four
+exhibit expansion. The interaction \(IO\mid T\) exhibits contraction in all
+six configurations, both absolutely and after normalization. The historical
+background can therefore attenuate not only the marginal contribution of a
+component, but also the magnitude of the dependence of that contribution
+upon construction order. These are distinct observables.
 
 Marginal compression measures the effect of a particular augmentation.
-
 Attribution width measures the discrepancy between alternative conditional
-allocations of a combined change.
-
-Their historical attenuation need not coincide.
+allocations of a combined change. Their historical attenuation need not
+coincide.
 
 \subsection{Structural persistence and contextual absorption}
 
 The results motivate a distinction between structural persistence and
-contextual absorption.
+contextual absorption. Structural persistence refers to the continued
+presence of a characteristic organizational relationship under changing
+historical context. Contextual absorption refers to the reduction of the
+additional differentiation attributed to a focal population as the
+surrounding corpus expands. The theoretical compression advantage persists
+in all sixty matched comparisons at both historical boundaries. Its absolute
+magnitude usually decreases, and its normalized magnitude also decreases in
+a majority of comparisons.
 
-Structural persistence refers to the continued presence of a characteristic
-organizational relationship under changing historical context.
-
-Contextual absorption refers to the reduction of the additional
-differentiation attributed to a focal population as the surrounding corpus
-expands.
-
-The theoretical compression advantage persists in all sixty matched
-comparisons at both historical boundaries.
-
-Its absolute magnitude usually decreases, and its normalized magnitude also
-decreases in a majority of comparisons.
-
-The underlying textual representations remain fixed.
-
-The historical changes therefore do not indicate that the manuscripts
-themselves have lost their organizational structure.
-
-Rather, their contribution under the contextual diversity functional has
-changed.
-
-This distinction prevents a decrease in marginal novelty from being
-misinterpreted as a decrease in the intrinsic organization of the
-represented material.
-
-The following experiment examines a complementary phenomenon: an increase in
-measured differentiation accompanied by a decrease in relational
-preservation.
+The underlying textual representations remain fixed. The historical changes
+therefore do not indicate that the manuscripts themselves have lost their
+organizational structure. Rather, their contribution under the contextual
+diversity functional has changed. This distinction prevents a decrease in
+marginal novelty from being misinterpreted as a decrease in the intrinsic
+organization of the represented material. The following experiment examines
+a complementary phenomenon: an increase in measured differentiation
+accompanied by a decrease in relational preservation.

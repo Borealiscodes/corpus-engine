@@ -5,32 +5,23 @@
 
 The factorial experiment establishes that the addition of theoretical
 material can simultaneously contract representational geometry and improve
-relational correspondence.
-
-However, the factorial components differ substantially in textual length,
-and the addition of theoretical material necessarily increases the quantity
-of text available to the embedding model.
-
+relational correspondence. However, the factorial components differ
+substantially in textual length, and the addition of theoretical material
+necessarily increases the quantity of text available to the embedding model.
 Two distinct confounds must therefore be addressed.
 
 First, the standalone relational hierarchy might reflect differences in the
 quantity of retained material rather than differences in structural
-function.
-
-Second, the relational recovery observed under theoretical augmentation
-might reflect the addition of relevant textual material in general rather
-than a distinctive contribution of theoretical framing.
-
+function. Second, the relational recovery observed under theoretical
+augmentation might reflect the addition of relevant textual material in
+general rather than a distinctive contribution of theoretical framing.
 Experiment E8c introduces separate controls for these two possibilities.
 
 \subsection{Token-budget feasibility}
 
-Let \(\ell(A_i)\) denote the source-token count
-of component \(A\) in manuscript \(i\), evaluated
-using the common tokenizer.
-
-The complete factorial population contains
-53 manuscripts, with the component lengths
+Let \(\ell(A_i)\) denote the source-token count of component \(A\) in
+manuscript \(i\), evaluated using the common tokenizer. The complete
+factorial population contains 53 manuscripts, with the component lengths
 summarized in Table~\ref{tab:component-lengths}.
 
 \begin{table}[htbp]
@@ -50,10 +41,8 @@ Component & Total & Mean & Minimum & Maximum\\
 \end{table}
 
 The theoretical component accounts for less than one tenth of the complete
-source-token inventory.
-
-Its standalone representation therefore has access to substantially less
-textual material than either of the other components.
+source-token inventory. Its standalone representation therefore has access
+to substantially less textual material than either of the other components.
 
 For each manuscript, define the common
 feasible component budget
@@ -72,20 +61,13 @@ Their total is
 \]
 
 The theoretical component determines the common budget in 52 manuscripts.
-
-The investigative component determines it in the remaining manuscript.
-
-The manuscript-specific matching design
-therefore retains approximately \(99.57\%\)
-of the theoretical token inventory, compared
-with \(22.99\%\) of the investigative inventory
-and \(20.12\%\) of the remaining inventory.
-
-This asymmetry is intentional.
-
-The purpose of the matching design is to equalize available source-token
-budgets within manuscripts, not to equalize the fraction of each original
-component retained.
+The investigative component determines it in the remaining manuscript. The
+manuscript-specific matching design therefore retains approximately
+\(99.57\%\) of the theoretical token inventory, compared with \(22.99\%\) of
+the investigative inventory and \(20.12\%\) of the remaining inventory. This
+asymmetry is intentional. The purpose of the matching design is to equalize
+available source-token budgets within manuscripts, not to equalize the
+fraction of each original component retained.
 
 \subsection{Standalone component matching}
 
@@ -98,12 +80,10 @@ denote a sampled representation of component
 constructed using sampling family \(f\) and
 seed \(q\).
 
-The two sampling families are contiguous and distributed.
-
-Contiguous sampling preferentially preserves local textual continuity.
-
-Distributed sampling draws material from multiple eligible positions while
-preserving the original ordering of retained units.
+The two sampling families are contiguous and distributed. Contiguous
+sampling preferentially preserves local textual continuity. Distributed
+sampling draws material from multiple eligible positions while preserving
+the original ordering of retained units.
 
 The five seeds remain
 \[
@@ -139,12 +119,9 @@ These satisfy
 m_i.
 \]
 
-The equality holds within each manuscript and each sampling realization.
-
-It does not require every manuscript to have the same absolute token budget.
-
-This distinction becomes important in
-the uniform-budget experiment of
+The equality holds within each manuscript and each sampling realization. It
+does not require every manuscript to have the same absolute token budget.
+This distinction becomes important in the uniform-budget experiment of
 Section~\ref{sec:fixed-budget}.
 
 \subsection{Augmentation matching}
@@ -187,22 +164,15 @@ representations satisfy
 \ell(P_i)=\ell(Q_i^{(f,q)}).
 \]
 
-The investigative baseline is identical in both conditions.
-
-The quantity of added material is also identical under the common tokenizer.
-
-The intervention therefore compares the addition of complete theoretical
-framing with the addition of an equally long sample of other manuscript
-material.
-
-It does not compare theoretical material with unrelated text or with an
-empty augmentation.
-
-The alternative material is drawn from the same manuscript and can itself
-contain summaries, theoretical statements, methodological qualifications,
-and argumentative conclusions.
-
-This constitutes a comparatively demanding control.
+The investigative baseline is identical in both conditions. The quantity of
+added material is also identical under the common tokenizer. The
+intervention therefore compares the addition of complete theoretical framing
+with the addition of an equally long sample of other manuscript material. It
+does not compare theoretical material with unrelated text or with an empty
+augmentation. The alternative material is drawn from the same manuscript and
+can itself contain summaries, theoretical statements, methodological
+qualifications, and argumentative conclusions. This constitutes a
+comparatively demanding control.
 
 \subsection{Construction and chunk-equivalence audit}
 
@@ -215,29 +185,21 @@ produce
 logical textual representations.
 
 Of these, 1590 require new manuscript embeddings, while 530 reuse existing
-representations through exact textual identity.
-
-All required token-matching constructions are completed successfully.
-
-The subsequent geometric analysis audits the chunk counts associated with
-all 2120 logical representations.
-
+representations through exact textual identity. All required token-matching
+constructions are completed successfully. The subsequent geometric analysis
+audits the chunk counts associated with all 2120 logical representations.
 Every audited comparison satisfies the specified chunk-equivalence
-requirement.
-
-The standalone matched representations are represented by single chunks.
+requirement. The standalone matched representations are represented by
+single chunks.
 
 The alternative augmentations match the chunk counts of their corresponding
-theoretical treatments.
-
-The audit is important because equal source-token counts do not necessarily
-imply equal chunk counts in a general embedding pipeline.
-
-Nevertheless, chunk-count equivalence does not establish identical chunk
-boundaries, identical per-chunk lengths, or identical linguistic continuity.
-
-The experiment controls two major quantitative properties of the embedding
-input without claiming complete equivalence of its internal organization.
+theoretical treatments. The audit is important because equal source-token
+counts do not necessarily imply equal chunk counts in a general embedding
+pipeline. Nevertheless, chunk-count equivalence does not establish identical
+chunk boundaries, identical per-chunk lengths, or identical linguistic
+continuity. The experiment controls two major quantitative properties of the
+embedding input without claiming complete equivalence of its internal
+organization.
 
 \subsection{Standalone sufficiency under exact matching}
 
@@ -267,32 +229,22 @@ The remaining configuration exhibits
 \]
 
 Thus the theoretical component retains the lowest standalone relational
-sufficiency throughout the matched experimental grid.
-
-The result substantially weakens the explanation that the original hierarchy
-was merely a consequence of unequal component lengths.
-
-The remaining component generally preserves more of the complete-manuscript
-relational organization than the investigative component, even when both are
-restricted to the same manuscript-specific token budget.
-
-However, this is not a demonstration that the remaining component possesses
-greater semantic information in an unrestricted sense.
-
-The reference geometry is itself constructed from the complete manuscripts
-and therefore includes the remaining component.
-
-The measured property is relational sufficiency relative to that reference.
+sufficiency throughout the matched experimental grid. The result
+substantially weakens the explanation that the original hierarchy was merely
+a consequence of unequal component lengths. The remaining component
+generally preserves more of the complete-manuscript relational organization
+than the investigative component, even when both are restricted to the same
+manuscript-specific token budget. However, this is not a demonstration that
+the remaining component possesses greater semantic information in an
+unrestricted sense. The reference geometry is itself constructed from the
+complete manuscripts and therefore includes the remaining component. The
+measured property is relational sufficiency relative to that reference.
 
 \subsection{Differential augmentation observables}
 
-Let \(P\) denote the population of
-theoretically augmented investigations,
-and let \(Q\) denote one population of
-length-matched alternative augmentations.
-
-The common investigative population
-is denoted by \(I\).
+Let \(P\) denote the population of theoretically augmented investigations,
+and let \(Q\) denote one population of length-matched alternative
+augmentations. The common investigative population is denoted by \(I\).
 
 Define differential geometric compression
 by
@@ -333,17 +285,14 @@ K_{\mathrm{diff}}
 
 The common investigative baseline permits these differential observables to
 be interpreted as comparisons between two alternative augmentation
-procedures.
-
-They distinguish four properties: geometric contraction, global relational
-recovery, local relational recovery, and collective displacement.
+procedures. They distinguish four properties: geometric contraction, global
+relational recovery, local relational recovery, and collective displacement.
 
 \subsection{Controlled augmentation results}
 
-Table~\ref{tab:matched-augmentation}
-reports the mean differential observables
-across the five seeds for each
-representation and sampling family.
+Table~\ref{tab:matched-augmentation} reports the mean differential
+observables across the five seeds for each representation and sampling
+family.
 
 \begin{table}[htbp]
 \centering
@@ -384,23 +333,15 @@ K_{\mathrm{diff}}>0.
 
 The theoretical augmentation is therefore consistently more compressive,
 more globally relationally preservative, and more collectively coordinated
-than the corresponding alternative augmentation.
+than the corresponding alternative augmentation. The local relational result
+is less uniform. Twenty-two comparisons exhibit positive differential
+nearest-neighbour recovery. Four exhibit negative differential
+nearest-neighbour recovery, and four exhibit no difference. All twenty
+centred and projected comparisons exhibit positive local recovery.
 
-The local relational result is less uniform.
-
-Twenty-two comparisons exhibit positive differential nearest-neighbour
-recovery.
-
-Four exhibit negative differential nearest-neighbour recovery, and four
-exhibit no difference.
-
-All twenty centred and projected comparisons exhibit positive local
-recovery.
-
-The exceptions occur in the original embedding geometry.
-
-The result consequently supports a robust global organizational advantage
-without establishing universal local relational improvement.
+The exceptions occur in the original embedding geometry. The result
+consequently supports a robust global organizational advantage without
+establishing universal local relational improvement.
 
 \subsection{A criterion for contextual organizational complementarity}
 
@@ -439,42 +380,29 @@ additionally satisfies
 \]
 \end{criterion}
 
-This criterion is relational and comparative.
-
-It does not require the theoretical component to exhibit high standalone
-sufficiency.
-
-It instead evaluates the component's contribution conditional upon the
-material already present.
-
-All thirty controlled geometric comparisons satisfy the global and
-coordinated forms of the criterion.
-
-Twenty-two satisfy the additional strict local preservation condition.
+This criterion is relational and comparative. It does not require the
+theoretical component to exhibit high standalone sufficiency. It instead
+evaluates the component's contribution conditional upon the material already
+present. All thirty controlled geometric comparisons satisfy the global and
+coordinated forms of the criterion. Twenty-two satisfy the additional strict
+local preservation condition.
 
 \subsection{The standalone-contextual inversion}
 
 The standalone and augmentation experiments jointly establish an important
-inversion.
-
-The theoretical component exhibits the lowest standalone relational
-sufficiency, even after exact manuscript-specific length matching.
-
-Nevertheless, the addition of the complete theoretical component to the
-investigations produces greater global relational recovery than the addition
-of equally long alternative material.
-
-The standalone ranking of components therefore does not determine their
-conditional organizational efficacy.
-
-In particular, a component may be comparatively weak as an independent
-representation while being effective as an organizer of another
+inversion. The theoretical component exhibits the lowest standalone
+relational sufficiency, even after exact manuscript-specific length
+matching. Nevertheless, the addition of the complete theoretical component
+to the investigations produces greater global relational recovery than the
+addition of equally long alternative material. The standalone ranking of
+components therefore does not determine their conditional organizational
+efficacy. In particular, a component may be comparatively weak as an
+independent representation while being effective as an organizer of another
 representation.
 
-This distinction is central to relationally preservative compression.
-
-The organizational contribution of a component cannot generally be inferred
-from its standalone differentiation or its standalone correspondence with a
+This distinction is central to relationally preservative compression. The
+organizational contribution of a component cannot generally be inferred from
+its standalone differentiation or its standalone correspondence with a
 complete reference.
 
 \subsection{Optimized diversity under exact length matching}
@@ -500,13 +428,10 @@ positive differential compression:
 C_{\mathrm{diff}}^D>0.
 \]
 
-The result therefore survives the optimization of population weights.
-
-It cannot be attributed exclusively to the uniform averaging of pairwise
-dissimilarities.
-
-The standalone optimized diversity comparisons also exhibit a consistent
-distinction between theoretical and non-theoretical material.
+The result therefore survives the optimization of population weights. It
+cannot be attributed exclusively to the uniform averaging of pairwise
+dissimilarities. The standalone optimized diversity comparisons also exhibit
+a consistent distinction between theoretical and non-theoretical material.
 
 All sixty comparisons satisfy
 \[
@@ -518,14 +443,10 @@ D_h^*(O_m)>D_h^*(T_m).
 \]
 
 The ordering between the investigative and remaining components is less
-uniform.
-
-The investigative component exhibits greater optimized diversity in 48
-comparisons, while the remaining component exhibits greater optimized
-diversity in twelve.
-
-The standalone relational hierarchy and the standalone optimized diversity
-hierarchy are therefore distinct.
+uniform. The investigative component exhibits greater optimized diversity in
+48 comparisons, while the remaining component exhibits greater optimized
+diversity in twelve. The standalone relational hierarchy and the standalone
+optimized diversity hierarchy are therefore distinct.
 
 \subsection{Differential compression relative to total contraction}
 
@@ -557,12 +478,9 @@ C_{\mathrm{diff}}^D.
 
 This identity separates the total observed theoretical contraction from the
 contraction also obtainable through alternative augmentation.
-
-Table~\ref{tab:controlled-diversity}
-reports the mean differential
-compression and the theoretical
-contraction for each representation
-and relative bandwidth.
+Table~\ref{tab:controlled-diversity} reports the mean differential
+compression and the theoretical contraction for each representation and
+relative bandwidth.
 
 \begin{table}[htbp]
 \centering
@@ -588,37 +506,24 @@ R3 & 0.3162 & 0.56254 & 0.41402 & 0.80659\\
 \end{table}
 
 The differential effect constitutes a substantial proportion of the total
-theoretical contraction throughout the experimental grid.
-
-The magnitude of the differential effect depends upon representation,
-bandwidth, and sampling family.
-
-Its direction does not.
+theoretical contraction throughout the experimental grid. The magnitude of
+the differential effect depends upon representation, bandwidth, and sampling
+family. Its direction does not.
 
 \subsection{Interpretive limitations}
 
 Exact token matching eliminates differences in the quantity of source tokens
-within the specified comparisons.
-
-Chunk matching additionally eliminates differences in the number of
-aggregated passages.
-
-Neither control makes the linguistic content or rhetorical organization of
-the two augmentations equivalent.
-
-The complete theoretical section is compared with a sampled portion of the
-remaining component.
-
-Consequently, differences in argumentative completeness, linguistic
-continuity, position, and lexical composition remain possible contributors
-to the observed effects.
+within the specified comparisons. Chunk matching additionally eliminates
+differences in the number of aggregated passages. Neither control makes the
+linguistic content or rhetorical organization of the two augmentations
+equivalent. The complete theoretical section is compared with a sampled
+portion of the remaining component. Consequently, differences in
+argumentative completeness, linguistic continuity, position, and lexical
+composition remain possible contributors to the observed effects.
 
 The experiment establishes a control-relative organizational advantage of
-the designated theoretical component.
-
-It does not isolate an abstract property of theoretical discourse
-independently of its textual realization.
-
+the designated theoretical component. It does not isolate an abstract
+property of theoretical discourse independently of its textual realization.
 The next experiment asks whether this advantage remains observable when the
 augmented populations are evaluated relative to a substantially larger and
 historically changing corpus.

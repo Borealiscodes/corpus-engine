@@ -86,11 +86,9 @@ ordering of pairwise distances is preserved.
 
 \subsection{Optimized similarity-sensitive diversity}
 
-Similarity-sensitive diversity incorporates the
-degree of similarity between population members
-rather than treating all distinct members as
-mutually orthogonal categories
-\citep{leinster2012diversity}.
+Similarity-sensitive diversity incorporates the degree of similarity between
+population members rather than treating all distinct members as mutually
+orthogonal categories \citep{leinster2012diversity}.
 
 Let
 \[
@@ -141,37 +139,29 @@ p^\top Zp
 \frac1n.
 \]
 
-The upper bound follows by selecting a simplex vertex.
-
-Optimized diversity is not generally determined by mean pairwise dispersion.
-The latter averages dissimilarities uniformly, whereas the former applies a
-nonlinear similarity transformation followed by optimization over population
-weights.
-
-The minimum-energy formulation corresponds to the order-two
-case of similarity-sensitive diversity maximization.
-The more general maximum-diversity theory establishes
-relationships among optimizing distributions across
-different diversity orders \citep{leinster2016maximizing}.
-
-The present investigation retains this established optimization framework
-while distinguishing changes in optimal population weights from changes in
-the similarity matrix induced by representational transformations.
+The upper bound follows by selecting a simplex vertex. Optimized diversity
+is not generally determined by mean pairwise dispersion. The latter averages
+dissimilarities uniformly, whereas the former applies a nonlinear similarity
+transformation followed by optimization over population weights. The
+minimum-energy formulation corresponds to the order-two case of
+similarity-sensitive diversity maximization. The more general
+maximum-diversity theory establishes relationships among optimizing
+distributions across different diversity orders
+\citep{leinster2016maximizing}. The present investigation retains this
+established optimization framework while distinguishing changes in optimal
+population weights from changes in the similarity matrix induced by
+representational transformations.
 
 \subsection{Relationship to Gaussian uniformity}
 \label{sec:gaussian-uniformity}
 
-A closely related geometric objective occurs in
-contrastive representation learning.
-\citet{wang2020alignment} distinguish the alignment
-of designated positive pairs from the uniformity
-of the induced representational distribution on
-the unit hypersphere.
-
-The uniformity functional employs an average Gaussian potential over
-independently sampled representations. Its relationship to optimized
-similarity-sensitive diversity can be made exact for a finite normalized
-population.
+A closely related geometric objective occurs in contrastive representation
+learning. \citet{wang2020alignment} distinguish the alignment of designated
+positive pairs from the uniformity of the induced representational
+distribution on the unit hypersphere. The uniformity functional employs an
+average Gaussian potential over independently sampled representations. Its
+relationship to optimized similarity-sensitive diversity can be made exact
+for a finite normalized population.
 
 Let
 \[
@@ -339,36 +329,27 @@ where the uniformity functional is evaluated
 at the corresponding fixed bandwidth.
 
 This identity distinguishes two contributions to changes in optimized
-diversity.
-
-The first concerns the Gaussian energy of the uniformly weighted population.
-The second concerns the additional reduction in energy attainable by
-redistributing population weights.
-
-These contributions need not have the same sign under a representational
-intervention.
-
-A transformation can increase optimized diversity through changes in the
+diversity. The first concerns the Gaussian energy of the uniformly weighted
+population. The second concerns the additional reduction in energy
+attainable by redistributing population weights. These contributions need
+not have the same sign under a representational intervention. A
+transformation can increase optimized diversity through changes in the
 equal-weight geometry, through changes in the benefit of adaptive weighting,
 or through a combination of both effects.
 
 Neither contribution, however, determines correspondence to a fixed indexed
-relational reference.
-
-Both uniform-weight Gaussian energy and optimized diversity remain invariant
-under permutations of population members. The additional optimization over
-weights therefore does not resolve the correspondence ambiguity examined in
-the following subsections.
-
-The distinction also prevents the identification of optimized diversity with
-the complete contrastive learning objective. Contrastive learning
-incorporates designated positive-pair relationships in addition to
-distributional differentiation.
+relational reference. Both uniform-weight Gaussian energy and optimized
+diversity remain invariant under permutations of population members. The
+additional optimization over weights therefore does not resolve the
+correspondence ambiguity examined in the following subsections. The
+distinction also prevents the identification of optimized diversity with the
+complete contrastive learning objective. Contrastive learning incorporates
+designated positive-pair relationships in addition to distributional
+differentiation.
 
 The present investigation evaluates changes in a fixed embedding pipeline
-rather than training an encoder through a contrastive objective.
-
-The decomposition is introduced as a mathematical connection between the two
+rather than training an encoder through a contrastive objective. The
+decomposition is introduced as a mathematical connection between the two
 frameworks. The experimental programme reported below does not separately
 estimate the weight-optimization contribution for every intervention, and no
 empirical attribution to either term is asserted.
@@ -402,11 +383,8 @@ define
 
 This observable measures the preservation of the ordering of pairwise
 dissimilarities relative to the reference. It is insensitive to strictly
-increasing transformations of those dissimilarities.
-
-It does not require the representation and its reference to occupy the same
-ambient vector space.
-
+increasing transformations of those dissimilarities. It does not require the
+representation and its reference to occupy the same ambient vector space.
 The definition is deliberately restricted. Relational rank preservation is
 not equivalent to preservation of every metric property, semantic
 equivalence, or informational sufficiency for an arbitrary downstream task.
@@ -427,34 +405,28 @@ Define
 The use of sets permits ties to be represented without imposing arbitrary
 nearest-neighbour identities. In the numerical implementation, a fixed
 tolerance is used when determining membership in a nearest-neighbour set.
-
 Global and local relational sufficiency measure different aspects of
 correspondence. Improvement in the global ordering need not imply
-preservation of the nearest neighbours of individual objects.
+preservation of the nearest neighbours of individual objects. The comparison
+of indexed dissimilarity structures follows the general methodological
+principle of representational similarity analysis
+\citep{kriegeskorte2008representational}.
 
-The comparison of indexed dissimilarity structures follows
-the general methodological principle of representational
-similarity analysis \citep{kriegeskorte2008representational}.
-The terminology of relational sufficiency is used here to
-emphasize correspondence to a specified reference under
-intervention, rather than to introduce a new correlation
-statistic.
-
-The adequacy of this correspondence criterion depends upon
-the representational distinctions that the investigation
-requires. As emphasized in comparative studies of neural
-representations, the invariance properties of a similarity
-measure determine which differences it can and cannot
-identify \citep{kornblith2019similarity}.
+The terminology of relational sufficiency is used here to emphasize
+correspondence to a specified reference under intervention, rather than to
+introduce a new correlation statistic. The adequacy of this correspondence
+criterion depends upon the representational distinctions that the
+investigation requires. As emphasized in comparative studies of neural
+representations, the invariance properties of a similarity measure determine
+which differences it can and cannot identify
+\citep{kornblith2019similarity}.
 
 \subsection{Non-identifiability under relabelling}
 
 Optimized diversity is a property of the similarity structure of a
 population considered without an external correspondence between population
-members and reference objects.
-
-Relational sufficiency, by contrast, depends essentially upon that
-correspondence.
+members and reference objects. Relational sufficiency, by contrast, depends
+essentially upon that correspondence.
 
 \begin{theorem}[Permutation invariance of optimized diversity]
 Let \(P\) be an \(n\times n\) permutation matrix.
@@ -677,11 +649,8 @@ is nonconstant.
 
 A population can consequently approach the minimum possible optimized
 diversity while retaining perfect relational rank correspondence to its
-original geometry.
-
-The limiting population at \(a=0\) is degenerate,
-and its rank correlation is undefined. The
-statement concerns arbitrarily strong but
+original geometry. The limiting population at \(a=0\) is degenerate, and its
+rank correlation is undefined. The statement concerns arbitrarily strong but
 nondegenerate contraction.
 
 \begin{corollary}[Mutual non-identifiability]
@@ -722,8 +691,8 @@ write
 \Delta\rho=\Suff(X')-\Suff(X).
 \]
 
-The four strict sign combinations define the
-operational regimes in Table~\ref{tab:regimes}.
+The four strict sign combinations define the operational regimes in
+Table~\ref{tab:regimes}.
 
 \begin{table}[htbp]
 \centering
@@ -742,12 +711,10 @@ operational regimes in Table~\ref{tab:regimes}.
 \end{table}
 
 Zero changes and numerically unresolved changes are retained as separate
-boundary cases.
-
-The same classification can be constructed using ordinary geometric
-dispersion in place of optimized diversity. Agreement between the resulting
-classifications is an empirical question rather than a mathematical
-necessity.
+boundary cases. The same classification can be constructed using ordinary
+geometric dispersion in place of optimized diversity. Agreement between the
+resulting classifications is an empirical question rather than a
+mathematical necessity.
 
 \subsection{Preservation-constrained diversity}
 
@@ -778,7 +745,6 @@ subject to the same constraint.
 
 Neither problem defines an unconditional notion of representational quality.
 The admissible transformations, reference population, bandwidth, and
-preservation threshold must be specified independently.
-
-The empirical experiments that follow examine the behaviour of these
-observables under a particular family of textual interventions.
+preservation threshold must be specified independently. The empirical
+experiments that follow examine the behaviour of these observables under a
+particular family of textual interventions.

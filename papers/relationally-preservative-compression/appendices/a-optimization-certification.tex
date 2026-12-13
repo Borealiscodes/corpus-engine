@@ -3,51 +3,37 @@
 
 The optimization procedure documented in this appendix combines
 projected-gradient minimization with an a posteriori optimality certificate
-derived from the convex first-order lower bound.
-
-Efficient projection onto simplex-related constraint sets
-belongs to an established literature on constrained
-optimization \citep{duchi2008efficient}. The gap certificate
-used here is the simplex specialization of the
-Frank--Wolfe duality gap, whose role in convex optimization
-and convergence certification is developed by
-\citet{jaggi2013revisiting}.
-
-The use of a Frank--Wolfe gap does not imply that the principal experimental
-solver implements Frank--Wolfe iterations. The iterative minimization
-procedure and the subsequent optimality certificate are distinct components
-of the numerical methodology.
-
-The purpose of the following derivations is to specialize these established
+derived from the convex first-order lower bound. Efficient projection onto
+simplex-related constraint sets belongs to an established literature on
+constrained optimization \citep{duchi2008efficient}. The gap certificate
+used here is the simplex specialization of the Frank--Wolfe duality gap,
+whose role in convex optimization and convergence certification is developed
+by \citet{jaggi2013revisiting}. The use of a Frank--Wolfe gap does not imply
+that the principal experimental solver implements Frank--Wolfe iterations.
+The iterative minimization procedure and the subsequent optimality
+certificate are distinct components of the numerical methodology. The
+purpose of the following derivations is to specialize these established
 techniques to the reciprocal minimum-energy diversity functional and to
 establish how optimization uncertainty propagates through the experimental
 contrasts.
-
 
 \subsection{Purpose and scope}
 
 The experimental programme evaluates optimized similarity-sensitive
 diversity through a sequence of simplex-constrained quadratic optimization
-problems.
+problems. The numerical evaluation of these problems must be distinguished
+from the interpretation of the resulting diversity values. In particular,
+three questions arise: whether a feasible candidate has been constructed,
+whether its objective value is sufficiently close to the global optimum, and
+whether the resulting numerical bounds resolve the sign of a derived
+experimental contrast. These questions are related but not equivalent. The
+optimization algorithm constructs candidate probability vectors.
 
-The numerical evaluation of these problems must be distinguished from the
-interpretation of the resulting diversity values.
-
-In particular, three questions arise: whether a feasible candidate has been
-constructed, whether its objective value is sufficiently close to the global
-optimum, and whether the resulting numerical bounds resolve the sign of a
-derived experimental contrast.
-
-These questions are related but not equivalent.
-
-The optimization algorithm constructs candidate probability vectors. An
-independently evaluated first-order certificate bounds their optimality
+An independently evaluated first-order certificate bounds their optimality
 error. Interval propagation subsequently determines whether the uncertainty
 remaining in individual evaluations permits a comparative claim to be
-resolved.
-
-This appendix develops the mathematical basis of these operations and
-describes their implementation in the experimental software.
+resolved. This appendix develops the mathematical basis of these operations
+and describes their implementation in the experimental software.
 
 \subsection{Kernel construction and convexity}
 
@@ -118,27 +104,19 @@ Z_{ii}^{(h)}=1,
 \]
 
 These properties supply the assumptions required by the minimum-energy
-formulation and its analytical lower bounds.
-
-The numerical implementation normalizes
-vectors in double precision, clips their
-computed inner products to the interval
-\([-1,1]\), exponentiates the resulting
-cosine dissimilarities, symmetrizes the
-kernel, and explicitly restores the unit
-diagonal.
-
-These operations suppress several ordinary floating-point inconsistencies.
-
-They do not constitute a formally verified construction of an exact Gaussian
-Gram matrix. In particular, the positive semidefiniteness argument concerns
-the ideal kernel, while the implemented matrix is its finite-precision
-approximation.
+formulation and its analytical lower bounds. The numerical implementation
+normalizes vectors in double precision, clips their computed inner products
+to the interval \([-1,1]\), exponentiates the resulting cosine
+dissimilarities, symmetrizes the kernel, and explicitly restores the unit
+diagonal. These operations suppress several ordinary floating-point
+inconsistencies. They do not constitute a formally verified construction of
+an exact Gaussian Gram matrix. In particular, the positive semidefiniteness
+argument concerns the ideal kernel, while the implemented matrix is its
+finite-precision approximation.
 
 \subsection{Convex minimum-energy formulation}
 
-For the remainder of this appendix,
-write \(Z=Z^{(h)}\).
+For the remainder of this appendix, write \(Z=Z^{(h)}\).
 
 Define the probability simplex
 \[
@@ -168,9 +146,8 @@ and optimized diversity is
 \Dopt=\frac{1}{\Emin}.
 \]
 
-The simplex is compact and nonempty, and the energy is continuous.
-
-An energy minimizer therefore exists.
+The simplex is compact and nonempty, and the energy is continuous. An energy
+minimizer therefore exists.
 
 Furthermore,
 \[
@@ -179,19 +156,14 @@ Furthermore,
 \nabla^2 E(p)=2Z.
 \]
 
-Positive semidefiniteness of \(Z\)
-establishes convexity of the energy.
-
+Positive semidefiniteness of \(Z\) establishes convexity of the energy.
 Strict convexity is not required for the numerical certification argument.
-
 The optimized energy can be uniquely defined even when several probability
-vectors attain the same minimum.
-
-The distinction between uniqueness of the objective value and uniqueness of
-the optimizing weights is important when interpreting support statistics.
-
-A numerically certified diversity value does not by itself establish that
-the reported probability vector is the unique optimal allocation.
+vectors attain the same minimum. The distinction between uniqueness of the
+objective value and uniqueness of the optimizing weights is important when
+interpreting support statistics. A numerically certified diversity value
+does not by itself establish that the reported probability vector is the
+unique optimal allocation.
 
 \subsection{Universal energy and diversity bounds}
 
@@ -251,10 +223,8 @@ establishes the diversity bounds.
 \end{proof}
 
 The universal lower bound is useful even when the first-order optimization
-certificate is initially weak.
-
-It ensures that a finite upper diversity bound remains available throughout
-the optimization procedure.
+certificate is initially weak. It ensures that a finite upper diversity
+bound remains available throughout the optimization procedure.
 
 \subsection{First-order optimality conditions}
 
@@ -287,11 +257,9 @@ E(p^*)
 \sum_i p_i^*(Zp^*)_i.
 \]
 
-The weighted average on the right
-cannot equal \(E(p^*)\) if a positively
-weighted coordinate strictly exceeds
-that value while every coordinate
-is at least that value.
+The weighted average on the right cannot equal \(E(p^*)\) if a positively
+weighted coordinate strictly exceeds that value while every coordinate is at
+least that value.
 
 It follows that
 \[
@@ -310,10 +278,9 @@ p_i^*\bigl((Zp^*)_i-E(p^*)\bigr)&=0.
 \end{aligned}
 \]
 
-These conditions characterize global optimality for the convex problem.
-
-They do not require the optimizer to have been constructed through any
-particular iterative algorithm.
+These conditions characterize global optimality for the convex problem. They
+do not require the optimizer to have been constructed through any particular
+iterative algorithm.
 
 \subsection{The Frank--Wolfe certificate}
 
@@ -338,10 +305,8 @@ E(p)-\min_i(Zp)_i
 \right).
 \]
 
-The gap is nonnegative in exact
-arithmetic because \(E(p)\) is a
-convex combination of the coordinates
-of \(Zp\).
+The gap is nonnegative in exact arithmetic because \(E(p)\) is a convex
+combination of the coordinates of \(Zp\).
 
 \begin{proposition}
 \label{prop:fw-energy-certificate}
@@ -386,10 +351,8 @@ In particular,
 \]
 
 The gap vanishes precisely when the first-order optimality conditions are
-satisfied.
-
-The certificate therefore bounds global objective error without requiring
-knowledge of the exact minimizing probability vector.
+satisfied. The certificate therefore bounds global objective error without
+requiring knowledge of the exact minimizing probability vector.
 
 \subsection{Reciprocal diversity intervals}
 
@@ -440,12 +403,9 @@ the lower endpoint
 \]
 
 In exact arithmetic, this estimate is conservative: it cannot exceed the
-optimized diversity.
-
-This convention does not imply that a difference between two such estimates
-is conservative in either direction.
-
-Subtraction requires explicit propagation of both underlying intervals.
+optimized diversity. This convention does not imply that a difference
+between two such estimates is conservative in either direction. Subtraction
+requires explicit propagation of both underlying intervals.
 
 The absolute diversity interval width is
 \[
@@ -474,10 +434,8 @@ D_{\mathrm{lo}}
 \]
 
 These expressions clarify why the absolute energy gap alone is not an
-adequate measure of diversity precision.
-
-The reciprocal transformation can amplify energy uncertainty when the
-minimum energy is small.
+adequate measure of diversity precision. The reciprocal transformation can
+amplify energy uncertainty when the minimum energy is small.
 
 When the first-order lower bound is
 the active lower bound,
@@ -558,23 +516,17 @@ Then
 \]
 
 The software implements this sorting-based construction and subsequently
-divides the projected vector by its computed coordinate sum.
-
-The final normalization compensates for ordinary numerical discrepancies in
-the simplex sum.
-
-It should not be interpreted as a formally verified exact-arithmetic
-projection.
+divides the projected vector by its computed coordinate sum. The final
+normalization compensates for ordinary numerical discrepancies in the
+simplex sum. It should not be interpreted as a formally verified
+exact-arithmetic projection.
 
 \subsection{Accelerated projected gradient optimization}
 
 The optimization algorithm is accelerated projected gradient descent with
-adaptive restart.
-
-It is not a Frank--Wolfe iteration.
-
-The Frank--Wolfe construction is used to evaluate the candidate's optimality
-gap, independently of the method by which the candidate was obtained.
+adaptive restart. It is not a Frank--Wolfe iteration. The Frank--Wolfe
+construction is used to evaluate the candidate's optimality gap,
+independently of the method by which the candidate was obtained.
 
 For the quadratic energy,
 \[
@@ -612,10 +564,9 @@ L_{\mathrm{impl}}
 2s_{\max}(1+10^{-12}).
 \]
 
-The multiplicative factor supplies a small numerical margin.
-
-It is not a rigorous bound on every rounding error incurred during the
-spectral estimate or gradient evaluation.
+The multiplicative factor supplies a small numerical margin. It is not a
+rigorous bound on every rounding error incurred during the spectral estimate
+or gradient evaluation.
 
 Starting from a feasible candidate
 \(p_k\), an extrapolated vector \(y_k\),
@@ -662,10 +613,9 @@ y_{k+1}=p_{k+1},
 t_{k+1}=1.
 \]
 
-The extrapolated vector need not itself belong to the simplex.
-
-Feasibility is required of the projected candidates used for energy
-evaluation and certification.
+The extrapolated vector need not itself belong to the simplex. Feasibility
+is required of the projected candidates used for energy evaluation and
+certification.
 
 \subsection{Initialization and candidate reuse}
 
@@ -681,36 +631,25 @@ p^{(0)}
 as an initial candidate.
 
 Additional candidates can be supplied when previous optimization results are
-available.
-
-Every supplied candidate is projected onto the simplex, after which the
-candidate with the lowest computed energy is selected as the starting point.
-
-This construction permits the reuse of previously obtained probability
-vectors without making the final certificate depend upon the provenance of
-the initialization.
-
-For nested populations, an existing probability vector can be lifted into
-the larger population by assigning zero weight to newly introduced indices.
-
-The chronological implementation performs this operation using recorded
-matrix-row identities.
+available. Every supplied candidate is projected onto the simplex, after
+which the candidate with the lowest computed energy is selected as the
+starting point. This construction permits the reuse of previously obtained
+probability vectors without making the final certificate depend upon the
+provenance of the initialization. For nested populations, an existing
+probability vector can be lifted into the larger population by assigning
+zero weight to newly introduced indices. The chronological implementation
+performs this operation using recorded matrix-row identities.
 
 It then renormalizes the lifted weights, with a uniform fallback when their
-total mass is nonpositive.
-
-Candidate reuse can reduce the computational effort required to obtain a
-sufficiently narrow diversity interval.
-
-It does not change the mathematical optimization problem being solved.
-
-Nor does the reuse of a candidate establish the validity of the resulting
-certificate without its subsequent evaluation.
+total mass is nonpositive. Candidate reuse can reduce the computational
+effort required to obtain a sufficiently narrow diversity interval. It does
+not change the mathematical optimization problem being solved. Nor does the
+reuse of a candidate establish the validity of the resulting certificate
+without its subsequent evaluation.
 
 \subsection{Stopping conditions and solver configuration}
 
-The original optimization implementation
-uses the parameters in
+The original optimization implementation uses the parameters in
 Table~\ref{tab:optimization-configuration}.
 
 \begin{table}[htbp]
@@ -740,35 +679,24 @@ Reported support threshold
 \end{tabular}
 \end{table}
 
-The initial candidate is certified before iterative optimization begins.
-
-If its relative diversity interval already satisfies the stopping threshold,
-it is returned immediately.
-
-Otherwise, certificates are evaluated at the specified iteration interval
-and at the final permitted iteration.
-
-The optimizer retains the lowest-energy candidate encountered among these
-evaluated candidates.
-
-If the iteration limit is reached without satisfying the stopping threshold,
-the retained candidate and its certificate are returned with an
-iteration-limit status.
+The initial candidate is certified before iterative optimization begins. If
+its relative diversity interval already satisfies the stopping threshold, it
+is returned immediately. Otherwise, certificates are evaluated at the
+specified iteration interval and at the final permitted iteration. The
+optimizer retains the lowest-energy candidate encountered among these
+evaluated candidates. If the iteration limit is reached without satisfying
+the stopping threshold, the retained candidate and its certificate are
+returned with an iteration-limit status.
 
 The distinction between the lowest energy candidate and the narrowest
-certificate should be maintained.
-
-The implementation retains candidates according to their computed energy,
-not according to an independently minimized certificate width.
-
-The later solver wrapper recomputes the certificate and determines
-acceptance using its own relative width threshold.
-
-An iteration-limit status is therefore not logically equivalent to failure
-of the wrapper's acceptance criterion.
-
-Conversely, an optimizer status indicating convergence does not remove the
-need for the wrapper's final certificate evaluation.
+certificate should be maintained. The implementation retains candidates
+according to their computed energy, not according to an independently
+minimized certificate width. The later solver wrapper recomputes the
+certificate and determines acceptance using its own relative width
+threshold. An iteration-limit status is therefore not logically equivalent
+to failure of the wrapper's acceptance criterion. Conversely, an optimizer
+status indicating convergence does not remove the need for the wrapper's
+final certificate evaluation.
 
 \subsection{Final feasibility checks and recertification}
 
@@ -819,18 +747,13 @@ constructed as
 \]
 
 The outer minimum ensures that the reported lower energy endpoint does not
-exceed the computed candidate energy.
-
-In exact arithmetic, this additional minimum is redundant because the
-analytical lower bounds cannot exceed a feasible candidate's energy.
-
-In finite precision, it prevents an inverted numerical interval.
-
-This safeguard must not be confused with an independently verified error
-enclosure.
-
-Clamping a computed endpoint can restore numerical ordering without
-establishing that every rounding error has been bounded.
+exceed the computed candidate energy. In exact arithmetic, this additional
+minimum is redundant because the analytical lower bounds cannot exceed a
+feasible candidate's energy. In finite precision, it prevents an inverted
+numerical interval. This safeguard must not be confused with an
+independently verified error enclosure. Clamping a computed endpoint can
+restore numerical ordering without establishing that every rounding error
+has been bounded.
 
 The wrapper marks a solve as
 certified when
@@ -886,24 +809,18 @@ s_1(p)
 \right).
 \]
 
-These quantities describe the computed allocation.
-
-They are not themselves bounded by the diversity certificate.
-
-A narrow energy interval does not generally imply a narrow interval for the
-support size or for every individual weight.
-
-Such an implication would require additional assumptions concerning the
-curvature of the energy and the identifiability of the optimizing
-allocation.
+These quantities describe the computed allocation. They are not themselves
+bounded by the diversity certificate. A narrow energy interval does not
+generally imply a narrow interval for the support size or for every
+individual weight. Such an implication would require additional assumptions
+concerning the curvature of the energy and the identifiability of the
+optimizing allocation.
 
 \subsection{Conditional stability of optimizing weights}
 
 The distinction between objective precision and allocation precision can be
-expressed mathematically.
-
-Let \(p^*\) be an exact minimizer
-and let \(p\) be feasible.
+expressed mathematically. Let \(p^*\) be an exact minimizer and let \(p\) be
+feasible.
 
 Expanding the quadratic energy gives
 \[
@@ -914,8 +831,7 @@ E(p)-E(p^*)
 (p-p^*)^\top Z(p-p^*).
 \]
 
-The first term is nonnegative
-by the optimality of \(p^*\).
+The first term is nonnegative by the optimality of \(p^*\).
 
 Consequently,
 \[
@@ -952,13 +868,10 @@ the Frank--Wolfe certificate yields
 \]
 
 Thus, an objective certificate can be converted into an allocation-distance
-bound when a suitable positive curvature bound is available.
-
-No such uniform curvature bound is established for the experimental kernel
-population in the present investigation.
-
-The reported diversity certificates should therefore not be interpreted as
-general certificates of weight identifiability.
+bound when a suitable positive curvature bound is available. No such uniform
+curvature bound is established for the experimental kernel population in the
+present investigation. The reported diversity certificates should therefore
+not be interpreted as general certificates of weight identifiability.
 
 \subsection{Certification of pairwise contrasts}
 
@@ -989,15 +902,11 @@ and negative when
 U_A-L_B<0.
 \]
 
-Otherwise its sign remains unresolved.
-
-An unresolved interval does not establish equality.
-
-It establishes that the available numerical enclosure does not exclude zero.
-
-This distinction is particularly important for derived historical
-comparisons, whose intervals can be substantially wider than those of the
-individual diversity evaluations.
+Otherwise its sign remains unresolved. An unresolved interval does not
+establish equality. It establishes that the available numerical enclosure
+does not exclude zero. This distinction is particularly important for
+derived historical comparisons, whose intervals can be substantially wider
+than those of the individual diversity evaluations.
 
 \subsection{Linear combinations and factorial interactions}
 
@@ -1060,18 +969,13 @@ U_{ABC}-L_{AC}-L_{BC}+U_C.
 \]
 
 The enclosure does not require statistical independence among the underlying
-quantities.
-
-It follows from interval containment alone.
-
-Nevertheless, it can be conservative because the underlying diversity values
-may be mathematically dependent.
-
-If the same quantity occurs with opposite coefficients, algebraic
-cancellation before interval propagation can produce a narrower enclosure.
-
-The dependency structure of an expression is therefore relevant to numerical
-precision even when every individual term has already been certified.
+quantities. It follows from interval containment alone. Nevertheless, it can
+be conservative because the underlying diversity values may be
+mathematically dependent. If the same quantity occurs with opposite
+coefficients, algebraic cancellation before interval propagation can produce
+a narrower enclosure. The dependency structure of an expression is therefore
+relevant to numerical precision even when every individual term has already
+been certified.
 
 \subsection{Arithmetic means and control ensembles}
 
@@ -1094,9 +998,7 @@ then the arithmetic mean satisfies
 \]
 
 This interval describes numerical uncertainty in the mean of the evaluated
-quantities.
-
-It is not a confidence interval for a population mean.
+quantities. It is not a confidence interval for a population mean.
 
 For a target diversity
 interval \([L_T,U_T]\),
@@ -1117,26 +1019,16 @@ is below every evaluated
 control.
 
 These all-control comparisons are stronger than comparisons against the
-arithmetic mean of the controls.
-
-The implementation records the distinction explicitly.
+arithmetic mean of the controls. The implementation records the distinction
+explicitly.
 
 \subsection{Contextual enrichment and monotonicity}
 
-Let \(B\) be a background
-population and \(A\) an
-additional population.
-
-Assume that the similarity
-kernel on \(B\) is preserved
-as a principal submatrix
-of the kernel on \(B\cup A\).
-
-Any feasible weight vector
-on \(B\) can be extended
-to the union by assigning
-zero weight to the
-additional indices.
+Let \(B\) be a background population and \(A\) an additional population.
+Assume that the similarity kernel on \(B\) is preserved as a principal
+submatrix of the kernel on \(B\cup A\). Any feasible weight vector on \(B\)
+can be extended to the union by assigning zero weight to the additional
+indices.
 
 Consequently,
 \[
@@ -1179,20 +1071,13 @@ L_G
 \max\{0,L_{B\cup A}-U_B\}.
 \]
 
-The chronological implementation performs this strengthening.
-
-It also records a monotonicity
-violation when the computed
-upper enrichment endpoint
-is below \(-10^{-9}\).
-
-The threshold is an implementation-level numerical diagnostic.
-
-It does not modify the exact mathematical requirement that enrichment be
-nonnegative.
-
-A negative upper endpoint is inconsistent with the analytical monotonicity
-property, even if its magnitude is smaller than the diagnostic threshold.
+The chronological implementation performs this strengthening. It also
+records a monotonicity violation when the computed upper enrichment endpoint
+is below \(-10^{-9}\). The threshold is an implementation-level numerical
+diagnostic. It does not modify the exact mathematical requirement that
+enrichment be nonnegative. A negative upper endpoint is inconsistent with
+the analytical monotonicity property, even if its magnitude is smaller than
+the diagnostic threshold.
 
 \subsection{Cancellation of shared background terms}
 
@@ -1220,21 +1105,14 @@ D^*(B\cup Q)-D^*(B\cup P).
 \end{aligned}
 \]
 
-The background diversity cancels exactly.
-
-This identity is important for the construction of numerical enclosures.
-
-If the two enrichment intervals are independently subtracted, the
-uncertainty associated with the shared background can be counted twice.
-
-Directly enclosing the difference between the two union diversities avoids
-this redundant contribution.
-
-The two expressions are algebraically equivalent, but their naive interval
-evaluations need not have the same width.
-
-The identity therefore provides a useful audit criterion for contextual
-contrast implementations.
+The background diversity cancels exactly. This identity is important for the
+construction of numerical enclosures. If the two enrichment intervals are
+independently subtracted, the uncertainty associated with the shared
+background can be counted twice. Directly enclosing the difference between
+the two union diversities avoids this redundant contribution. The two
+expressions are algebraically equivalent, but their naive interval
+evaluations need not have the same width. The identity therefore provides a
+useful audit criterion for contextual contrast implementations.
 
 \subsection{Absolute effects and attribution widths}
 
@@ -1264,27 +1142,18 @@ U_{\mathrm{abs}}
 \max\{|L|,|U|\}.
 \]
 
-The lower endpoint is zero when the original interval spans zero.
-
-Taking the smaller absolute endpoint in this case would incorrectly exclude
-the possibility of an exactly vanishing effect.
-
-The factorial and chronological attribution implementations use the
-piecewise construction.
-
-Attribution width and numerical interval width must nevertheless remain
-conceptually distinct.
-
-An attribution width describes the variation among admissible contextual
-contributions or allocation orders.
+The lower endpoint is zero when the original interval spans zero. Taking the
+smaller absolute endpoint in this case would incorrectly exclude the
+possibility of an exactly vanishing effect. The factorial and chronological
+attribution implementations use the piecewise construction. Attribution
+width and numerical interval width must nevertheless remain conceptually
+distinct. An attribution width describes the variation among admissible
+contextual contributions or allocation orders.
 
 A numerical interval width describes uncertainty in the evaluation of a
-specified quantity.
-
-A precisely evaluated attribution width can be large, while an imprecisely
-evaluated attribution width can be small.
-
-The two widths answer different questions.
+specified quantity. A precisely evaluated attribution width can be large,
+while an imprecisely evaluated attribution width can be small. The two
+widths answer different questions.
 
 \subsection{Ratios with positive denominator intervals}
 
@@ -1335,26 +1204,17 @@ it simplifies to
 
 The contextual length-control implementation explicitly requires a strictly
 positive denominator lower endpoint before evaluating its general signed
-ratio.
-
-The chronological factorial attribution audit instead returns an undefined
-result when the denominator cannot be certified strictly positive.
-
+ratio. The chronological factorial attribution audit instead returns an
+undefined result when the denominator cannot be certified strictly positive.
 These behaviours preserve the distinction between a defined numerical ratio
-and a ratio whose denominator has not been adequately resolved.
-
-A positive point estimate alone is insufficient to establish the
-admissibility of interval division.
+and a ratio whose denominator has not been adequately resolved. A positive
+point estimate alone is insufficient to establish the admissibility of
+interval division.
 
 \subsection{Historical normalization and reduction}
 
-Let \(C_0\) and \(C_1\)
-denote initial and final
-compression contrasts.
-
-Let \(G_0\) and \(G_1\)
-denote the corresponding
-complete-programme enrichment
+Let \(C_0\) and \(C_1\) denote initial and final compression contrasts. Let
+\(G_0\) and \(G_1\) denote the corresponding complete-programme enrichment
 values.
 
 Define
@@ -1419,17 +1279,12 @@ Taking logarithms yields
 \log\frac{N_1}{N_0}.
 \]
 
-This is an exact algebraic decomposition.
-
-The contextual audit evaluates its residual at the point-estimate level and
-records the maximum observed decomposition error.
-
-The residual check verifies numerical consistency of the decomposition.
-
-It does not independently certify the sign of every normalized change.
-
-Nor does the decomposition identify separate causal mechanisms of historical
-attenuation.
+This is an exact algebraic decomposition. The contextual audit evaluates its
+residual at the point-estimate level and records the maximum observed
+decomposition error. The residual check verifies numerical consistency of
+the decomposition. It does not independently certify the sign of every
+normalized change. Nor does the decomposition identify separate causal
+mechanisms of historical attenuation.
 
 \subsection{Precision of derived quantities}
 
@@ -1448,21 +1303,11 @@ w_C=w_A+w_B
 under ordinary interval
 subtraction.
 
-When \(D_A\) and \(D_B\)
-are close, the contrast
-can be small relative
-to the uncertainties
-of its constituent
-values.
-
-The relative uncertainty
-of \(C\) can therefore
-be large even when
-both diversity evaluations
-satisfy a stringent
-relative tolerance.
-
-Normalization introduces a further sensitivity to denominator magnitude.
+When \(D_A\) and \(D_B\) are close, the contrast can be small relative to
+the uncertainties of its constituent values. The relative uncertainty of
+\(C\) can therefore be large even when both diversity evaluations satisfy a
+stringent relative tolerance. Normalization introduces a further sensitivity
+to denominator magnitude.
 
 For positive \(G\),
 the differential of
@@ -1476,47 +1321,32 @@ dN
 \]
 
 This local expression illustrates the amplification of uncertainty when the
-denominator is small.
-
-The actual numerical classification uses interval propagation rather than
-relying upon this differential approximation.
-
-A primary solve can therefore satisfy its certification criterion while a
-derived chronological contrast remains unresolved.
-
-Such an outcome is not a contradiction.
-
-It indicates that the precision sufficient for one numerical quantity is
-insufficient for a more sensitive derived comparison.
+denominator is small. The actual numerical classification uses interval
+propagation rather than relying upon this differential approximation. A
+primary solve can therefore satisfy its certification criterion while a
+derived chronological contrast remains unresolved. Such an outcome is not a
+contradiction. It indicates that the precision sufficient for one numerical
+quantity is insufficient for a more sensitive derived comparison.
 
 \subsection{Floating-point limitations}
 
 The analytical certification results established above hold for the exact
-convex optimization problem.
+convex optimization problem. The experimental implementation uses ordinary
+floating-point arithmetic. The reported intervals do not incorporate
+directed rounding or explicit enclosures of every intermediate operation. In
+particular, the implementation does not supply a formal rounding-error bound
+for every kernel entry, matrix-vector product, energy evaluation,
+projection, or reciprocal transformation. The use of clipping,
+symmetrization, normalization, small numerical margins, and
+interval-ordering safeguards improves practical numerical behaviour.
 
-The experimental implementation uses ordinary floating-point arithmetic.
-
-The reported intervals do not incorporate directed rounding or explicit
-enclosures of every intermediate operation.
-
-In particular, the implementation does not supply a formal rounding-error
-bound for every kernel entry, matrix-vector product, energy evaluation,
-projection, or reciprocal transformation.
-
-The use of clipping, symmetrization, normalization, small numerical margins,
-and interval-ordering safeguards improves practical numerical behaviour.
-
-These operations do not establish formally verified interval arithmetic.
-
-The possible discrepancy between the ideal positive semidefinite kernel and
-its floating-point approximation also deserves explicit recognition.
-
-The first-order certificate relies upon convexity.
-
-If a computed matrix were materially indefinite, the unmodified convex
-certificate would not automatically remain valid.
-
-A stronger certification procedure could explicitly bound this discrepancy.
+These operations do not establish formally verified interval arithmetic. The
+possible discrepancy between the ideal positive semidefinite kernel and its
+floating-point approximation also deserves explicit recognition. The
+first-order certificate relies upon convexity. If a computed matrix were
+materially indefinite, the unmodified convex certificate would not
+automatically remain valid. A stronger certification procedure could
+explicitly bound this discrepancy.
 
 For example, suppose
 \(Z\) is the ideal
@@ -1552,120 +1382,73 @@ set gives
 \]
 
 Thus, a rigorously established entrywise kernel error bound would supply a
-uniform energy perturbation bound.
-
-A valid enclosure
-for the computed
-minimum could then
-be enlarged by
-\(\eta\) before
-the reciprocal
-transformation.
-
-Such an extension would still require a valid minimum-energy enclosure for
-the computed matrix, including treatment of any loss of positive
-semidefiniteness.
-
-The present implementation does not establish this complete formal
-verification chain.
-
-The certificates reported in the experimental sections should accordingly be
-understood as numerical optimization certificates under the stated
-computational assumptions and tolerances.
+uniform energy perturbation bound. A valid enclosure for the computed
+minimum could then be enlarged by \(\eta\) before the reciprocal
+transformation. Such an extension would still require a valid minimum-energy
+enclosure for the computed matrix, including treatment of any loss of
+positive semidefiniteness. The present implementation does not establish
+this complete formal verification chain. The certificates reported in the
+experimental sections should accordingly be understood as numerical
+optimization certificates under the stated computational assumptions and
+tolerances.
 
 \subsection{Numerical certification and statistical uncertainty}
 
 The certification procedure addresses optimization uncertainty for specified
-representational populations.
-
-It does not estimate uncertainty arising from corpus selection, authorial
-variation, embedding-model choice, or sampling from a larger scientific
-population.
-
-In particular, an interval excluding zero is not a statistical confidence
-interval excluding zero.
-
-The five construction seeds produce alternative realizations of specified
-textual sampling procedures.
-
-Their associated numerical intervals bound the optimization quantities for
-those realizations.
+representational populations. It does not estimate uncertainty arising from
+corpus selection, authorial variation, embedding-model choice, or sampling
+from a larger scientific population. In particular, an interval excluding
+zero is not a statistical confidence interval excluding zero. The five
+construction seeds produce alternative realizations of specified textual
+sampling procedures. Their associated numerical intervals bound the
+optimization quantities for those realizations.
 
 The intervals do not establish a probability distribution over unobserved
-manuscripts or future sampling realizations.
-
-Likewise, agreement across representations and bandwidths describes
-robustness over the evaluated configuration grid.
-
-It does not establish independence among those configurations.
-
-Numerical resolution, experimental robustness, statistical generalization,
-and semantic validity are distinct evidential properties.
+manuscripts or future sampling realizations. Likewise, agreement across
+representations and bandwidths describes robustness over the evaluated
+configuration grid. It does not establish independence among those
+configurations. Numerical resolution, experimental robustness, statistical
+generalization, and semantic validity are distinct evidential properties.
 
 \subsection{Implementation correspondence}
 
-The primary optimization
-and certification routines
-are defined in
-\path{analyze_optimized_diversity.py}.
-
-The shared chronological
-wrapper, together with
-difference, enrichment,
-realization, and
-weight-lifting operations,
-is defined in
-\path{analyze_chronological_enrichment.py}.
-
-The programme ablation analysis imports this wrapper and supplies the
-normalized Gaussian kernel construction and sign-classification procedure.
-
-The factorial analysis imports the shared solver and defines the
-linear-combination and absolute-interval operations.
-
-The length-controlled, historical contextual, and uniform-budget analyses
-subsequently reuse these numerical procedures.
+The primary optimization and certification routines are defined in
+\path{analyze_optimized_diversity.py}. The shared chronological wrapper,
+together with difference, enrichment, realization, and weight-lifting
+operations, is defined in \path{analyze_chronological_enrichment.py}. The
+programme ablation analysis imports this wrapper and supplies the normalized
+Gaussian kernel construction and sign-classification procedure. The
+factorial analysis imports the shared solver and defines the
+linear-combination and absolute-interval operations. The length-controlled,
+historical contextual, and uniform-budget analyses subsequently reuse these
+numerical procedures.
 
 The chronological factorial attribution audit supplies additional ratio,
-logarithm, absolute-value, and reduction operations.
-
-The contextual length-control audit checks the configuration inventory,
-prerequisite certification counts, artifact hashes, and the consistency of
-the logarithmic decomposition.
-
-This organization provides a shared numerical foundation for the principal
-experimental comparisons.
-
-It also establishes a distinction between the implementation that constructs
-numerical results and the subsequent audits that evaluate selected
-properties of the recorded results.
+logarithm, absolute-value, and reduction operations. The contextual
+length-control audit checks the configuration inventory, prerequisite
+certification counts, artifact hashes, and the consistency of the
+logarithmic decomposition. This organization provides a shared numerical
+foundation for the principal experimental comparisons. It also establishes a
+distinction between the implementation that constructs numerical results and
+the subsequent audits that evaluate selected properties of the recorded
+results.
 
 \subsection{The hierarchy of certification claims}
 
 The numerical architecture supports several distinguishable certification
-claims.
+claims. At the primary level, a feasible candidate and its first-order gap
+supply an approximate enclosure of optimized diversity. At the comparative
+level, interval propagation determines whether the sign of a specified
+contrast is resolved. At the compositional level, combinations of primary
+intervals supply bounds for factorial interactions, contextual effects, and
+normalized historical quantities. At the dependency level, experimental
+scripts check selected properties of prerequisite artifacts before accepting
+them as inputs.
 
-At the primary level, a feasible candidate and its first-order gap supply an
-approximate enclosure of optimized diversity.
-
-At the comparative level, interval propagation determines whether the sign
-of a specified contrast is resolved.
-
-At the compositional level, combinations of primary intervals supply bounds
-for factorial interactions, contextual effects, and normalized historical
-quantities.
-
-At the dependency level, experimental scripts check selected properties of
-prerequisite artifacts before accepting them as inputs.
-
-The latter checks are discussed further in the provenance appendix.
-
-None of these levels establishes semantic correctness merely by establishing
-numerical consistency.
-
-The central role of the certification architecture is to make the numerical
-contribution to uncertainty explicit.
-
-This permits unresolved comparisons to remain unresolved, while preventing
-the numerical success of an optimization procedure from being mistaken for
-the verification of a representational property outside its objective.
+The latter checks are discussed further in the provenance appendix. None of
+these levels establishes semantic correctness merely by establishing
+numerical consistency. The central role of the certification architecture is
+to make the numerical contribution to uncertainty explicit. This permits
+unresolved comparisons to remain unresolved, while preventing the numerical
+success of an optimization procedure from being mistaken for the
+verification of a representational property outside its objective.
