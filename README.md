@@ -346,3 +346,50 @@ The long-term objective is to develop a reproducible, locally executable researc
 Rather than replacing primary research material with generated interpretations, the engine constructs persistent layers of computational representation through which that material can be examined, compared, retrieved, and synthesized.
 
 The broader project investigates how intellectual structure can be compressed without erasing the distinctions necessary for its subsequent reconstruction, interpretation, and development.
+
+## Textual Identity and Perturbation Amplification
+
+The compiled-artifact reconciliation experiment uncovered a fundamental
+limitation of lexical concordance as a proxy for intellectual identity.
+
+A deterministic watermark applied to *Provenance Without Ownership*
+altered only 554 of 30,906 normalized characters (1.7925%), preserving
+98.2075% positional character identity. Nevertheless, the Jaccard
+similarity of unique word fivegrams fell to 24.54%.
+
+| Comparison scale | Similarity |
+|---|---:|
+| Positional character identity | 98.2075% |
+| Character 3-grams | 76.93% |
+| Character 5-grams | 78.79% |
+| Character 10-grams | 69.15% |
+| Character 20-grams | 47.03% |
+| Character 40-grams | 16.41% |
+| Word 5-grams | 24.54% |
+
+Three calibration cases distinguish different mechanisms of textual
+divergence:
+
+- **Automap specification (1151):** zero shared word fivegrams despite
+  clear developmental continuity.
+- **Eloi treatises (313):** 2.32% word-fivegram Jaccard similarity,
+  with evidence suggesting distinct works sharing a title.
+- **Watermarked authorship essay (870):** 24.54% word-fivegram
+  Jaccard similarity despite a known representational transformation.
+
+The corpus-wide audit examined 1,473 chronology records and 413
+alternative-source comparisons. It identified 88 low-overlap
+comparisons affecting 63 records, including 78 pairs of structurally
+closed documents.
+
+These are adjudication candidates, not automatically distinct works.
+Lexical similarity measures observable correspondence rather than
+historical continuity.
+
+Related repositories:
+
+- [Corpus Inventory](https://github.com/standardgalactic/corpus-inventory)
+- [Syntropy](https://github.com/standardgalactic/syntropy)
+
+The associated methodological investigation is provisionally titled
+*The Non-Identifiability of Textual Identity*.
