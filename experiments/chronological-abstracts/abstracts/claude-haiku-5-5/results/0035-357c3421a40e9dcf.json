@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 35,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Binocular Rivalry and Recursion Is All You Need: A Gödelian Response to Machine Learning via the RSVP Framework",
+  "manuscript_id": "7b10ae9d3178daab8beb9fa3c5b0d36ce4a2f3eef479d0859c5d45e254dae6a8",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/83e50773262914b8ef8a218427fe4c6987945f83cabf2ff18aa421fd2c800a18.txt",
+  "source_sha256": "8f912ffcd4d291390a030d4b76f7ae8d6a0695e95def7dd6d144de7fa6d31563",
+  "source_bytes": 11330,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6YodPCy6teVQHzRmyAf",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 5726,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 942,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 4.873,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0035-357c3421a40e9dcf.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay proposes the Relativistic Scalar Vector Plenum (RSVP) framework, augmented by a Chain of Memory (CoM) paradigm, as a recursive, field-theoretic response to Martin Ciupa's Gödelian critique of Monica Anderson's model-free view of machine learning. Its central claim is that understanding emerges from internal recursion, exemplified by binocular and binaural rivalry and blink comparison, rather than from external transcendent logic, and that Gödelian incompleteness can be reinterpreted as a navigable topological contour in field space. RSVP models cognition through scalar salience (Φ), vector flow (v), and entropy (S) fields, with discrete update equations (5)-(7) containing coupling parameters. CoM reframes reasoning as a trajectory of latent memory states Mi = (Φi, vi, Si) updated by Mi+1 = ϕ(Mi, ui, ci), with causal influence quantified as I(Mi→y) = ∂y/∂Mi, which the author presents as a route to causal traceability and epistemic transparency. Supporting material draws on neuroscientific reports of binocular circuit plasticity and 'weird shading' orientation fields, and on the Mixture-of-Recursions transformer architecture; the manuscript maps these onto RSVP's field variables, but these correspondences are presented as interpretive analogies rather than tested results. The conclusion proposes a recursive epistemology for cognitive science and AI. Several formal claims, including the mapping of memory states to field configurations and the claim that CoM hybrids demonstrate the approach in practice, are asserted without derivation or empirical validation in the supplied text.",
+  "genre": "Philosophical and theoretical essay with formal proposals, in the context of cognitive science and AI epistemology",
+  "limitations": [
+    "The manuscript is an essay with appendices; the appendices describe a formalism and a placeholder diagram but supply no derivations, simulations, or experimental results.",
+    "Field update equations (5)-(7) are stated without derivation, justification of coupling parameters, or specification of the spatial domain or discretization.",
+    "The mapping between CoM memory states and RSVP field configurations is asserted rather than formally established.",
+    "Empirical support is cited by reference (several citations are unresolved placeholders marked with question marks) and is described only at second hand.",
+    "Claims that CoM-RSVP hybrids such as Reflect-RL or GUI Odyssey-CoM demonstrate the approach are not supported by any content in the source.",
+    "Appendix B and the section on philosophical clarification of 'understanding' are described only by headings and one-sentence summaries, so their substantive content is not available.",
+    "Table 1 is incomplete and contains a truncated cell ('Latent Memory Trajecto')."
+  ],
+  "source_assessment": "partial"
+}

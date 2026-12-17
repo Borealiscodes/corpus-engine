@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 36,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Introducing RSVP Theory",
+  "manuscript_id": "d235b413aed4b854b1c4a7419d1ff2b8c865d7b0a81ec5bd3f09afa0ee2c06b3",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/5d1673f197f73101bf0be968bcdfd42408e7a61f3a3bbbf39ad597d8db045928.txt",
+  "source_sha256": "c4a3258aff313526d419dee91f2b83d2acd5a6839cd0b8ebfb2ca8ff93adc177",
+  "source_bytes": 23197,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6YozuWuLJ66Nhq6xQsj",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 10254,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1025,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.914,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0036-dc2c741d689ebe10.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay introduces Relativistic Scalar-Vector-Entropy Plenum (RSVP) theory, augmented by the TARTAN recursive tiling framework, as a field-theoretic proposal for reframing cortical columns as emergent, context-dependent coherence tiles rather than fixed functional modules, in response to the critique by Horton and Adams (2005). RSVP posits coupled scalar (Φ), vector (v), and entropy (S) fields evolving toward low-entropy attractors, with TARTAN partitioning the domain into tiles Ti = {x ∈ Ω | S(x) < τi}. The framework is connected to amplitwist operators (z′ = αz e^{iθ}) for bridging local and global scales, to parameter-prediction and sparse-coding results from Denil et al. (2013) and Elad (2010), to entropic causality (Kocaoglu et al., 2020), and to Geometric Bayesianism with Sparse Heuristics (GBSH), which introduces a metabolic cost functional. The mathematical appendices state the field equations, an RBF interpolation reformulation of parameter prediction, a sparse-coding functional, a tiling recursion, an ethical gradient term, and a Lyapunov-type argument based on the entropy integral. The essay also surveys applications in neural simulation, AI design, ethical constraints, and control, and compares RSVP with the free energy principle and predictive coding. Most of the claimed resolutions, predictions, and applications are presented as programmatic or hypothetical; the essay does not report simulations, experiments, or validation, and several equations are asserted without derivation.",
+  "genre": "Extended theoretical essay with mathematical appendices proposing a field-theoretic framework; programmatic and speculative in character, with a reference list of cited literature.",
+  "limitations": [
+    "No simulations, numerical results, or empirical data are reported; claims about columnar emergence, predictions, and applications remain unvalidated.",
+    "Many equations (e.g., entropy descent, the metabolic functional, the ethical gradient term, and the Lyapunov argument) are stated without derivation or precise definition of the symbols and function spaces involved.",
+    "The defining terms RSVP, TARTAN, and GBSH are introduced informally and their relation to established formalisms is not rigorously specified.",
+    "The entropy field S = ||∇Φ||² is inconsistently treated as a relaxation potential and as a quantity whose time derivative is asserted without justification; the stability argument in Appendix G is not developed.",
+    "The cited sources (e.g., Purves et al., 2022; Coraggio et al., 2025) are invoked for claims that the essay does not substantiate, and some citations appear in the reference list without being integrated into the argument.",
+    "The manuscript contains a line break artifact in Section 8 and an unresolved typographical ligature issue, indicating it is an unrevised draft.",
+    "The relationship between the scalar field Φ as weights, activations, and information potentials is not disambiguated, so the same symbol carries several interpretations."
+  ],
+  "source_assessment": "substantive"
+}

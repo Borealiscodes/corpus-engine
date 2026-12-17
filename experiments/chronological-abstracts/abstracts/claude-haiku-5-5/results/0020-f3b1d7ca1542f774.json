@@ -1,0 +1,52 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 20,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Amplitwist Cascades: Recursive Epistemic Geometry in Cultural-Semantic Evolution",
+  "manuscript_id": "1ae796934311584f6441eacec5a14491cbc4a2a4485655291ec9288965209519",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/0805201beeafd4ed7f301f17b76513cc163b317317790e163e2ad3ef0619cb18.txt",
+  "source_sha256": "61496317919a58ca7293c20413d0222c72b85d3e1b74efea1f5aa42ad16bca1d",
+  "source_bytes": 6808,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6YhTt3DMud5vah9SA7b",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 4979,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1145,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.596,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0020-f3b1d7ca1542f774.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript proposes an operator-based framework, the RSVP Amplitwist, for modelling knowledge propagation across layered cognitive and cultural scaffolds, extending Needham's amplitwist from visual complex analysis. The author defines a local amplitwist A(x) on an n-dimensional manifold of epistemic space with a scalar salience field Φ, a conceptual velocity field v, and an optional entropy field S. The amplitwist's modulus is the speed |v| and its phase is the arccos of the normalised alignment between v and ∇Φ, regularised by a small constant ε. A recursive family of semantic deformation layers ℜ_k is introduced, each applying an infinitesimal rotational perturbation with generators in so(n) scaled by intensities ε_j, and a layer-k amplitwist A^(k) weighted by an entropy-based reliability factor exp(−λS). Two further quantities are named: a vorticity measure ξ^(N) for attractor stability and an efficiency ratio η^(N) for alignment cost across scales. Theorems 3.1 and 3.2 state, respectively, a bound on the limiting vorticity under a deformation-intensity threshold and a lower bound on η^(N) in terms of the first Laplacian eigenvalue of M. Applications are sketched to linguistic evolution (phonetic drift, grammaticalization, semantic bleaching as layers), and to an alignment loss comparing LLM and human amplitwists. A short Python script computes layer amplitwists and a vorticity proxy on a two-dimensional grid for a sample field. The theorems are stated without proofs in the supplied text, the linguistic and AI-alignment applications are illustrative schematics rather than analysed data, and the code is a demonstration whose output is not reported. The formal claims should therefore be regarded as proposals rather than established results.",
+  "genre": "Speculative theoretical essay in epistemic geometry with illustrative mathematical formalism, schematic applications, and an appended code listing",
+  "limitations": [
+    "Theorems 3.1 and 3.2 are stated without proofs or derivations in the supplied text.",
+    "The constant C and the bound in Theorem 3.2 are not derived; the dependence of ξ^(N) on the Lie algebra structure is asserted only.",
+    "The definition of the ratio η^(N) and the vorticity ξ^(N) in the main text is not given explicitly beyond names.",
+    "Applications to linguistic evolution and AI alignment are schematic; no empirical data, analysed corpora, or quantitative results are presented.",
+    "The abstract claims computational experiments, but the appended code produces only plots and no reported numerical outcomes.",
+    "The code's rotation_operator and vorticity computation do not match the mathematical definitions (e.g., the rotation is applied to coordinates and the curl is taken of a normalised phase field), so it cannot be taken as an implementation of the stated equations.",
+    "Figures 1 and 2 are referenced but the supplied text contains only their captions and TikZ source, not the rendered figures.",
+    "Several symbols (ℜ_k, A^(k), the notation for the Lie algebra action, and the relation between A and A^(k)) are used without a full specification of domains and ranges.",
+    "The text contains unresolved citation placeholders ([? ]) for Thurston and Needham.",
+    "The AI-alignment loss depends on A_human, whose construction from human data is not described."
+  ],
+  "source_assessment": "partial"
+}

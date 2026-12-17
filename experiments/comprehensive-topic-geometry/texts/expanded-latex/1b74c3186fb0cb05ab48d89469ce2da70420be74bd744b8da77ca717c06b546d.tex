@@ -1,0 +1,1329 @@
+\documentclass[11pt]{book}
+\usepackage{../../shared/junior-template}
+\renewcommand{\booktitlehead}{Things That Push Back}
+\title{Things That Push Back}
+\begin{document}
+\pagestyle{fancy}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book4-source/science/book4/sections/00-front.tex
+% ------------------------------------------------------------------ cover (page 1)
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  % rays
+  \begin{scope}
+  \clip ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \foreach \a in {0,15,...,345}{
+    \fill[sun!70,opacity=0.5] ($(current page.center)+(0,0.8in)$) -- ++(\a:9in) -- ++(\a+7.5:9in) -- cycle;
+  }
+  \end{scope}
+  \fill[sun!35,opacity=0.9] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.south east)+(-0.4in,2.4in)$);
+  \node[star,star points=18,star point ratio=0.88,fill=tangerine,draw=ink,line width=1.6pt,minimum size=2.7cm,
+        font=\sffamily\bfseries,text=white,align=center,inner sep=0]
+     at ($(current page.north west)+(1.55in,-1.7in)$) {\Large SCIENCE\\[-1pt]\large Book 4};
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.7in]
+     at ($(current page.north)+(0.4in,-1.45in)$) {\fontsize{36}{46}\selectfont Things\\[8pt] That\hspace{0.3em}Push\\[8pt] Back};
+  % big ruler across the middle
+  \draw[line width=1.4pt] ($(current page.center)+(-2.8in,-1.0in)$) -- ($(current page.center)+(2.8in,-1.0in)$);
+  \fill[tangerine,draw=ink,line width=1.4pt] ($(current page.center)+(-0.9in,-1.0in)$) rectangle ($(current page.center)+(0.2in,-0.3in)$);
+  \draw[-{Stealth},line width=3pt,color=sky!80!black] ($(current page.center)+(0.2in,-0.65in)$) -- ($(current page.center)+(1.5in,-0.65in)$);
+  \draw[-{Stealth},line width=3pt,color=tomato] ($(current page.center)+(-0.9in,-0.8in)$) -- ($(current page.center)+(-1.8in,-0.8in)$);
+  \draw[-{Stealth},line width=3pt,color=leaf!70!black] ($(current page.center)+(-0.35in,-0.3in)$) -- ($(current page.center)+(-0.35in,0.5in)$);
+  \draw[-{Stealth},line width=3pt,color=grape] ($(current page.center)+(-0.35in,-1.0in)$) -- ($(current page.center)+(-0.35in,-1.6in)$);
+  \node at ($(current page.center)+(1.6in,-2.35in)$) {\scalebox{3.1}{\multixbot[wow]}};
+  \node[anchor=center,fill=white,draw=ink,line width=1.2pt,rounded corners=6pt,font=\sffamily\bfseries\small,
+        text width=2.2in,align=center,inner sep=6pt]
+    at ($(current page.center)+(-1.15in,-2.55in)$) {Push it. Pull it. Balance it. Draw the arrows.\\[2pt]
+    \footnotesize Puzzles, projects and Multix the guide robot};
+  \node[font=\sffamily\bfseries\large,text=ink] at ($(current page.south)+(0,0.8in)$) {Ages 9 to 11};
+\end{tikzpicture}
+\clearpage
+
+% ------------------------------------------------------------------ inside front (page 2)
+\thispagestyle{plain}
+\begin{center}
+{\sans\bfseries\large This book belongs to}\quad\wline[6cm]
+\end{center}
+\vspace{0.1cm}
+
+{\sans\bfseries\LARGE\color{ink} Hello. I am Multix.}\par
+\begin{multix}[wow]\multixbot[wow]\tcblower
+I am a guide robot. I read every instruction very carefully, which is why I sometimes get things wrong.
+When I make a mistake, see whether you can catch it. I never give away a puzzle answer.
+\end{multix}
+
+\subhead{How this book works}
+Every book in this series asks the same few questions, so once you have read this page you will know your way around.
+
+\begin{itemize}[leftmargin=1.6em,itemsep=0.45em]
+\item[\textcolor{leaf}{\ding{108}}] \textbf{Try it} boxes tell you what to do with a ruler, a cup, some string or a clock. You need nothing from a shop. Everything is at home or at school.
+\item[\textcolor{sun!80!black}{\ding{108}}] \textbf{What did we keep?} After you simplify something, such as keeping the same conditions in a test or averaging several throws, you say what stayed and what was set aside. Simplifying is fine. Forgetting what you set aside is not.
+\item[\textcolor{tangerine}{\ding{108}}] \textbf{What makes this correction trustworthy?} When you fix or improve an answer, a box says what you checked, what the check gives you reason to trust, and what it does \emph{not} show.
+\item[\textcolor{sky}{\ding{108}}] \textbf{Circles} show how a number was made. Page~\pageref{circlecard} explains how to read them, and Book~1 introduced them.
+\item[\textcolor{grape}{\ding{108}}] \textbf{Puzzles} come at the end of each chapter. Try them before you look at the answers on page~\pageref{answers}.
+\item[\textcolor{tomato}{\ding{108}}] \textbf{Slop check} is a page near the end. Slop is hasty, gaudy work that forgot to take care. You will learn to spot it and to fix it.
+\end{itemize}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Here is a fact about me. I pushed a box across the floor and it stopped. I decided the floor must be broken. Chapter~2 will explain why I should be embarrassed.
+\end{multix}
+\clearpage
+
+% ------------------------------------------------------------------ contents and kit (page 3)
+\thispagestyle{plain}
+{\sans\bfseries\LARGE\color{ink} In this book}\par\vspace{0.2cm}
+{\sans\large
+\begin{tabular}{@{}p{0.9cm}p{7.6cm}r@{}}
+\textcolor{tangerine}{\bfseries 1} & Pushes, Pulls and Arrows & \pageref{ch1}\\[3pt]
+\textcolor{tangerine}{\bfseries 2} & Why Things Stop Sliding & \pageref{ch2}\\[3pt]
+\textcolor{tangerine}{\bfseries 3} & Falling and Floating & \pageref{ch3}\\[3pt]
+\textcolor{tangerine}{\bfseries 4} & Balance & \pageref{ch4}\\[3pt]
+\textcolor{tangerine}{\bfseries 5} & Ramps and Effort & \pageref{ch5}\\[3pt]
+\textcolor{tangerine}{\bfseries 6} & Finding the Missing Arrow & \pageref{ch6}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Slop check & \pageref{slop}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Answers & \pageref{answers}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Words, and notes for grown-ups & \pageref{notes}\\
+\end{tabular}}
+
+\begin{tryit}{Gather your kit}
+You will use these things across the six chapters. Everything is found at home or at school. Measuring comes from Book~1 and fair testing from Book~2, which you will use again here.
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+\item a small box or block
+\item rubber bands, all alike
+\item a ruler marked in mm
+\item ten identical coins
+\item a pencil and a notebook
+\item a board or thick card
+\item some books
+\item a toy car
+\item scrap paper
+\item a small bag and string
+\end{itemize}
+\end{multicols}
+\end{tryit}
+\adult{Rubber bands can snap, so keep them pointed away from faces and do not stretch them far. Ramps and boards should rest on something steady. Nothing here needs a flame or mains electricity.}
+
+{\sans\bfseries\large\color{sky!70!black} Units in this book}\par
+We use the metric system: centimetres (cm), metres (m) and seconds (s). For pushes and pulls we use arrows, and we measure a pull by how far a rubber band stretches.
+There are 10~mm in 1~cm and 100~cm in 1~m. If you are used to inches, one inch is about 2.5~cm. We will use that only in side notes.
+\clearpage
+
+% ------------------------------------------------------------------ circle card (page 4)
+\thispagestyle{plain}\label{circlecard}
+{\sans\bfseries\LARGE\color{ink} Reading the circles}\par\vspace{0.1cm}
+A circle holds a group of things together. There are three things you can do with circles in this series.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.22]
+  % POP
+  \node[font=\sffamily\bfseries,text=tomato] at (0,2.6) {1. POP};
+  \node[bigcir,minimum size=2.2cm] (p) at (0,0.8) {};
+  \foreach \x/\y/\t in {-0.35/1.15/2.1,0.4/1.2/1.9,-0.45/0.5/2.0,0.4/0.45/2.2}{\node[cir,inner sep=1pt,font=\sffamily\bfseries\scriptsize] at (\x,\y) {\t};}
+  \node[valcir] (pv) at (0,-1.5) {2.05};
+  \draw[popA] (p) -- node[right,note] {pop} (pv);
+  % MOVE
+  \node[font=\sffamily\bfseries,text=sky!70!black] at (4.0,2.6) {2. MOVE};
+  \node[cir] (m1) at (3.0,0.8) {12}; \node[cir] (m2) at (5.0,0.8) {7};
+  \draw[moveA] (m1) -- node[above,note] {5 beans} (m2);
+  \node[note,anchor=east] at (2.35,0.8) {before};
+  \node[cir] at (3.0,-1.5) {7}; \node[cir] at (5.0,-1.5) {12};
+  \node[note,anchor=east] at (2.35,-1.5) {after};
+  % WRAP
+  \node[font=\sffamily\bfseries,text=tangerine!80!black] at (8.0,2.6) {3. WRAP};
+  \node[wrapcir,minimum size=2.5cm] (w) at (8.0,0.5) {};
+  \node[valcir,font=\sffamily\bfseries\scriptsize] at (8.0,0.9) {14.5};
+  \node[note] at (8.0,0.05) {$-\,2.0$};
+  \node[valcir] at (8.0,-1.5) {12.5};
+\end{tikzpicture}
+\end{center}
+
+\begin{description}[leftmargin=0pt,itemsep=0.4em,style=unboxed]
+\item[\textcolor{tomato}{\sans\bfseries Pop}] Squash a group down to one value that sums it up, such as an average. A pop is a \emph{summary}, so it always loses something. Every time we pop, we say what the summary keeps and what it loses.
+\item[\textcolor{sky!70!black}{\sans\bfseries Move}] An arrow that carries something from one circle to another, such as beans or water. Nothing is summarized. You will see more of moves in later books.
+\item[\textcolor{tangerine!80!black}{\sans\bfseries Wrap}] When you correct something, draw a new dashed circle around the old one and show what changed. The old work stays visible, so anyone can check it.
+\end{description}
+
+\subhead{A force is a circle with an arrow}
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.2cm] (a) at (0,0.9) {}; \draw[-{Stealth},line width=2pt,color=sky!80!black] (-0.7,0.9) -- (0.7,0.9);
+  \node[font=\sffamily\scriptsize] at (0,0.4) {push 4};
+  \node[bigcir,minimum size=2.2cm] (b) at (0,-1.5) {}; \draw[-{Stealth},line width=2pt,color=tomato] (0.7,-1.5) -- (-0.7,-1.5);
+  \node[font=\sffamily\scriptsize] at (0,-2.0) {friction 4};
+  \node[valcir] (c) at (4.8,-0.3) {0 left over};
+  \draw[popA] (2.0,0.1) -- node[above,note] {pop} (c);
+  \node[note,anchor=west,text width=3cm,align=left] at (6.4,-0.3) {Two equal arrows pointing opposite ways pop into nothing left over. Nothing speeds up or slows down.};
+\end{tikzpicture}
+\end{center}
+\vfill
+\begin{multix}[ok]\multixbot[ok]\tcblower
+A pop is not a lie, but it is a shortcut. Any time I tell you a pop, I will tell you what it threw away.
+\end{multix}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book4-source/science/book4/sections/01-arrows.tex
+\chapterhead{1}{Pushes, Pulls and Arrows}{Drawing what acts on a thing}\label{ch1}
+
+A push or a pull is called a \textbf{force}. You use forces all day. You push a door, pull a drawer, kick a ball, lift a bag. A force can make a thing start moving, speed up, slow down, stop, or change direction.
+
+Some forces are easy to see, because a hand does them. Others are harder. A book lying on a desk is not moving. Is nothing acting on it? In fact two forces act on it all the time.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.4pt] (-3,0) -- (3,0);
+  \fill[sky!30,draw=ink,line width=1.2pt] (-1,0) rectangle (1,0.5);
+  \draw[-{Stealth},line width=2.4pt,color=tomato] (0,0.25) -- (0,-1.5);
+  \draw[-{Stealth},line width=2.4pt,color=leaf!70!black] (0,0.5) -- (0,2.0);
+  \node[font=\sffamily\scriptsize,anchor=west] at (0.2,-1.0) {gravity pulls down};
+  \node[font=\sffamily\scriptsize,anchor=west] at (0.2,1.6) {the table pushes up};
+\end{tikzpicture}
+\end{center}
+
+\textbf{Gravity} pulls the book down toward the Earth. The desk pushes the book up. The two arrows are the same length and point opposite ways. They \textbf{balance}, so the book stays still.
+
+\subhead{How to draw a force}
+A force has two things to tell us: which \textbf{direction} it points and how \textbf{big} it is. An arrow shows both. The arrow points the way the force acts. A longer arrow means a bigger force.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[-{Stealth},line width=2pt,color=sky!80!black] (0,0) -- (1,0); \node[font=\sffamily\scriptsize,anchor=west] at (1.2,0) {a small push};
+  \draw[-{Stealth},line width=2pt,color=sky!80!black] (0,-0.8) -- (3,-0.8); \node[font=\sffamily\scriptsize,anchor=west] at (3.2,-0.8) {a bigger push, three times as long};
+  \draw[-{Stealth},line width=2pt,color=tomato] (3,-1.6) -- (1,-1.6); \node[font=\sffamily\scriptsize,anchor=west] at (3.2,-1.6) {a pull the other way};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Feel the arrows}
+\textbf{You need:} a book and a table.
+\begin{enumerate}[leftmargin=1.6em]
+\item Put the book on the table. Press down on it with your hand. Can you feel the table pushing back?
+\item Lift the book up a little. Which way is gravity pulling it? Which way is your hand pushing?
+\item Push the book along the table. Which way is the push? Is there a second force that pushes back against the slide?
+\end{enumerate}
+Write what you noticed: \wline[7cm]
+\end{tryit}
+
+\subhead{Popping the arrows}
+When more than one force acts on a thing, we want to know what is \emph{left over}. We pop the arrows into one. Arrows on the same line add if they point the same way and subtract if they point opposite ways.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \fill[sky!30,draw=ink,line width=1.2pt] (-0.6,-0.4) rectangle (0.6,0.4);
+  \draw[-{Stealth},line width=2.4pt,color=sky!80!black] (0.6,0) -- (3.1,0); \node[font=\sffamily\scriptsize] at (1.85,0.4) {push 5};
+  \draw[-{Stealth},line width=2.4pt,color=tomato] (-0.6,0) -- (-2.0,0); \node[font=\sffamily\scriptsize] at (-1.3,0.4) {friction 3};
+  \node[bigcir,minimum size=2.2cm] (a) at (-0.2,-2.4) {}; \node[font=\sffamily\scriptsize] at (-0.2,-2.4) {5 right, 3 left};
+  \node[valcir] (b) at (4.8,-2.4) {2 right};
+  \draw[popA] (a) -- node[above,note] {pop} (b);
+  \node[note,anchor=west,text width=3.2cm,align=left] at (6.3,-2.4) {\textbf{kept:} direction and size of what is left\\\textbf{set aside:} how each arrow was made};
+\end{tikzpicture}
+\end{center}
+
+A leftover of 2 to the right means the box will speed up toward the right. A leftover of zero means no change: it stays still, or keeps moving at the same speed.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My box is not moving, so there are no forces acting on it. I will not draw any arrows. That sounds correct to me. Is it?
+\end{multix}
+
+\begin{keepbox}
+A force arrow is a simplification. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Name the arrows}
+A bag hangs from a string. Which two forces act on the bag? \wline[4cm]\\
+Are they balanced? \wline[1.6cm] How do you know? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Pop them}
+Find the leftover for each. Use R for right and L for left.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.8}
+\begin{tabular}{@{}llc@{}}
+(a) push 6 right, friction 2 left & leftover: & \wline[2cm]\\
+(b) push 4 right, friction 4 left & leftover: & \wline[2cm]\\
+(c) push 3 right, wind 5 left & leftover: & \wline[2cm]
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Which way will it go?}
+For each, say whether the box speeds up, slows down, or does not change speed, and which way.
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[(a)] A box sliding right, friction 3 left, no push. \wline[4cm]
+\item[(b)] A box at rest, push 2 right, friction 2 left. \wline[4cm]
+\item[(c)] A box at rest, push 5 right, friction 2 left. \wline[4cm]
+\end{description}
+\end{puzzle}
+
+\begin{puzzle}{Draw the arrows}
+A ball sits on the floor. Draw the two forces that act on it, with arrows of equal length.
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.4pt] (-2.5,0) -- (2.5,0);
+  \draw[line width=1.2pt,fill=sun!50] (0,0.6) circle (0.6);
+\end{tikzpicture}
+\end{center}
+Label each arrow with what is pushing or pulling. \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Push or pull?}
+Write PU (push) or PL (pull).
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[(a)] Opening a drawer by the handle. \wline[1cm]
+\item[(b)] Closing a door by pressing on it. \wline[1cm]
+\item[(c)] A magnet drawing a paper clip toward it. \wline[1cm]
+\item[(d)] Kicking a football. \wline[1cm]
+\end{description}
+\end{puzzle}
+\clearpage
+
+\begin{puzzle}{Make the leftover}
+A push of size 3 goes right. You want a leftover of 5 to the right. What second arrow do you add, and which way? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{One more child}
+In a tug of war, four children pull left with size 2 each. Four children pull right with size 2 each. Nothing moves. One more child joins the right side with size 1. What is the leftover? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Sailing}
+Wind pushes a toy boat right with size 7. The water pulls it left with size 4. What is the leftover, and which way does the boat go? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Your day}
+Write three pushes and three pulls you did today.\\
+Pushes: \wline[10cm]\\[6pt]
+Pulls: \wline[10cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book4-source/science/book4/sections/02-friction.tex
+\chapterhead{2}{Why Things Stop Sliding}{Friction, and how to measure a pull with a rubber band}\label{ch2}
+
+Push a box across a floor and let go. It slides a little way and stops. Nothing visible stopped it. Something pushed back all along: \textbf{friction}.
+
+Friction is a force that acts where two surfaces rub. It always points against the sliding. A box sliding to the right feels friction pointing to the left, so it slows down. Rough surfaces have more friction, and smooth surfaces have less.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.4pt] (-3,0) -- (4,0);
+  \fill[tangerine!70,draw=ink,line width=1.2pt] (-0.6,0) rectangle (0.8,0.8);
+  \draw[-{Stealth},line width=2.4pt,color=sky!80!black] (0.8,0.4) -- (2.8,0.4); \node[font=\sffamily\scriptsize] at (1.8,0.8) {moving};
+  \draw[-{Stealth},line width=2.4pt,color=tomato] (-0.6,0.15) -- (-2.4,0.15); \node[font=\sffamily\scriptsize] at (-1.5,0.55) {friction};
+\end{tikzpicture}
+\end{center}
+
+\subhead{A fair test of surfaces}
+Which surface has the most friction? Use the fair-test habits from Book~2. A good plan changes only the surface.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{7.6cm}@{}}
+\toprule
+\textbf{I change} & the surface: a scrap of carpet, smooth card, or a plastic tray\\
+\textbf{I measure} & how far the block slides after it leaves the ramp, nearest cm\\
+\textbf{I keep the same} & the block, the ramp, the point it is let go from, letting go with no push\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Which surface stops the block soonest?}
+\textbf{You need:} a small block, a smooth board for a ramp, one book to raise it, three surfaces (carpet scrap, smooth card, plastic tray), a ruler or tape measure.
+\begin{enumerate}[leftmargin=1.6em]
+\item Rest the board on one book. Lay a surface flat at the bottom so the block slides onto it.
+\item Mark a line on the ramp. Let the block go from that line, with no push.
+\item Measure from the bottom of the ramp to the front of the block where it stops.
+\item Do three slides for each surface, in a mixed order. Find each average and spread.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Slide 1 (cm)} & \textbf{Slide 2 (cm)} & \textbf{Slide 3 (cm)} & \textbf{Average (cm)}\\ \hline
+\textbf{Carpet} & & & & \\ \hline
+\textbf{Smooth card} & & & & \\ \hline
+\textbf{Plastic tray} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Surface test (practice numbers, not from a real test)}
+\textbf{Carpet:} 18, 20, 19~cm. Total $=57$. Average $57\div3=19$~cm. Spread $20-18=2$~cm.\\
+\textbf{Smooth card:} 46, 44, 48~cm. Total $=138$. Average $138\div3=46$~cm. Spread $4$~cm.\\
+\textbf{Plastic tray:} 75, 80, 79~cm. Total $=234$. Average $234\div3=78$~cm. Spread $5$~cm.\\
+The gaps between averages, 27~cm and 32~cm, are bigger than any spread.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}[x=1.3cm,y=0.04cm]
+  \draw[line width=1.1pt] (0.3,0) -- (0.3,95) (0.3,0) -- (4.8,0);
+  \foreach \y in {0,20,40,60,80}{\draw (0.2,\y) -- (0.4,\y); \node[font=\sffamily\scriptsize,anchor=east] at (0.15,\y) {\y};}
+  \node[font=\sffamily\scriptsize,rotate=90] at (-0.5,45) {distance slid (cm)};
+  \foreach \x/\h/\c/\l in {1.2/19/tangerine/carpet,2.6/46/sun/smooth card,4.0/78/sky/plastic tray}{
+    \fill[\c!70,draw=ink,line width=0.8pt] (\x-0.4,0) rectangle (\x+0.4,\h);
+    \node[font=\sffamily\bfseries\scriptsize,anchor=south] at (\x,\h) {\h};
+    \node[font=\sffamily\scriptsize,anchor=north] at (\x,-2) {\l};
+  }
+\end{tikzpicture}
+\end{center}
+
+\trust{We changed only the surface, kept the block, ramp and release point the same, and slid the block three times on each surface in a mixed order.}
+{The gaps between surfaces (27 and 32~cm) were far bigger than the wobble within each surface (2 to 5~cm), so the order, carpet then card then tray, is likely real. Changing only the surface means friction from the surface is the likely reason.}
+{That any carpet, card or plastic behaves like ours. It also does not show how friction works at the tiny scale, and it does not measure the friction itself, only how far the block went.}
+
+\begin{keepbox}
+We reduced the surface to a distance slid. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Measuring a pull with a rubber band}
+Distance slid is an indirect measure of friction. To measure friction more directly, pull the block with a rubber band at a steady slow speed. While it moves steadily, your pull and the friction are equal and opposite, so how far the rubber band stretches tells you how big the friction is. A bigger stretch means a bigger pull.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.4pt] (-1,0) -- (7,0);
+  \fill[tangerine!70,draw=ink,line width=1.2pt] (0,0) rectangle (1.2,0.8);
+  \draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt},line width=1.2pt,color=sky!80!black] (1.2,0.4) -- (3.4,0.4);
+  \draw[line width=1pt,color=sky!80!black] (3.4,0.4) -- (4.0,0.4);
+  \node[font=\sffamily\scriptsize] at (2.3,0.9) {rubber band};
+  \draw[-{Stealth},line width=2.4pt,color=sky!80!black] (4.0,0.4) -- (5.6,0.4);
+  \draw[-{Stealth},line width=2.4pt,color=tomato] (0,0.2) -- (-1.0,0.2);
+  \node[font=\sffamily\scriptsize] at (-0.55,0.6) {friction};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Measure friction with a rubber band}
+Loop a rubber band over the block. Measure the band's resting length. Pull the block slowly and steadily along each surface. Measure the stretched length while the block is moving. Stretch $=$ stretched length $-$ resting length. Do three pulls on each surface.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Stretch 1 (cm)} & \textbf{Stretch 2 (cm)} & \textbf{Stretch 3 (cm)} & \textbf{Average (cm)}\\ \hline
+\textbf{Carpet} & & & & \\ \hline
+\textbf{Smooth card} & & & & \\ \hline
+\textbf{Plastic tray} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Rubber bands can snap. Keep the stretch small, point the band away from faces and replace bands that look worn.}
+
+\begin{worked}{Rubber band pulls (practice numbers)}
+\textbf{Carpet:} 4.6, 5.0, 4.8~cm, average $14.4\div3=4.8$~cm.\\
+\textbf{Smooth card:} 3.0, 3.3, 3.0~cm, average $9.3\div3=3.1$~cm.\\
+\textbf{Plastic tray:} 1.8, 2.0, 1.9~cm, average $5.7\div3=1.9$~cm.\\
+The order matches the slide test: the more it stretches the band, the less far the block slides.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My rubber band stretched 3~cm when I pulled. So the friction is exactly 3~cm. Is 3~cm a force?
+\end{multix}
+
+\subhead{More weight, more friction}
+Stack a second identical block on the first and pull again. Heavier things press harder on the surface, and the friction is bigger.
+
+\begin{worked}{Stacks of blocks on smooth card (practice numbers)}
+1 block: 3.1~cm. 2 blocks: 6.0~cm. 3 blocks: 9.2~cm.\\
+Each extra block adds about 3~cm of stretch. Double the blocks gives about double the pull.
+\end{worked}
+
+\clearpage
+
+\begin{puzzle}{Average the slides}
+A block slid 22, 25, 23~cm on rug and 62, 58, 60~cm on a wooden floor.\\
+(a) Rug: total \wline[1.4cm] average \wline[1.4cm] spread \wline[1.4cm]\\
+(b) Floor: total \wline[1.4cm] average \wline[1.4cm] spread \wline[1.4cm]\\
+(c) Which surface has more friction? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Choose the surface}
+A sledge has to stop soonest at the bottom of a hill. Rank the surfaces from most friction (1) to least: ice \wline[1cm] grass \wline[1cm] snow \wline[1cm] gravel \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Spot the unfair test}
+Lena tests carpet and a tray. She lets the block go from higher up the ramp for the tray. The block slides farther on the tray.\\
+(a) What else changed besides the surface? \wline[4cm]\\
+(b) Can she say the tray has less friction? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Friction helps}
+Name two things that work only because of friction. Hint: shoes, brakes, matches. \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Steady pull}
+A box is pulled at steady speed with a pull of 4. How big is friction, and which way does it point? \wline[4cm]\\
+If the pull rises to 6, what is the leftover and what happens? \wline[4cm]
+\end{puzzle}
+\clearpage
+
+\begin{puzzle}{More friction}
+Pulling the block on card took a 3.1~cm stretch. On the plastic tray it took 1.9~cm. Which surface has more friction? \wline[2cm]\\
+By how much did the stretch differ? \wline[2cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Predict the stack}
+One block on card needed a 3.1~cm stretch, two blocks 6.0~cm and three blocks 9.2~cm. Guess the stretch for four blocks. \wline[2cm]~cm\\
+Why is it only a guess? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Which way?}
+A block slides to the right across a table. Which way does friction point? \wline[2cm]\\
+Now the block slides to the left. Which way does friction point? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Useful or a nuisance}
+Write two times friction is useful and two times it is a nuisance.\\
+Useful: \wline[9cm]\\[6pt]
+Nuisance: \wline[9cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book4-source/science/book4/sections/03-falling.tex
+\chapterhead{3}{Falling and Floating}{Gravity, air and water push on everything}\label{ch3}
+
+Let go of a book and it falls. Let go of a sheet of paper and it drifts down slowly, wobbling. Both are pulled down by gravity. So why is the paper so slow?
+
+The answer is that something else acts on the paper. As a thing falls through air, the air pushes up against it. The more surface the thing spreads out, the bigger that upward push. Flat paper spreads a lot of surface, so the air pushes up on it almost as hard as gravity pulls down.
+
+\begin{center}
+\begin{tikzpicture}
+  \fill[sky!30,draw=ink,line width=1pt] (-1.0,0) rectangle (1.0,0.12);
+  \draw[-{Stealth},line width=2.4pt,color=tomato] (0,0.06) -- (0,-1.8); \node[font=\sffamily\scriptsize,anchor=west] at (0.15,-1.6) {gravity, 5};
+  \draw[-{Stealth},line width=2.4pt,color=leaf!70!black] (0,0.06) -- (0,1.7); \node[font=\sffamily\scriptsize,anchor=west] at (0.15,1.5) {air, 4};
+  \node[font=\sffamily\scriptsize] at (0,-2.4) {flat paper: leftover 1 down};
+  \fill[tangerine!70,draw=ink] (5.0,0.4) circle (0.35);
+  \draw[-{Stealth},line width=2.4pt,color=tomato] (5.0,0.4) -- (5.0,-1.4); \node[font=\sffamily\scriptsize,anchor=west] at (5.15,-1.2) {gravity, 5};
+  \draw[-{Stealth},line width=2.4pt,color=leaf!70!black] (5.0,0.4) -- (5.0,0.9); \node[font=\sffamily\scriptsize,anchor=west] at (5.15,1.0) {air, 1};
+  \node[font=\sffamily\scriptsize] at (5.0,-2.4) {crumpled paper: leftover 4 down};
+\end{tikzpicture}
+\end{center}
+
+When the leftover is small, the paper speeds up only a little and falls slowly. When the leftover is big, the thing speeds up quickly. Squash the paper into a ball and the air pushes up much less.
+
+\begin{tryit}{Flat or crumpled?}
+\textbf{You need:} two sheets of the same scrap paper, a timer showing tenths of a second, a helper if you can.
+\begin{enumerate}[leftmargin=1.6em]
+\item Hold one flat sheet as high as you safely reach and let it go. Time the fall to the floor.
+\item Crumple the other sheet into a tight ball. Drop it from the same height and time it.
+\item Do five drops of each, in a mixed order. Find the average time and spread for each.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+ & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{Average (s)}\\ \hline
+\textbf{Flat} & & & & & & \\ \hline
+\textbf{Crumpled} & & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Do the drops on the floor, not from furniture, with nobody underneath.}
+
+\begin{worked}{Paper drops (practice numbers)}
+\textbf{Flat:} the ten drops from Book~1 averaged 2.0~s, with a spread of 0.6~s.\\
+\textbf{Crumpled:} 0.7, 0.6, 0.7, 0.7, 0.6~s. Total $=3.3$. Average $3.3\div5=0.66$, about 0.7~s. Spread $0.1$~s.\\
+The gap between averages is $2.0-0.7=1.3$~s, much bigger than either spread.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Gravity pulls heavy things harder, so heavy things must always fall faster. I will drop a book and a ball of paper and write that the book wins. Is the book guaranteed to win?
+\end{multix}
+
+\subhead{Do heavy things fall faster?}
+Drop a book and a crumpled ball of paper together from the same height, side by side. Listen. Do you hear one thump or two?
+
+\begin{worked}{Book and paper ball (practice description)}
+Dropped together from shoulder height, the book and the ball of paper landed so close together that we heard one thump. With a flat sheet instead of the ball, the book landed long before the paper. Spread-out paper catches the air, and the ball does not.
+\end{worked}
+
+The upward push of the air is small for the ball and the book, so gravity does almost all the work, and gravity pulls both down with the same speeding-up. The test cannot show gravity is exactly equal, only that any difference is too small to hear.
+
+\trust{We dropped flat and crumpled paper from the same height, five times each, and compared the average fall times and the spread.}
+{The gap, 1.3~s, was much bigger than either spread, so the shape of the paper made a real difference to the fall. Changing only the shape (same sheet of paper) points to the air as the cause.}
+{That air is the only reason, or that other shapes follow the same pattern. A stopwatch read to a tenth of a second cannot show tiny differences. The one-thump test is not a measurement of gravity.}
+
+\begin{keepbox}
+Each arrow keeps the direction and size of a force. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Floating}
+Water pushes up, too. A piece of clay in a ball sinks. Shape the same clay into a boat and it floats. The clay has not changed. What changed is the shape, which makes the water push up harder.
+
+\begin{center}
+\begin{tikzpicture}
+  \fill[sky!25] (-1.6,-1.6) rectangle (4.6,0);
+  \draw[line width=1.2pt] (-1.6,-1.6) rectangle (4.6,0.4);
+  \fill[ink!60,draw=ink] (0,-1.2) circle (0.3);
+  \draw[-{Stealth},line width=2.2pt,color=tomato] (0,-1.2) -- (0,-1.9); \draw[-{Stealth},line width=2.2pt,color=leaf!70!black] (0,-1.2) -- (0,-1.5);
+  \node[font=\sffamily\scriptsize,anchor=north] at (0,-2.0) {ball: gravity bigger, sinks};
+  \fill[ink!60,draw=ink] (3.0,-0.2) -- (2.4,0.1) -- (3.6,0.1) -- cycle;
+  \draw[-{Stealth},line width=2.2pt,color=tomato] (3.0,-0.15) -- (3.0,-0.9); \draw[-{Stealth},line width=2.2pt,color=leaf!70!black] (3.0,-0.15) -- (3.0,0.6);
+  \node[font=\sffamily\scriptsize,anchor=north] at (3.0,-2.0) {boat: water push equals gravity, floats};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Clay boats}
+Make two clay boats from the same amount of clay: one wide and shallow, one narrow and deep. Float each on water. Add coins one at a time until it sinks. How many coins did each hold?\par\medskip
+Wide boat: \wline[1.6cm] coins \qquad Narrow boat: \wline[1.6cm] coins
+\end{tryit}
+\adult{Clean up spilled water straight away, and keep coins and clay away from small children.}
+
+\begin{worked}{Clay boat results (practice numbers)}
+Same lump of clay for both. Wide, shallow boat: held 12 coins before sinking. Narrow, deep boat: held 6 coins. The wide boat pushed away more water, so the water pushed up on it harder.
+\end{worked}
+
+\begin{puzzle}{Time the drops}
+A crumpled ball took 0.6, 0.7, 0.6, 0.8, 0.6~s to fall. A flat sheet took 1.9, 2.2, 2.0, 2.1, 1.8~s.\\
+(a) Crumpled: total \wline[1.3cm] average \wline[1.3cm] \quad (b) Flat: total \wline[1.3cm] average \wline[1.3cm]\\
+(c) Gap: \wline[1.3cm]~s \quad (d) Is the gap bigger than both spreads? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the arrows}
+A leaf floats down. Draw gravity and the air push, with the air arrow a bit shorter than gravity.
+\begin{center}
+\begin{tikzpicture}
+  \fill[leaf!60,draw=ink] (0,0) ellipse (0.6 and 0.15);
+\end{tikzpicture}
+\end{center}
+Is the leaf speeding up or slowing down? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Sink or float?}
+For each, say what the pushes are and whether it sinks or floats: (a) a big wooden plank; (b) a coin; (c) a steel ship. Write a short reason for each.\\
+\rule{\linewidth}{0.5pt}\\[4pt]\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{A fair test}
+Marco tests whether paper shape changes fall time. He uses a big flat sheet and a small crumpled sheet from different drops. What else is different? \wline[4cm]\\
+How would you fix it? \wline[4cm]
+\end{puzzle}
+\clearpage
+
+\begin{puzzle}{How much longer?}
+Flat paper took about 2.0~s to fall. Crumpled paper took about 0.7~s. How many seconds longer did the flat paper take? \wline[2cm]~s\\
+About how many times as long? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{A parachute}
+A toy parachute has a bigger canopy than a toy without one. The air pushes up on it with a bigger arrow. What will happen to the fall time? \wline[3cm]\\
+Why? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Wide and narrow boats}
+The wide clay boat held 12 coins. The narrow boat held 6. How many times as many coins did the wide boat hold? \wline[2cm]\\
+Why might a wider boat hold more? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{A speeding ball}
+A ball is let go. At first gravity pulls down with size 5 and the air pushes up with size 1. What is the leftover? \wline[3cm]\\
+Later, the ball falls at a steady speed. How big is the air's push now? \wline[2cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book4-source/science/book4/sections/04-balance.tex
+\chapterhead{4}{Balance}{Why a small weight far out can balance a big one close in}\label{ch4}
+
+Two children on a seesaw can balance even when one is much heavier. The heavier child just sits closer to the middle. A weight does not only matter because of how heavy it is. It also matters where it is.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=3pt,color=ink] (-3.5,0.25) -- (3.5,0.25);
+  \fill[ink] (0,0) -- (-0.4,-0.7) -- (0.4,-0.7) -- cycle;
+  \fill[tangerine!70,draw=ink] (-2.7,0.25) circle (0.35); \node[font=\sffamily\scriptsize] at (-2.7,0.9) {light, far out};
+  \fill[sky!60,draw=ink] (1.0,0.25) rectangle (1.7,0.95); \node[font=\sffamily\scriptsize] at (1.35,1.3) {heavy, close in};
+  \draw[<->] (-2.7,-0.3) -- (0,-0.3) node[midway,below,font=\sffamily\scriptsize] {long distance};
+  \draw[<->] (0,-0.3) -- (1.35,-0.3) node[midway,below,font=\sffamily\scriptsize] {short};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{A ruler seesaw}
+\textbf{You need:} a 30~cm ruler, a pencil, ten identical coins, a bit of tape.
+\begin{enumerate}[leftmargin=1.6em]
+\item Lay the pencil flat on a table. Rest the ruler across it at the 15~cm mark. Adjust until the empty ruler balances.
+\item Put two coins on the ruler 6~cm to the left of the middle (the 9~cm mark).
+\item Put one coin on the right. Slide it until the ruler balances. Measure its distance from the middle.
+\item Try three coins at 4~cm on the left. Where does one coin balance them?
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{Left: coins} & \textbf{Left: distance (cm)} & \textbf{Right: coins} & \textbf{Right: distance (cm)}\\ \hline
+2 & 6 & 1 & \\ \hline
+3 & 4 & 1 & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\subhead{A rule for balancing}
+Multiply the number of coins by the distance from the middle on each side. If the two numbers match, the ruler balances. If they do not match, the bigger side goes down.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.2cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,text width=1.8cm,align=center] at (0,0) {left\\2 coins\\at 6~cm};
+  \node[bigcir,minimum size=2.2cm] (b) at (6,0) {}; \node[font=\sffamily\scriptsize,text width=1.8cm,align=center] at (6,0) {right\\1 coin\\at 12~cm};
+  \node[valcir] (c) at (2.2,-1.9) {$2\times6=12$}; \node[valcir] (d) at (3.8,-1.9) {$1\times12=12$};
+  \draw[popA] (a) -- (c); \draw[popA] (b) -- (d);
+  \node[note] at (3,-2.8) {same number, so balance};
+\end{tikzpicture}
+\end{center}
+
+\begin{worked}{Balancing coins (practice numbers, not from a real test)}
+Two coins at 6~cm give $2\times6=12$. One coin balanced them at 12~cm, because $1\times12=12$. When the single coin was moved to 10~cm and 14~cm the ruler tipped.\\
+Three coins at 4~cm give $3\times4=12$. Again one coin balanced them at 12~cm.\\
+Prediction check: the rule said 12~cm both times. The measured balance was within 1~cm of 12.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Three coins on the left at 4~cm, and one coin on the right at 4~cm. Both sides have the same distance, so it must balance. Right?
+\end{multix}
+
+\trust{We predicted the balance point with a rule, then slid the single coin along the ruler and found where the ruler balanced, for two different set-ups.}
+{The measured balance points matched the predictions to within 1~cm both times, so the rule, coins times distance, is working.}
+{That the rule works with big weights, with a bent ruler or with a heavy ruler that is not centred. We used identical coins and one ruler.}
+
+\begin{keepbox}
+We reduced a seesaw to coins times distance. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Finding the balance point}
+Every object has a spot where it balances: its \textbf{balance point}. A pencil balances in the middle. A spoon balances closer to the bowl, because the bowl is heavier.
+
+\begin{tryit}{Find the balance point}
+Rest a pencil, a spoon and a ruler across your finger or the edge of a book. Slide until each balances. Mark the spot with a pencil dot and measure from one end.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Object} & \textbf{Length (cm)} & \textbf{Balance point from one end (cm)} \\ \hline
+Pencil & & \\ \hline
+Spoon & & \\ \hline
+Ruler & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+A 19~cm pencil balanced at 9.5~cm, the middle. A 17~cm spoon balanced at 6~cm from the end of the bowl. A 30~cm ruler balanced at 15~cm.
+\end{worked}
+
+\begin{puzzle}{Predict the balance}
+Left: 2 coins at 9~cm. Right: 3 coins. Where must the right coins sit to balance? \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Which way?}
+Left: 3 coins at 5~cm. Right: 2 coins at 8~cm. Which side goes down? \wline[2cm]\\
+Show the numbers: left \wline[1.4cm] right \wline[1.4cm]
+\end{puzzle}
+
+\begin{puzzle}{Mystery weight}
+A mystery bag sits 5~cm to the left of the middle. It is balanced by 2 coins 10~cm to the right. How many coins does the bag weigh? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{On the seesaw}
+A child of weight 30 sits 2~m from the middle. Where must a child of weight 40 sit to balance? \wline[1.6cm]~m
+\end{puzzle}
+
+\begin{puzzle}{Check the rule}
+A student says the rule is ``coins plus distance''. Test it: 2 coins at 6 and 1 coin at 12 balance. Does $2+6$ equal $1+12$? \wline[2cm] What does that tell you? \wline[3cm]
+\end{puzzle}
+\clearpage
+
+\subhead{Predict, then test}
+Before you test, work out where one coin should sit. Write your prediction, then test it, then write what happened.\par\medskip
+\renewcommand{\arraystretch}{1.8}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{Left set-up} & \textbf{Predicted right distance (cm)} & \textbf{Measured (cm)} & \textbf{Off by (cm)}\\ \hline
+4 coins at 3~cm & & & \\ \hline
+2 coins at 6~cm & & & \\ \hline
+3 coins at 5~cm & & & \\ \hline
+\end{tabular}
+
+\begin{worked}{Practice numbers}
+Left 4 coins at 3 cm gives 12. One coin balances at 12~cm. Measured: 11.5~cm. Off by 0.5~cm.\\
+Left 2 coins at 6 cm gives 12. Same answer, 12~cm. Measured 12.5~cm. Off by 0.5~cm.\\
+Left 3 coins at 5 cm gives 15. One coin would need 15~cm, which is the end of the ruler. Move it to the end and it just balances.
+\end{worked}
+
+\subhead{Your balance diary}
+Look for balances at home: a door, a scale, a seesaw, a wheelbarrow, scissors. Draw one, and say which side is the long distance.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,5);\end{tikzpicture}
+\clearpage
+
+\begin{puzzle}{Two on the left}
+Left: 3 coins at 10~cm. Right: 2 coins. Where do they go? \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Too far}
+Left: 5 coins at 6~cm. You have one coin for the right. Where would it need to be? \wline[1.6cm]~cm\\
+Can that work on a 30~cm ruler with the pivot in the middle? \wline[2cm]\\
+What could you do instead? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Equal pairs}
+Left: 4 coins at 3~cm. Right: 3 coins at 4~cm. Does it balance? \wline[2cm]\\
+Show the numbers: \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Mystery bag, again}
+A bag sits 6~cm left of the middle. Three coins sit 8~cm right of the middle, and the ruler balances. How many coins does the bag weigh? \wline[1.8cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book4-source/science/book4/sections/05-ramp.tex
+\chapterhead{5}{Ramps and Effort}{A longer, gentler push for a smaller effort}\label{ch5}
+
+Lifting a heavy box straight up onto a truck is hard. Sliding it up a long plank is easier. The plank is a \textbf{ramp}. A ramp does not make the box lighter. It lets you push a little at a time over a longer path.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.4pt,color=ink] (0,0) -- (6,0) -- (6,1.6) -- cycle;
+  \fill[sky!50,draw=ink,rotate=15.0] (2.2,0.02) rectangle (3.0,0.7);
+  \draw[->,line width=1.6pt,color=tomato] (3.0,1.1) -- (3.0,0.2) node[below,font=\sffamily\scriptsize] {gravity};
+  \draw[->,line width=1.6pt,color=leaf!70!black] (2.55,0.9) -- (2.35,1.8) node[above,font=\sffamily\scriptsize] {ramp push};
+  \draw[->,line width=1.6pt,color=sun!80!black] (3.4,1.1) -- (2.8,0.9) node[left,font=\sffamily\scriptsize] {};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{How far does the car roll?}
+\textbf{You need:} a board, three books, a toy car, a ruler or tape, a pencil.
+\begin{enumerate}[leftmargin=1.6em]
+\item Lean the board on one book. Let the car go from the top mark without pushing. Measure how far from the bottom of the ramp it stops. Do it three times.
+\item Repeat with two books, then three books. Same start mark, same car, same floor.
+\item Average each set.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\textbf{Books} & \textbf{Roll 1 (cm)} & \textbf{Roll 2 (cm)} & \textbf{Roll 3 (cm)} & \textbf{Average (cm)}\\ \hline
+1 & & & & \\ \hline
+2 & & & & \\ \hline
+3 & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real test}
+One book: 62, 60, 64. Total 186, average $186\div3=62$~cm, spread 4~cm.\\
+Two books: 98, 102, 100. Total 300, average 100~cm, spread 4~cm.\\
+Three books: 130, 132, 134. Total 396, average 132~cm, spread 4~cm.\\
+A steeper ramp sent the car farther each time. The gaps between averages (38 and 32~cm) are much bigger than the spread (4~cm), so the pattern is not just wobble.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The car went farther on the steeper ramp, so a steeper ramp means a bigger force of gravity on the car. Gravity got stronger! Did it?
+\end{multix}
+
+\trust{We changed only the number of books, kept the start mark, the car and the floor the same, and rolled three times for each ramp.}
+{The averages rose with each book and the gaps were much larger than the spread of repeats.}
+{Whether it holds for a heavier car, a rough floor or a much steeper ramp. We tried three heights.}
+
+\begin{keepbox}
+We drew the car on the ramp as a few arrows. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Pull to lift, or pull up a ramp}
+Hang a small bag of coins from a rubber band. Lift it straight up and see how far the band stretches. Then pull the same bag up a ramp with the band. The stretch is a stand-in for how hard you pull.
+
+\begin{tryit}{Straight up or up the ramp?}
+\textbf{You need:} a rubber band, a bag of coins, a board, books, a ruler.
+\begin{enumerate}[leftmargin=1.6em]
+\item Lift the bag slowly straight up. Measure the stretch while it moves.
+\item Lean the board to the same height. Pull the bag slowly up the board. Measure the stretch.
+\item Use a longer board to reach the same height. Measure again.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Way up} & \textbf{Stretch (cm)}\\ \hline
+Straight up & \\ \hline
+Short ramp & \\ \hline
+Long ramp & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+Straight lift: 6.0~cm stretch. A 40~cm ramp: 3.8~cm. An 80~cm ramp: 2.5~cm.\\
+Longer ramp, smaller pull. But the bag travels 80~cm instead of 40~cm, so the pull lasts twice as far.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.3cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,text width=1.9cm,align=center] at (0,0) {steep\\short ramp\\pull 3.8};
+  \node[bigcir,minimum size=2.3cm] (b) at (6,0) {}; \node[font=\sffamily\scriptsize,text width=1.9cm,align=center] at (6,0) {gentle\\long ramp\\pull 2.5};
+  \draw[popA] (a) -- node[above,note] {make it longer} (b);
+  \node[note] at (3,-1.5) {\textbf{kept:} the direction of each pull. \textbf{lost:} the real shape of the board.};
+\end{tikzpicture}
+\end{center}
+
+\trust{We pulled the same bag the same height three ways and read the band each time.}
+{The stretch got smaller as the ramp got longer: 6.0, 3.8, 2.5.}
+{That the pattern is exact. Friction on the board also changes the pull, and we measured once for each.}
+
+\begin{keepbox}
+A ramp trades push for distance. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Average the rolls}
+A car rolled 55, 57 and 59~cm on a ramp with one book.\\
+Total \wline[1.6cm] Average \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Predict the roll}
+On two books the car averaged 100~cm. On three books it averaged 132~cm. Without testing, guess the average for four books.\\
+My guess: \wline[2cm]~cm. Why is it only a guess? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Which ramp?}
+You must lift a box 1~m onto a truck. One ramp is 2~m long and one is 4~m long. Which needs a smaller push? \wline[2cm]\\
+What do you pay for the smaller push? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Unfair ramp test}
+Ana rolled a car down a steep ramp on a carpet. Ben rolled the same car down a gentle ramp on a smooth floor. Ben's car went farther. Ana says ``a gentle ramp is better''. What is wrong with the test?\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Draw the arrows}
+A sled sits still on a snowy slope. Draw three arrows from the dot: gravity, the slope's push, and friction.
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.4pt,color=ink] (0,0) -- (6,0) -- (6,2) -- cycle;
+  \fill[ink] (3,1.0) circle (3pt);
+\end{tikzpicture}
+\end{center}
+Is anything missing? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Slow down}
+A toy car rolls down a ramp and then across a rug. On the ramp it speeds up. On the rug it slows. Which arrow gets bigger on the rug? \wline[2.5cm]
+\end{puzzle}
+\clearpage
+
+\begin{puzzle}{Gaps}
+Averages for one, two and three books were 62, 100 and 132~cm. Find the gap from one to two books \wline[1.6cm] and from two to three \wline[1.6cm].
+\end{puzzle}
+
+\begin{puzzle}{How much easier?}
+Straight lift: 6.0. 40~cm ramp: 3.8. 80~cm ramp: 2.5. By how much smaller is the pull on the 40~cm ramp than the lift? \wline[1.6cm]\\
+On the 80~cm ramp? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Speeding up}
+A toy car rolls down a steep ramp, then a gentle ramp. On which does it speed up more? \wline[3cm]\\
+Which arrow along the slope is bigger on the steep one? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Ramp hunt}
+Find three ramps near you. Write where each is and who it is for.\\
+\rule{\linewidth}{0.5pt}\\[10pt]\rule{\linewidth}{0.5pt}\\[10pt]\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book4-source/science/book4/sections/06-missing.tex
+\chapterhead{6}{Finding the Missing Arrow}{Using leftover arrows to explain what a thing does}\label{ch6}
+
+A force diagram is a model. It keeps the direction and the relative size of each force, and it drops the exact shape of the thing, its colour and its parts. It is good when the arrows explain what the thing did. If they do not, an arrow is missing.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+An arrow for a force & direction and size & the exact shape of the thing\\
+Popping the arrows & the leftover push & which arrow came from where\\
+Friction arrow & points against sliding & how rough each bump is\\
+Coins times distance & when a seesaw balances & the weight of the ruler\\
+A ramp picture & how steep and how long & the bumps on the board\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subhead{Three rules for reading a diagram}
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item Arrows that are equal and opposite pop to nothing. The thing keeps doing what it was doing: staying still, or moving at a steady speed.
+\item A leftover arrow means the thing speeds up, slows down or turns, in the direction of the leftover.
+\item If the thing does something the arrows cannot explain, look for the missing arrow.
+\end{enumerate}
+
+\begin{worked}{A crate on a floor (practice numbers)}
+You push a crate right with an arrow of size 8. Friction pulls left with size 5. Pop them: $8-5=3$ to the right. The crate speeds up, slowly.\\
+Now push with 5. Pop: $5-5=0$. The crate slides at a steady speed, or stays put.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.2cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,text width=1.9cm,align=center] at (0,0) {push 8\\friction 5};
+  \node[valcir] (b) at (5,0) {3 right};
+  \draw[popA] (a) -- node[above,note] {pop} (b);
+  \node[note,align=left,anchor=west,text width=3.6cm] at (6.1,0) {\textbf{kept:} which way and how much\\\textbf{lost:} which arrow is which};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+A sled glides along flat ice at a steady speed, so it must have a leftover push forward to keep it going. Does it?
+\end{multix}
+
+\trust{We checked each diagram by asking whether its arrows explain what the thing did.}
+{When the arrows popped to the same result we saw, the diagram explained it. When they did not, we found the arrow that was missing.}
+{That every force is shown. A diagram can pass on one test and still leave out a small force, such as air.}
+
+\begin{keepbox}
+We turned a sliding crate into two arrows. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Spot the missing arrow}
+A box slides across a floor at a steady speed. Only one arrow is drawn: push right, size 4.
+\begin{center}
+\begin{tikzpicture}
+  \fill[sky!50,draw=ink,line width=1pt] (0,0) rectangle (1.4,0.9);
+  \draw[->,line width=1.8pt,color=leaf!70!black] (1.4,0.45) -- (3.0,0.45) node[right,font=\sffamily\scriptsize] {push 4};
+  \draw[line width=1pt] (-1,0) -- (4.5,0);
+\end{tikzpicture}
+\end{center}
+Which arrow is missing, which way does it point, and how big is it? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{A ball on a table}
+A ball sits still on a table. Only gravity is drawn, pointing down, size 3. What is missing? \wline[3cm]\\
+How big is it? \wline[1.5cm]
+\end{puzzle}
+
+\begin{puzzle}{Pop them}
+Pop these arrows and write the leftover.\\
+(a) 7 right, 3 left, 2 left: \wline[2.4cm]\\
+(b) 5 up, 5 down: \wline[2.4cm]\\
+(c) 4 right, 9 left: \wline[2.4cm]
+\end{puzzle}
+
+\begin{puzzle}{Tug of war}
+Three children pull a rope left, each with size 4. Two children pull it right, each with size 5. Which way does the rope go, and with what leftover? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{The floating boat}
+A toy boat floats still. Gravity pulls down with size 10. How big is the water's push, and which way? \wline[3.5cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Choose the surface}
+From Chapter 2, a block slid on carpet 19~cm, on card 46~cm and on a plastic tray 78~cm. You want a sled to stop soonest. Which surface? \wline[2.5cm]\\
+Why does it stop soonest there? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{A seesaw mystery}
+A ruler seesaw balances with 4 coins at 5~cm on the left and a bag on the right at 10~cm. How many coins does the bag weigh? \wline[1.8cm]
+\end{puzzle}
+
+\begin{puzzle}{Skater}
+A skater glides at a steady speed on flat ice. How many forward arrows are needed to explain this? \wline[2cm]\\
+Name the two arrows that do pop to nothing, one up and one down. \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Arrows for a leaf}
+A leaf drifts down at a steady speed. Gravity pulls down with size 2. How big is the air's push, and which way? \wline[3.5cm]
+\end{puzzle}
+
+\begin{puzzle}{Pop them again}
+9 right, 4 left, 5 left. Leftover: \wline[2.4cm]
+\end{puzzle}
+
+\begin{puzzle}{The speeding car}
+A toy car rolls down a ramp. Gravity pulls down and the ramp pushes out. A small leftover points down the slope. Does the car speed up, slow down or stay steady? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Another seesaw}
+Left: 2 coins at 12~cm. Right: 4 coins at 6~cm. Does it balance? \wline[2cm] Show the numbers. \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{A neat diagram}
+Ben says his force diagram must be right because it looks neat. What should he check instead? \wline[5cm]
+\end{puzzle}
+
+\clearpage
+\begin{puzzle}{Draw the arrows: a parachute}
+A toy parachute drifts down at a steady speed. Draw the arrows from the dot and label each size.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \fill[ink] (2.5,1.5) circle (3pt);\end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the arrows: a speeding box}
+A box is pushed right with size 7 across a floor. Friction is size 3. Draw the horizontal arrows and write the leftover. \wline[3cm]
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \fill[ink] (2.5,1.5) circle (3pt);\end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the arrows: a floating boat}
+A boat floats still on a pond. Draw the arrows from the dot and say why they pop to nothing. \wline[4cm]
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \fill[ink] (2.5,1.5) circle (3pt);\end{tikzpicture}\end{center}
+\end{puzzle}
+
+\clearpage
+\clearpage
+\thispagestyle{fancy}\label{slop}
+\subhead{Slop check}
+Slop is hasty, gaudy work that forgot to take care. It can be made by a person or a machine, quickly or slowly. What matters is whether the work shows care for three things:
+\begin{itemize}[leftmargin=1.6em]
+\item \textbf{Salient:} Is the main point easy to see?
+\item \textbf{Simple:} Is there anything that does nothing but get in the way?
+\item \textbf{Relevant:} Does everything on the page help answer the question?
+\end{itemize}
+
+Here is a hasty poster about sliding on different surfaces. Study it, then decide what is wrong.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.97]
+  \fill[yellow!40,draw=purple!80!black,line width=3pt] (0,0) rectangle (11.4,7.6);
+  \node[star,star points=12,fill=red!60,draw=blue,line width=2pt,minimum size=2.2cm,font=\bfseries\scriptsize,rotate=10,text=yellow] at (1.4,6.2) {WOW!!!};
+  \node[font=\itshape\bfseries\Large,text=teal,rotate=-4] at (6.4,6.8) {FrIcTiOn Is MaGiC};
+  \node[font=\ttfamily\tiny,text=orange] at (6.4,6.15) {(blocks maybe? who knows)};
+  \foreach \x/\h/\c in {3/1.2/red,5.3/3.2/blue,7.6/5.0/green}{
+    \fill[\c,draw=black] (\x,0.9) rectangle (\x+1.3,0.9+\h);
+  }
+  \node[font=\tiny,text=black,rotate=60] at (9.8,3) {number number number};
+  \foreach \x/\y in {1.2/1.5,1.6/4.2,10.2/5.6,0.8/3}{\node[star,star points=5,fill=yellow,draw=red,minimum size=0.6cm] at (\x,\y) {};}
+  \node[font=\tiny,text=lime!50!black] at (5.4,0.45) {slide it!!!  best surface ever!!!  wow  wow};
+\end{tikzpicture}
+\end{center}
+
+\begin{slopbox}
+\textbf{(a)} What is the poster's main point? Can you tell?\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(b)} Name two things that are not simple, because they only distract.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(c)} Name two things that are missing, so the bars cannot be read.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(d)} Which part is not relevant to sliding at all?\\[3pt]\rule{\linewidth}{0.5pt}
+\end{slopbox}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Now you try}
+On a separate sheet, redraw a clear bar chart of how far the block slid: carpet 19~cm, card 46~cm and plastic tray 78~cm. Give it a title, label the axes with units, use one or two calm colours, and delete everything that does not help. Check it against the three words: salient, simple, relevant.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,1.0);
+  \node[font=\sffamily\small,anchor=west] at (0.2,0.5) {Title:};
+  \draw[line width=1.3pt] (1,1.6) -- (1,9.6);\draw[line width=1.3pt] (1,1.6) -- (11,1.6);
+  \foreach \y in {2.6,3.6,...,8.6}{\draw[gray!40] (1,\y) -- (11,\y);}
+  \node[font=\sffamily\scriptsize,rotate=90] at (0.3,5.6) {label and unit here};
+  \node[font=\sffamily\scriptsize] at (6,1.3) {label what the axis stands for};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{What did we keep, across the whole book?}
+For each chapter, say one thing that was simplified, what was kept, and what was set aside. A sample is done for you.
+
+\renewcommand{\arraystretch}{2.3}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|>{\bfseries}p{2.1cm}|X|X|X|}
+\hline
+\textbf{Chapter} & \textbf{What we simplified} & \textbf{What we kept} & \textbf{What we set aside} \\ \hline
+1 Pushes and pulls & a push drawn as an arrow & direction and size & the shape of the thing \\ \hline
+2 Sliding & & & \\ \hline
+3 Falling and floating & & & \\ \hline
+4 Balance & & & \\ \hline
+5 Ramps & & & \\ \hline
+6 Missing arrow & & & \\ \hline
+\end{tabularx}
+\end{center}
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Everything you drew in this book was a simplification of something. A model is allowed to drop things, as long as you say which. Next time something stops, you will know to look for the arrow.
+\end{multix}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Write a force report}
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!60,boxrule=1pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt]
+\sffamily\small
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item \textbf{What I looked at.}
+\item \textbf{What I changed, measured and kept the same.}
+\item \textbf{My readings.} All of them.
+\item \textbf{My answer.} With averages and spread.
+\item \textbf{What I kept and what it hides.}
+\end{enumerate}
+\end{tcolorbox}
+\vspace{4pt}
+Pick one test from this book and write a report on it. Use the lines below.\par\medskip
+\foreach \i in {1,...,12}{\rule{\linewidth}{0.4pt}\\[18pt]}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Tests to try}
+Pick one and design it with the habits from this book: change one thing, keep the rest the same, repeat, and average.
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.5em]
+\item Does the weight of a block change how far it slides down a ramp?
+\item Does a wider or longer sheet of paper fall more slowly?
+\item Does the length of the pull string matter for the rubber-band stretch?
+\item What changes how many coins a clay boat can hold?
+\item Does a heavier car roll farther down the same ramp?
+\item Does the pivot's position change where a ruler balances?
+\end{enumerate}
+\medskip
+Write the test you pick:\par\medskip
+\foreach \i in {1,...,6}{\rule{\linewidth}{0.4pt}\\[16pt]}
+Change: \wline[3cm] Measure: \wline[3cm] Keep the same: \wline[3cm]
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{A week of forces}
+Each day, notice one push or pull and draw its arrows.\par\medskip
+\renewcommand{\arraystretch}{3.2}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{1.8cm}|X|X|}
+\hline
+Day & What pushed or pulled & Arrows I would draw\\ \hline
+Mon & & \\ \hline
+Tue & & \\ \hline
+Wed & & \\ \hline
+Thu & & \\ \hline
+Fri & & \\ \hline
+Sat & & \\ \hline
+Sun & & \\ \hline
+\end{tabularx}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Questions I still have}
+Write what you still wonder about forces. Then pick one and think how to test it.\par\medskip
+\foreach \i in {1,...,16}{\rule{\linewidth}{0.4pt}\\[16pt]}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book4-source/science/book4/sections/07-back.tex
+\clearpage\label{answers}
+{\sans\bfseries\LARGE\color{ink} Answers}\par
+\footnotesize
+Try every puzzle first. Where an answer shows a calculation, check the steps, not just the result.
+
+\subhead{Chapter 1}
+\textbf{Multix on stillness.} No. A book on a table has two arrows, gravity down and the table's push up, and they pop to nothing. \textbf{Keep box.} Kept: the direction and the size of each push. Set aside: the exact shape of the thing.
+
+\textbf{1.1} Gravity pulls the bag down. The string pulls the bag up.\\
+\textbf{1.2} (a) $6-2=4$ right. (b) 0. (c) $5-3=2$ left.\\
+\textbf{1.3} Answers depend on the diagram; check that the leftover points the way the thing moves.\\
+\textbf{1.4} Gravity down, the floor's push up, same size.\\
+\textbf{1.5} Push or pull, by your own check: a door handle is a pull to open it, a hand on a wall is a push.\\
+\textbf{1.6} Another arrow of size 2 to the right. \textbf{1.7} 1 to the right. \textbf{1.8} $7-4=3$ to the right, so the boat goes right. \textbf{1.9} Answers vary.
+
+\subhead{Chapter 2}
+\textbf{Multix on friction.} No. The stretch of the rubber band is a stand-in for the pull, and 3~cm is a measure of the pull, not a force in other units. \textbf{Keep box.} Kept: friction as one arrow against sliding. Set aside: every bump.
+
+\textbf{2.1} Rug: $22+25+23=70$, average $70\div3\approx23$~cm. Floor: $62+58+60=180$, average 60~cm.\\
+\textbf{2.2} Carpet stops it soonest. Its slide distance is the smallest.\\
+\textbf{2.3} Look for two changes at once, such as a different push and a different surface.\\
+\textbf{2.4} Friction helps shoes grip, brakes stop wheels, and knots hold.\\
+\textbf{2.5} A steady pull means the pull and friction are equal.\\
+\textbf{2.6} Card has more friction. $3.1-1.9=1.2$~cm. \textbf{2.7} About 12~cm (11 to 13 is fine). It is a guess because we did not test four blocks. \textbf{2.8} Left, then right: friction points against the sliding. \textbf{2.9} Answers vary.
+
+\subhead{Chapter 3}
+\textbf{Multix on falling.} The two do not fall together because the air pushes up more on the flat paper. \textbf{Keep box.} Kept: gravity down and an air push up. Set aside: the swirls in the air.
+
+\textbf{3.1} Crumpled: $0.6+0.7+0.6+0.8+0.6=3.3$, average $3.3\div5=0.66\approx0.7$~s. Flat: $1.9+2.2+2.0+2.1+1.8=10.0$, average 2.0~s.\\
+\textbf{3.2} Gravity down, air push up, nearly equal.\\
+\textbf{3.3} Gravity down, air push up, same size in the middle of the fall. A heavy flat boat can float because a wide boat gets pushed up by more water.\\
+\textbf{3.4} Marco changed the paper and the drop height. He should change only one.\\
+\textbf{3.5} $2.0-0.7=1.3$~s. About 3 times as long.\\
+\textbf{3.6} The fall time gets longer, because the air's push up is bigger and the leftover is smaller. \textbf{3.7} 2 times. A wider boat pushes aside more water, so the water pushes up more. \textbf{3.8} $5-1=4$ down. Later the air's push is 5.
+
+\subhead{Chapter 4}
+\textbf{Multix on the seesaw.} No. $3\times4=12$ and $1\times4=4$. They are not equal, so the left side goes down. \textbf{Keep box.} Kept: coins times distance. Set aside: the weight of the ruler.
+
+\textbf{4.1} $2\times9=18$, and $3\times6=18$, so 6~cm.\\
+\textbf{4.2} Left: $3\times5=15$. Right: $2\times8=16$. The right side goes down.\\
+\textbf{4.3} $5\times n=2\times10=20$, so $n=4$ coins.\\
+\textbf{4.4} $30\times2=60$ and $40\times1.5=60$, so 1.5~m.\\
+\textbf{4.6} $3\times10=30$ and $30\div2=15$~cm. \textbf{4.7} $5\times6=30$, so 30~cm, which is past the end of a 30~cm ruler. Use two coins at 15~cm. \textbf{4.8} $4\times3=12$ and $3\times4=12$. Yes. \textbf{4.9} $3\times8=24$ and $24\div6=4$ coins.\\
+\textbf{4.5} $2+6=8$ and $1+12=13$, so the rule ``plus'' does not work. Coins times distance does.
+
+\subhead{Chapter 5}
+\textbf{Multix on the ramp.} No. Gravity is the same. A steeper ramp lets more of the pull act along the slope. \textbf{Keep box.} Kept: the directions of the forces. Set aside: the shape of the board.
+
+\textbf{5.1} $55+57+59=171$, average $171\div3=57$~cm.\\
+\textbf{5.2} Any guess above 132 is fine, for example 160. It is only a guess, because we did not test four books.\\
+\textbf{5.3} The 4~m ramp needs a smaller push, but you push it twice as far.\\
+\textbf{5.4} Two things changed, the ramp and the floor.\\
+\textbf{5.5} Gravity down, the slope's push out from the slope, and friction up the slope. Nothing is missing.\\
+\textbf{5.6} Friction.\\
+\textbf{5.7} $100-62=38$ and $132-100=32$. \textbf{5.8} $6.0-3.8=2.2$ and $6.0-2.5=3.5$. \textbf{5.9} The steep one; the arrow along the slope is bigger. \textbf{5.10} Answers vary.
+
+\subhead{Chapter 6}
+\textbf{Multix on the sled.} No. The steady sled has no leftover. Friction is small, so the arrows pop to nearly nothing. \textbf{Keep box.} Kept: direction and size. Set aside: which arrow is which.
+
+\textbf{6.1} Friction, pointing left, size 4.\\
+\textbf{6.2} The table's push, up, size 3.\\
+\textbf{6.3} (a) $7-3-2=2$ right. (b) 0. (c) $9-4=5$ left.\\
+\textbf{6.4} Left: $3\times4=12$. Right: $2\times5=10$. Left wins by 2.\\
+\textbf{6.5} Water pushes up with size 10.\\
+\textbf{6.6} Carpet. It has the most friction.\\
+\textbf{6.7} $4\times5=20$ and $2\times10=20$, so 2 coins. Check: if the bag is at 10~cm and the coins at 5~cm, the bag is 2 coins.\\
+\textbf{6.8} None. The ice pushes up and gravity pulls down.\\
+\textbf{6.9} Air pushes up with size 2.\\
+\textbf{6.10} 0. \textbf{6.11} It speeds up. \textbf{6.12} $2\times12=24$ and $4\times6=24$. Yes. \textbf{6.13} Check that the arrows explain what the thing did. \textbf{6.14} Gravity down 2, air up 2. \textbf{6.15} $7-3=4$ right. \textbf{6.16} Gravity down and water up, equal.\\
+\textbf{Slop check.} (a) You cannot tell: no title, no labels. (b) Many colours, stars, joke text, tilted filler. (c) A title, the surfaces and the distances with units. (d) The stars and jokes.
+
+\clearpage\label{notes}
+{\sans\bfseries\LARGE\color{ink} Words}\par
+\small
+\begin{multicols}{2}
+\word{balance}{when the turning effects on both sides are equal.}
+\word{force}{a push or a pull.}
+\word{friction}{a force that points against sliding.}
+\word{gravity}{the pull that draws things toward the Earth.}
+\word{leftover}{what is left when the arrows are popped.}
+\word{model}{a simple stand-in that keeps some things and drops others.}
+\word{pivot}{the point a seesaw balances on.}
+\word{ramp}{a slope used to lift things gently.}
+\word{spread}{how far apart repeated readings are.}
+\end{multicols}
+
+\vspace{0.4em}
+{\sans\bfseries\large\color{sky!70!black} Notes for grown-ups}\par
+This book teaches that a force diagram is a model: it reduces a push or pull to an arrow with a direction and a size. Each chapter has one activity, one worked example with made-up practice numbers, one trust box, one ``what did we keep?'' prompt and a page of puzzles.
+
+\textbf{Materials and safety.} A ruler, a pencil, ten coins, rubber bands, a board, books, a toy car and string. Keep ramps low and away from stairs. Do not drop things from windows or stairs. Rubber bands can snap: do not stretch them toward faces.
+
+\textbf{The practice numbers} were made up so the arithmetic is easy to check. Real results depend on the surfaces and the objects, so real results will differ.
+
+\subhead{Sources}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.2em]
+\item J. R. Taylor. \emph{An Introduction to Error Analysis}, 2nd edition. University Science Books, 1997. For repeats and spread.
+\item D. Halliday, R. Resnick and J. Walker. \emph{Fundamentals of Physics}. Wiley. For forces, friction and balance.
+\end{itemize}
+
+\clearpage
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.4in] at ($(current page.north)+(0,-1.4in)$) {\Large Next in Science\\[6pt]\fontsize{28}{30}\selectfont Where the Water Goes};
+  \node[align=center,font=\sffamily,text width=4.6in,text=ink] at (current page.center) {A cup of water sits on a shelf, and a day later there is less. Book 5 follows water as it changes and moves, and keeps track of how much there was.};
+  \node at ($(current page.south)+(0,2.6in)$) {\scalebox{3}{\multixbot[ok]}};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.south)+(0,0.9in)$) {Ages 9 to 11 \quad$\star$\quad Science Book 4};
+\end{tikzpicture}
+
+% END RECOVERED SOURCE
+
+\end{document}

@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 67,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Roads Not Taken: Encoding Ratchets in Cinema, Computation, and Cosmology",
+  "manuscript_id": "aeef9a3ecc0fb854982a844481c13442f0fd2f8eb32275250f636e0355b699e9",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/252a6cfd74a12fd8bd8297211f73021fe533d39fe3b92b1b81b7a93904729512.tex",
+  "source_sha256": "252a6cfd74a12fd8bd8297211f73021fe533d39fe3b92b1b81b7a93904729512",
+  "source_bytes": 106739,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Z3z9GCat5bcnCa7qNn",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 44261,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1046,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.206,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0067-88b728cd89a1ac23.json",
+  "review_status": "unreviewed",
+  "abstract": "This monograph-length manuscript develops the Relativistic Scalar–Vector Plenum (RSVP), a proposed field-theoretic framework of scalar density Φ, vector flow v, and entropy S, and applies it to the idea of 'encoding ratchets': representational choices that, once standardized, dominate through scalability. The central argument is that scaling amplifies contingent encodings, illustrated by analogies to cinema, computation, and cosmology. Philosophically, the text engages Cahoone's local metaphysics and orders of nature, Wimsatt's non-aggregativity, Morowitz's ladder, Hoel's causal emergence, Peircean fallibilism, and Aristotelian causes reinterpreted via teleonomy. Cosmologically, it reads the Giani–von Marttens effective-fluid model and Buchert backreaction as re-encodings of ΛCDM, and proposes that dark energy may be an entropic artifact; this is presented as a conjecture, not an established result. Most mathematical content consists of proposed PDEs, constraint formalisms, complexity indices, and a sheaf-theoretic patching program, many of which are stated without derivation or empirical test, and some numerical or scaling claims (e.g., void abundance exponents, entropy estimates, a threshold R>0.5) are asserted without substantiation. An appendix gives a relativistic RSVP formulation with entropic bulk pressure and a claimed reduction to Friedmann-like dynamics. The work concludes with a proposed meta-naturalism in which orders of nature are stable entropy layers. Claims of unified explanation and ontological parity are programmatic rather than demonstrated.",
+  "genre": "Philosophical monograph with speculative mathematical physics and cosmology; a book-length expansion of an earlier essay, containing interdisciplinary philosophy of science, proposed field equations, and appendices.",
+  "limitations": [
+    "Many field equations and constraint formalisms are asserted without derivation, boundary conditions, or demonstrated consistency with known physics.",
+    "Proposed results (e.g., dark energy as entropic artifact, resolution of H0 and σ8 tensions, RCI, entropic resonance threshold) are not supported by stated calculations or data analysis and should be treated as conjectures.",
+    "Several numerical and scaling claims (void abundance exponent, Landauer entropy estimate, timescale values) are given without sourcing or derivation.",
+    "Internal inconsistencies occur in notation and content, such as repeated chapters, varying formulations of the same equations, and differing definitions of entropy and entropy flux.",
+    "Cited literature is referenced but not reproduced; claims attributed to Giani et al., Buchert, Cahoone and others are summarized from the manuscript only and not verified.",
+    "The text is partly rhetorical and summary-driven, with extensive narrative exposition relative to formal results, and contains unfinished or placeholder-like passages such as parenthetical expansion notes.",
+    "The appendices are brief and the relativistic formulation is not developed to the level needed to check the claimed Friedmann reduction."
+  ],
+  "source_assessment": "substantive"
+}

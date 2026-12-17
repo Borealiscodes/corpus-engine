@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 34,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Attention Considered Harmful: Transformers, Natural Sparsity, and the Categorical Rewriting of Deep Learning",
+  "manuscript_id": "a4364ddd535085852d6f1cde5f8673113a492f3bbd4bdbda4b7087a2e884928c",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/3a082280b3380fa094ac30ae2c6dff43b0f936966751e2ad3cb76bb2fde0c6b1.txt",
+  "source_sha256": "33d13774ad31467ae05fd174187b9e89098d00628d97b89f16e8e4bfff7c5e43",
+  "source_bytes": 17460,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6YoDhgEFZvN9PCdxEFx",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 8793,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1000,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.433,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0034-61c5691b60ec0033.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay argues against transformer architectures by characterizing self-attention as message passing on a fully connected graph (Eqs. 1–2, citing external work) and transformers as shallow recurrent networks with fixed context horizons. It contends that dense attention violates a proposed Natural Sparsity Principle (NSP), grounded in metabolic, noise-reduction, and thermodynamic considerations. The author proposes a unified framework combining Relevance Activation Theory (RAT), Aspect Relegation Theory (ART), the Relativistic Scalar Vector Plenum (RSVP) with coupled scalar, entropy, and vector fields and discrete update rules (Eqs. 4–9), TARTAN tiling, Geometric Bayesianism with Sparse Heuristics (GBSH), and a Chain of Memory (CoM) paradigm. These are formalized in category-theoretic terms (objects, functors, natural transformations, monads, derived stacks) in the Appendices, where a Lagrangian and a claimed monotone decrease of cognitive load (Eqs. 18–21) are presented. The essay's principal claims are largely programmatic: that cognition is sparse, recursive, and categorical, and that transformers are 'hardware-driven artifacts.' The NSP, RSVP, RAT, ART, TARTAN, GBSH, and CoM are asserted rather than derived or tested, and no experiments implement the proposed architectures. Several cited sources appear to be used for claims beyond what they establish, and the Feyerabend reference is invoked as methodological license. Its contributions should therefore be read as a speculative theoretical position and a set of proposed formal vocabularies rather than as established findings.",
+  "genre": "Philosophical and theoretical critique essay with appended formal sketches, arguing for an alternative architectural paradigm in machine learning and cognitive science.",
+  "limitations": [
+    "No empirical experiments or implementations of the proposed sparse, plenum-based architectures are presented.",
+    "Key constructs (NSP, RSVP, RAT, ART, TARTAN, GBSH, CoM) are asserted without operational definitions or derivations linking them to the cited literature.",
+    "Field equations and update rules are stated without boundary conditions, parameter values, or demonstration of convergence or stability.",
+    "Categorical formalization is schematic; the claimed monad, functor, and derived-stack structures are not constructed or verified.",
+    "Several cited works are used to support claims they do not clearly establish, and some citations (e.g., a blog post and a podcast) are informal sources.",
+    "Numerical claims such as the metabolic figure of 10^14 ATP/s are unsupported by context and no units or derivation are provided.",
+    "The manuscript contains internal inconsistencies in attributions, such as the same field equations appearing in Sections 5 and Appendix E with differing numbering.",
+    "The Lagrangian and monotonicity claim for cognitive load (Appendix E) are not proven in the text."
+  ],
+  "source_assessment": "substantive"
+}

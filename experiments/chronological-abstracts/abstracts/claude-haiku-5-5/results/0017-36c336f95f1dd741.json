@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 17,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Relevance Activation Theory (RAT): A Cue-Indexed Model of Gradient-Based Cognition",
+  "manuscript_id": "0f73329b9c833b8e2a9f8d124180b20d110a7a4636487e1c0d48289c84352e68",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/729f1c475f29e4714739ced45de86cd9c17f720a478125bfe149739c0daa7eb0.txt",
+  "source_sha256": "86fb0f6c23672fa53afe46b6ca592faa48ce6ecf3e56f4844aac6aaa5d7dab3d",
+  "source_bytes": 8283,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Yg4LR3LAH66sywiER8",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 4685,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1207,
+    "output_tokens_details": {
+      "thinking_tokens": 296
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.237,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0017-36c336f95f1dd741.json",
+  "review_status": "unreviewed",
+  "abstract": "This manuscript proposes Relevance Activation Theory (RAT), a computational and neurocognitive framework that models cognition as cue-activated flows over scalar relevance fields rather than as static representations. A relevance field R: X → R is defined over a perceptual or motor space, and cues produce localized Gaussian-type activations, Ac(x) = ϕ(‖x − xc‖)·wc. Behavior is modeled as gradient-based dynamics, dx/dt = f(∇R(x), θ), with Hebbian trail reinforcement, Δwij = ηAiAj, and a sum-of-Gaussians place-field approximation of relevance. The AI section adapts these ideas through cue-state embeddings, a learned relevance network Rθ, a softmax policy π(a|x) ∝ exp(βR(x+a)), and an affordance-graph update rule. The abstract-geometry section introduces relevance fiber bundles over cue space, a cue sheaf of affordances, attention as a vector field, trauma-field reshaping through a convex blend of coactivated and prior fields, and creative exploration as minimization of a path integral of relevance gradient magnitude. The paper presents these as formal proposals and conceptual correspondences. It states that RAT unifies hippocampal navigation, AI policy optimization, and cognitive dynamics and offers testable predictions, but the supplied text contains no derivations, simulations, empirical data, or explicit predictions supporting these claims.",
+  "genre": "Theoretical and computational proposal in cognitive science and artificial intelligence, combining neurocognitive modeling, AI architecture specification, and abstract mathematical conceptualization.",
+  "limitations": [
+    "The manuscript is brief and introduces many formal constructions without derivations, proofs, or worked examples.",
+    "Claims of unification, demonstration, and testable predictions are not supported by explicit analysis, simulations, or empirical results in the supplied text.",
+    "Several equations (for example, the trauma-field blend, the affordance update, and the fiber-bundle and sheaf formulations) are defined informally, and their mathematical relationships to the stated domains are not developed.",
+    "The variables and symbols in some equations (such as the meaning of the policy temperature and the relation between the Gaussian bumps and place fields) are only partly specified.",
+    "Discussion of clinical implications, therapy, and creativity is speculative and not tested within the manuscript.",
+    "The references are cited as support for individual constructions, but the manuscript does not explain how those sources constrain or validate the proposed model.",
+    "The supplied source may be a version lacking figures, supplementary material, or further sections, so the scope of the complete work cannot be verified."
+  ],
+  "source_assessment": "substantive"
+}

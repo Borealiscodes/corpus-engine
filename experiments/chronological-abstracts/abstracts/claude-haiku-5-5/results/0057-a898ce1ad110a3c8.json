@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 57,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "AI Minds Decoded: The Math Linking Brains and Machines",
+  "manuscript_id": "32187d4e6282b4119abe26cb742f4675f761e0655ccc6cddcc7284205e1dd365",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/25c79116670943ed88f40174a35f70905d87378414c7468603884d31ef89eb1e.tex",
+  "source_sha256": "25c79116670943ed88f40174a35f70905d87378414c7468603884d31ef89eb1e",
+  "source_bytes": 24879,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Yy9PVjgPYk8sgqxuv4",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 13197,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1004,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.803,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0057-a898ce1ad110a3c8.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript proposes a mathematical framework, the Relativistic Scalar Vector Plenum (RSVP), intended to link discrete autoregressive systems (large language models and cellular automata) with continuous field-theoretic dynamics. The central claim is that discrete computational processes are reflective subcategories of continuous models, mediated by an entropic smoothing comonad S_tau and an embedding functor iota from the bicategory AR_fin to a derived stack of RSVP fields. The formal apparatus includes a (-1)-shifted symplectic phase space with an AKSZ-type action, a proposition that the flow preserves the symplectic form, a faithfulness claim for iota via the Yoneda lemma, a comonad proposition for S_tau, a theorem asserting an adjunction S_tau -| iota, and a symplectic reduction proposition. Much of the text is informal analogy, and several extensions (simulated agency, semantic infrastructure, TARTAN, CoM, emergent gravity, Wasserstein transport) are stated as short formulas without derivation or connection to the formal framework. The proofs are sketched and largely assert standard citations rather than establishing the claims in full. The included Python simulations are illustrative, use ad hoc update rules, and report correlations and entropy-loss figures (for example 0.92, 0.88, 0.95) that are not reproducible from the code as given, so they cannot be treated as empirical validation. The manuscript also contains unresolved notational and mathematical inconsistencies, including undefined objects and misstated claims, which limit the faithfulness of any summary of its conclusions.",
+  "genre": "Speculative theoretical essay with mathematical formalism and illustrative code; interdisciplinary treatise on AI, cognition, and category-theoretic field models",
+  "limitations": [
+    "Many central constructions (RSVP_omega, dSt, S_tau, the adjunction, and the bicategory AR_fin) are defined only nominally, without full verification of their properties.",
+    "Proofs are sketchy, frequently rely on citations in place of argument, and contain notational inconsistencies such as misplaced brackets and undefined symbols.",
+    "Reported numerical results (correlations of 0.92, 0.88, 0.95; W_2 approximately 1.00) are not supported by the supplied code, which uses ad hoc rules and lacks validation against any baseline.",
+    "Extensions to consciousness, cosmology, TARTAN, CoM, and semantic infrastructure are asserted informally and are not formally connected to the core framework.",
+    "The Wasserstein and multi-modal code contains errors (undefined Function and sin, mixing symbolic and numerical calculations), so the outputs cannot be verified.",
+    "Speculative claims about consciousness and AI alignment are presented without empirical grounding; the manuscript is not peer reviewed and its bibliography is largely generic.",
+    "Table and figure content, including the RSVP field row with baseline 100 percent, is not explained methodologically."
+  ],
+  "source_assessment": "substantive"
+}

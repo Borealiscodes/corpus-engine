@@ -1,0 +1,48 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 199,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Principia Ratio Entropica: De Causis Recursivis, de Pleno Scalar-Vectoriali, et de Conscientiae Structura",
+  "manuscript_id": "55680eec2b2d93d35d4d9a401734381ef19ad8f4f06ca1763dfdb8153f642c5d",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/e70e2e6fe62bdc43328fcb0fea2148c9a6f8ca52cb3fe8989591396285d00d4d.tex",
+  "source_sha256": "e70e2e6fe62bdc43328fcb0fea2148c9a6f8ca52cb3fe8989591396285d00d4d",
+  "source_bytes": 10829,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "01c0497e2b2d1e1e328f674aa81c36bdcfdb3137daad089d1c6dc39600b00967",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6YJ64ypcJufqfUyCsbs",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 6150,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1200,
+    "output_tokens_details": {
+      "thinking_tokens": 416
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.713,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0199-1807b05cdc9d1eab.json",
+  "review_status": "unreviewed",
+  "abstract": "This Latin philosophical treatise, titled Principia Ratio Entropica, is organized in five Libri with numbered Theses, Scholia, and closing Quaestiones, followed by an Epilogus. It proposes a unified framework linking cosmology, psychology, computation, and mathematics through the notions of a plenum, a continuous 'temperies ordinis' (which the author associates with entropy), and recursive self-reference. Liber I argues that space is relaxed rather than expanded and that gravity is a descent of this temperies that equalizes differences rather than attracting bodies; it poses, without resolving, whether redshift measures expansion or relaxation. Liber II describes consciousness as a local plenum and contrasts vectorial perception (directed toward gradients) with scalar memory (condensed magnitude), framing affect as derivation versus integration of cognition. Liber III proposes computation as relaxation of constraints and introduces 'TARTAN' and 'CLIO' as species of circular cognition and an artificial intelligence that approaches self-cognition, subject to human judgment. Liber IV treats number as the measure of invariance under circular transformations and topology as the metaphysics of geometry. Liber V presents a living, self-replicating cosmos. The work is argumentative and rhetorical; it offers no formal derivations, empirical findings, or operational definitions of its key terms, and its claims should be read as speculative theoretical proposals.",
+  "genre": "Latin speculative philosophical treatise in five books (cosmological, psychological, computational, and mathematical theses with scholia and quaestiones)",
+  "limitations": [
+    "Written in Latin; the abstract is an English rendering that preserves key terms such as temperies ordinis, plenum, and scalar/vectorial.",
+    "Contains no formal derivations, equations, or empirical data; claims are asserted rather than demonstrated.",
+    "Key terms such as temperies ordinis, entropia as used, TARTAN, and CLIO are not defined within the supplied text.",
+    "Quaestiones are posed and answered in general terms without developed argument, and the redshift question is left unresolved.",
+    "The source is a single LaTeX rendering with rendering-specific ornaments and no bibliography or references.",
+    "Its relation to the author's wider oeuvre and any chronological context cannot be assessed from this document alone."
+  ],
+  "source_assessment": "substantive"
+}

@@ -1,0 +1,52 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 107,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Spherepop Calculus: A Geometric and Probabilistic Extension of Lambda Calculus",
+  "manuscript_id": "4f5795e47e583ae519dc9279735acf12d065d908ea1ae05481554664008728e9",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/f7feaff25820c61e93fa9fef019a49ab0037dc6f43b70620ab3a82e3e24a509b.tex",
+  "source_sha256": "f7feaff25820c61e93fa9fef019a49ab0037dc6f43b70620ab3a82e3e24a509b",
+  "source_bytes": 10004,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZuM6TJd3CuEzQskE5T",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 5766,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1306,
+    "output_tokens_details": {
+      "thinking_tokens": 422
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 7.128,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0107-052e27267df695cb.json",
+  "review_status": "unreviewed",
+  "abstract": "This short paper proposes Spherepop Calculus (SPC), an extension of the lambda calculus with three primitive families: Sphere and Pop for geometric scoping, in which Sphere(x:A.t) denotes a function and Pop(f,u) applies it; Merge for concurrent or nondeterministic composition, given a tensor-product reading in a symmetric monoidal category; and Choice for probabilistic branching, either internal (returning type A) or monadic (returning Dist(A) via the Giry monad). A Rotate operation over homogeneous Boolean tensors is named but not specified. The paper uses the doomCoin p construct, defined as Choice(p, #t, #f), as its running example. It gives a stochastic reduction rule for Choice and a denotational sketch, a weighted sum of Dirac measures. For n independent coins it states that the probability that a Boolean OR fold over Merge yields true is 1 - ∏(1 - p_i), which the author calls the Independent Channels Lemma. The paper also contrasts SPC informally with the untyped lambda calculus and a probabilistic lambda calculus, and reports Haskell and Racket evaluator fragments with sample outputs. The typing and semantic claims, including the presheaf-topos denotation and the independence law, are asserted rather than derived in the supplied text.",
+  "genre": "Short design paper presenting a programming-language formalism with an expository running example, informal comparisons, and implementation sketches",
+  "limitations": [
+    "Sphere and Pop have no formal reduction rules, typing rules, or equational semantics; their meaning is stated only informally as nested spheres.",
+    "Merge is described as a tensor product in a symmetric monoidal category, but no construction or coherence conditions are given.",
+    "Rotate is introduced and named as a novel operation, but its definition and typing are not supplied.",
+    "The Choice typing rule yields 'A or Dist(A)' without specifying which judgment applies or how the two readings relate.",
+    "The Independent Channels Lemma is stated and invoked but not proved in the supplied text.",
+    "The presheaf topos and distribution-monad semantics are asserted without construction, soundness argument, or metatheoretic results.",
+    "Comparisons with traditional and probabilistic lambda calculi are informal and cite no specific prior systems or formal results.",
+    "The Haskell and Racket listings are fragments; the full implementations are referenced through external files and are not included in the supplied source.",
+    "Sample evaluation outputs are reported without accompanying test specifications or verification of their correctness.",
+    "Claims of novelty and of internalized probability and concurrency are not supported by a formal comparison or proof."
+  ],
+  "source_assessment": "partial"
+}

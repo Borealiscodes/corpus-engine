@@ -1,0 +1,166 @@
+% main.tex — The Superuser Guide to LaTeX
+% compile with: latexmk (see latexmkrc) or: lualatex main.tex (x2, + makeindex)
+\documentclass{superuserguide}
+
+\title{The Superuser Guide to LaTeX}
+\bookauthor{Flyxion}
+\bookaffiliation{Independent Researcher}
+\bookdate{2026}
+
+% Uncomment to restrict compilation to a subset of chapters while drafting:
+% \includeonly{chapters/03-document-architecture}
+
+\begin{document}
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation/notation}
+
+
+\frontmatter
+\makebooktitle
+
+% RECOVERY WARNING: unresolved dependency
+\input{frontmatter/preface}
+
+\tableofcontents
+
+\mainmatter
+
+% Part I -- Foundations
+\part{Foundations}
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/01-thinking-like-tex}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/02-why-latex-works}
+
+
+% Part II -- Architecture
+\part{Architecture}
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/03-document-architecture}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/04-version-control}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/05-build-systems}
+
+
+% Part III -- Programming in LaTeX
+\part{Programming in LaTeX}
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/06-macros-as-terms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/07-conditionals-loops-keyvalue}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/08-robust-command-design}
+
+
+% Part IV -- Typography and Fonts
+\part{Typography and Fonts}
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/09-modern-font-technology}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/10-custom-fonts-symbols-writing-systems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/11-mathematics-beyond-basics}
+
+
+% Part V -- Bibliographies and Reference at Scale
+\part{Bibliographies and Reference at Scale}
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/12-bibliographies-at-scale}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/13-indexes-glossaries-nomenclature}
+
+
+% Part VI -- Graphics and Automation
+\part{Graphics and Automation}
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/14-graphics-as-pipeline}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/15-computation-inside-document}
+
+
+% Part VII -- Document Engineering
+\part{Document Engineering}
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/16-custom-document-classes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/17-title-pages-front-matter}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/18-publishing-pipelines}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/19-debugging-like-a-superuser}
+
+
+% Part VIII -- Professional Workflows
+\part{Professional Workflows}
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/20-writing-book-length-works}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/21-tex-ecosystem}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{chapters/22-latex-as-one-stage}
+
+
+\appendix
+
+% RECOVERY WARNING: unresolved dependency
+\include{appendices/appendix-a}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{appendices/appendix-b}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{appendices/appendix-c}
+
+
+% RECOVERY WARNING: unresolved dependency
+\include{appendices/appendix-d}
+
+
+\backmatter
+
+% RECOVERY WARNING: unresolved dependency
+\input{bib/bibliography}
+
+\printindex
+
+\end{document}

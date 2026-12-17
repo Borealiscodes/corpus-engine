@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 101,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "From RSVP Field Dynamics to TAG Multi-Agent Hierarchies",
+  "manuscript_id": "6e7445376d0f38d662af270db00352edb9b8b73046bf028c003985ba32069613",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/3903e1e4b027417da5d3ba20cd5a09d1e96079b8e6ce643b1606d8ea464887a7.tex",
+  "source_sha256": "3903e1e4b027417da5d3ba20cd5a09d1e96079b8e6ce643b1606d8ea464887a7",
+  "source_bytes": 32860,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZrZXEgWA65MLgX8Keu",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 14506,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1035,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.004,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0101-d92c7d6526398b7a.json",
+  "review_status": "unreviewed",
+  "abstract": "This paper embeds TAG, a decentralized framework for hierarchical multi-agent reinforcement learning built around the LevelEnv abstraction, within the Relativistic Scalar–Vector Plenum (RSVP), a field-theoretic framework using scalar density Φ, vector flow v, and entropy flux S. The manuscript proposes a boundary-compression mapping from RSVP level-wise field updates to observation, action, and reward/message triples, and states a theorem that the induced boundary processes reproduce the TAG update equations, with a sketch proof and a longer appendix derivation. The derivation is presented at the level of composed update maps; the compression maps are not specified concretely, and the converse (lifting TAG to RSVP via inverse charts) is asserted rather than constructed. Four predictive laws are proposed: a conservation proposition under agent-permutation symmetry, a flux–drift bound relating inter-level message divergence to Bellman error drift with an unspecified constant, an optimal-depth proposition for efficiency χ^D/(λD), and an interface-tightness transfer criterion τ = I(o;g)/H(o) with threshold τ*. These are stated as propositions and predictions and are not supported by reported experiments. The paper also outlines a sheaf-theoretic reading in which coordination obstructions correspond to nontrivial Čech H^1 classes, and an empirical program on PettingZoo-style benchmarks with specified metrics and ablations. The manuscript presents no executed experimental results. Its concluding claims that the embedding yields falsifiable science and that TAG's effectiveness reflects field-theoretic dynamics are therefore conjectural relative to the supplied material.",
+  "genre": "Theoretical proposal and research programme in multi-agent reinforcement learning with field-theoretic embedding; includes formal-style definitions, propositions, sketch proofs, appendices, and an unexecuted experimental plan",
+  "limitations": [
+    "Compression maps T_Φ, T_v, T_S are not specified concretely; the theorem's proof is a sketch and the converse lifting is asserted without construction.",
+    "Predictive laws are stated as propositions with unspecified constants (e.g., C in the flux–drift bound) and no derivations reported for the conservation and optimal-depth claims.",
+    "No experimental results are reported; the empirical program is a proposal only.",
+    "Several sections are outline-level fragments (e.g., Background, Categorical Embedding, Philosophical Reflection, Conclusion bullet lists) with telegraphic or placeholder-like content.",
+    "Notation contains apparent gaps and inconsistencies, including mismatched arguments between the RSVP recursion and compression statements and blank or missing symbols in several formulas.",
+    "The sheaf and category-theoretic claims (functor, subcategory, Čech obstruction) are described without verified constructions.",
+    "The appendix's 'failed generalizations' and limitations are mentioned briefly without supporting analysis.",
+    "The bibliography depends on an external references file not included in the supplied source, so cited works could not be verified."
+  ],
+  "source_assessment": "partial"
+}

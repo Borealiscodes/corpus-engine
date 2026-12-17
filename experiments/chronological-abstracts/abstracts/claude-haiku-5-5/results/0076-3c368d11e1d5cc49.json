@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 76,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Inflation without Expansion",
+  "manuscript_id": "63659c0c3a895f38c6319bf67fbee9563f65e35a69e1b5b23447205d1b5dca62",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/794f52ddb3ac186983d42268e8a407c557b378488ace53aaf5edc953b93f2002.tex",
+  "source_sha256": "794f52ddb3ac186983d42268e8a407c557b378488ace53aaf5edc953b93f2002",
+  "source_bytes": 43610,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Z7zDM3iNq9nnjkuJVf",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 22381,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1216,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.721,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0076-3c368d11e1d5cc49.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript presents the Relativistic Scalar-Vector Plenum (RSVP) framework as a speculative non-expanding cosmology in which inflation-like quasi-de Sitter behaviour is attributed to entropy-driven bulk viscosity and non-adiabatic pressure rather than to an inflaton scalar potential. Its central proposal is that a non-ideal plenum fluid on flat FRW, with effective pressure p_eff = p - 3ζH + Π_na, yields a quasi-de Sitter fixed point H_* ≈ ζ/((1+w)M_P^2) under slow variation of ζ and Π_na, and that a viscous slow-roll parameter ε = -Ḣ/H^2 can be defined without a potential. Microscopic expressions for ζ and Π_na are obtained from an assumed gradient expansion of an entropy functional s(Φ), with linear-response coefficients κ and γ left as undetermined constants. The manuscript further proposes effective-fluid power-spectrum expressions, a second-order scalar sourcing mechanism from transverse-traceless vector shear modelled on the BJMR framework, a reheating-by-relaxation exit, and a non-expanding reinterpretation of redshift via a dynamically evolving coarse-graining scale Λ^{-1}(t,x) with physical metric Ω_Λ^2 ḡ. A final appendix gives a field-theoretic action with continuity, momentum and entropy equations. Most derivations are presented as sketches or assertions; numerical claims (e.g. first acoustic peak at ℓ ≈ 220, void ellipticity scaling, e-fold counts) and observational consistency statements are not supported by worked calculations in the supplied text, and many connections to Planck, LIGO, and other surveys are asserted rather than demonstrated. The status of these results is therefore conjectural and the framework should be regarded as an unvalidated proposal.",
+  "genre": "Speculative theoretical cosmology monograph with mathematical appendices and simulation outline",
+  "limitations": [
+    "Many central results, including the quasi-de Sitter fixed point, viscous slow-roll expressions, and power-spectrum formulas, are presented without complete derivation or stated assumptions about slowly varying ζ and Π_na.",
+    "Microscopic coefficients κ, γ, α_i, β_i and the mapping to observables are left unspecified, so the claimed ζ and Π_na expressions cannot be independently checked.",
+    "Numerical and observational claims (CMB first peak at ℓ≈220, r∼10^-3–10^-4, DESI BAO shifts, χ∼10^-3 Mpc^-1, void ellipticity, Type Ia fits) are asserted without calculations or data analysis shown.",
+    "The redshift formula z ≈ exp(χ/2 ∫∂_s ln(1+χS)ds) is stated inconsistently across chapters and its derivation from the stated entropy dynamics is absent.",
+    "Several sections contain internal inconsistencies, including differing forms of the field equations, a 'Janus-point' recurrence and reintegration term without derivation, and an unresolved expression for n_k in the quantum chapter.",
+    "The simulator chapter gives pseudocode and a procedural outline but no implemented results, convergence tests, or outputs.",
+    "Cognitive science, neural, and AI applications are described only in general terms and are not developed in the manuscript.",
+    "The source is a LaTeX document with a malformed section heading split across lines and a bibliography referencing an external file that is not supplied, so cited results cannot be verified."
+  ],
+  "source_assessment": "substantive"
+}

@@ -1,0 +1,2365 @@
+\documentclass[11pt,oneside]{book}
+
+\usepackage{subfiles}
+\usepackage{styles/clio-metadata}
+\usepackage{styles/clio-typography}
+\usepackage{styles/clio-theorems}
+\usepackage{styles/clio-notation}
+\usepackage{styles/clio-references}
+\usepackage{styles/clio-diagrams}
+\usepackage{styles/clio-listings}
+
+\addbibresource{bibliography/machine-learning.bib}
+\addbibresource{bibliography/optimization.bib}
+\addbibresource{bibliography/logic-and-csp.bib}
+\addbibresource{bibliography/category-theory.bib}
+\addbibresource{bibliography/physics-and-fields.bib}
+\addbibresource{bibliography/cybernetics-and-systems.bib}
+\addbibresource{bibliography/programming-languages.bib}
+\addbibresource{bibliography/history-and-philosophy.bib}
+
+\title{CLIO: Constraint-Linked Inference and Optimisation}
+\author{CLIO Research Programme}
+\date{\today}
+
+\begin{document}
+
+\frontmatter
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/frontmatter/title.tex
+\begin{titlepage}
+\centering
+{\Large \clioedition\par}
+\vspace{1.5cm}
+{\Huge \bfseries \cliotitle\par}
+\vspace{0.5cm}
+{\LARGE \cliosubtitle\par}
+\vfill
+{\Large Version \clioversion\par}
+\vspace{0.5cm}
+{\large \today\par}
+\end{titlepage}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/frontmatter/copyright.tex
+\cleardoublepage
+\thispagestyle{empty}
+\null\vfill
+\begin{center}
+Copyright \textcopyright\ \the\year\ CLIO Research Programme.
+
+Permission is granted to use, copy, and modify this source for research and educational purposes, subject to repository licensing terms.
+\end{center}
+\vfill\null
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/frontmatter/dedication.tex
+\cleardoublepage
+\thispagestyle{empty}
+\null\vfill
+\begin{center}
+To future readers who reconstruct coherence from partial views.
+\end{center}
+\vfill\null
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/frontmatter/preface.tex
+\chapter*{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+
+This manuscript develops \CLIO as a theory of constraint-guided reconstruction. The central claim is that admissibility is primary: optimization is meaningful only after coherent admissible states have been recovered from partial projection.
+
+The repository is organized so each chapter can be edited and compiled independently while preserving single-command generation of the complete volume.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/frontmatter/acknowledgements.tex
+\chapter*{Acknowledgements}
+\addcontentsline{toc}{chapter}{Acknowledgements}
+
+This scaffold is designed to support long-horizon collaborative research writing, reproducible computational figures, and continuous validation of references and notation.
+
+% END RECOVERED SOURCE
+
+\tableofcontents
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/frontmatter/notation-guide.tex
+\chapter*{Notation Guide}
+\addcontentsline{toc}{chapter}{Notation Guide}
+
+\begin{itemize}
+  \item \(\stateSpace\): latent state space.
+  \item \(\observationSpace\): observation space.
+  \item \(\constraintSet\): active set of constraints.
+  \item \(\admissibleSet\): admissible subset of states.
+  \item \(\projection\): projection map from latent states to observations.
+  \item \(\reconstruction\): reconstruction operator induced by observations and constraints.
+  \item \(\repairOp\): repair operator for constraint reconfiguration.
+\end{itemize}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/frontmatter/roadmap.tex
+\chapter*{Pedagogical Roadmap}
+\addcontentsline{toc}{chapter}{Pedagogical Roadmap}
+
+Part I introduces the reconstruction problem and projection geometry. Part II develops propagation and dynamics. Part III integrates \CLIO with \RSVP and repair. Part IV compares adjacent paradigms and outlines future research directions. The appendices provide formal machinery and proofs.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/frontmatter/chapter-dependency-graph.tex
+\section*{Chapter Dependency Graph}
+
+The dependency graph below encodes prerequisite flow for the textbook sequence.
+
+\begin{center}
+\begin{tikzpicture}[x=1.6cm,y=0.6cm]
+\node[clio-node] (ch1) at (0,0) {Chapter 1\\Introduction};
+\node[clio-node] (ch2) at (2,-2) {Chapter 2\\The Reconstruction Problem};
+\node[clio-node] (ch3) at (0,-4) {Chapter 3\\Constraints as Primary Computational Objects};
+\node[clio-node] (ch4) at (4,-4) {Chapter 4\\Projection Geometry};
+\node[clio-node] (ch5) at (2,-6) {Chapter 5\\Constraint Propagation};
+\node[clio-node] (ch6) at (2,-8) {Chapter 6\\Optimisation Inside Admissible Space};
+\node[clio-node] (ch7) at (2,-10) {Chapter 7\\CLIO Dynamics};
+\node[clio-node] (ch8) at (2,-12) {Chapter 8\\Mathematical Framework};
+\node[clio-node] (ch9) at (0,-14) {Chapter 9\\Relationship to RSVP};
+\node[clio-node] (ch10) at (2,-16) {Chapter 10\\Repair as Constraint Reconfiguration};
+\node[clio-node] (ch11) at (4,-18) {Chapter 11\\Applications};
+\node[clio-node] (ch12) at (0,-20) {Chapter 12\\Comparison with Existing Paradigms};
+\node[clio-node] (ch13) at (2,-22) {Chapter 13\\Future Research};
+\node[clio-node] (ch14) at (2,-24) {Chapter 14\\Conclusion};
+
+\draw[clio-arrow] (ch1) -- (ch2);
+\draw[clio-arrow] (ch1) -- (ch3);
+\draw[clio-arrow] (ch2) -- (ch3);
+\draw[clio-arrow] (ch1) -- (ch4);
+\draw[clio-arrow] (ch2) -- (ch4);
+\draw[clio-arrow] (ch2) -- (ch5);
+\draw[clio-arrow] (ch3) -- (ch5);
+\draw[clio-arrow] (ch4) -- (ch5);
+\draw[clio-arrow] (ch2) -- (ch6);
+\draw[clio-arrow] (ch3) -- (ch6);
+\draw[clio-arrow] (ch4) -- (ch6);
+\draw[clio-arrow] (ch5) -- (ch6);
+\draw[clio-arrow] (ch5) -- (ch7);
+\draw[clio-arrow] (ch6) -- (ch7);
+\draw[clio-arrow] (ch5) -- (ch8);
+\draw[clio-arrow] (ch6) -- (ch8);
+\draw[clio-arrow] (ch7) -- (ch8);
+\draw[clio-arrow] (ch7) -- (ch9);
+\draw[clio-arrow] (ch8) -- (ch9);
+\draw[clio-arrow] (ch8) -- (ch10);
+\draw[clio-arrow] (ch9) -- (ch10);
+\draw[clio-arrow] (ch8) -- (ch11);
+\draw[clio-arrow] (ch9) -- (ch11);
+\draw[clio-arrow] (ch10) -- (ch11);
+\draw[clio-arrow] (ch4) -- (ch12);
+\draw[clio-arrow] (ch8) -- (ch12);
+\draw[clio-arrow] (ch11) -- (ch12);
+\draw[clio-arrow] (ch8) -- (ch13);
+\draw[clio-arrow] (ch11) -- (ch13);
+\draw[clio-arrow] (ch12) -- (ch13);
+\draw[clio-arrow] (ch8) -- (ch14);
+\draw[clio-arrow] (ch11) -- (ch14);
+\draw[clio-arrow] (ch12) -- (ch14);
+\draw[clio-arrow] (ch13) -- (ch14);
+\end{tikzpicture}
+\end{center}
+
+
+% END RECOVERED SOURCE
+
+
+% END RECOVERED SOURCE
+
+
+\mainmatter
+
+\part{Foundations of Reconstruction}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/chapter.tex
+
+
+\chapter{Introduction}
+\label{ch:chapter-01-introduction}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/metadata.tex
+\chaptermetadata{
+  prerequisites={ none }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/preface.tex
+This chapter positions Introduction within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/historical-motivation.tex
+The motivating history for Introduction is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/central-question.tex
+The central question of this chapter is how introduction can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/conceptual-overview.tex
+Conceptually, this chapter separates observation, reconstruction, and action so each stage can be reasoned about with clear interfaces.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/formal-definitions.tex
+We establish the core symbols, domains, and admissibility operators used in this chapter before theorem-level development.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/worked-examples.tex
+Worked examples move from minimal toy systems to realistic constraints so each formal object appears in a concrete computational context.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/mathematical-development.tex
+\section{Conceptual Frame}
+\CLIO treats inference as admissible reconstruction from incomplete observation, with optimization only defined after feasibility is established.
+
+\section{Chapter Preface}
+Inference is hard because observation is always partial. We do not see causes directly; we infer them from traces, measurements, and artifacts. Astronomy infers stellar dynamics from light, medicine infers pathology from symptoms, archaeology infers social structures from ruins, and machine learning infers latent structure from finite data.
+
+This chapter frames CLIO from that inverse-problem perspective. Before any algorithmic machinery, we ask why reconstruction is necessary at all: projection discards information. The chapter's formal results make this loss explicit and establish why extra structure, in the form of constraints, is mathematically unavoidable.
+
+By the end, the reader should see admissible reconstruction not as a niche technique but as the primitive operation from which prediction and optimization derive.
+
+\section{Derivations and Formal Results}
+\begin{definition}[Observation Map]
+Let \(\stateSpace\) be a latent state space, \(\observationSpace\) an observation space, and \(\projection:\stateSpace\to\observationSpace\) the observation map.
+\end{definition}
+
+\begin{definition}[Reconstruction Fibre]
+For \(y\in\observationSpace\), define the reconstruction fibre
+\[
+\mathcal R(y)=\projection^{-1}(y)=\{x\in\stateSpace:\projection(x)=y\}.
+\]
+\end{definition}
+
+\begin{proposition}[Non-uniqueness of reconstruction]
+\label{prop:non-unique-reconstruction}
+If \(\projection\) is not injective, then there exists \(y\in\observationSpace\) such that \(|\mathcal R(y)|>1\).
+\end{proposition}
+
+\begin{proof}
+If \(\projection\) is not injective, choose distinct \(x_1,x_2\in\stateSpace\) with \(\projection(x_1)=\projection(x_2)=y\). Then \(x_1,x_2\in\mathcal R(y)\), hence \(|\mathcal R(y)|>1\).
+\end{proof}
+
+\begin{definition}[CLIO admissible reconstruction set]
+Given constraints \(\constraintSet=\{c_i\}_{i\in I}\), define
+\[
+\admissibleSet(y;\constraintSet)=\{x\in\stateSpace:\projection(x)=y,\ c_i(x)\le 0\ \forall i\in I\}.
+\]
+\end{definition}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/major-derivations.tex
+Major derivations isolate the transformation from observational data to admissible sets and then to objective-guided selection.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/theorems.tex
+Key theorems are listed here with references to proof strategy templates in the shared `common/` library.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/proofs.tex
+Proofs are organised by theorem dependency and reuse shared argument motifs where possible.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/../../../common/proof-techniques/fixed-point-argument.tex
+\paragraph{Fixed-Point Argument.} Define a complete metric subspace for admissible iterates, show contractivity, then apply Banach's theorem to obtain existence and uniqueness.\n
+% END RECOVERED SOURCE
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/counterexamples.tex
+Counterexamples identify failure modes when admissibility assumptions are violated or silently weakened.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/computational-interpretation.tex
+The computational interpretation maps each formal object to data structures, event traces, or numerical routines.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/algorithms.tex
+Algorithmic material extracts executable procedures from the chapter's derivations and theorem constraints.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/engineering-notes.tex
+Engineering notes capture implementation tradeoffs, instrumentation guidance, and reproducibility boundaries.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/connections.tex
+This section links chapter results back to prerequisites and forward to dependent chapters in the CLIO dependency graph.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/exercises.tex
+Exercises are ordered from concept checks through derivation practice to open-ended synthesis tasks.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/research-problems.tex
+Research problems identify unresolved questions, benchmark gaps, and opportunities for formal generalisation.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/summary.tex
+The summary recaps chapter invariants, admissibility consequences, and transition points into subsequent material.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/notation.tex
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch01-introduction/../../../common/notation/core-symbols.tex
+\paragraph{Core Symbols.} We use $\stateSpace$ for latent state space, $\observationSpace$ for observation space, and $\projection:\stateSpace\to\observationSpace$ for observation maps.\n
+% END RECOVERED SOURCE
+
+
+% END RECOVERED SOURCE
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch02-reconstruction-problem/chapter.tex
+
+
+\chapter{The Reconstruction Problem}
+\label{ch:chapter-02-reconstruction-problem}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch02-reconstruction-problem/metadata.tex
+\chaptermetadata{
+  prerequisites={ 1 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch02-reconstruction-problem/preface.tex
+This chapter positions The Reconstruction Problem within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch02-reconstruction-problem/historical-motivation.tex
+The motivating history for The Reconstruction Problem is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch02-reconstruction-problem/central-question.tex
+The central question of this chapter is how the reconstruction problem can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch02-reconstruction-problem/mathematical-development.tex
+\section{Chapter Preface}
+Humans constantly reconstruct hidden reality from fragments. A physician reasons from signs, a physicist from detector traces, and a historian from incomplete documents. These activities look different on the surface but share the same structural core: a projection from latent causes to observed effects.
+
+This chapter universalizes that structure. Reconstruction is presented as a general computational problem independent of disciplinary context, and ambiguity is treated as a geometric property of fibres rather than a defect of a particular model.
+
+The chapter then isolates the conditions under which constraints convert observational equivalence classes into identifiable states.
+
+\section{Derivations and Formal Results}
+Let \(\projection:\stateSpace\to\observationSpace\) and define \(\mathcal F_y=\{x\in\stateSpace:\projection(x)=y\}.\)
+
+\begin{theorem}[Local fibre dimension]
+If \(\projection:\mathbb R^n\to\mathbb R^m\) is differentiable and \(D\projection_x\) has rank \(r\) on a neighborhood, then locally
+\[
+\dim \mathcal F_y = n-r.
+\]
+\end{theorem}
+
+\begin{proof}
+This is a direct consequence of the constant-rank theorem: in adapted coordinates, \(\projection\) is locally equivalent to coordinate projection onto \(r\) coordinates, leaving \(n-r\) free coordinates on the fibre.
+\end{proof}
+
+\begin{definition}[Reconstruction equivalence]
+Define
+\[
+x\sim_{\projection}x'\iff\projection(x)=\projection(x').
+\]
+\end{definition}
+
+\begin{proposition}
+\(\sim_{\projection}\) is an equivalence relation on \(\stateSpace\).
+\end{proposition}
+
+\begin{proof}
+Reflexive: \(\projection(x)=\projection(x)\). Symmetric: equality is symmetric. Transitive: if \(\projection(x)=\projection(x')\) and \(\projection(x')=\projection(x'')\), then \(\projection(x)=\projection(x'')\).
+\end{proof}
+
+\begin{theorem}[Constraint-induced identifiability]
+\label{thm:constraint-induced-identifiability}
+Let \(\admissibleSet_{\constraintSet}=\bigcap_i\{x:c_i(x)\le0\}.\) If \(\mathcal F_y\cap\admissibleSet_{\constraintSet}\) contains exactly one element, then the latent state is identifiable relative to \(\constraintSet\).
+\end{theorem}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch03-constraints-primary/chapter.tex
+
+
+\chapter{Constraints as Primary Computational Objects}
+\label{ch:chapter-03-constraints-primary}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch03-constraints-primary/metadata.tex
+\chaptermetadata{
+  prerequisites={ 1, 2 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch03-constraints-primary/preface.tex
+This chapter positions Constraints as Primary Computational Objects within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch03-constraints-primary/historical-motivation.tex
+The motivating history for Constraints as Primary Computational Objects is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch03-constraints-primary/central-question.tex
+The central question of this chapter is how constraints as primary computational objects can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch03-constraints-primary/mathematical-development.tex
+\section{Chapter Preface}
+Not every logically possible reconstruction is plausible. Physical law, conservation principles, syntax, and structural regularities all restrict what can be real. CLIO treats those restrictions as first-class computational objects rather than post hoc filters.
+
+Historically, constraints are often introduced late, after a predictive model is fixed. This chapter inverts that order: computation is organized around compatibility among constraints, with solutions emerging as consistent intersections.
+
+The formal development establishes monotonicity, soft-constraint inconsistency functionals, and decomposition by compatibility structure.
+
+\section{Derivations and Formal Results}
+Represent each constraint by an admissible subset \(A_i\subseteq\stateSpace\), with global admissibility
+\[
+A=\bigcap_{i=1}^k A_i.
+\]
+
+\begin{proposition}[Monotonicity under added constraints]
+\[
+A_1\cap\cdots\cap A_k\cap A_{k+1}\subseteq A_1\cap\cdots\cap A_k.
+\]
+\end{proposition}
+
+\begin{proof}
+Every element of the left intersection satisfies all constraints in the right intersection; inclusion follows immediately.
+\end{proof}
+
+\begin{definition}[Soft-constraint violation functional]
+For each constraint, let \(v_i:\stateSpace\to\mathbb R_{\ge0}\) with \(v_i(x)=0\iff x\in A_i\). Define
+\[
+V(x)=\sum_i w_i v_i(x),\qquad w_i\ge0.
+\]
+\end{definition}
+
+\begin{proposition}
+If \(w_i>0\) for all \(i\), then
+\[
+V(x)=0\iff x\in\bigcap_i A_i.
+\]
+\end{proposition}
+
+\begin{proof}
+If \(x\in\cap_iA_i\), every \(v_i(x)=0\), so \(V(x)=0\). Conversely, if \(V(x)=0\), each nonnegative term \(w_iv_i(x)\) must vanish; with \(w_i>0\), this implies \(v_i(x)=0\), hence \(x\in A_i\) for all \(i\).
+\end{proof}
+
+\begin{theorem}[Decomposition by compatibility graph]
+Let constraints be graph vertices with an edge when two constraints share variables. If the graph decomposes into disconnected components with pairwise disjoint variable sets, then global admissibility factorizes into independent component-wise admissibility problems.
+\end{theorem}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch04-projection-geometry/chapter.tex
+
+
+\chapter{Projection Geometry}
+\label{ch:chapter-04-projection-geometry}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{metadata}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch04-projection-geometry/preface.tex
+This chapter positions Projection Geometry within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch04-projection-geometry/historical-motivation.tex
+The motivating history for Projection Geometry is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch04-projection-geometry/central-question.tex
+The central question of this chapter is how projection geometry can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-i-foundations/ch04-projection-geometry/mathematical-development.tex
+\section{Chapter Preface}
+Projection has a long technical history: perspective drawing, tomography, astronomical imaging, and computer graphics all depend on mapping richer spaces to poorer observations. The same operation both preserves invariants and destroys information.
+
+That duality is what makes reconstruction mathematically rich. CLIO leverages projection geometry to separate what observation determines from what remains hidden, and to quantify residual ambiguity.
+
+The chapter develops linear and nonlinear derivations, then links geometric null directions to information-theoretic uncertainty.
+
+\section{Derivations and Formal Results}
+For a linear projection \(P:\mathbb R^n\to\mathbb R^m\), every reconstruction has decomposition
+\[
+x=P^\dagger y + z,\qquad z\in\ker P,
+\]
+where \(P^\dagger\) is the Moore--Penrose pseudoinverse.
+
+\begin{proposition}[Minimum-norm reconstruction]
+\[
+x^\star=P^\dagger y
+\]
+solves
+\[
+\min_x \|x\|^2\quad\text{subject to}\quad Px=y.
+\]
+\end{proposition}
+
+\begin{proof}
+Using Lagrangian \(\mathcal L(x,\lambda)=\|x\|^2+\lambda^\top(Px-y)\), stationarity gives \(2x+P^\top\lambda=0\). Substituting into constraint yields normal equations whose minimum-norm solution is \(x=P^\dagger y\).
+\end{proof}
+
+\begin{definition}[Differential hidden directions]
+For nonlinear \(\projection\), local ambiguity directions at \(x\) are vectors in \(\ker D\projection_x\).
+\end{definition}
+
+\begin{definition}[Projection entropy]
+In discrete settings, projection entropy is residual uncertainty
+\[
+\projectionEntropy=H(X\mid Y),
+\]
+with chain rule
+\[
+H(X,Y)=H(Y)+H(X\mid Y),\qquad H(X\mid Y)=H(X)-I(X;Y).
+\]
+\end{definition}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+\part{Inference and Dynamics}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch05-constraint-propagation/chapter.tex
+
+
+\chapter{Constraint Propagation}
+\label{ch:chapter-05-constraint-propagation}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch05-constraint-propagation/metadata.tex
+\chaptermetadata{
+  prerequisites={ 2, 3, 4 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch05-constraint-propagation/preface.tex
+This chapter positions Constraint Propagation within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch05-constraint-propagation/historical-motivation.tex
+The motivating history for Constraint Propagation is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch05-constraint-propagation/central-question.tex
+The central question of this chapter is how constraint propagation can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch05-constraint-propagation/mathematical-development.tex
+\section{Chapter Preface}
+Local decisions can force global consequences. Crossword fills, Sudoku constraints, molecular interactions, and distributed consistency protocols all demonstrate that seemingly isolated commitments reverberate through a system.
+
+Constraint propagation is the machinery that carries those reverberations. Rather than treating propagation as a heuristic, CLIO formulates it as an operator-theoretic process over admissible candidate sets.
+
+This chapter builds the fixed-point perspective needed to reason about termination, convergence, and correctness at scale.
+
+\section{Derivations and Formal Results}
+Let each constraint define a pruning operator \(T_i:\mathcal P(\stateSpace)\to\mathcal P(\stateSpace)\), and define
+\[
+T=T_k\circ\cdots\circ T_1.
+\]
+
+\begin{proposition}[Monotone set contraction]
+If each \(T_i(S)\subseteq S\), then sequence \(S_{n+1}=T(S_n)\) is monotonically decreasing under set inclusion.
+\end{proposition}
+
+\begin{proof}
+By composition, \(T(S_n)\subseteq S_n\) for each \(n\), so \(S_{n+1}\subseteq S_n\).
+\end{proof}
+
+\begin{proposition}[Finite termination on finite state spaces]
+If \(\stateSpace\) is finite, the monotone sequence \(S_{n+1}=T(S_n)\) stabilizes in finitely many steps.
+\end{proposition}
+
+\begin{theorem}[Knaster--Tarski fixed points]
+If \(T\) is monotone on a complete lattice, then \(T\) has least and greatest fixed points.
+\end{theorem}
+
+\begin{theorem}[Banach convergence for metric propagators]
+If \((M,d)\) is complete and \(d(Tx,Ty)\le qd(x,y)\) with \(0<q<1\), then \(T\) has a unique fixed point and Picard iteration converges to it.
+\end{theorem}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch06-optimization-admissible-space/chapter.tex
+
+
+\chapter{Optimisation Inside Admissible Space}
+\label{ch:chapter-06-optimization-admissible-space}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch06-optimization-admissible-space/metadata.tex
+\chaptermetadata{
+  prerequisites={ 2, 3, 4, 5 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch06-optimization-admissible-space/preface.tex
+This chapter positions Optimisation Inside Admissible Space within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch06-optimization-admissible-space/historical-motivation.tex
+The motivating history for Optimisation Inside Admissible Space is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch06-optimization-admissible-space/central-question.tex
+The central question of this chapter is how optimisation inside admissible space can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch06-optimization-admissible-space/mathematical-development.tex
+\section{Chapter Preface}
+Modern machine learning often foregrounds optimization and assumes feasibility is implicit. CLIO reverses this ordering. Preference over invalid reconstructions is not merely suboptimal; it is semantically meaningless.
+
+The chapter therefore distinguishes admissibility from objective quality. Feasible reconstruction defines the domain of meaningful choice, and optimization refines only within that domain.
+
+The resulting mathematics clarifies exactly when Lagrangian and KKT machinery can be trusted to produce admissible and globally valid optima.
+
+\section{Derivations and Formal Results}
+Define feasible set
+\[
+A=\{x:g_i(x)\le0,\ h_j(x)=0\}.
+\]
+Optimization is
+\[
+x^\star\in\arg\min_{x\in A}J(x).
+\]
+
+\begin{proposition}[Unconstrained optimum may be inadmissible]
+\[
+\arg\min_{x\in\stateSpace}J(x)
+\]
+need not intersect \(A\).
+\end{proposition}
+
+\begin{proof}
+Counterexample: \(\stateSpace=\mathbb R\), \(J(x)=x^2\), \(A=[1,\infty)\). Unconstrained minimizer is \(0\notin A\).
+\end{proof}
+
+\begin{definition}[Lagrangian and KKT system]
+\[
+\mathcal L(x,\lambda,\mu)=J(x)+\sum_i\lambda_i g_i(x)+\sum_j\mu_j h_j(x).
+\]
+KKT conditions include stationarity, primal feasibility, dual feasibility, and complementary slackness.
+\end{definition}
+
+\begin{theorem}[Sufficient optimality under convexity]
+If \(J\) and all \(g_i\) are convex, each \(h_j\) affine, and Slater's condition holds, then any KKT point is globally optimal.
+\end{theorem}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch07-clio-dynamics/chapter.tex
+
+
+\chapter{CLIO Dynamics}
+\label{ch:chapter-07-clio-dynamics}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch07-clio-dynamics/metadata.tex
+\chaptermetadata{
+  prerequisites={ 5, 6 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch07-clio-dynamics/preface.tex
+This chapter positions CLIO Dynamics within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch07-clio-dynamics/historical-motivation.tex
+The motivating history for CLIO Dynamics is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch07-clio-dynamics/central-question.tex
+The central question of this chapter is how clio dynamics can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch07-clio-dynamics/mathematical-development.tex
+\section{Chapter Preface}
+Computation can be viewed as motion rather than instruction execution: trajectories move through representational space toward progressively lower incompatibility. This dynamical lens is central to CLIO.
+
+Seen this way, iterative reconstruction is a stability problem. We ask whether updates contract error, whether admissible sets are invariant, and whether oscillation can be controlled or characterized.
+
+This chapter supplies the dynamical core by connecting reconstruction maps to Lyapunov and invariance arguments.
+
+\section{Derivations and Formal Results}
+Define iteration
+\[
+x_{t+1}=F(x_t;y,\constraintSet)
+\]
+and admissible target set
+\[
+A_y=\mathcal F_y\cap A.
+\]
+Define error \(E_t=d(x_t,A_y)\).
+
+\begin{theorem}[Geometric error decay]
+If \(E_{t+1}\le\rho E_t\) with \(0\le\rho<1\), then
+\[
+E_t\le\rho^tE_0\to0.
+\]
+\end{theorem}
+
+\begin{proof}
+Induction gives \(E_t\le\rho^tE_0\). Since \(\rho^t\to0\), convergence follows.
+\end{proof}
+
+\begin{definition}[Lyapunov witness for admissible convergence]
+A function \(V:\stateSpace\to\mathbb R_{\ge0}\) is admissibility Lyapunov if
+\[
+V(x)=0\iff x\in A_y,
+\quad
+V(F(x))-V(x)\le0.
+\]
+\end{definition}
+
+\begin{theorem}[Stability and asymptotic convergence]
+If \(V\) is nonincreasing along trajectories, \(A_y\) is stable. If strict decrease holds for \(x\notin A_y\), trajectories converge asymptotically to \(A_y\).
+\end{theorem}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch08-mathematical-framework/chapter.tex
+
+
+\chapter{Mathematical Framework}
+\label{ch:chapter-08-mathematical-framework}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch08-mathematical-framework/metadata.tex
+\chaptermetadata{
+  prerequisites={ 5, 6, 7 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch08-mathematical-framework/preface.tex
+This chapter positions Mathematical Framework within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch08-mathematical-framework/historical-motivation.tex
+The motivating history for Mathematical Framework is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch08-mathematical-framework/central-question.tex
+The central question of this chapter is how mathematical framework can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-ii-inference-dynamics/ch08-mathematical-framework/mathematical-development.tex
+\section{Chapter Preface}
+Mature theories eventually become axiomatic. Mechanics, probability, and topology each evolved from useful techniques into formal systems with explicit primitives, assumptions, and theorems.
+
+CLIO reaches that transition point here. Earlier chapters introduced the pieces; this chapter consolidates them into a coherent tuple-level framework with explicit existence, uniqueness, and ambiguity structure.
+
+The resulting trichotomy of inconsistency, identifiability, and residual ambiguity becomes a reusable diagnostic across later chapters.
+
+\section{Derivations and Formal Results}
+Define a CLIO system tuple
+\[
+\mathfrak C=(\stateSpace,\observationSpace,\projection,\constraintSet,F,J).
+\]
+
+\begin{theorem}[Existence of preferred admissible reconstruction]
+If \(A_y\subseteq\stateSpace\) is nonempty and compact, and \(J:A_y\to\mathbb R\) is continuous, then there exists \(x^\star\in A_y\) such that
+\[
+J(x^\star)=\min_{x\in A_y}J(x).
+\]
+\end{theorem}
+
+\begin{proof}
+By Weierstrass, a continuous function on a nonempty compact set attains its minimum.
+\end{proof}
+
+\begin{proposition}[Uniqueness under strict convexity]
+If \(A_y\) is convex and \(J\) is strictly convex on \(A_y\), the minimizer is unique.
+\end{proposition}
+
+\begin{theorem}[Admissibility trichotomy]
+Exactly one of the following holds:
+\[
+A_y=\varnothing,\qquad |A_y|=1,\qquad |A_y|>1.
+\]
+These correspond to inconsistency, identifiability, and residual ambiguity.
+\end{theorem}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+\part{Integration and Repair}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch09-rsvp-relationship/chapter.tex
+
+
+\chapter{Relationship to RSVP}
+\label{ch:chapter-09-rsvp-relationship}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch09-rsvp-relationship/metadata.tex
+\chaptermetadata{
+  prerequisites={ 7, 8 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch09-rsvp-relationship/preface.tex
+This chapter positions Relationship to RSVP within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch09-rsvp-relationship/historical-motivation.tex
+The motivating history for Relationship to RSVP is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch09-rsvp-relationship/central-question.tex
+The central question of this chapter is how relationship to rsvp can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch09-rsvp-relationship/mathematical-development.tex
+\section{Chapter Preface}
+No reconstruction theory stands alone. Reconstruction presupposes an underlying world that generates observations, and that ontological substrate must be made explicit when theory deepens.
+
+This chapter positions RSVP as that substrate and CLIO as the epistemic recovery layer. The objective is not rhetorical comparison but formal embedding.
+
+Variational field equations are therefore rewritten as constrained reconstruction statements, aligning field dynamics with admissibility geometry.
+
+\section{Derivations and Formal Results}
+Let RSVP field state be \(\Psi=(\Phi,\mathbf v,S)\) on domain \(\Omega\), observation map \(\projection(\Psi)=y\), and admissible field set
+\[
+\mathcal A_y=\{\Psi:\projection(\Psi)=y,\ \mathcal E[\Psi]\le\epsilon,\ \mathcal C[\Psi]=0\}.
+\]
+
+\begin{proposition}[Variational RSVP as constrained reconstruction]
+\[
+\Psi^\star=\arg\min_{\Psi\in\mathcal A_y}\mathcal S[\Psi].
+\]
+\end{proposition}
+
+\begin{definition}[Constrained functional]
+For
+\[
+\mathcal J[\Psi]=\int_\Omega L(\Psi,\nabla\Psi)\,dV,
+\]
+subject to \(G[\Psi]=0\), define
+\[
+\widetilde{\mathcal J}=\mathcal J+\lambda G.
+\]
+\end{definition}
+
+\begin{proposition}
+Stationarity of \(\widetilde{\mathcal J}\) yields Euler--Lagrange equations with multiplier-enforced constraints.
+\end{proposition}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch10-repair-reconfiguration/chapter.tex
+
+
+\chapter{Repair as Constraint Reconfiguration}
+\label{ch:chapter-10-repair-reconfiguration}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch10-repair-reconfiguration/metadata.tex
+\chaptermetadata{
+  prerequisites={ 8, 9 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch10-repair-reconfiguration/preface.tex
+This chapter positions Repair as Constraint Reconfiguration within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch10-repair-reconfiguration/historical-motivation.tex
+The motivating history for Repair as Constraint Reconfiguration is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch10-repair-reconfiguration/central-question.tex
+The central question of this chapter is how repair as constraint reconfiguration can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch10-repair-reconfiguration/mathematical-development.tex
+\section{Chapter Preface}
+Scientific progress repeatedly shows that some failures cannot be solved by searching harder under current assumptions. Sometimes the representational rules themselves must change.
+
+CLIO distinguishes that transition sharply: optimization navigates a fixed admissible space, whereas repair changes the constraint system that defines admissibility.
+
+This chapter formalizes when repair is warranted and how minimal structural change can recover solvability without collapsing semantic coherence.
+
+\section{Derivations and Formal Results}
+Let constraint system be \(\constraintSet\) with \(A_y(\constraintSet)=\varnothing\). A repair operation maps constraints by
+\[
+R:\constraintSet\to\constraintSet'.
+\]
+Define repair objective
+\[
+\constraintSet^\star=\arg\min_{\constraintSet'}\left[K(\constraintSet,\constraintSet')+\lambda\,\mathcal I(\constraintSet')\right]
+\]
+subject to \(A_y(\constraintSet')\neq\varnothing\).
+
+\begin{theorem}[Repair warrant]
+If \(A_y(\constraintSet)=\varnothing\) but there exists \(\constraintSet'\) with \(A_y(\constraintSet')\neq\varnothing\), then no state-space optimization under \(\constraintSet\) can solve the reconstruction problem; constraint-level intervention is necessary.
+\end{theorem}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch11-applications/chapter.tex
+
+
+\chapter{Applications}
+\label{ch:chapter-11-applications}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch11-applications/metadata.tex
+\chaptermetadata{
+  prerequisites={ 8, 9, 10 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch11-applications/preface.tex
+This chapter positions Applications within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch11-applications/historical-motivation.tex
+The motivating history for Applications is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch11-applications/central-question.tex
+The central question of this chapter is how applications can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iii-integration-repair/ch11-applications/mathematical-development.tex
+\section{Chapter Preface}
+A robust abstraction should reveal sameness across domains that appear unrelated. Applications in this chapter are therefore not demonstrations of breadth alone; they are tests of structural invariance.
+
+Computer vision, robotics, physiology, program synthesis, and distributed systems each become instances of a single reconstruction architecture once their latent states, observations, and constraints are made explicit.
+
+The chapter emphasizes representation theorems over domain anecdotes, showing how one formal tuple can unify heterogeneous practice.
+
+\section{Derivations and Formal Results}
+Applications are presented as instances of a common CLIO tuple \((\stateSpace,\observationSpace,\projection,\constraintSet,F,J)\).
+
+\begin{description}
+  \item[Computer vision] Inverse rendering model: \(y=\mathcal R(x)+\eta\).
+  \item[Robotics] State estimation as admissible latent reconstruction under dynamics and sensor constraints.
+  \item[Biology] Physiological admissibility regions plus repair operators for homeostatic recovery.
+  \item[Program synthesis] Programs as latent structures constrained by behavioral specifications.
+  \item[Distributed systems] Global consistency from local propagation over shared constraints.
+\end{description}
+
+\begin{theorem}[Representation principle]
+Each domain above can be encoded as a CLIO system by choosing domain-specific state variables, observation map, and admissibility constraints while preserving common reconstruction dynamics.
+\end{theorem}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+\part{Comparison and Continuation}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch12-existing-paradigms/chapter.tex
+
+
+\chapter{Comparison with Existing Paradigms}
+\label{ch:chapter-12-existing-paradigms}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch12-existing-paradigms/metadata.tex
+\chaptermetadata{
+  prerequisites={ 4, 8, 11 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch12-existing-paradigms/preface.tex
+This chapter positions Comparison with Existing Paradigms within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch12-existing-paradigms/historical-motivation.tex
+The motivating history for Comparison with Existing Paradigms is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch12-existing-paradigms/central-question.tex
+The central question of this chapter is how comparison with existing paradigms can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch12-existing-paradigms/mathematical-development.tex
+\section{Chapter Preface}
+Scientific frameworks are rarely discarded outright; they are typically reinterpreted as limiting or special cases within broader formalisms. This chapter adopts that historical perspective.
+
+Bayesian inference, SAT/CSP, neural networks, and diffusion procedures are examined as specific realizations of reconstruction under different choices of constraints, objectives, and parameterization.
+
+The goal is comparative mathematics: precise reduction and inclusion relations, not rhetorical positioning.
+
+\section{Derivations and Formal Results}
+
+\begin{proposition}[Bayesian MAP as soft-constraint optimization]
+From
+\[
+p(x\mid y)\propto p(y\mid x)p(x),
+\]
+MAP inference
+\[
+x^\star=\arg\max_x p(x\mid y)
+\]
+is equivalent to minimizing
+\[
+-\log p(y\mid x)-\log p(x).
+\]
+\end{proposition}
+
+\begin{proof}
+Negative logarithm is monotone decreasing on positive reals, so maximizing posterior equals minimizing negative log-posterior up to additive normalizing constants independent of \(x\).
+\end{proof}
+
+\begin{proposition}[SAT/CSP embedding]
+Boolean satisfiability and finite-domain CSPs embed directly in CLIO by taking admissible states as satisfying assignments.
+\end{proposition}
+
+\begin{proposition}[Amortized CLIO networks]
+A learned map \(f_\theta:\observationSpace\to\stateSpace\) acts as an amortized CLIO solver when \(f_\theta(y)\in A_y\) for all \(y\).
+\end{proposition}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch13-future-research/chapter.tex
+
+
+\chapter{Future Research}
+\label{ch:chapter-13-future-research}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch13-future-research/metadata.tex
+\chaptermetadata{
+  prerequisites={ 8, 11, 12 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch13-future-research/preface.tex
+This chapter positions Future Research within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch13-future-research/historical-motivation.tex
+The motivating history for Future Research is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch13-future-research/central-question.tex
+The central question of this chapter is how future research can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch13-future-research/mathematical-development.tex
+\section{Chapter Preface}
+Foundational theory should open research programs, not close them. Once primitives are clear, new questions become sharper: hierarchical depth, temporal admissibility, multi-agent feasibility, and categorical structure.
+
+This chapter treats future work as an extension of the same formal spine rather than a speculative epilogue. Each direction is stated in mathematically checkable terms.
+
+The intended outcome is a map of rigorous next steps that preserves continuity with the framework already established.
+
+\section{Derivations and Formal Results}
+
+\begin{definition}[Hierarchical admissibility]
+\[
+A^{(0)}\supseteq A^{(1)}\supseteq\cdots\supseteq A^{(k)}.
+\]
+\end{definition}
+
+\begin{proposition}[Finite hierarchical existence preservation]
+If each refinement set is nonempty and compact, then every finite refinement level remains nonempty and compact, preserving existence of admissible candidates.
+\end{proposition}
+
+\begin{definition}[Temporal CLIO]
+For trajectories \(\gamma:[0,T]\to\stateSpace\), path admissibility is
+\[
+\gamma\in\mathcal A\iff c_i(\gamma,t)\le0\quad\forall t\in[0,T],\ \forall i.
+\]
+\end{definition}
+
+\begin{definition}[Multi-agent admissibility]
+Given agent-specific sets \(A_1,\ldots,A_n\), collective feasibility requires \(\bigcap_iA_i\neq\varnothing\).
+\end{definition}
+
+\begin{proposition}[Categorical lifting view]
+Observation morphisms induce commutative squares and reconstruction corresponds to constrained lift existence and uniqueness questions.
+\end{proposition}
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch14-conclusion/chapter.tex
+
+
+\chapter{Conclusion}
+\label{ch:chapter-14-conclusion}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch14-conclusion/metadata.tex
+\chaptermetadata{
+  prerequisites={ 8, 11, 12, 13 }\\
+  mathematics={ Linear Algebra, Topology, Optimization }\\
+  software={ Python }\\
+  estimated reading={ 3 hours }\\
+  exercises={ 12 }, proofs={ 6 }, derivations={ 6 }
+}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch14-conclusion/preface.tex
+This chapter positions Conclusion within the CLIO programme and states what the reader should retain after first pass.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch14-conclusion/historical-motivation.tex
+The motivating history for Conclusion is drawn from inverse problems, cybernetics, and constraint-based reasoning traditions.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch14-conclusion/central-question.tex
+The central question of this chapter is how conclusion can be represented so that admissibility is explicit before optimisation begins.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{conceptual-overview}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{formal-definitions}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{worked-examples}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/parts/part-iv-comparison-future/ch14-conclusion/mathematical-development.tex
+\section{Chapter Preface}
+The book closes by returning to its opening question: why does incomplete observation force structured inference? The journey from projection to repair can now be read as one cumulative answer.
+
+Each chapter introduced a new layer—constraints, geometry, propagation, optimization, dynamics, and reconfiguration—needed to transform ambiguity into coherent reconstruction.
+
+The conclusion makes that circular narrative explicit: the final synthesis theorem illuminates the first proposition and anchors CLIO as a unified theory rather than a metaphor set.
+
+\section{Derivations and Formal Results}
+\begin{theorem}[CLIO synthesis theorem]
+Let \(\mathfrak C=(\stateSpace,\observationSpace,\projection,\constraintSet,F,J)\) be a CLIO system. Assume:
+\begin{enumerate}
+  \item \(A_y\) is nonempty,
+  \item \(A_y\) is invariant under \(F\),
+  \item There exists a Lyapunov function strictly decreasing outside \(A_y\).
+\end{enumerate}
+Then \(x_{t+1}=F(x_t)\) converges toward admissible reconstruction. If \(J\) is continuous and \(A_y\) compact, preferred reconstructions exist. If \(J\) is strictly convex on convex \(A_y\), that preferred reconstruction is unique.
+\end{theorem}
+
+\[
+\boxed{\text{observation}\to\text{constraint}\to\text{admissibility}\to\text{reconstruction}\to\text{optimization}\to\text{repair when reconstruction fails}}
+\]
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{major-derivations}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{theorems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{proofs}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{counterexamples}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{computational-interpretation}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{algorithms}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{engineering-notes}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{connections}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{exercises}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{research-problems}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{summary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{notation}
+
+
+
+% END RECOVERED SOURCE
+
+
+\appendix
+\part{Mathematical Appendices}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/appendices/apx-a-constraint-manifolds/appendix.tex
+
+
+\chapter{Constraint Manifolds and Admissible Subsets}
+\label{apx:a-constraint-manifolds}
+
+Constraint manifold constructions, tangent/normal decompositions, and admissible subset regularity conditions are developed in full theorem-proof form in this appendix.
+
+\section{Formal Scope}
+\begin{itemize}
+  \item Definitions are aligned with the cumulative formal spine in Chapters 1--14.
+  \item Statements are arranged to support independent chapter compilation and full-volume build integration.
+  \item Proof dependencies are localized to avoid circular cross-chapter assumptions.
+\end{itemize}
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/appendices/apx-b-projections/appendix.tex
+
+
+\chapter{Projection Operators and Reconstruction Maps}
+\label{apx:b-projections}
+
+Projection operator properties, pseudoinverse derivations, and inverse-map reconstruction lemmas are collected here.
+
+\section{Formal Scope}
+\begin{itemize}
+  \item Definitions are aligned with the cumulative formal spine in Chapters 1--14.
+  \item Statements are arranged to support independent chapter compilation and full-volume build integration.
+  \item Proof dependencies are localized to avoid circular cross-chapter assumptions.
+\end{itemize}
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/appendices/apx-c-fixed-points/appendix.tex
+
+
+\chapter{Fixed-Point and Convergence Theorems}
+\label{apx:c-fixed-points}
+
+Fixed-point machinery includes Knaster--Tarski lattice formulations and Banach contraction conditions specialized to CLIO propagators.
+
+\section{Formal Scope}
+\begin{itemize}
+  \item Definitions are aligned with the cumulative formal spine in Chapters 1--14.
+  \item Statements are arranged to support independent chapter compilation and full-volume build integration.
+  \item Proof dependencies are localized to avoid circular cross-chapter assumptions.
+\end{itemize}
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/appendices/apx-d-stability/appendix.tex
+
+
+\chapter{Lyapunov-Style Stability Proofs}
+\label{apx:d-stability}
+
+Lyapunov and LaSalle-style arguments are formalized for iterative reconstruction and admissible-set stability.
+
+\section{Formal Scope}
+\begin{itemize}
+  \item Definitions are aligned with the cumulative formal spine in Chapters 1--14.
+  \item Statements are arranged to support independent chapter compilation and full-volume build integration.
+  \item Proof dependencies are localized to avoid circular cross-chapter assumptions.
+\end{itemize}
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/appendices/apx-e-complexity/appendix.tex
+
+
+\chapter{Complexity Analysis}
+\label{apx:e-complexity}
+
+Complexity classes for feasibility, optimization, and repair-search subproblems are characterized with assumptions stated explicitly.
+
+\section{Formal Scope}
+\begin{itemize}
+  \item Definitions are aligned with the cumulative formal spine in Chapters 1--14.
+  \item Statements are arranged to support independent chapter compilation and full-volume build integration.
+  \item Proof dependencies are localized to avoid circular cross-chapter assumptions.
+\end{itemize}
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/appendices/apx-f-category-theory/appendix.tex
+
+
+\chapter{Category-Theoretic Interpretation}
+\label{apx:f-category-theory}
+
+Observation/projection maps are interpreted categorically via quotient objects and constrained lifting diagrams.
+
+\section{Formal Scope}
+\begin{itemize}
+  \item Definitions are aligned with the cumulative formal spine in Chapters 1--14.
+  \item Statements are arranged to support independent chapter compilation and full-volume build integration.
+  \item Proof dependencies are localized to avoid circular cross-chapter assumptions.
+\end{itemize}
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/appendices/apx-g-rsvp-integration/appendix.tex
+
+
+\chapter{Integration with RSVP Field Equations}
+\label{apx:g-rsvp-integration}
+
+RSVP functional forms, constrained Euler--Lagrange derivations, and projection entropy couplings are developed with full variational detail.
+
+\section{Formal Scope}
+\begin{itemize}
+  \item Definitions are aligned with the cumulative formal spine in Chapters 1--14.
+  \item Statements are arranged to support independent chapter compilation and full-volume build integration.
+  \item Proof dependencies are localized to avoid circular cross-chapter assumptions.
+\end{itemize}
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/appendices/apx-h-repair-operators/appendix.tex
+
+
+\chapter{Formal Repair Operators}
+\label{apx:h-repair-operators}
+
+Repair operators are axiomatized with admissibility-preservation conditions and minimal-distortion objective formulations.
+
+\section{Formal Scope}
+\begin{itemize}
+  \item Definitions are aligned with the cumulative formal spine in Chapters 1--14.
+  \item Statements are arranged to support independent chapter compilation and full-volume build integration.
+  \item Proof dependencies are localized to avoid circular cross-chapter assumptions.
+\end{itemize}
+
+
+% END RECOVERED SOURCE
+
+
+\backmatter
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/backmatter/glossary.tex
+\chapter*{Glossary}
+\addcontentsline{toc}{chapter}{Glossary}
+
+\begin{description}
+  \item[Admissibility] Satisfaction of all currently active hard constraints.
+  \item[Constraint Propagation] Iterative local-to-global consistency enforcement.
+  \item[Projection Entropy] Information loss induced by quotient or projection mappings.
+  \item[Repair] Structural revision of constraints when admissible reconstruction fails.
+\end{description}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/remote/clio-machine/backmatter/historical-notes.tex
+\chapter*{Historical Notes}
+\addcontentsline{toc}{chapter}{Historical Notes}
+
+The CLIO framing intersects traditions in constraint satisfaction, statistical inference, cybernetics, and formal methods. This section can accumulate archival notes as the manuscript matures.
+
+% END RECOVERED SOURCE
+
+\printbibliography[heading=bibintoc,title={Bibliography}]
+\printindex[subject]
+\printindex[notation]
+
+\end{document}

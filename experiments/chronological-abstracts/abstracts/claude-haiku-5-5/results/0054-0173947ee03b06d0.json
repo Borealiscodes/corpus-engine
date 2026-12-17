@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 54,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Simulated Agency: Consciousness as a Sparse Projection Engine",
+  "manuscript_id": "087ff952b9848d940f390e0d9b54f4ff4803f852e7fe3e389408080abadaa354",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/35cc64292f29f6d74f982550d355db391157e2276f5d9d58423d2fd71c6ee591.txt",
+  "source_sha256": "d9018685a814e069e26d89e324ef2472d578ac832397f51f517a37af123e2a78",
+  "source_bytes": 32797,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6YwsnrUbCJgPxXdPowo",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 14021,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1033,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.575,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0054-0173947ee03b06d0.json",
+  "review_status": "unreviewed",
+  "abstract": "This manuscript proposes a mathematical framework in which consciousness is modeled as a sparse projection engine: a Bayesian heuristic mapping C : E → A from an epistemic fiber bundle E over cognitive base space to a reflexive Banach manifold A of semantic trajectories. C is defined as a minimizer of negative log-likelihood, an L1 sparsity penalty, and an entropy-based coherence term. The author presents an appendix argument for existence and uniqueness under log-concavity assumptions. The framework is extended by three coupled RSVP fields (scalar coherence Φ, vector inference flow v, entropy S) governed by Itô SDEs, with a stated Lagrangian derivation and a Runge-Kutta/NumPy simulation sketch. Additional sections introduce monoidal agency (functors and sheaf cohomology H^1 as dissonance), a Hilbert-space model of quantum immanentization with a memory projector and retrocausal integral, a xyloarchy sheaf over multi-scale ecological topology, an information-theoretic reformulation via mutual information and rate-distortion, dynamical-systems and persistent-homology analyses of attractors, and an interpretation of sparse token inference based on a cited 1D tokenizer. Most central claims, including convergence, well-posedness, and empirical predictions for EEG, fMRI, and clinical outcomes, are stated as proposals or conjectures rather than demonstrated results; the appendices are asserted rather than fully worked, and the simulation's validation is a conservation check on a non-conservative scheme. Comparisons to Global Workspace Theory, IIT, and the Free Energy Principle are qualitative.",
+  "genre": "Speculative theoretical monograph-style essay proposing a mathematical framework for consciousness and agency, with appendices, formal notation, and predictions for empirical testing.",
+  "limitations": [
+    "Convergence and uniqueness claims rest on stated assumptions (log-concavity, Lipschitz continuity) that are asserted rather than derived in full.",
+    "Well-posedness of the RSVP SDEs is asserted without a complete proof in the supplied text.",
+    "No empirical data, experiments, or validation results are reported; all predictions are proposals.",
+    "The simulation validation checks approximate mass conservation of a scheme whose update rules do not obviously conserve it; the code also uses undefined helper functions (laplacian, divergence) and reuses a non-updated state.",
+    "Several constructs (Φ-coherence, S-weighted tiling, RAT, TARTAN, Yarncrawler) refer to prior unpublished work not included in the source.",
+    "Dimensional and notational inconsistencies appear (e.g., the mapping from a spacetime-defined field to a token space; Φ as both scalar field and coherence functional).",
+    "Mathematical claims linking the sparse projection engine to empirical neuroscience and LLM behavior are not established within the manuscript.",
+    "The claimed comparative advantages over GWT, IIT, and the Free Energy Principle are not tested against those theories."
+  ],
+  "source_assessment": "substantive"
+}

@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 104,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "A Spoonful of Poison: How Toxic Scaffolds Shape Genius",
+  "manuscript_id": "cd6ad6a7fad99cd9a41591345da478bef6c4b378362d3872668bde52d04047b6",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/eb37b01253959b15dc17a382bc17e3db86140a31f4636e374323d750b0a05e6d.tex",
+  "source_sha256": "eb37b01253959b15dc17a382bc17e3db86140a31f4636e374323d750b0a05e6d",
+  "source_bytes": 16881,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZszQizarJVNSnVPFh4",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 7757,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 798,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 4.895,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0104-967d6b8fc89928a8.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay argues that toxic institutions (religion, academia, industry, and the military) impose severe harm while occasionally serving as scaffolds for rare breakthroughs and societal resilience. Drawing on evolutionary analogies, the woodpecker's costly call and neoteny, it proposes that such institutions act as pruning devices that suppress most individuals while amplifying traits of obsession or curiosity in a few, illustrated through figures such as Newton, Galileo, Payne-Gaposchkin, Malcolm X, Guyon and Weil. The essay extends this into a metaphor of the 'troll under the bridge' for rent-seeking chokepoint institutions, and critiques Ayn Rand's individualism for neglecting structural harm. Using the Relativistic Scalar-Vector Plenum (RSVP) framework, with scalar density (Φ), vector flow (v) and entropy (S), it offers a set of design principles (federated platforms, apprenticeships, transparent tolls, temporary scaffolds) intended to cultivate genius without catastrophic cost. The RSVP interpretations are heuristic and are not formalized, derived, or tested; the historical and causal claims are asserted through citation rather than systematic analysis, and the proposed scaffolds are presented as prescriptions whose effectiveness the essay itself recommends testing empirically.",
+  "genre": "Philosophical essay with evolutionary analogies and normative policy manifesto",
+  "limitations": [
+    "No formal RSVP equations, definitions, or derivations are given; Φ, v and S are used only as informal metaphors.",
+    "Causal claims that toxic conditions produce breakthroughs are asserted rather than tested, and counterfactual alternatives are not considered.",
+    "Many historical and factual assertions are supported by citations that are generic or do not obviously bear on the specific claims made (e.g., dropout rates, Foxconn, DARPA, GI Bill).",
+    "The evolutionary analogies (costly signalling, neoteny) are used loosely and without engagement with the technical literature.",
+    "The manifesto's proposed solutions are unimplemented and their effectiveness is unevaluated.",
+    "The conclusion's section heading is malformed by a line break within the sectioning command, and bibliographic entries are not included in the supplied source.",
+    "The source is a single essay with no data, methods section, or quantitative analysis."
+  ],
+  "source_assessment": "substantive"
+}

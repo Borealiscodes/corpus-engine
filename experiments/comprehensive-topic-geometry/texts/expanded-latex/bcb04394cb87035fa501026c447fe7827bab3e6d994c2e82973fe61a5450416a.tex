@@ -1,0 +1,1322 @@
+\documentclass[11pt]{book}
+\usepackage{../../shared/junior-template}
+\renewcommand{\booktitlehead}{Mixed Up and Sorted Out}
+\title{Mixed Up and Sorted Out}
+\begin{document}
+\pagestyle{fancy}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book6-source/science/book6/sections/00-front.tex
+% ------------------------------------------------------------------ cover (page 1)
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  % rays
+  \begin{scope}
+  \clip ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \foreach \a in {0,15,...,345}{
+    \fill[sun!70,opacity=0.5] ($(current page.center)+(0,0.8in)$) -- ++(\a:9in) -- ++(\a+7.5:9in) -- cycle;
+  }
+  \end{scope}
+  \fill[sun!35,opacity=0.9] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.south east)+(-0.4in,2.4in)$);
+  \node[star,star points=18,star point ratio=0.88,fill=tangerine,draw=ink,line width=1.6pt,minimum size=2.7cm,
+        font=\sffamily\bfseries,text=white,align=center,inner sep=0]
+     at ($(current page.north west)+(1.55in,-1.7in)$) {\Large SCIENCE\\[-1pt]\large Book 6};
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.7in]
+     at ($(current page.north)+(0.4in,-1.45in)$) {\fontsize{32}{42}\selectfont Mixed Up\\[8pt] and Sorted\\[8pt] Out};
+  % bowl of mixed things, then three sorted piles
+  \fill[sky!35,draw=ink,line width=1.4pt] ($(current page.center)+(-1.6in,-0.2in)$) arc (180:360:0.9in and 0.8in) -- cycle;
+  \foreach \x/\y/\c in {-1.35/-0.45/tomato,-1.05/-0.7/leaf,-0.8/-0.4/sky!70!black,-1.2/-0.95/sun!80!black,-0.7/-0.8/tomato,-0.95/-0.2/leaf,-1.45/-0.3/sun!80!black,-0.55/-0.55/sky!70!black}{
+    \fill[\c,draw=ink] ($(current page.center)+(\x in,\y in)$) circle (0.07in);
+  }
+  \draw[-{Stealth},line width=3pt,color=ink] ($(current page.center)+(-0.1in,-0.8in)$) -- ($(current page.center)+(0.6in,-0.8in)$);
+  \foreach \y/\c in {0.1/tomato,-0.55/leaf,-1.2/sky!70!black}{
+    \fill[white,draw=ink,line width=1.2pt] ($(current page.center)+(1.1in,\y in)$) circle (0.28in);
+    \foreach \dx/\dy in {-0.08/0.05,0.08/0.07,0/-0.08,0.1/-0.05,-0.1/-0.07}{\fill[\c] ($(current page.center)+(1.1in,\y in)+(\dx in,\dy in)$) circle (0.04in);}
+  }
+  \node at ($(current page.center)+(1.6in,-2.35in)$) {\scalebox{3.1}{\multixbot[wow]}};
+  \node[anchor=center,fill=white,draw=ink,line width=1.2pt,rounded corners=6pt,font=\sffamily\bfseries\small,
+        text width=2.2in,align=center,inner sep=6pt]
+    at ($(current page.center)+(-1.15in,-2.55in)$) {Sieve it. Pull it. Dissolve it. Weigh every part.\\[2pt]
+    \footnotesize Puzzles, projects and Multix the guide robot};
+  \node[font=\sffamily\bfseries\large,text=ink] at ($(current page.south)+(0,0.8in)$) {Ages 9 to 11};
+\end{tikzpicture}
+\clearpage
+
+% ------------------------------------------------------------------ inside front (page 2)
+\thispagestyle{plain}
+\begin{center}
+{\sans\bfseries\large This book belongs to}\quad\wline[6cm]
+\end{center}
+\vspace{0.1cm}
+
+{\sans\bfseries\LARGE\color{ink} Hello. I am Multix.}\par
+\begin{multix}[wow]\multixbot[wow]\tcblower
+I am a guide robot. I read every instruction very carefully, which is why I sometimes get things wrong.
+When I make a mistake, see whether you can catch it. I never give away a puzzle answer.
+\end{multix}
+
+\subhead{How this book works}
+Every book in this series asks the same few questions, so once you have read this page you will know your way around.
+
+\begin{itemize}[leftmargin=1.6em,itemsep=0.45em]
+\item[\textcolor{leaf}{\ding{108}}] \textbf{Try it} boxes tell you what to do with a ruler, a cup, some string or a clock. You need nothing from a shop. Everything is at home or at school.
+\item[\textcolor{sun!80!black}{\ding{108}}] \textbf{What did we keep?} After you simplify something, such as keeping the same conditions in a test or averaging several throws, you say what stayed and what was set aside. Simplifying is fine. Forgetting what you set aside is not.
+\item[\textcolor{tangerine}{\ding{108}}] \textbf{What makes this correction trustworthy?} When you fix or improve an answer, a box says what you checked, what the check gives you reason to trust, and what it does \emph{not} show.
+\item[\textcolor{sky}{\ding{108}}] \textbf{Circles} show how a number was made. Page~\pageref{circlecard} explains how to read them, and Book~1 introduced them.
+\item[\textcolor{grape}{\ding{108}}] \textbf{Puzzles} come at the end of each chapter. Try them before you look at the answers on page~\pageref{answers}.
+\item[\textcolor{tomato}{\ding{108}}] \textbf{Slop check} is a page near the end. Slop is hasty, gaudy work that forgot to take care. You will learn to spot it and to fix it.
+\end{itemize}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Here is a fact about me. I stirred a spoonful of salt into water and it vanished. I weighed the cup and decided it was lighter than before. Chapter~3 will explain why I should be embarrassed.
+\end{multix}
+\clearpage
+
+% ------------------------------------------------------------------ contents and kit (page 3)
+\thispagestyle{plain}
+{\sans\bfseries\LARGE\color{ink} In this book}\par\vspace{0.2cm}
+{\sans\large
+\begin{tabular}{@{}p{0.9cm}p{7.6cm}r@{}}
+\textcolor{tangerine}{\bfseries 1} & What a Mixture Is & \pageref{ch1}\\[3pt]
+\textcolor{tangerine}{\bfseries 2} & Sieves and Magnets & \pageref{ch2}\\[3pt]
+\textcolor{tangerine}{\bfseries 3} & Salt That Disappears & \pageref{ch3}\\[3pt]
+\textcolor{tangerine}{\bfseries 4} & Muddy Water Through Paper & \pageref{ch4}\\[3pt]
+\textcolor{tangerine}{\bfseries 5} & Separating Everything & \pageref{ch5}\\[3pt]
+\textcolor{tangerine}{\bfseries 6} & Finding What Went Missing & \pageref{ch6}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Slop check & \pageref{slop}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Answers & \pageref{answers}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Words, and notes for grown-ups & \pageref{notes}\\
+\end{tabular}}
+
+\begin{tryit}{Gather your kit}
+You will use these things across the six chapters. Everything is found at home or at school. Measuring comes from Book~1, fair testing from Book~2 and the ledger from Book~5, and all three come back here.
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+\item a kitchen scale in grams
+\item three clear cups
+\item a spoon and a saucer
+\item a sieve or tea strainer
+\item a magnet and paper clips
+\item coffee filters or paper towel
+\item table salt and some sand
+\item rice and lentils
+\item a little garden soil
+\item pencil and notebook
+\end{itemize}
+\end{multicols}
+\end{tryit}
+\adult{Never taste anything from an experiment, not even the salt water. Keep small magnets away from little children and pets, since swallowed magnets are dangerous. Wipe up spills. Nothing here needs a flame or mains electricity.}
+
+{\sans\bfseries\large\color{sky!70!black} Units in this book}\par
+We use the metric system: centimetres (cm), metres (m) and seconds (s). For mixtures we use grams (g) on a kitchen scale. A scale that reads to 1~g can be off by about 1~g, and we will keep that in mind. A paper clip weighs about 1~g.
+There are 10~mm in 1~cm and 100~cm in 1~m. If you are used to inches, one inch is about 2.5~cm. We will use that only in side notes.
+\clearpage
+
+% ------------------------------------------------------------------ circle card (page 4)
+\thispagestyle{plain}\label{circlecard}
+{\sans\bfseries\LARGE\color{ink} Reading the circles}\par\vspace{0.1cm}
+A circle holds a group of things together. There are three things you can do with circles in this series.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  % POP
+  \node[font=\sffamily\bfseries,text=tomato] at (0,2.6) {1. POP};
+  \node[bigcir,minimum size=2.2cm] (p) at (0,0.8) {};
+  \foreach \x/\y/\t in {-0.35/1.15/2.1,0.4/1.2/1.9,-0.45/0.5/2.0,0.4/0.45/2.2}{\node[cir,inner sep=1pt,font=\sffamily\bfseries\scriptsize] at (\x,\y) {\t};}
+  \node[valcir] (pv) at (0,-1.5) {2.05};
+  \draw[popA] (p) -- node[right,note] {pop} (pv);
+  % MOVE
+  \node[font=\sffamily\bfseries,text=sky!70!black] at (4.0,2.6) {2. MOVE};
+  \node[cir] (m1) at (3.0,0.8) {12}; \node[cir] (m2) at (5.0,0.8) {7};
+  \draw[moveA] (m1) -- node[above,note] {5 beans} (m2);
+  \node[note,anchor=east] at (2.35,0.8) {before};
+  \node[cir] at (3.0,-1.5) {7}; \node[cir] at (5.0,-1.5) {12};
+  \node[note,anchor=east] at (2.35,-1.5) {after};
+  % WRAP
+  \node[font=\sffamily\bfseries,text=tangerine!80!black] at (8.0,2.6) {3. WRAP};
+  \node[wrapcir,minimum size=2.5cm] (w) at (8.0,0.5) {};
+  \node[valcir,font=\sffamily\bfseries\scriptsize] at (8.0,0.9) {14.5};
+  \node[note] at (8.0,0.05) {$-\,2.0$};
+  \node[valcir] at (8.0,-1.5) {12.5};
+\end{tikzpicture}
+\end{center}
+
+\begin{description}[leftmargin=0pt,itemsep=0.4em,style=unboxed]
+\item[\textcolor{tomato}{\sans\bfseries Pop}] Squash a group down to one value that sums it up, such as an average. A pop is a \emph{summary}, so it always loses something. Every time we pop, we say what the summary keeps and what it loses.
+\item[\textcolor{sky!70!black}{\sans\bfseries Move}] An arrow that carries something from one circle to another, such as beans or water. Nothing is summarized. You will see more of moves in later books.
+\item[\textcolor{tangerine!80!black}{\sans\bfseries Wrap}] When you correct something, draw a new dashed circle around the old one and show what changed. The old work stays visible, so anyone can check it.
+\end{description}
+
+\subhead{A mixture is a circle holding smaller circles}
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=3.2cm] (a) at (0,0) {};
+  \node[cir,fill=tomato!30] at (-0.55,0.45) {99}; \node[cir,fill=leaf!30] at (0.55,0.45) {60}; \node[cir,fill=sky!40] at (0,-0.55) {20};
+  \node[note] at (0,-1.9) {mixture, 180 g};
+  \node[cir,fill=tomato!30] (b) at (5.0,1.0) {99}; \node[cir,fill=leaf!30] (c) at (6.6,1.0) {60}; \node[cir,fill=sky!40] (d) at (8.2,1.0) {20};
+  \draw[popA] (a) -- node[above,note] {sort} (b);
+  \node[note,anchor=west,text width=5cm,align=left] at (4.3,-0.4) {The parts weigh $99+60+20=179$ together. That is within 1~g of the mixture, which is as close as a kitchen scale can tell.};
+\end{tikzpicture}
+\end{center}
+\begin{multix}[ok]\multixbot[ok]\tcblower
+A pop is not a lie, but it is a shortcut. Any time I tell you a pop, I will tell you what it threw away.
+\end{multix}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book6-source/science/book6/sections/01-parts.tex
+\chapterhead{1}{What a Mixture Is}{Parts that stay themselves when they are mixed}\label{ch1}
+
+Trail mix, muddy water, a bowl of cereal and a pocketful of coins are all \textbf{mixtures}. A mixture has two or more parts that are put together but are not changed into something new. Each part is still what it was. Rice in a bowl of rice and lentils is still rice.
+
+That means a mixture can usually be taken apart again. The big question of this book is how, and how to check that nothing went missing on the way.
+
+\begin{tryit}{Sort by hand}
+\textbf{You need:} a kitchen scale in grams, a bowl, three cups, about 100~g of rice, 60~g of lentils and 20 steel paper clips.
+\begin{enumerate}[leftmargin=1.6em]
+\item Weigh the rice, the lentils and the clips separately. Write each weight.
+\item Put all three into the bowl and mix. Weigh the whole mixture. Write it.
+\item Pick the three kinds apart by hand into the three cups.
+\item Weigh each cup. Add the three weights. Compare the total with the mixture.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+ & \textbf{Rice} & \textbf{Lentils} & \textbf{Clips} & \textbf{Whole mixture} & \textbf{Parts added}\\ \hline
+\textbf{Before mixing (g)} & & & & & \\ \hline
+\textbf{After sorting (g)} & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Steel clips and small beans can be swallowed by little children and pets. Work at a table and put everything away afterwards. Do not taste anything.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Whole mixture on the scale: 180~g.\\
+After sorting: rice 99~g, lentils 60~g, clips 20~g. Total $99+60+20=179$~g.\\
+The parts are 1~g short of the mixture. A grain of rice rolled off the table, and the scale itself can be 1~g off. We call 1~g \emph{within the scale's error}.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.6cm] (a) at (0,0) {};
+  \node[cir,fill=tomato!30,inner sep=1pt] at (-0.45,0.35) {99}; \node[cir,fill=leaf!30,inner sep=1pt] at (0.45,0.35) {60}; \node[cir,fill=sky!40,inner sep=1pt] at (0,-0.45) {20};
+  \node[valcir] (b) at (5.2,0) {179 g};
+  \draw[popA] (a) -- node[above,note] {add the parts} (b);
+  \node[note,anchor=west,text width=3.2cm,align=left] at (6.7,0) {\textbf{kept:} the weight of every part\\\textbf{set aside:} how the mixture looked};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+After I sorted my mixture the parts weighed 1 gram less than the whole. So one gram of stuff stopped existing. I will write that down. Should I?
+\end{multix}
+
+\trust{We weighed the whole mixture and each part, then added the parts and compared with the whole.}
+{The parts came within 1~g of the whole, which is the size of the scale's own error.}
+{That nothing at all was lost. A gap smaller than the scale's error cannot be told apart from no gap.}
+
+\begin{keepbox}
+We replaced a bowl of mixed things with three weights. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Add the parts}
+After sorting, rice was 98~g, lentils 61~g and clips 20~g. Total \wline[1.6cm]~g. The whole mixture weighed 180~g. How far off? \wline[1.6cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Mixture or not?}
+Write M for mixture and N for not a mixture.\\
+(a) trail mix \wline[1cm] \quad (b) a spoon of pure salt \wline[1cm] \quad (c) muddy water \wline[1cm] \quad (d) one steel paper clip \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Too big a gap}
+A 150~g mixture was sorted into 70, 50 and 25~g. Total \wline[1.6cm]~g. The gap is \wline[1.6cm]~g. Is that within the scale's 1~g error? \wline[2cm]\\
+What would you do first? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Spot the flaw}
+Sam weighed the whole mixture on a kitchen scale and the parts on a bathroom scale. The parts added to more. Why is this test not trustworthy? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Still themselves}
+In a fruit salad, the grapes are still grapes. Is that true of every mixture? Explain. \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Draw the circles}
+The parts of a mixture were 40, 25 and 15~g. Fill in the empty circle with the total.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] at (0,0) {40}; \node[cir] at (1.4,0) {25}; \node[cir] at (2.8,0) {15};
+  \node[valcir,dashed] (b) at (6.3,0) {}; \draw[popA] (3.6,0) -- node[above,note] {add} (b);
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Biggest part}
+Rice 99~g, lentils 60~g, clips 20~g. Which part weighs the most? \wline[2cm] Is it more than half of the 179~g? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Your own mixture}
+Name a mixture at home and its parts.\\
+\wline[9cm]
+\end{puzzle}
+
+\begin{puzzle}{Rounded weights}
+The scale showed 179~g for the parts. It showed 180~g for the whole. The smallest step on the scale is 1~g. Is the difference bigger than the smallest step? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Missing grain}
+A student says one grain of rice vanished. Write a more careful sentence. \wline[6cm]
+\end{puzzle}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Mixture log}
+Look for mixtures at home. Name the parts and say how you could take them apart.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.6cm}|X|X|}
+\hline
+Mixture & Parts & How I could separate them \\ \hline
+ & & \\ \hline
+ & & \\ \hline
+ & & \\ \hline
+ & & \\ \hline
+ & & \\ \hline
+\end{tabularx}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book6-source/science/book6/sections/02-sieve.tex
+\chapterhead{2}{Sieves and Magnets}{Using a difference between the parts}\label{ch2}
+
+Sorting by hand works for a handful of rice. For sand or for a thousand grains it is too slow. Instead we look for something that is \emph{different} about the parts and use a tool that notices that difference.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.0cm}p{3.6cm}p{3.6cm}@{}}
+\toprule
+\textbf{Tool} & \textbf{It notices a difference in} & \textbf{It works when}\\
+\midrule
+A sieve & size & one part is small enough to fall through\\
+A magnet & steel or iron & one part is steel and the rest is not\\
+Your hands & looks and shape & there are not many parts\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Sieve the sand}
+\textbf{You need:} a kitchen scale, a sieve or tea strainer, a bowl, 150~g of sand and 60~g of lentils.
+\begin{enumerate}[leftmargin=1.6em]
+\item Mix the sand and the lentils. Weigh the whole mixture.
+\item Hold the sieve over a bowl. Pour the mixture in and shake gently.
+\item Weigh what fell through and what stayed on the sieve.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Whole} & \textbf{Fell through} & \textbf{Stayed on sieve} & \textbf{Parts added}\\ \hline
+\textbf{Weight (g)} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real test}
+Whole mixture: 210~g. Fell through: 148~g of sand. Stayed on: 60~g of lentils.\\
+$148+60=208$. The gap is $210-208=2$~g. Some sand stuck between the lentils, and a pinch dropped on the table.
+\end{worked}
+
+\begin{tryit}{Use a magnet}
+Mix 100~g of rice with 20~g of paper clips. Hold a magnet over the mixture, or pull it through. Weigh what it picks up and what is left.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & \textbf{Whole} & \textbf{On the magnet} & \textbf{Left behind}\\ \hline
+\textbf{Weight (g)} & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Small magnets can harm if swallowed. Keep them away from young children and pets. Some paper clips are plated and are not magnetic, so test one first.}
+
+\begin{worked}{Practice numbers}
+Whole: 120~g. The magnet picked up 18~g. The rest weighed 102~g. $18+102=120$.\\
+Two grams of clips stayed in the rice. They were a kind of clip that is not magnetic. The total still matched. Only the \emph{split} was wrong.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+A sieve has holes, so it can separate salt from sand. Table salt and sand grains are about the same size, but holes are holes. Will it work?
+\end{multix}
+
+\trust{We weighed the whole and the parts after sieving and after the magnet, and we checked what stayed behind in each tool.}
+{The totals matched within a couple of grams. The magnet check also showed us a hidden clip that the magnet could not pick up.}
+{That a tool separates a mixture completely. A sieve or a magnet is only as good as the difference it relies on.}
+
+\begin{keepbox}
+We used a sieve and a magnet. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Choose the tool}
+Write S for sieve, M for magnet, H for hand or X if none of these will work.\\
+(a) sand and pebbles \wline[1cm] \quad (b) rice and steel screws \wline[1cm] \quad (c) salt and sand \wline[1cm]\\
+(d) sugar dissolved in tea \wline[1cm] \quad (e) flour and big stones \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Add up}
+A sieve test started with 210~g. Sand through the sieve weighed 146~g and lentils on it 60~g. Total \wline[1.6cm]~g. Gap \wline[1.6cm]~g.
+\end{puzzle}
+
+\begin{puzzle}{Magnet test}
+A magnet picked up 15~g from 90~g of rice and clips. The rest weighed 75~g. Add them. \wline[1.6cm]\\
+Does it match? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Hidden clip}
+After the magnet, a student found a clip still in the rice. Which kind of clip is it? \wline[4cm] Where did the gap come from? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Unfair test}
+Ana sieved damp sand and Ben sieved dry sand. Ana's sieve clogged. They say the sieve is bad. What is wrong with their test? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Order the steps}
+Number the steps for the sand and lentils from 1 to 4.\\
+\wline[1cm] Weigh what fell through. \quad \wline[1cm] Weigh the whole mixture.\\
+\wline[1cm] Add the two parts. \quad \wline[1cm] Shake the sieve.
+\end{puzzle}
+
+\begin{puzzle}{Which property?}
+For each tool, write the property it uses.\\
+Sieve: \wline[3cm] \quad Magnet: \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Does the order matter?}
+Rice, clips and sand are mixed. Would you use the magnet first or the sieve first? Say why either order could work. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the circles}
+A mixture of 60, 25 and 10~g is sieved into 60 and 35. Fill in the empty circle.
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.4cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize] at (0,0) {mixture 95};
+  \node[cir] (b) at (4,0.8) {60}; \node[cir,dashed] (c) at (4,-0.8) {};
+  \draw[popA] (a) -- (b); \draw[popA] (a) -- (c);
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Design a sorter}
+Choose a mixture at home and say which difference between its parts you could use. \wline[6cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Sieve record}
+Try three different mixtures through the same sieve. Weigh before and after, and record what stayed on and what fell through.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.6cm}|X|X|X|X|}
+\hline
+Mixture & Whole (g) & Fell through (g) & Stayed on (g) & Gap (g) \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Which mixture split most cleanly? \wline[7cm]\\[10pt]
+Which left the biggest gap, and where might the gap be? \wline[5cm]\\[10pt]
+Sketch your sieve and mark where each part went.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,5.2);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book6-source/science/book6/sections/03-salt.tex
+\chapterhead{3}{Salt That Disappears}{Dissolving, and what the scale says}\label{ch3}
+
+Stir a spoonful of salt into water. The white grains vanish and the water is clear again. Where did the salt go? Is it gone for good?
+
+Salt that has spread out among the water, too small to see, is \textbf{dissolved}. The water with the dissolved salt in it is a \textbf{solution}. A solution is a mixture whose parts you cannot see or sieve apart. But the parts are still there, and a scale can tell.
+
+\begin{tryit}{Weigh before and after}
+\textbf{You need:} a kitchen scale, a clear cup, water, table salt, a spoon.
+\begin{enumerate}[leftmargin=1.6em]
+\item Put the cup on the scale and press the button that sets the scale to zero, or write the cup's weight. Pour in 100~g of water.
+\item Put a small spoonful of salt on the scale in a saucer and weigh it. Write the weight.
+\item Add the salt to the water without stirring. Weigh the cup, water and salt together.
+\item Stir until the salt seems gone. Weigh again.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Cup} & \textbf{Water} & \textbf{Salt} & \textbf{Total (g)}\\ \hline
+\textbf{Before stirring} & & & & \\ \hline
+\textbf{After stirring} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Never taste anything from an experiment, not even the salt water. Wipe up spills.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Cup 40~g. Water 100~g. Salt 5~g. Before stirring: $40+100+5=145$~g.\\
+After stirring the cup still read 145~g. The salt looked gone, but its weight had not gone anywhere.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.4cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {water 100\\salt 5};
+  \node[bigcir,minimum size=2.4cm] (b) at (5.4,0) {}; \node[font=\sffamily\scriptsize,align=center] at (5.4,0) {solution\\105};
+  \draw[moveA] (a) -- node[above,note] {stir} (b);
+  \node[note,anchor=west,text width=3.2cm,align=left] at (7.1,0) {\textbf{kept:} the total weight\\\textbf{set aside:} the look of the salt};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The salt dissolved, so it vanished. The cup should weigh the same as 100 grams of water plus a cup. I weighed it myself and I trust my idea. Do the numbers agree?
+\end{multix}
+
+\trust{We weighed the cup, the water and the salt before stirring and the whole cup after stirring.}
+{The weight did not change when the salt dissolved. If the salt had stopped existing, the cup would have got lighter.}
+{Where the salt is, or how much a spoonful of salt weighs for a different spoon. We only know that its weight stayed in the cup.}
+
+\begin{keepbox}
+We looked at salt in water. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Get the salt back}
+If the salt is still there, we should be able to get it back. Water leaves by evaporation (Book~5), so the salt should stay.
+
+\begin{tryit}{Evaporate the salt water}
+Weigh an empty saucer. Pour about 25~g of salt water into it. Put it on a sunny sill for a few days. When it looks dry, weigh the saucer again.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Empty saucer (g)} & \\ \hline
+\textbf{Saucer after the water has gone (g)} & \\ \hline
+\textbf{Crust of salt (g)} & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+Empty saucer: 30~g. After three sunny days: 33~g. Crust: $33-30=3$~g.\\
+The crust was white and hard, and it was the salt left behind when the water evaporated.
+\end{worked}
+
+\subhead{How much will dissolve?}
+\begin{tryit}{Spoonfuls till it stops}
+Add level spoonfuls of salt to 100~g of water, stirring until each is gone. Count the spoonfuls until some stays at the bottom. How many did you add? \wline[2cm]
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+5 spoonfuls dissolved. The 6th stayed as grains at the bottom. The water had taken in as much salt as it could.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Clear water must be pure water. Salt water looks clear, so I can tell it is plain water. Is that true?
+\end{multix}
+
+\trust{We got the salt back by evaporation and weighed the crust.}
+{A solid crust of salt remained, so something solid really was dissolved in the clear water.}
+{That we got back every gram. Some crust sticks to the saucer, and the scale is only exact to about 1~g.}
+
+\clearpage
+
+\begin{puzzle}{Total weight}
+A cup weighs 40~g, the water 100~g and the salt 7~g. What does the cup weigh after the salt dissolves? \wline[1.6cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Crust}
+An empty saucer weighs 28~g. After the salt water dried it weighs 33~g. How much salt was left? \wline[1.6cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Clear is not pure}
+Two cups of clear water look the same. One has dissolved salt. Without tasting, how could you find out which? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Spoonfuls}
+In a practice test 5 spoonfuls dissolved and the 6th did not. Write the sentence that fits the data: \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Spot the unfair test}
+Sam added salt to cold water and Mia added salt to warm water. Mia's salt dissolved quicker. Which two things differ? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Draw the circles}
+The solution weighs 105~g. The salt was 5~g. Fill in the circle.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0) {105}; \node[cir,dashed] (b) at (4,0.8) {}; \node[cir] (c) at (4,-0.8) {5};
+  \draw[popA] (a) -- node[above,note] {evaporate} (b); \draw[popA] (a) -- (c);
+  \node[note,anchor=west] at (4.6,0.8) {water left in the cup/air}; 
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Sentence check}
+Mark S if the data supports it, G if it is a guess about why, and B if it is too big for the data.\\
+(a) ``The cup weighed the same after stirring.'' \wline[1cm]\\
+(b) ``The salt broke into tiny pieces.'' \wline[1cm]\\
+(c) ``Nothing ever disappears.'' \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Another solid}
+Name another solid that might dissolve in water, and one that might not. Say how you could find out without tasting. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Short on the scale}
+After the salt water dried, the crust weighed 2~g, but the salt you added weighed 3~g. Name two reasons for the missing gram. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Your test}
+Plan a fair test of whether stirring faster dissolves salt sooner. Change: \wline[3cm] Keep the same: \wline[4cm] Measure: \wline[3cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Salt crust diary}
+Keep a record of getting the salt back. Weigh the saucer each day.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{1.4cm}|X|X|X|}
+\hline
+Day & Saucer and contents (g) & What it looks like & Crust so far (g) \\ \hline
+0 & & & \\ \hline
+1 & & & \\ \hline
+2 & & & \\ \hline
+3 & & & \\ \hline
+4 & & & \\ \hline
+5 & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+When did the weight stop dropping? \wline[6cm]\\[10pt]
+Why does it stop? \wline[7cm]\\[10pt]
+Draw the saucer on the first and last day.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (5.5,4.6); \draw[ink!70,line width=1pt,rounded corners=3pt] (5.9,0) rectangle (11.4,4.6);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book6-source/science/book6/sections/04-filter.tex
+\chapterhead{4}{Muddy Water Through Paper}{Catching what is too big to pass}\label{ch4}
+
+Muddy water is a mixture of water and tiny bits of soil. A sieve is no good, because the bits are too small. A \textbf{filter} is paper with very tiny holes. Water passes through the holes. The soil bits are too big and are caught.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.4pt,color=ink] (0,1.4) -- (1.0,0.2) -- (2.0,1.4);
+  \draw[line width=1.4pt,color=ink] (-0.2,1.4) -- (2.2,1.4);
+  \fill[brown!60!black!50] (0.55,0.5) -- (1.0,0.2) -- (1.45,0.5) -- cycle;
+  \draw[-{Stealth},line width=1.6pt,color=sky!80!black] (1.0,0.1) -- (1.0,-0.6);
+  \draw[line width=1.4pt,color=ink] (0.2,-0.7) -- (0.3,-1.8) -- (1.7,-1.8) -- (1.8,-0.7);
+  \fill[sky!40] (0.33,-1.77) rectangle (1.67,-1.2);
+  \node[font=\sffamily\scriptsize,anchor=west] at (2.6,0.9) {muddy water goes in};
+  \node[font=\sffamily\scriptsize,anchor=west] at (2.6,0.3) {mud is caught on the paper};
+  \node[font=\sffamily\scriptsize,anchor=west] at (2.6,-1.2) {clearer water comes out};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Filter muddy water}
+\textbf{You need:} a kitchen scale, a coffee filter or paper towel, two cups, a spoon, a little garden soil, water.
+\begin{enumerate}[leftmargin=1.6em]
+\item Weigh a dry filter. Write it.
+\item Stir about 10~g of soil into 190~g of water in a cup, to make 200~g of muddy water. Write 200.
+\item Hold the filter over a clean cup. Pour the muddy water slowly into the filter.
+\item Weigh the clear water collected. Then weigh the wet filter with the mud on it.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Muddy water at the start (g)} & \\ \hline
+\textbf{Dry filter (g)} & \\ \hline
+\textbf{Clear water collected (g)} & \\ \hline
+\textbf{Wet filter with mud (g)} & \\ \hline
+\textbf{Mud and water on the filter (wet minus dry) (g)} & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Use garden soil that is free of sharp bits. Wash hands afterwards. Do not drink the water.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Muddy water: 200~g. Dry filter: 2~g. Clear water collected: 186~g. Wet filter with mud: 14~g.\\
+On the filter: $14-2=12$~g of mud and water.\\
+Add up: $186+12=198$~g. The gap is $200-198=2$~g. Some water stayed in the cup and on the sides.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.4cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {muddy\\water\\200};
+  \node[cir] (b) at (4.6,1.1) {186}; \node[cir] (c) at (4.6,0) {12}; \node[cir] (d) at (4.6,-1.1) {2};
+  \draw[popA] (a) -- (b); \draw[popA] (a) -- (c); \draw[popA] (a) -- (d);
+  \node[note,anchor=west] at (5.3,1.1) {clearer water};
+  \node[note,anchor=west] at (5.3,0) {mud on the filter};
+  \node[note,anchor=west] at (5.3,-1.1) {the gap, named};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The water coming through looks clean, so the filter must have made it pure. It looks clear to me. I like being sure. Should I be?
+\end{multix}
+
+\trust{We weighed the muddy water, the clear water and the wet filter, and named the small gap.}
+{The three amounts added to within 2~g of the start, so the mud really stayed on the filter rather than disappearing.}
+{That the clear water is pure. A filter catches what is too big for its holes. Dissolved salt is tiny and would pass straight through.}
+
+\begin{keepbox}
+We filtered muddy water. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Does the filter catch salt?}
+\begin{tryit}{Muddy salt water}
+Dissolve 5~g of salt in 100~g of water, add 5~g of soil, stir and filter. Put 25~g of the filtered water on a weighed saucer and let it dry. Is there a crust? Weigh it.\\[4pt]
+Empty saucer \wline[2cm]~g \quad Dry saucer \wline[2cm]~g \quad Crust \wline[2cm]~g
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+Empty saucer: 30~g. Dry saucer: 33~g. Crust: 3~g. The filtered water was clear, yet a crust of salt remained. The salt had passed through the filter.
+\end{worked}
+
+\subhead{Which tool for which difference?}
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.6cm}p{3.5cm}p{3.5cm}@{}}
+\toprule
+\textbf{Tool} & \textbf{Catches} & \textbf{Lets through}\\
+\midrule
+Sieve & big bits & small bits and water\\
+Filter paper & soil, sand, bits you can see or cloud & water with dissolved salt\\
+Evaporation & nothing (water leaves) & salt stays behind\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+
+\begin{puzzle}{Add up the filter}
+Muddy water 200~g. Clear water 185~g. Mud and water on the filter 13~g. Total \wline[1.6cm]~g. Gap \wline[1.6cm]~g.
+\end{puzzle}
+
+\begin{puzzle}{Wet minus dry}
+A dry filter weighs 2~g. After filtering it weighs 17~g. How much mud and water is on it? \wline[1.6cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Choose the tool}
+Write S for sieve, F for filter, E for evaporation or X if none will work.\\
+(a) sand from water \wline[1cm] \quad (b) salt from clear salt water \wline[1cm] \quad (c) pebbles from sand \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Clear but not pure}
+A filter turned muddy water clear. A student says it is now pure. How could she test? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Spot the unfair test}
+Tom filtered muddy water through a coffee filter. Lena filtered it through a paper towel. Lena's water was cloudier, so she says muddy water cannot be filtered. What is wrong? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Draw the circles}
+Muddy water of 150~g gave 140~g of clearer water and 8~g on the filter. Fill in the gap.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0) {150}; \node[cir] (b) at (4,0.9) {140}; \node[cir] (c) at (4,0) {8}; \node[cir,dashed] (d) at (4,-0.9) {};
+  \draw[popA] (a) -- (b); \draw[popA] (a) -- (c); \draw[popA] (a) -- (d);
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Is the gap too big?}
+The gap in the last puzzle is \wline[1.6cm]~g. Is that within the scale's 1~g error? \wline[2cm] What would you check? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Sentence check}
+Mark S, G or B.\\
+(a) ``The filtered water weighed 186~g.'' \wline[1cm]\\
+(b) ``The filter caught all the soil.'' \wline[1cm]\\
+(c) ``Filtering makes any water safe.'' \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Cloudy water}
+A cup of cloudy water was left to stand overnight. The next day the bottom of the cup was muddy. Explain. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Your test}
+Plan a fair test of which paper filters best: coffee filter, paper towel or tissue. Change: \wline[3cm] Keep the same: \wline[4cm] Measure: \wline[3cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Filter comparison}
+Filter the same amount of the same muddy water through two or three different papers. Keep everything else the same.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.8cm}|X|X|X|X|}
+\hline
+Paper & Muddy water in (g) & Clear water out (g) & Left on paper (g) & How clear? \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Which paper was clearest? \wline[6cm]\\[10pt]
+Which was quickest? \wline[6cm]\\[10pt]
+Is the quickest also the clearest? Say what that tells you. \wline[4cm]\\[10pt]
+Draw the cups side by side to show how clear each was.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,4.2);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book6-source/science/book6/sections/05-steps.tex
+\chapterhead{5}{Separating Everything}{Putting the tools in the right order}\label{ch5}
+
+Now we can use all the tools together. Here is a mixture of three parts: steel paper clips, sand and salt. No single tool can take it apart, but the tools one after another can.
+
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\scriptsize,node distance=0.4cm]
+  \node[bigcir,minimum size=1.9cm] (m) at (0,0) {mixture 80};
+  \node[cir] (c) at (3.2,1.4) {10}; \node[note,anchor=west] at (3.7,1.4) {clips (magnet)};
+  \node[bigcir,minimum size=1.7cm] (r) at (3.4,-0.4) {70};
+  \node[cir] (s) at (7.2,0.6) {49}; \node[note,anchor=west] at (7.7,0.6) {sand (filter)};
+  \node[cir] (t) at (7.2,-1.6) {19}; \node[note,anchor=west] at (7.7,-1.6) {salt (evaporate)};
+  \draw[popA] (m) -- node[above left,note] {magnet} (c);
+  \draw[popA] (m) -- (r);
+  \draw[popA] (r) -- node[above,note] {water, stir, filter} (s);
+  \draw[popA] (r) -- node[below,note] {evaporate} (t);
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Sand, salt and clips}
+\textbf{You need:} a kitchen scale, a magnet, a filter, a saucer, three cups, water, 10~g of paper clips, 50~g of sand and 20~g of salt.
+\begin{enumerate}[leftmargin=1.6em]
+\item Mix the clips, sand and salt. Weigh the mixture.
+\item Pull the clips out with the magnet. Weigh the clips and what is left.
+\item Stir the rest into 100~g of water so that the salt dissolves. The sand will not dissolve.
+\item Filter it. The sand stays on the filter. Dry the sand on a plate and weigh it.
+\item Pour the salty water that came through onto a weighed saucer and let it evaporate. Weigh the salt crust.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+ & \textbf{Whole} & \textbf{Clips} & \textbf{Sand} & \textbf{Salt} & \textbf{Parts added}\\ \hline
+\textbf{Weight (g)} & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Do not taste anything. Keep small magnets and paper clips away from young children and pets. Wash hands after handling sand and salt water.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Whole: $10+50+20=80$~g. After the magnet: clips 10~g, left 70~g.\\
+Sand, dried: 49~g. Salt crust: 19~g.\\
+Parts added: $10+49+19=78$~g. The gap is 2~g. We weighed three separate parts, so the scale's 1~g error could add up to 3~g, and a 2~g gap fits.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+I will filter the dry mixture first, because the filter will keep the sand and the salt together. Then I will separate them. That is quicker, no? Did I miss something?
+\end{multix}
+
+\trust{We weighed the whole mixture and each part, and we did the steps in an order where each tool had a difference to use.}
+{The parts added to 78~g against 80~g, a gap smaller than the combined scale error.}
+{That a bigger gap would be harmless, or that we can tell which step lost what from only the final weights. The next chapter shows how to find the step.}
+
+\begin{keepbox}
+We separated three parts. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Order the steps}
+Number these from 1 to 6.\\
+\wline[1cm] Add water and stir. \quad \wline[1cm] Weigh the whole mixture. \quad \wline[1cm] Evaporate the salt water.\\
+\wline[1cm] Pull out the clips with a magnet. \quad \wline[1cm] Filter the mixture. \quad \wline[1cm] Weigh the dry sand.
+\end{puzzle}
+
+\begin{puzzle}{After the magnet}
+The mixture weighs 80~g. The magnet picks up 10~g of clips. How much is left? \wline[1.6cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Add the parts}
+Clips 10~g, sand 49~g, salt 19~g. Total \wline[1.6cm]~g. Whole mixture 80~g. Gap \wline[1.6cm]~g.
+\end{puzzle}
+
+\begin{puzzle}{Why dissolve first?}
+Why must the salt dissolve before filtering? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Which tool?}
+For each part, write the tool: magnet, filter or evaporation.\\
+Clips: \wline[3cm] \quad Sand: \wline[3cm] \quad Salt: \wline[3cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Where did the sand lose a gram?}
+You started with 50~g of sand and ended with 49~g. Give two places the missing gram could be. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Where did the salt lose a gram?}
+Starting with 20~g of salt, the crust weighed 19~g. Give two places the missing gram could be. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{A bigger gap}
+Another group's parts added to 71~g from a mixture of 80~g. Is a 9~g gap within error? \wline[2cm] What would you do? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Rice, salt and clips}
+Plan how to separate rice, salt and clips. List the steps in order.\\
+\wline[9cm]\\[8pt]\wline[9cm]
+\end{puzzle}
+
+\begin{puzzle}{Spot the unfair test}
+Group A dried their sand for one hour and Group B for a whole day. Group B's sand weighed 3~g less. Why? \wline[6cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Plan your own separation}
+Pick a mixture of three parts, such as rice, salt and paper clips, or lentils, sand and salt. Plan the steps before you start, then record what happened.\par\medskip
+\textbf{My mixture and its parts:} \wline[7cm]\\[10pt]
+\textbf{The difference each tool will use:}\\[4pt]
+\wline[9cm]\\[8pt]\wline[9cm]\\[8pt]
+\renewcommand{\arraystretch}{2.6}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{1.6cm}|X|X|X|}
+\hline
+Step & What I will do & Expected (g) & Weighed (g) \\ \hline
+1 & & & \\ \hline
+2 & & & \\ \hline
+3 & & & \\ \hline
+4 & & & \\ \hline
+5 & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Total gap: \wline[2cm]~g \quad Where do I think it went? \wline[5cm]
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book6-source/science/book6/sections/06-missing.tex
+\chapterhead{6}{Finding What Went Missing}{Weighing after every step}\label{ch6}
+
+A ledger at the end tells you \emph{that} something went missing. It cannot tell you \emph{where}. To find the step that lost something, weigh after \textbf{every} step and compare each result with what you expected.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+A mixture as parts & the weight of each part & how it looked\\
+A sieve or magnet & the split by size or by steel & bits that get stuck\\
+A solution & the total weight & where the salt sits\\
+A filter & what is too big to pass & anything dissolved\\
+A step ledger & where the loss happened & the cause of the loss\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{A step ledger}
+Make a mixture of 12~g clips, 30~g pebbles and 58~g sand (100~g in all). Separate it in two steps: magnet, then sieve. Weigh the mixture and every product after each step. Fill in what you expected and what you found.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{After} & \textbf{Expected (g)} & \textbf{Weighed (g)} & \textbf{Gap (g)}\\ \hline
+Start & 100 & & \\ \hline
+Magnet: clips out, rest left & & & \\ \hline
+Sieve: pebbles on it, sand through & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real test}
+Start: 100~g. After the magnet: clips 12~g and rest 88~g. Expected 88, weighed 88. No gap.\\
+After the sieve: pebbles 30~g on the sieve, sand through into the bowl 53~g. Expected $58$, weighed 53. The gap is 5~g.\\
+The gap appeared at the \emph{sieve step}. A little pile of sand was on the table beside the bowl.
+\end{worked}
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{After} & \textbf{Expected} & \textbf{Weighed} & \textbf{Gap}\\
+\midrule
+Start & 100 & 100 & 0\\
+Magnet & 88 & 88 & 0\\
+Sieve (sand through) & 58 & 53 & \textbf{5}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The total was 5 grams short at the end, so 5 grams of sand turned to dust and vanished. A loud thought, but a good one. Is it?
+\end{multix}
+
+\trust{We weighed after every step, so each step could be checked against what it should have produced.}
+{Only the sieve step showed a gap, and the pile of sand on the table matched its size.}
+{That every small gap has such a visible cause. Gaps of 1~g or less are within the scale's error and cannot be traced.}
+
+\begin{keepbox}
+We turned a separation into a table of weights. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Find the step}
+Start 80~g. After step 1 expected 70, weighed 70. After step 2 expected 49, weighed 44. At which step did the gap appear? \wline[2cm] How big? \wline[1.6cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Fill the table}
+Start 90~g. The magnet takes out 15~g. What do you expect to be left? \wline[1.6cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Within error?}
+A gap of 1~g appeared at a step weighed on a scale with 1~g error. Can you tell where it went? \wline[2cm] Why or why not? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Check one step}
+Why is weighing after every step better than weighing only at the end? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Clue}
+A 5~g gap appeared at the sieve. Name two clues you would look for. \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Add the table}
+A table shows gaps of 0, 2 and 1~g after three steps. Total gap? \wline[1.6cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Model or real?}
+Write M for model and R for real thing.\\
+(a) the table of weights \wline[1cm] \quad (b) the pile of sand on the table \wline[1cm] \quad (c) a circle with 88 in it \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Which question?}
+The ledger can answer ``where did the weight go?'' Can it answer ``why did the sand spill?'' \wline[2cm] What else would you need? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Unfair ledger}
+Ben weighed after the magnet on one scale and after the sieve on another. Why can that mislead? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Recount}
+Clips 12~g, pebbles 30~g and sand 53~g. Total \wline[1.6cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Wrap}
+The student wrote ``5 g of sand vanished''. Wrap it with a better claim. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{A good habit}
+Write one habit from this book that makes a mixture test more trustworthy. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Missing step}
+A student weighed the whole, then the clips, then the sand, and then said the salt was ``what is left''. What could go wrong? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Draw the step circles}
+Draw the magnet step as circles: a whole of 90~g, clips of 15~g, and the rest.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the gap}
+Draw the sieve step with a 5~g gap as its own circle.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the wrap}
+Draw a circle around ``5~g vanished'' and write the corrected claim outside it.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\clearpage
+\thispagestyle{fancy}\label{slop}
+\subhead{Slop check}
+Slop is hasty, gaudy work that forgot to take care. It can be made by a person or a machine, quickly or slowly. What matters is whether the work shows care for three things:
+\begin{itemize}[leftmargin=1.6em]
+\item \textbf{Salient:} Is the main point easy to see?
+\item \textbf{Simple:} Is there anything that does nothing but get in the way?
+\item \textbf{Relevant:} Does everything on the page help answer the question?
+\end{itemize}
+
+Here is a hasty poster about a separation. Study it, then decide what is wrong.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.97]
+  \fill[yellow!40,draw=purple!80!black,line width=3pt] (0,0) rectangle (11.4,7.6);
+  \node[star,star points=12,fill=red!60,draw=blue,line width=2pt,minimum size=2.2cm,font=\bfseries\scriptsize,rotate=10,text=yellow] at (1.4,6.2) {WOW!!!};
+  \node[font=\itshape\bfseries\Large,text=teal,rotate=-4] at (6.4,6.8) {MiXiNg Is MaGiC};
+  \node[font=\ttfamily\tiny,text=orange] at (6.4,6.15) {(stuff maybe? who knows)};
+  \foreach \x/\h/\c in {3/1.2/red,5.3/3.2/blue,7.6/5.0/green}{
+    \fill[\c,draw=black] (\x,0.9) rectangle (\x+1.3,0.9+\h);
+  }
+  \node[font=\tiny,text=black,rotate=60] at (9.8,3) {number number number};
+  \foreach \x/\y in {1.2/1.5,1.6/4.2,10.2/5.6,0.8/3}{\node[star,star points=5,fill=yellow,draw=red,minimum size=0.6cm] at (\x,\y) {};}
+  \node[font=\tiny,text=lime!50!black] at (5.4,0.45) {sort it!!!  best sorting ever!!!  wow  wow};
+\end{tikzpicture}
+\end{center}
+
+\begin{slopbox}
+\textbf{(a)} What is the poster's main point? Can you tell?\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(b)} Name two things that are not simple, because they only distract.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(c)} Name two things that are missing, so the bars cannot be read.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(d)} Which part is not relevant to mixtures at all?\\[3pt]\rule{\linewidth}{0.5pt}
+\end{slopbox}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Now you try}
+On a separate sheet, redraw a clear bar chart of the three parts of the mixture: clips 10~g, sand 49~g and salt 19~g. Give it a title, label the axes with units, use one or two calm colours, and delete everything that does not help. Check it against the three words: salient, simple, relevant.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,1.0);
+  \node[font=\sffamily\small,anchor=west] at (0.2,0.5) {Title:};
+  \draw[line width=1.3pt] (1,1.6) -- (1,9.6);\draw[line width=1.3pt] (1,1.6) -- (11,1.6);
+  \foreach \y in {2.6,3.6,...,8.6}{\draw[gray!40] (1,\y) -- (11,\y);}
+  \node[font=\sffamily\scriptsize,rotate=90] at (0.3,5.6) {label and unit here};
+  \node[font=\sffamily\scriptsize] at (6,1.3) {label what the axis stands for};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{What did we keep, across the whole book?}
+For each chapter, say one thing that was simplified, what was kept, and what was set aside. A sample is done for you.
+
+\renewcommand{\arraystretch}{2.3}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|>{\bfseries}p{2.1cm}|X|X|X|}
+\hline
+\textbf{Chapter} & \textbf{What we simplified} & \textbf{What we kept} & \textbf{What we set aside} \\ \hline
+1 What a mixture is & a bowl of things as weights & the weight of each part & how it looked \\ \hline
+2 Sieves and magnets & a tool as one difference & the split by size or steel & bits that got stuck \\ \hline
+3 Salt that disappears & dissolved salt as a weight & the total weight & where the salt sits \\ \hline
+4 Muddy water & a filter as a catcher & the mud's weight & dissolved things \\ \hline
+5 Separating everything & a plan as ordered steps & the order and the total & small losses \\ \hline
+6 Missing weight & & & \\ \hline
+\end{tabularx}
+\end{center}
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Everything you weighed in this book was a simplification of something. A model is allowed to drop things, as long as you say which. Next time something seems to vanish, you will know to weigh again.
+\end{multix}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Write a separation report}
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!60,boxrule=1pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt]
+\sffamily\small
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item \textbf{What I looked at.}
+\item \textbf{What I changed, measured and kept the same.}
+\item \textbf{My readings.} All of them.
+\item \textbf{My answer.} With the gap named.
+\item \textbf{What I kept and what it hides.}
+\end{enumerate}
+\end{tcolorbox}
+\vspace{4pt}
+Pick one separation from this book and write a report on it. Use the lines below.\par\medskip
+\foreach \i in {1,...,12}{\rule{\linewidth}{0.4pt}\\[18pt]}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Tests to try}
+Pick one and design it with the habits from this book: change one thing, keep the rest the same, repeat, and weigh every step.
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.5em]
+\item Does warm water dissolve more salt than cold water?
+\item Does stirring change how fast sugar dissolves?
+\item Which paper filters muddy water clearest: coffee filter, paper towel or cloth?
+\item Can you separate rice, lentils and sand with a sieve alone?
+\item How much of a salt crust can you get back from 100~g of salt water?
+\item Which kitchen mixture is easiest to take apart, and which is hardest?
+\end{enumerate}
+\medskip
+Write the test you pick:\par\medskip
+\foreach \i in {1,...,6}{\rule{\linewidth}{0.4pt}\\[16pt]}
+Change: \wline[3cm] Measure: \wline[3cm] Keep the same: \wline[3cm]
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{A week of mixtures}
+Each day, notice one mixture and say how you could take it apart.\par\medskip
+\renewcommand{\arraystretch}{3.2}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{1.8cm}|X|X|}
+\hline
+Day & The mixture & A tool I could use \\ \hline
+Mon & & \\ \hline
+Tue & & \\ \hline
+Wed & & \\ \hline
+Thu & & \\ \hline
+Fri & & \\ \hline
+Sat & & \\ \hline
+Sun & & \\ \hline
+\end{tabularx}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Questions I still have}
+Write what you still wonder about mixtures. Then pick one and think how to test it.\par\medskip
+\foreach \i in {1,...,16}{\rule{\linewidth}{0.4pt}\\[16pt]}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book6-source/science/book6/sections/07-back.tex
+\clearpage\label{answers}
+{\sans\bfseries\LARGE\color{ink} Answers}\par
+\footnotesize\linespread{0.94}\selectfont
+Try every puzzle first. Where an answer shows a calculation, check the steps, not just the result.
+
+\subhead{Chapter 1}
+\textbf{Multix on the missing gram.} No. A gap of 1~g is the size of the scale's error, so it does not show that anything stopped existing. \textbf{Keep box.} Kept: the weight of each part. Set aside: how the mixture looked.
+
+\textbf{1.1} $98+61+20=179$~g. Off by 1~g.\\
+\textbf{1.2} (a) M (b) N (c) M (d) N.\\
+\textbf{1.3} $70+50+25=145$, a gap of 5~g. No. Reweigh, check for spills and repeat on one scale.\\
+\textbf{1.4} Two scales can disagree by a few grams. Use one scale for every weighing.\\
+\textbf{1.5} In a mixture the parts keep their own character, even when dissolved parts cannot be seen. Chapter~3 shows this.\\
+\textbf{1.6} $40+25+15=80$.\\
+\textbf{1.7} Rice. $99$ is more than half of 179, since half is 89.5.\\
+\textbf{1.8} Answers vary.\\
+\textbf{1.9} No. The difference is 1~g, the same as the smallest step.\\
+\textbf{1.10} ``One grain probably rolled off the table, and the scale may be 1~g off.''
+
+\subhead{Chapter 2}
+\textbf{Multix on salt and sand.} No. Salt grains and sand grains are about the same size, so the holes do not tell them apart. \textbf{Keep box.} Kept: the split by size or by steel. Set aside: bits that stuck.
+
+\textbf{2.1} (a) S (b) M (c) X (d) X (e) S.\\
+\textbf{2.2} $146+60=206$, a gap of 4~g.\\
+\textbf{2.3} $15+75=90$. Yes.\\
+\textbf{2.4} A clip that is not magnetic, such as a plated or stainless one. The total matched, but the split was wrong.\\
+\textbf{2.5} One group used damp sand and one used dry, so the sand differed. Damp sand clogs a sieve.\\
+\textbf{2.6} Weigh the whole 1, shake the sieve 2, weigh what fell through 3, add the parts 4.\\
+\textbf{2.7} Sieve: size. Magnet: steel or iron.\\
+\textbf{2.8} Either order works, since each tool ignores the other parts. Magnet first keeps clips from catching in the sieve.\\
+\textbf{2.9} 35.\\
+\textbf{2.10} Answers vary.
+
+\subhead{Chapter 3}
+\textbf{Multix on the weights.} The cup weighs the same as before stirring, so it weighs more than 100~g of water plus the cup. The salt's weight stayed. \textbf{Keep box.} Kept: the total weight. Set aside: where the salt sits.
+
+\textbf{3.1} $40+100+7=147$~g.\\
+\textbf{3.2} $33-28=5$~g.\\
+\textbf{3.3} Put a spoonful of each on a saucer and let it dry. The salty one leaves a crust.\\
+\textbf{3.4} ``Five spoonfuls dissolved in 100~g of water and the sixth stayed as grains.''\\
+\textbf{3.5} The water temperature and the person who added the salt (and stirred).\\
+\textbf{3.6} The empty circle is 100, the water that leaves as vapour.\\
+\textbf{3.7} (a) S (b) G (c) B.\\
+\textbf{3.8} Sugar dissolves and sand does not. Stir and look for grains, or let it dry and look for a crust.\\
+\textbf{3.9} Some crust sticks to the saucer, and the scale is only exact to about 1~g.\\
+\textbf{3.10} Answers vary.
+
+\subhead{Chapter 4}
+\textbf{Multix on pure water.} No. A filter catches what is too big to pass. Dissolved salt would pass through. \textbf{Keep box.} Kept: the mud's weight. Set aside: anything dissolved.
+
+\textbf{4.1} $185+13=198$, a gap of 2~g.\\
+\textbf{4.2} $17-2=15$~g.\\
+\textbf{4.3} (a) F (b) E (c) S.\\
+\textbf{4.4} Dry a spoonful on a saucer. A crust means something was dissolved.\\
+\textbf{4.5} The filters were different papers. The paper towel may have bigger holes. ``Cannot be filtered'' is too big a claim.\\
+\textbf{4.6} $150-140-8=2$.\\
+\textbf{4.7} 2~g. No. Check the cup and funnel for water and reweigh.\\
+\textbf{4.8} (a) S (b) G (c) B.\\
+\textbf{4.9} The mud is heavier than the water and settles to the bottom over time.\\
+\textbf{4.10} Answers vary.
+
+\subhead{Chapter 5}
+\textbf{Multix on filtering first.} The salt is dissolved only after water is added, so a dry mixture cannot be filtered apart. Dissolve first. \textbf{Keep box.} Kept: the order of the steps and the total. Set aside: small losses.
+
+\textbf{5.1} Weigh the whole 1, magnet 2, add water and stir 3, filter 4, then evaporating the salt water 5 and weighing the dry sand 6 (5 and 6 may swap).\\
+\textbf{5.2} $80-10=70$~g.\\
+\textbf{5.3} $10+49+19=78$, a gap of 2~g.\\
+\textbf{5.4} Dissolved salt passes through the filter. Undissolved salt would stay with the sand.\\
+\textbf{5.5} Clips: magnet. Sand: filter. Salt: evaporation.\\
+\textbf{5.6} Sand stuck to the filter or the cup, or a pinch dropped.\\
+\textbf{5.7} Salt crust stuck to the saucer, or salt water left in the cup.\\
+\textbf{5.8} No. 9~g is much more than the scale's error. Retrace the steps and weigh after each.\\
+\textbf{5.9} Magnet for the clips, add water and dissolve the salt, sieve or pick out the rice, evaporate the salt water.\\
+\textbf{5.10} The sand was drier after a day, so less water was left in it.
+
+\subhead{Chapter 6}
+\textbf{Multix on the dust.} No. The ledger showed the gap at the sieve, and a pile of sand on the table matched. \textbf{Keep box.} Kept: where the loss happened. Set aside: the cause of the loss.
+
+\textbf{6.1} Step 2. 5~g.\\
+\textbf{6.2} $90-15=75$~g.\\
+\textbf{6.3} No. A 1~g gap is within the scale's error, so it cannot be traced.\\
+\textbf{6.4} Weighing after every step shows the step where a gap appeared.\\
+\textbf{6.5} A pile of sand on the table, sand stuck in the sieve, or sand in the bowl.\\
+\textbf{6.6} $0+2+1=3$~g.\\
+\textbf{6.7} (a) M (b) R (c) M.\\
+\textbf{6.8} No. The ledger shows where, not why. You would need to watch or repeat the pour.\\
+\textbf{6.9} Different scales can disagree, so the gap could come from the scales.\\
+\textbf{6.10} $12+30+53=95$~g.\\
+\textbf{6.11} ``5~g of sand went missing at the sieve step and was found on the table.''\\
+\textbf{6.12} Weigh after every step, use one scale, or name each gap.\\
+\textbf{6.13} Calling the leftover ``salt'' hides any loss. You should weigh the salt.\\
+\textbf{6.14 to 6.16} Answers vary. Check that every circle's weight is accounted for.\\
+\textbf{Slop check.} (a) You cannot tell: no title, no labels. (b) Many colours, stars, joke text. (c) A title, the parts, and the weights with units. (d) The stars and jokes.
+
+\clearpage\label{notes}
+{\sans\bfseries\LARGE\color{ink} Words}\par
+\small
+\begin{multicols}{2}
+\word{dissolve}{to spread out in a liquid until the parts cannot be seen.}
+\word{evaporate}{to turn from liquid into vapour and leave.}
+\word{filter}{paper with tiny holes that lets liquid pass but catches bits.}
+\word{ledger}{a list of weights that adds up to a total.}
+\word{mixture}{two or more things put together that keep their own character.}
+\word{model}{a simple stand-in that keeps some things and drops others.}
+\word{sieve}{a net or screen with holes that lets small bits fall through.}
+\word{solution}{a mixture of a liquid with something dissolved in it.}
+\end{multicols}
+
+\vspace{0.4em}
+{\sans\bfseries\large\color{sky!70!black} Notes for grown-ups}\par
+This book teaches that a separation is checked by a ledger of weights: the parts, added up, should match the whole within the scale's error, and weighing after every step shows where a gap appeared. Each chapter has one activity, one worked example with made-up practice numbers, one trust box, one ``what did we keep?'' prompt and a page of puzzles.
+
+\textbf{Materials and safety.} A kitchen scale in grams, magnets, steel paper clips, sand, salt, rice, lentils, soil, filters, cups and a saucer. Never taste an experiment. Keep small magnets and paper clips away from young children and pets. Some clips are plated and not magnetic.
+
+\textbf{Scale error.} A kitchen scale reading to 1~g can be off by about 1~g. The book treats gaps of that size as unexplained and larger gaps as worth tracing.
+
+\textbf{The practice numbers} were made up so the arithmetic is easy to check. Real results will vary with the equipment and the materials.
+
+\subhead{Sources}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.2em]
+\item T. L. Brown, H. E. LeMay and others. \emph{Chemistry: The Central Science}. Pearson. For mixtures, solutions and methods of separation.
+\item J. R. Taylor. \emph{An Introduction to Error Analysis}, 2nd edition. University Science Books, 1997. For measurement error and repeats.
+\end{itemize}
+
+\clearpage
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.4in] at ($(current page.north)+(0,-1.4in)$) {\Large Next in Science\\[6pt]\fontsize{28}{30}\selectfont Sorting the Living};
+  \node[align=center,font=\sffamily,text width=4.6in,text=ink] at (current page.center) {A tray holds leaves, shells and buttons. Which belong together? Book 7 builds a yes-or-no key, trades it with a friend, and tests whether it sorts the same way twice.};
+  \node at ($(current page.south)+(0,2.6in)$) {\scalebox{3}{\multixbot[ok]}};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.south)+(0,0.9in)$) {Ages 9 to 11 \quad$\star$\quad Science Book 6};
+\end{tikzpicture}
+
+% END RECOVERED SOURCE
+
+\end{document}

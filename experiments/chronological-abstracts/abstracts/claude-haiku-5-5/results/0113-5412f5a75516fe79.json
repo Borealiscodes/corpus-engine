@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 113,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "The Geometry of Recognition",
+  "manuscript_id": "7b2f7f9e2720d573f4a889ff8c643279e2593c106cfb2ebb1894966bed771fbe",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/36658d289ad93cf7a227d4463aad3d1d1e324dbdde324311ad5e23dad8c6b865.tex",
+  "source_sha256": "36658d289ad93cf7a227d4463aad3d1d1e324dbdde324311ad5e23dad8c6b865",
+  "source_bytes": 85802,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZxPfa7vpEh3B6BQN1c",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 36793,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 960,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.843,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0113-5412f5a75516fe79.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript proposes recognition, rather than prediction, as the foundational geometric process of cognition, and attempts to unify Patom Theory (John Ball's hierarchy of bidirectionally linked pattern-atoms), Role and Reference Grammar, the Relativistic Scalar--Vector Plenum (RSVP) field framework (scalar capacity Φ, vector flow v, entropy density S, and a hepatic operator H), and the CLIO functor (Cognitive Loop via In-Situ Optimization) as adjoint-based instances of one entropic recursion. Its central claims are that torsion between scalar and vector components, minimized under entropic constraint, formalizes recognition; that patoms are discrete approximations of RSVP sections; that RRG's linking is structurally analogous to the projection operator R; and that CLIO's R and R* adjunction realizes the recognition cycle. The argument is largely conceptual and analogical: the field equations are stated, and mappings to Patom Theory, RRG, PCT and neural regions are asserted, but the derivations are not carried out in a way that establishes the claimed equivalences. Proposed mechanisms, such as theta-gamma torsion measures, neural correspondences and cosmological extensions, are presented as hypotheses or predictions, and the appendices outline an unexecuted experimental design (EEG/MEG, fMRI, CLIO telemetry) with no reported data. The paper's cosmological and ontological claims go beyond what the formal material supports and are best read as speculative interpretation.",
+  "genre": "Theoretical and speculative essay in cognitive science, theoretical linguistics and mathematical physics, with appendices presenting a proposed empirical protocol and variational formulation",
+  "limitations": [
+    "The RSVP field equations are stated without derivation, and the hepatic operator H is defined inconsistently across sections, sometimes as a nonpositivity condition and sometimes as an explicit gradient expression.",
+    "Claimed equivalences between Patom Theory, RRG, RSVP and CLIO are asserted by analogy rather than proved; structure-preserving maps are not specified.",
+    "Empirical claims such as theta-gamma coupling correlates and fMRI entropy proxies are not supported by cited data within the manuscript, and the appendices describe a planned design without results.",
+    "The CLIO functor and adjunction are described in categorical terms without defined categories, functors or verified adjointness.",
+    "The bibliography is referenced via external citations that are not included, and several cited works could not be verified from the supplied text.",
+    "Some passages are duplicated or repeated nearly verbatim, and certain mathematical objects (torsion, sheaf sections, energy functionals) are used with shifting definitions.",
+    "Cosmological and ontological conclusions are not supported by any formal argument in the manuscript."
+  ],
+  "source_assessment": "substantive"
+}

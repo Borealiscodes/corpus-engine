@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 89,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Memory as Generative Influence: Unifying Cognition, Cosmology, and Spectroscopy Through Autoregressive Dynamics",
+  "manuscript_id": "002b00c55cb8493bd5b7e5ccfc9f54bd465967f4e546023598a53678af0c94c8",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/875a46bda67aaf723b4152dc12d8a9d9bea5e80f3601c4e2034bc6192b76a906.txt",
+  "source_sha256": "359bfaf0f1b997b2a07d30463d1eeceee4e83849b10f9ef1d62d5e8aec76fb71",
+  "source_bytes": 16643,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZmR85EWmyMhwgoiusv",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 8108,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 923,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.963,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0089-794c440d50fc4f05.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript proposes that memory is best understood as a process of generative influence rather than discrete storage, with past states exerting weighted, non-Markovian effects on future configurations. It seeks to unify three domains: cognitive memory (reinterpreting the modal Atkinson-Shiffrin model and drawing on Barenholtz's autoregressive framework), galaxy formation (reinterpreting Rapid Serial Visual Presentation (RSVP) scalar-vector-tensor cosmology with an effective halo-spin equation and a compaction condition for little red dots), and stellar spectroscopy (drawing on Payne-Gaposchkin's thermodynamic account of line strengths and the Saha ionization equilibrium). The central formal device is an influence kernel K(Δt) ~ exp(-Δt/τ_mem), with a generic autoregressive form x_{t+1} = f(x_t, θ) + ε_t. The paper offers cognitive predictions (serial position, working-memory span, amnesia, conversation continuity), an entropic-damping account of LRD compactness with a damping closure and parameter values, and a list of proposed discriminating tests against ΛCDM and cognitive pathology. Its stated contributions are largely conceptual and programmatic; the cognitive, cosmological and spectroscopic claims are presented as predictions and interpretations, and the manuscript does not report fitted data, simulations with outputs, or empirical validation. Several formulas, including the influence function and agency optimization, appear without derivation.",
+  "genre": "Interdisciplinary theoretical essay with mathematical appendices proposing a unifying framework across cognitive science, cosmology and spectroscopy",
+  "limitations": [
+    "Many citations are rendered as bare placeholders, so the attribution of specific claims to prior literature cannot be verified from the source.",
+    "The text is extracted from a PDF with scrambled column order and missing or merged passages, notably in the abstract and early sections.",
+    "Most formal expressions are asserted without derivation; the appendices contain pseudocode rather than reported simulation results.",
+    "Predictions (halo-spin decoupling, filament entropy alignment, spectral-entropy correlations, LRD compactness mechanism) are not tested or validated within the manuscript.",
+    "Specific parameter values (e.g., γ0, α, β, η, λ_LRD ≃ 0.015) are stated without accompanying empirical justification in the supplied text.",
+    "Cross-domain claims are asserted through analogy; the manuscript does not establish formal equivalence between the cognitive kernel and the RSVP damping closure.",
+    "The Saha equation section and the spectroscopy-to-LRD link are described in general terms without quantitative analysis of observed spectra."
+  ],
+  "source_assessment": "substantive"
+}

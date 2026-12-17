@@ -1,0 +1,1270 @@
+\documentclass[11pt]{book}
+
+% ============================================================================
+% Proof and Countermodel: An Introduction to Logic with Lean
+% Flyxion, Independent Researcher
+% ============================================================================
+% Engine: LuaLaTeX (primary); XeLaTeX as fallback if font-loading fails.
+% Self-contained: thebibliography (no BibTeX) for standalone portability.
+% ============================================================================
+
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+% Latin Modern Mono (the NFSS \ttfamily default) lacks glyphs for ∨, ∀, ∃,
+% ⟨⟩, ⊆, etc., which real Lean source uses constantly. Rather than fight
+% `listings`' `literate` character-substitution mechanism (unreliable
+% under XeLaTeX in testing here), the Lean listing style below loads a
+% monospace font with broad Unicode math/logic coverage directly.
+\newfontfamily\leanfont{DejaVu Sans Mono}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{geometry}
+\geometry{margin=1.15in}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue!50!black, citecolor=blue!50!black,
+  urlcolor=blue!50!black}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tikz}
+
+% ----------------------------------------------------------------------------
+% Lean 4 listing style (listings-based, not minted: no shell-escape required,
+% keeps the document portable across machines with only a base LaTeX install).
+% ----------------------------------------------------------------------------
+\lstdefinelanguage{Lean}{
+  morekeywords={theorem,lemma,def,example,instance,structure,inductive,
+    namespace,end,import,open,variable,variables,by,intro,intros,apply,
+    exact,cases,constructor,rfl,simp,decide,rcases,obtain,funext,rw,rwa,
+    unfold,have,show,from,fun,match,with,where,section,abbrev,class,
+    deriving,noncomputable,private,protected,mutual},
+  morekeywords=[2]{Prop,Type,Set,Nat,Int,Bool,True,False,not,and,or},
+  sensitive=true,
+  morecomment=[l]{--},
+  morecomment=[s]{/-}{-/},
+  morestring=[b]",
+}
+\lstdefinestyle{leanstyle}{
+  language=Lean,
+  basicstyle=\leanfont\small,
+  keywordstyle=\color{blue!60!black}\bfseries,
+  keywordstyle=[2]\color{purple!60!black},
+  commentstyle=\color{gray!70!black}\itshape,
+  stringstyle=\color{orange!70!black},
+  showstringspaces=false,
+  breaklines=true,
+  frame=single,
+  rulecolor=\color{gray!50},
+  numbers=none,
+  columns=fullflexible,
+  keepspaces=true,
+  tabsize=2,
+}
+\lstnewenvironment{lean}{\lstset{style=leanstyle}}{}
+
+% ----------------------------------------------------------------------------
+% Pedagogical box types.
+%
+% `experiment` and `countermodel` are the central paired structure the whole
+% book is built on: a claim proved, then (where instructive) a plausible
+% converse or strengthening shown false by explicit countermodel. This is
+% the theory_tests discipline scaled up into textbook form.
+%
+% `fallacy` names a specific, recurring countermodel pattern that has its
+% own name in the literature (converse error, inverse error, ...) — the
+% same shape as `countermodel` but flagging that this particular invalid
+% inference is common enough to be worth recognizing on sight.
+%
+% `sidebar` and `historicalnote` are carried over from the trigonometry
+% book's conventions for consistency across the author's textbooks.
+% ----------------------------------------------------------------------------
+\newtcolorbox{experiment}[1]{
+  colback=blue!4!white, colframe=blue!40!black,
+  fonttitle=\bfseries,
+  title={Experiment: #1}
+}
+\newtcolorbox{countermodel}[1]{
+  colback=red!4!white, colframe=red!45!black,
+  fonttitle=\bfseries,
+  title={Countermodel: #1}
+}
+\newtcolorbox{fallacy}[1]{
+  colback=orange!5!white, colframe=orange!55!black,
+  fonttitle=\bfseries,
+  title={Fallacy: #1}
+}
+\newtcolorbox{sidebar}[1]{
+  colback=green!4!white, colframe=green!30!black,
+  fonttitle=\bfseries, breakable,
+  title={Comparative Note: #1}
+}
+\newtcolorbox{historicalnote}[1]{
+  colback=yellow!6!white, colframe=yellow!45!black,
+  fonttitle=\bfseries, breakable,
+  title={Historical Note: #1}
+}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{exercise}[theorem]{Exercise}
+
+% No bullet/itemize lists in body prose per house style; continuous
+% academic paragraphs throughout. `enumerate`/`itemize` remain available
+% for exercise lists and similar structural (non-prose) uses only.
+
+% `\texorpdfstring` gives hyperref a plain-text fallback for PDF
+% metadata/bookmarks; without it, the embedded \textbf/\large commands
+% in the display title can corrupt LuaLaTeX's font state for everything
+% typeset afterward (observed directly: it produced a `nullfont` with no
+% glyphs at all, silently dropping the bibliography and every code
+% listing later in the document).
+\title{\texorpdfstring{\textbf{Proof and Countermodel}\\[0.3em]
+  \large An Introduction to Logic with Lean}%
+  {Proof and Countermodel: An Introduction to Logic with Lean}}
+\author{Flyxion\\\textit{Independent Researcher}}
+\date{2026}
+% Month+year or bare year only on title pages, never an exact date —
+% avoids AI tools over-reading a precise recent date as "brand new."
+
+\begin{document}
+
+\frontmatter
+\maketitle
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/kitbash/cognitive-dynamics/proof-and-countermodel/frontmatter.tex
+\chapter*{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+
+This book teaches logic through the act of getting Lean to accept or
+reject a claim. It does not present logic as an abstract preliminary
+to be endured before the real, practical work of programming begins;
+the formal statement, the tactic script, and Lean's response
+together constitute the lesson.
+
+Each unit ends with a small number of experiments: typically one
+successful proof and one or two countermodels demonstrating why a
+plausible-looking alternative fails. A reader can learn as much from
+discovering exactly why a converse refuses to typecheck as from
+completing a valid proof. This pairing is not a pedagogical
+decoration; it is the book's organizing method, carried through
+consistently from the first chapter to the last.
+
+The six chapters that follow form a complete, self-contained
+introduction: propositions and connectives, natural deduction read
+directly through Lean's tactics, the constructive/classical boundary
+made observable rather than historical, quantifiers and their scope,
+relations and orders, and elementary set theory treated as applied
+logic. A further, more ambitious volume, \textit{Inference Under
+Constraint}, extends this method into non-classical logic, modality,
+and a broader admissibility-theoretic program; that volume assumes
+this one but is not required to complete it. This book stands on its
+own.
+
+No prior experience with Lean, type theory, or formal proof is
+assumed. Some comfort with ordinary mathematical notation is useful
+but not essential — the notation is introduced as it is needed.
+
+% END RECOVERED SOURCE
+
+\tableofcontents
+
+\mainmatter
+
+\part{Foundations}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/kitbash/cognitive-dynamics/proof-and-countermodel/chapters/ch01-propositions.tex
+\chapter{Propositions and Connectives}
+\label{ch:propositions}
+
+This chapter introduces the basic propositional connectives
+$\land$, $\lor$, $\lnot$, $\to$, and $\leftrightarrow$, together with
+Lean's \texttt{Bool}-valued truth-table decidability through the
+\texttt{decide} tactic. It establishes, in miniature, the pairing
+that organizes the whole book: a claim is proved where it holds, and
+a plausible-looking converse or strengthening is shown false by an
+explicit countermodel where it does not.
+
+\section{The Basic Connectives}
+
+Lean has two different homes for the five connectives, and keeping
+them straight matters more than it might first appear.
+
+At the level of \texttt{Prop}, each connective is a type whose
+inhabitants are proofs, not a computed value: $p \land q$ is the
+structure \texttt{And}, whose single constructor
+\texttt{And.intro} packages a proof of $p$ together with a proof of
+$q$; $p \lor q$ is the inductive type \texttt{Or}, with two
+constructors \texttt{Or.inl} and \texttt{Or.inr} for proving it from
+either side (already used in the worked example below); $\lnot p$ is
+literally notation for $p \to \mathrm{False}$, so a proof of
+$\lnot p$ is a function turning any proof of $p$ into a proof of
+\texttt{False}; $p \to q$ needs no special type at all, since a proof
+of an implication simply \emph{is} a function from proofs of $p$ to
+proofs of $q$; and $p \leftrightarrow q$ is the structure
+\texttt{Iff}, bundling a proof of $p \to q$ with a proof of
+$q \to p$.
+
+At the level of \texttt{Bool}, the same five symbols name ordinary
+total computable functions on the two-element type
+$\{\mathtt{true}, \mathtt{false}\}$: \texttt{\&\&}, \texttt{||},
+\texttt{!}, and Boolean implication all just look up an answer in a
+finite table. Because that table is finite, equality between two
+\texttt{Bool}-valued expressions is always decidable — which is
+exactly why \texttt{decide} can close the countermodel below by
+brute enumeration, with nothing constructive required.
+\begin{lean}
+-- Prop level: a proof is data, not a computed answer.
+example (p q : Prop) (hp : p) (hq : q) : p ∧ q := And.intro hp hq
+
+-- Bool level: a value is computed by table lookup.
+example : (true && false) = false := rfl
+\end{lean}
+The \texttt{decide} tactic is the bridge between the two registers:
+for a \texttt{Prop} that happens to be decidable, it computes the
+\texttt{Bool} answer and uses that computation directly as the
+proof. Every \texttt{decide} call in this book is doing exactly
+that, silently, underneath the enumeration it appears to perform.
+
+\section{A Worked Pair: Disjunction Introduction}
+
+The first genuine result of the book is small on purpose: it should
+be possible to state, prove, and understand the countermodel to its
+converse within a single sitting.
+
+\begin{experiment}{Disjunction introduction}
+For any propositions $p$ and $q$, $p \to p \lor q$.
+\begin{lean}
+theorem or_intro_left (p q : Prop) (hp : p) : p ∨ q :=
+  Or.inl hp
+\end{lean}
+The proof is definitional: \texttt{Or.inl} is literally the
+introduction rule for the left disjunct. Nothing about $q$ is used
+or needed.
+\end{experiment}
+
+\begin{countermodel}{The converse of disjunction introduction}
+The converse, $p \lor q \to p$, is not valid: it fails whenever $q$
+holds and $p$ does not.
+\begin{lean}
+example : ¬ (∀ p q : Bool, (p || q) = true → p = true) := by
+  decide
+\end{lean}
+Working at the level of \texttt{Bool} rather than \texttt{Prop}
+makes the countermodel a finite, decidable check: Lean simply
+enumerates the four truth-value combinations and exhibits
+$p = \mathrm{false}, q = \mathrm{true}$ as a witness where the
+premise holds and the conclusion fails.
+\end{countermodel}
+
+\section{De Morgan, Contraposition, Distributivity}
+
+Contraposition itself — $(p \to q) \to (\lnot q \to \lnot p)$ — is
+left as Exercise~2 below rather than worked here, since attempting
+it after this section's examples is a reasonable checkpoint. What
+follows instead are De Morgan's laws and distributivity, plus one
+plausible-looking strengthening of distributivity that is not valid.
+
+\begin{experiment}{De Morgan for $\lor$, both directions}
+Unlike some non-classical distinctions the book will return to in
+Chapter~\ref{ch:classical-constructive}, this particular law needs
+no classical principle in either direction.
+\begin{lean}
+theorem demorgan_or (p q : Prop) : ¬(p ∨ q) ↔ (¬p ∧ ¬q) :=
+  Iff.intro
+    (fun h => And.intro
+      (fun hp => h (Or.inl hp)) (fun hq => h (Or.inr hq)))
+    (fun h => fun hpq => hpq.elim h.1 h.2)
+\end{lean}
+Both halves of the \texttt{Iff} are ordinary functions built from
+the constructors already in hand — written here with
+\texttt{Iff.intro}/\texttt{And.intro} spelled out rather than the
+usual $\langle \cdot, \cdot \rangle$ shorthand, since nesting that
+shorthand two levels deep does not render reliably in this book's
+code-listing setup: the forward direction turns a disproof of the
+whole disjunction into two separate disproofs by composing with
+\texttt{Or.inl}/\texttt{Or.inr}; the backward direction uses
+\texttt{Or.elim} (written here via dot notation, \texttt{hpq.elim})
+to case on which disjunct held.
+\end{experiment}
+
+\begin{experiment}{De Morgan for $\land$, one direction}
+The direction from a disjunction of negations to a negated
+conjunction needs nothing beyond what is already available.
+\begin{lean}
+theorem demorgan_and_one_way (p q : Prop) (h : ¬p ∨ ¬q) :
+    ¬(p ∧ q) :=
+  fun hpq => h.elim (fun hnp => hnp hpq.1) (fun hnq => hnq hpq.2)
+\end{lean}
+The converse — from $\lnot(p \land q)$ to $\lnot p \lor \lnot q$ —
+is also true, but not by a proof this direct: it needs a classical
+principle unavailable at this point in the book, and is revisited
+once Chapter~\ref{ch:classical-constructive} has introduced one.
+\end{experiment}
+
+\begin{experiment}{Distributivity of $\land$ over $\lor$}
+\begin{lean}
+theorem and_distrib_or (p q r : Prop) :
+    p ∧ (q ∨ r) ↔ (p ∧ q) ∨ (p ∧ r) :=
+  Iff.intro
+    (fun h => h.2.elim
+      (fun hq => Or.inl (And.intro h.1 hq))
+      (fun hr => Or.inr (And.intro h.1 hr)))
+    (fun h => h.elim
+      (fun hpq => And.intro hpq.1 (Or.inl hpq.2))
+      (fun hpr => And.intro hpr.1 (Or.inr hpr.2)))
+\end{lean}
+\end{experiment}
+
+\begin{countermodel}{Distributivity does not extend to full separation}
+It is tempting to guess that $p \land (q \lor r)$ forces both
+$p \land q$ \emph{and} $p \land r$ separately, not merely one or the
+other. It does not.
+\begin{lean}
+example : ¬ (∀ p q r : Bool,
+    (p && (q || r)) = true → ((p && q) && (p && r)) = true) := by
+  decide
+\end{lean}
+Taking $p = \mathtt{true}$, $q = \mathtt{true}$, $r = \mathtt{false}$
+satisfies the premise ($p$ holds and at least one of $q, r$ does) but
+fails the conclusion ($p \land r$ is false), exactly the witness
+\texttt{decide} finds by exhaustive search over the eight cases.
+\end{countermodel}
+
+\section{Application: Digital Logic Circuits}
+
+Propositional logic is not only a tool for evaluating arguments; it
+is, quite literally, the specification language for digital
+hardware. An AND gate, an OR gate, and a NOT gate compute $\land$,
+$\lor$, and $\lnot$ on electrical signals instead of truth values,
+and a circuit built from them computes whatever Boolean expression
+its wiring diagram represents. This gives the truth tables and
+\texttt{decide} calls from earlier in the chapter a second life: two
+circuits that look completely different can be shown to compute the
+exact same function by checking that their Boolean expressions agree
+on every input — which is exactly what \texttt{decide} already does.
+
+\begin{experiment}{Reading a circuit off a truth table}
+Given a truth table, a Boolean expression that matches it can always
+be built directly: for each row where the output is true, form the
+conjunction of each input (negated if that input is false in that
+row), then join all such conjunctions with $\lor$. For the table
+\[
+\begin{array}{ccc|c}
+P & Q & R & S \\ \hline
+1 & 1 & 1 & 1 \\
+1 & 1 & 0 & 0 \\
+1 & 0 & 1 & 1 \\
+1 & 0 & 0 & 1 \\
+0 & 1 & 1 & 0 \\
+0 & 1 & 0 & 0 \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 0
+\end{array}
+\]
+the three true rows give
+$S = (P \land Q \land R) \lor (P \land \lnot Q \land R) \lor (P \land \lnot Q \land \lnot R)$.
+Rather than trust that construction by eye, state the table directly
+as one function and the built expression as another, then let
+\texttt{decide} confirm they agree everywhere:
+\begin{lean}
+def sFromTable (p q r : Bool) : Bool :=
+  match p, q, r with
+  | true,  true,  true  => true
+  | true,  true,  false => false
+  | true,  false, true  => true
+  | true,  false, false => true
+  | false, true,  true  => false
+  | false, true,  false => false
+  | false, false, true  => false
+  | false, false, false => false
+
+def sFromDNF (p q r : Bool) : Bool :=
+  (p && q && r) || (p && !q && r) || (p && !q && !r)
+
+example : ∀ p q r : Bool, sFromTable p q r = sFromDNF p q r := by
+  decide
+\end{lean}
+\end{experiment}
+
+\begin{experiment}{Two circuits, one function}
+Circuits with visibly different wiring can compute identical
+functions — the point of a later stage in circuit design is finding
+the simpler one. A circuit built from an OR of two ANDs need be no
+more powerful than a single wire:
+\begin{lean}
+def circuitA (p q : Bool) : Bool := (p && q) || (p && !q)
+def circuitB (p q : Bool) : Bool := p
+
+example : ∀ p q : Bool, circuitA p q = circuitB p q := by decide
+\end{lean}
+\texttt{circuitA} and \texttt{circuitB} disagree on how many gates
+they use and agree on every output — the same distinction between
+syntactic form and semantic content that separates a Lean proof
+term from the proposition it proves.
+\end{experiment}
+
+\section{Exercises}
+
+\begin{exercise}
+Prove $q \to p \lor q$ (disjunction introduction, right).
+\end{exercise}
+
+\begin{exercise}
+State and prove, or refute by countermodel, the claim
+$(p \to q) \to (\lnot q \to \lnot p)$.
+\end{exercise}
+
+\begin{exercise}
+Using \texttt{decide} on \texttt{Bool}, determine whether
+$(p \land q) \lor r$ and $(p \lor r) \land (q \lor r)$ always agree.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/kitbash/cognitive-dynamics/proof-and-countermodel/chapters/ch02-natural-deduction.tex
+\chapter{Natural Deduction as Tactics}
+\label{ch:natural-deduction}
+
+This chapter reads Lean's core tactics directly as introduction and
+elimination rules, rather than as arbitrary programming instructions
+to be memorized separately from the logic they express. By the end
+of the chapter, the tactic script and the natural-deduction proof
+should be visibly the same object viewed two ways.
+
+\section{Introduction Rules: \texttt{intro} and \texttt{constructor}}
+
+Two tactics do almost all of the introduction work needed so far.
+\texttt{intro} discharges a goal whose type is an implication or a
+universal statement by naming its hypothesis or its bound variable
+and leaving the rest of the goal to be proved with that name in
+scope — this is $\to$-introduction and $\forall$-introduction,
+respectively, and it is the tactic-mode counterpart of the
+\texttt{fun h => \ldots} term-mode proofs used throughout
+Chapter~\ref{ch:propositions}. \texttt{constructor} discharges a
+goal by applying the head constructor of whatever inductive type the
+goal's type is built from, splitting into one new goal per
+constructor argument — for $p \land q$ that means two new goals, $p$
+and $q$ (\texttt{And}-introduction), and for $\exists x, P\,x$ it
+means supplying a witness and then a proof that the witness works
+($\exists$-introduction).
+
+\begin{experiment}{Building a conjunction with \texttt{constructor}}
+\begin{lean}
+theorem and_intro_tactic (p q : Prop) (hp : p) (hq : q) : p ∧ q := by
+  constructor
+  · exact hp
+  · exact hq
+\end{lean}
+The natural-deduction rule this tactic script enacts step by step is
+\[
+\dfrac{\Gamma \vdash p \qquad \Gamma \vdash q}{\Gamma \vdash p \land q}
+\ (\land\text{-intro}),
+\]
+and the correspondence is exact: \texttt{constructor} applies the
+rule, and the two \texttt{exact} calls discharge the rule's two
+premises — the same two goals the \texttt{·} bullets separate above.
+\end{experiment}
+
+\section{Elimination Rules: \texttt{apply}, \texttt{exact}, \texttt{cases}}
+
+\texttt{exact} closes a goal outright by supplying a term whose type
+matches it precisely — the tactic-mode spelling of simply writing
+the term, as every proof in Chapter~\ref{ch:propositions} did.
+\texttt{apply} is more interesting: given a hypothesis
+$h : p \to q$ and a goal $q$, \texttt{apply h} replaces the goal $q$
+with the new goal $p$, since producing a proof of $p$ is now
+sufficient (compose it with $h$) to produce the original proof of
+$q$. This is $\to$-elimination — modus ponens — read backwards, from
+conclusion to premise, which is exactly how a tactic proof is built:
+goals shrink toward hypotheses rather than hypotheses growing toward
+a conclusion. \texttt{cases} discharges a goal \emph{about} a
+hypothesis built from a multi-constructor type by splitting into one
+new goal per constructor, each carrying the data that constructor
+supplies — for $h : p \lor q$ this yields two goals, one assuming
+$p$ and one assuming $q$ ($\lor$-elimination); for $h : \exists x, P\,x$
+it yields one goal with a fresh witness variable and a proof that
+the witness satisfies $P$ ($\exists$-elimination, taken up properly
+once quantifiers themselves are, in Chapter~\ref{ch:quantifiers}).
+
+\begin{experiment}{Modus ponens as \texttt{apply}}
+\begin{lean}
+theorem chain (p q r : Prop)
+    (hpq : p → q) (hqr : q → r) (hp : p) : r := by
+  apply hqr
+  apply hpq
+  exact hp
+\end{lean}
+Read the goal state as it shrinks: the initial goal is $r$;
+\texttt{apply hqr} uses $\Gamma \vdash q \to r$ to reduce it to $q$;
+\texttt{apply hpq} uses $\Gamma \vdash p \to q$ to reduce that to
+$p$; \texttt{exact hp} closes it. Each \texttt{apply} is one instance
+of
+\[
+\dfrac{\Gamma \vdash p \to q \qquad \Gamma \vdash p}{\Gamma \vdash q}
+\ (\to\text{-elim})
+\]
+read from the conclusion side.
+\end{experiment}
+
+\begin{experiment}{Disjunction elimination via \texttt{cases}}
+\begin{lean}
+theorem or_idem (p : Prop) (h : p ∨ p) : p := by
+  cases h with
+  | inl hp => exact hp
+  | inr hp => exact hp
+\end{lean}
+The rule being enacted is
+\[
+\dfrac{\Gamma \vdash p \lor q \qquad \Gamma, p \vdash r
+  \qquad \Gamma, q \vdash r}{\Gamma \vdash r}
+\ (\lor\text{-elim}),
+\]
+here with $q$ and $r$ both instantiated to $p$ itself: whichever
+disjunct \texttt{cases} produces, the same proof \texttt{hp} closes
+the goal, which is exactly why $p \lor p$ collapses to $p$.
+\end{experiment}
+
+\section{Exercises}
+
+\begin{exercise}
+Prove $(p \land q) \to (q \land p)$ using \texttt{constructor} and
+\texttt{exact}.
+\end{exercise}
+
+\begin{exercise}
+Prove $(p \lor q) \to (q \lor p)$ using \texttt{cases}.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/kitbash/cognitive-dynamics/proof-and-countermodel/chapters/ch03-classical-constructive.tex
+\chapter{Classical and Constructive Logic}
+\label{ch:classical-constructive}
+
+This chapter makes the constructive/classical boundary a concrete,
+observable formal fact rather than historical or terminological
+background: one direction of double negation typechecks without
+qualification, and the other genuinely requires a classical
+principle to be invoked by name.
+
+\section{Double Negation Introduction}
+
+\begin{experiment}{$p \to \lnot\lnot p$}
+\begin{lean}
+theorem dn_intro (p : Prop) (hp : p) : ¬¬p :=
+  fun hnp => hnp hp
+\end{lean}
+This direction is constructively valid: it requires nothing beyond
+the definition of negation as $p \to \mathrm{False}$.
+\end{experiment}
+
+\section{Double Negation Elimination}
+
+Try to prove $\lnot\lnot p \to p$ with only the tactics from
+Chapter~\ref{ch:natural-deduction} and the attempt stalls
+immediately: \texttt{intro h} leaves a hypothesis
+$h : \lnot\lnot p$, but none of \texttt{exact}, \texttt{apply}, or
+\texttt{cases} can turn a doubly-negated hypothesis into a proof of
+$p$ itself — \texttt{cases} has nothing to split, since $\lnot\lnot p$
+is not built from a multi-constructor type the way $p \lor q$ or
+$\exists x, P\,x$ are. This is not a countermodel — the statement is
+true — but the gap is real: nothing introduced so far closes it.
+
+\begin{experiment}{Double negation elimination, classically}
+\begin{lean}
+theorem dn_elim (p : Prop) (h : ¬¬p) : p :=
+  Classical.byContradiction h
+\end{lean}
+This looks almost too easy, and that is the point: unfolding
+notation, $\lnot\lnot p$ \emph{is} $(\lnot p) \to \mathrm{False}$,
+and \texttt{Classical.byContradiction} has exactly that as its
+hypothesis type. The classical principle is not doing subtle work
+here — it is being invoked directly, by name, at precisely the one
+step Chapter~\ref{ch:natural-deduction}'s toolkit could not take.
+\end{experiment}
+
+\section{Excluded Middle}
+
+\texttt{Classical.em} states $p \lor \lnot p$ for every proposition
+$p$, and given the rest of classical logic it is interchangeable
+with double negation elimination — each is provable from the other.
+One direction was already used implicitly above; the other direction
+is worth deriving explicitly, since it reuses \texttt{cases} from
+Chapter~\ref{ch:natural-deduction} directly.
+
+\begin{experiment}{Double negation elimination from excluded middle}
+\begin{lean}
+theorem dn_elim_from_em (p : Prop) (h : ¬¬p) : p := by
+  cases Classical.em p with
+  | inl hp => exact hp
+  | inr hnp => exact absurd hnp h
+\end{lean}
+\texttt{Classical.em p} supplies $p \lor \lnot p$ directly; the
+first case closes immediately, and the second uses
+\texttt{absurd}\footnote{\texttt{absurd : a → ¬a → b}, valid for any
+target type \texttt{b} — from a proof of \texttt{a} and a proof of
+\texttt{¬a}, anything follows.} to extract a contradiction from
+$\lnot p$ together with $h : \lnot\lnot p$.
+\end{experiment}
+
+Constructive logic does not reject $p \lor \lnot p$ because it is
+false — under classical assumptions it plainly is not — but because
+treating it as a primitive would mean asserting, for
+\emph{every} proposition whatsoever, that one of its two sides is
+decidable in principle, with no general procedure supplied for
+determining which. A constructive proof of $p \lor \lnot p$ has to
+actually produce one side or the other; for a proposition about, say,
+an open mathematical question, no such construction is available. In
+Lean's classical fragment this worry is set aside by fiat, via the
+axiom underlying \texttt{Classical.em} itself.
+
+\section{Exercises}
+
+\begin{exercise}
+Prove Peirce's law, $((p \to q) \to p) \to p$, and identify exactly
+where a classical principle is required.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/kitbash/cognitive-dynamics/proof-and-countermodel/chapters/ch04-quantifiers.tex
+\chapter{Quantifiers}
+\label{ch:quantifiers}
+
+This chapter introduces universal and existential quantification,
+with particular attention to scope and quantifier order — the point
+at which a beginner's intuitions about ``for all'' and ``there
+exists'' most often mislead them.
+
+\section{Scope and Binding}
+
+$\forall$ and $\exists$ are \emph{binders}: in $\forall x, P\,x$, the
+$x$ is not a reference to anything outside the statement — it is a
+placeholder, scoped entirely to the quantifier that introduces it,
+and its particular name is cosmetic. Lean represents bound variables
+internally in a way that makes this precise rather than merely
+stylistic: $\forall x, P\,x$ and $\forall y, P\,y$ are not just
+logically equivalent, they are the \emph{same term}, and renaming a
+bound variable costs nothing.
+
+\begin{experiment}{Renaming a bound variable is free}
+\begin{lean}
+example {alpha : Type} (P : alpha → Prop) :
+    (∀ x, P x) ↔ (∀ y, P y) := Iff.rfl
+\end{lean}
+\texttt{Iff.rfl} is reflexivity — it only typechecks when both sides
+are already, definitionally, the same proposition. No argument is
+needed because there is nothing to argue: swapping the bound
+variable's name did not produce a different statement to relate the
+original to.
+\end{experiment}
+
+A \emph{free} occurrence is the opposite case: a variable that
+refers to some specific, already-fixed object from the surrounding
+context, the way \texttt{z} would in a hypothesis \texttt{hz : P z}.
+Swapping which concrete object is under discussion is not a costless
+renaming — it can change the statement's truth value outright.
+
+\begin{countermodel}{Substituting a free reference is not free}
+\begin{lean}
+def Pex (x : Fin 2) : Bool := x == 0
+
+example : Pex 0 = true := by decide
+example : Pex 1 = false := by decide
+\end{lean}
+\texttt{Pex 0} and \texttt{Pex 1} are not two names for one fact,
+the way $\forall x, P\,x$ and $\forall y, P\,y$ were — they are two
+different facts, one true and one false, because $0$ and $1$ are
+free, concrete arguments rather than a bound placeholder's name.
+\end{countermodel}
+
+\section{Quantifier Order}
+
+\begin{experiment}{$\exists$-$\forall$ implies $\forall$-$\exists$}
+For any two-place predicate $P$ on a type $\alpha$,
+$(\exists x, \forall y, P\,x\,y) \to (\forall y, \exists x, P\,x\,y)$.
+\begin{lean}
+theorem ex_all_to_all_ex {alpha : Type} (P : alpha → alpha → Prop)
+    (h : ∃ x, ∀ y, P x y) : ∀ y, ∃ x, P x y := by
+  obtain ⟨x, hx ⟩ := h
+  intro y
+  exact ⟨x, hx y ⟩
+\end{lean}
+\end{experiment}
+
+\begin{countermodel}{The converse fails}
+Take $\alpha = \mathrm{Fin}\ 2 = \{0,1\}$ and $P\,x\,y := (x = y)$.
+Every $y$ has some $x$ equal to it (namely itself), but no single $x$
+is equal to \emph{both} $0$ and $1$ at once.
+\begin{lean}
+example : ∀ y : Fin 2, ∃ x : Fin 2, x = y := by decide
+
+example : ¬ (∃ x : Fin 2, ∀ y : Fin 2, x = y) := by decide
+\end{lean}
+Both facts are decidable finite checks over a two-element type — no
+classical reasoning is needed to see the asymmetry.
+\end{countermodel}
+
+\section{Euler Diagrams: A Visual Companion to Formal Proof}
+\label{sec:euler-diagrams}
+
+Before this chapter's quantified statements get any more abstract,
+it is worth pausing on a much older and entirely visual method for
+the same job: representing a categorical statement as a disk, and a
+particular object as a dot, then reading validity directly off the
+resulting picture. The method predates modern quantifier notation by
+centuries, but it checks the same thing a Lean proof checks — that
+the conclusion is forced by the premises in \emph{every} way the
+diagrams could be filled in — and it is a useful sanity check to run
+by eye before (or instead of) running it through a tactic script.
+
+\subsection{A Valid Syllogism}
+
+Consider the argument: all human beings are mortal; Zeus is not
+mortal; therefore Zeus is not a human being. The major premise says
+the ``human beings'' disk sits entirely inside the ``mortals'' disk;
+the minor premise places a dot for Zeus outside the ``mortals'' disk
+entirely.
+
+\begin{center}
+\begin{tabular}{cc}
+\begin{tikzpicture}[baseline]
+  \draw (0,0) circle (1.6cm) node[above=1.4cm] {mortals};
+  \draw (0,-0.35) circle (0.95cm) node[above=0.55cm] {human beings};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[baseline]
+  \draw (0,0) circle (1.1cm) node[above=0.9cm] {mortals};
+  \fill (2.1,0) circle (2pt) node[right] {Zeus};
+\end{tikzpicture}
+\end{tabular}
+\end{center}
+
+There is only one way to overlay these two pictures consistently:
+Zeus's dot must fall outside the human-beings disk too, since that
+disk is entirely contained inside the mortals disk he is already
+outside of. The conclusion is forced — no admissible way of drawing
+the diagrams makes the premises true and the conclusion false.
+
+\begin{experiment}{The syllogism formalized}
+\begin{lean}
+theorem zeus_syllogism {alpha : Type} (mortal human : alpha → Prop)
+    (zeus : alpha)
+    (major : ∀ x, human x → mortal x)
+    (minor : ¬ mortal zeus) :
+    ¬ human zeus := by
+  intro hz
+  exact minor (major zeus hz)
+\end{lean}
+The Lean proof is exactly the diagram's reasoning stated
+symbolically: \texttt{major zeus hz} produces a proof that Zeus is
+mortal from the assumption that he is human, which \texttt{minor}
+directly contradicts.
+\end{experiment}
+
+\subsection{An Invalid Syllogism, and the Converse Error}
+
+Now change the minor premise: all human beings are mortal; Felix is
+mortal; therefore Felix is a human being. The major premise diagram
+is unchanged, but the minor premise only says Felix's dot lies
+\emph{somewhere} inside the mortals disk — nothing pins it down
+relative to the human-beings disk nested inside.
+
+\begin{center}
+\begin{tabular}{cc}
+\begin{tikzpicture}[baseline]
+  \draw (0,0) circle (1.6cm) node[above=1.4cm] {mortals};
+  \draw (0,-0.35) circle (0.95cm) node[above=0.55cm] {human beings};
+  \fill (0,-0.35) circle (2pt) node[below] {Felix};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[baseline]
+  \draw (0,0) circle (1.6cm) node[above=1.4cm] {mortals};
+  \draw (0.75,0.1) circle (0.95cm) node[above=0.9cm] {human beings};
+  \fill (-0.7,0.5) circle (2pt) node[above] {Felix};
+\end{tikzpicture}
+\end{tabular}
+\end{center}
+
+Both pictures satisfy both premises, and they disagree about the
+conclusion: in the first, Felix is a human being; in the second, he
+is a mortal non-human — a cat, say. Because the premises do not force
+a unique picture, the argument is invalid.
+
+\begin{fallacy}{Converse error}
+This argument would be valid if the major premise were replaced by
+its converse (``all mortals are human beings''), but a universal
+conditional is not logically equivalent to its converse, so no such
+replacement is available.
+\[
+\begin{array}{ll}
+\textbf{Formal} & \textbf{Informal} \\[2pt]
+\forall x,\ P(x) \to Q(x). & \text{If $x$ makes $P(x)$ true, then $x$ makes $Q(x)$ true.} \\
+Q(a),\text{ for a particular } a. & a \text{ makes } Q(x) \text{ true.} \\
+\therefore P(a). \quad \leftarrow \text{invalid} & \therefore a \text{ makes } P(x) \text{ true.} \quad \leftarrow \text{invalid}
+\end{array}
+\]
+\end{fallacy}
+
+\begin{fallacy}{Inverse error}
+A closely related pattern: this would be valid if a conditional were
+logically equivalent to its \emph{inverse}, but it is not.
+\[
+\begin{array}{ll}
+\textbf{Formal} & \textbf{Informal} \\[2pt]
+\forall x,\ P(x) \to Q(x). & \text{If $x$ makes $P(x)$ true, then $x$ makes $Q(x)$ true.} \\
+\lnot P(a),\text{ for a particular } a. & a \text{ does not make } P(x) \text{ true.} \\
+\therefore \lnot Q(a). \quad \leftarrow \text{invalid} & \therefore a \text{ does not make } Q(x) \text{ true.} \quad \leftarrow \text{invalid}
+\end{array}
+\]
+\end{fallacy}
+
+\subsection{An Argument with ``No''}
+
+A universal \emph{negative} statement — ``no polynomial functions
+have horizontal asymptotes'' — is pictured as two disks that do not
+overlap at all, rather than one nested inside the other.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw (0,0) circle (1.2cm) node[above=1cm] {polynomial functions};
+  \draw (3.1,0) circle (1.4cm) node[above=1.2cm] {functions with horizontal asymptotes};
+  \fill (3.1,-0.3) circle (2pt) node[below] {this function};
+\end{tikzpicture}
+\end{center}
+
+The argument ``no polynomial functions have horizontal asymptotes;
+this function has a horizontal asymptote; therefore this function is
+not a polynomial function'' is valid: the dot's disk and the
+polynomial-functions disk share no space at all, so the dot cannot
+lie in both.
+
+\begin{experiment}{Universal modus tollens}
+Transforming ``no $P$ are $Q$'' into ``$\forall x$, if $P(x)$ then
+$\lnot Q(x)$'' turns this into an instance of a pattern already
+familiar from Chapter~2.
+\begin{lean}
+theorem no_p_are_q {alpha : Type} (P Q : alpha → Prop) (a : alpha)
+    (major : ∀ x, P x → ¬ Q x)
+    (minor : Q a) :
+    ¬ P a := by
+  intro ha
+  exact (major a ha) minor
+\end{lean}
+\end{experiment}
+
+\begin{sidebar}{Disks and ontologies}
+The disk-in-disk picture used throughout this section — a category
+represented as a region, membership represented as containment,
+individuals represented as dots — is not unique to syllogistic logic.
+Ontology frameworks such as BFO (Basic Formal Ontology) and the OBO
+Foundry organize is-a hierarchies the same way: a subsuming category
+contains its subcategories, and reasoning about class membership
+reduces to the same containment question these Euler diagrams are
+built to answer. The notation differs, but the underlying structure
+— subsumption as containment — is the same object viewed twice.
+\end{sidebar}
+
+\section{Exercises}
+
+\begin{exercise}
+State and prove De Morgan's laws for quantifiers:
+$\lnot \forall x, P\,x \leftrightarrow \exists x, \lnot P\,x$
+(classically) and identify which direction survives constructively.
+\end{exercise}
+
+\begin{exercise}
+Draw the Euler diagrams for, and construct an explicit countermodel
+to, the inverse-error argument form given above.
+\end{exercise}
+
+
+% END RECOVERED SOURCE
+
+
+\part{Structure}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/kitbash/cognitive-dynamics/proof-and-countermodel/chapters/ch05-relations-orders.tex
+\chapter{Relations and Orders}
+\label{ch:relations-orders}
+
+This chapter covers equivalence relations, partial orders,
+transitivity, monotonicity, and a light introduction to
+well-foundedness. It is also the first chapter that recasts
+definitions already used informally elsewhere — extension and
+constraint on a history of witnessed facts — as instances of
+ordinary relational and order-theoretic structure, rather than
+leaving them as isolated metaphors.
+
+\section{Equivalence Relations}
+
+An equivalence relation bundles three properties: reflexivity
+($x \sim x$ for every $x$), symmetry ($x \sim y \to y \sim x$), and
+transitivity ($x \sim y \to y \sim z \to x \sim z$). All three
+matter independently — the countermodel below exhibits a relation
+with the first two properties and not the third.
+
+\begin{experiment}{Same parity is an equivalence relation}
+\begin{lean}
+def SameParity (x y : Fin 4) : Bool := x.val % 2 == y.val % 2
+
+example : ∀ x : Fin 4, SameParity x x = true := by decide
+example : ∀ x y : Fin 4, SameParity x y = SameParity y x := by decide
+example : ∀ x y z : Fin 4,
+    SameParity x y = true → SameParity y z = true →
+    SameParity x z = true := by decide
+\end{lean}
+All three checks are finite and decidable over \texttt{Fin 4}, so
+each closes by exhaustive search rather than by a hand-written
+argument — reflexivity and symmetry are visibly built into the
+definition of \texttt{SameParity} itself, and transitivity, though
+less obvious by inspection, is confirmed the same mechanical way.
+\end{experiment}
+
+\begin{countermodel}{Reflexive and symmetric does not imply transitive}
+\begin{lean}
+def Close (x y : Fin 3) : Bool :=
+  x == y || (x == 0 && y == 1) || (x == 1 && y == 0) ||
+  (x == 1 && y == 2) || (x == 2 && y == 1)
+
+example : ∀ x : Fin 3, Close x x = true := by decide
+example : ∀ x y : Fin 3, Close x y = Close y x := by decide
+
+example : ¬ (∀ x y z : Fin 3,
+    Close x y = true → Close y z = true → Close x z = true) := by
+  decide
+\end{lean}
+\texttt{Close} relates $0$ to $1$ and $1$ to $2$, but not $0$ to
+$2$ — reflexive and symmetric by construction, and the failure of
+transitivity is exactly the familiar fact that ``close enough''
+relations need not chain: two short hops can add up to one that
+is not short.
+\end{countermodel}
+
+\section{Partial Orders and Monotonicity}
+
+\begin{experiment}{Extension as a partial order}
+A history's set of witnessed facts only grows: extension is
+reflexive and transitive.
+\begin{lean}
+structure History (alpha : Type) where
+  witnessed : Set alpha
+
+def Extends {alpha : Type} (earlier later : History alpha) : Prop :=
+  earlier.witnessed ⊆ later.witnessed
+
+theorem extends_refl {alpha : Type} (h : History alpha) :
+    Extends h h := fun x hx => hx
+
+theorem extends_trans {alpha : Type} {h1 h2 h3 : History alpha}
+    (h12 : Extends h1 h2) (h23 : Extends h2 h3) :
+    Extends h1 h3 := fun x hx => h23 (h12 hx)
+\end{lean}
+Reflexivity and transitivity together make \texttt{Extends} a
+preorder on histories.
+\end{experiment}
+
+For \texttt{History} exactly as defined here
+— a bare wrapper around one \texttt{Set} field — antisymmetry
+actually does hold: two histories extending each other have equal
+witnessed sets by set extensionality, and since \texttt{witnessed}
+is the only field, equal witnessed sets means equal histories. The
+weaker claim of ``preorder'' is stated deliberately anyway, because
+it is the property that survives a natural enrichment this bare
+structure invites — a \texttt{History} carrying additional fields
+(a timestamp, a provenance tag, a source identifier) could have two
+genuinely distinct instances with identical witnessed sets, which
+would extend each other in both directions without being equal.
+Stating only what is guaranteed to keep holding is worth the
+weaker-sounding claim.
+
+\begin{experiment}{Constraint narrows admissibility, never expands it}
+\begin{lean}
+def Constrain {alpha : Type} (admissible constraint : Set alpha) :
+    Set alpha := admissible ∩ constraint
+
+theorem constrain_subset {alpha : Type}
+    (admissible constraint : Set alpha) :
+    Constrain admissible constraint ⊆ admissible := fun x hx => hx.1
+\end{lean}
+This is almost too simple to look like a theorem, and that is
+exactly the point made concrete: ``a constraint can only narrow what
+is admissible, never expand it'' is not asserted anywhere in this
+framework as a slogan — it is this one line, checked the same way
+every other claim in this book has been.
+\end{experiment}
+
+\section{Well-Foundedness}
+
+A relation $\prec$ is \emph{well-founded} if there is no infinite
+descending chain $\cdots \prec x_2 \prec x_1 \prec x_0$ — every
+descent, however it is chosen, must eventually stop. This is the
+fact underneath two things already taken for granted in this book:
+structural recursion, and the assumption that a constraint process
+cannot run forever.
+
+Lean accepts a recursive definition without an explicit termination
+proof exactly when each recursive call is made on an argument
+strictly smaller under a well-founded relation, ordinarily
+\texttt{Nat}'s $<$ or a type's own notion of being a smaller
+subterm.
+\begin{lean}
+def countdown : Nat → Nat
+  | 0 => 0
+  | n + 1 => countdown n
+\end{lean}
+The recursive call \texttt{countdown n} is made on \texttt{n}, which
+is structurally smaller than \texttt{n + 1} — the termination
+checker verifies precisely this, silently, and the well-foundedness
+of $<$ on \texttt{Nat} is exactly what rules out an infinite chain
+of ever-smaller natural numbers that could make the check fail.
+
+The same fact underwrites constraint termination directly: if a
+process constrains its admissible set at every step and some
+$\texttt{Nat}$-valued measure (the size of a finite admissible set,
+say) strictly decreases at each constraining step, the process
+cannot continue indefinitely — an infinite run would be exactly the
+infinite descending chain well-foundedness rules out. Nothing about
+constraint or admissibility needs to be assumed further; termination
+follows from the well-foundedness already built into $<$ on the
+natural numbers.
+
+\section{Exercises}
+
+\begin{exercise}
+Prove that intersecting an admissible set with a constraint set never
+enlarges it: $\mathrm{Constrain}(A, C) \subseteq A$.
+\end{exercise}
+
+\begin{exercise}
+Prove that constraining twice by the same set changes nothing further:
+$\mathrm{Constrain}(\mathrm{Constrain}(A, C), C) = \mathrm{Constrain}(A, C)$.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/kitbash/cognitive-dynamics/proof-and-countermodel/chapters/ch06-set-theory.tex
+\chapter{Elementary Set Theory as Applied Logic}
+\label{ch:set-theory}
+
+This closing chapter treats membership, subset relations,
+comprehension over typed domains, unions, intersections, and
+complements as applied instances of the logic already developed,
+rather than as a separate subject. Russell's paradox is used to draw
+a sharp distinction between an inconsistent specification and a
+merely unproved proposition.
+
+\section{Membership and Comprehension}
+
+In Lean, \texttt{Set alpha} is not a new kind of object requiring
+new logic — it is literally \texttt{alpha → Prop}, a predicate on
+\texttt{alpha} wearing set-theoretic notation. Comprehension,
+\texttt{\{x | p x\}}, builds a set directly from a predicate
+\texttt{p}, and membership, $x \in s$, unfolds to nothing more
+than applying that predicate: \texttt{s x}. Every subset proof is
+therefore already a proof about an implication, provable with
+exactly the tactics Chapter~\ref{ch:natural-deduction} introduced.
+
+\begin{experiment}{A subset proof via \texttt{intro}/\texttt{exact}}
+\begin{lean}
+example : {x : Nat | x < 3} ⊆ {x : Nat | x < 5} := by
+  intro x hx
+  simp only [Set.mem_setOf_eq] at hx ⊢
+  omega
+\end{lean}
+Unfolding $\subseteq$ at the definitional level, the goal is exactly
+an implication — $x < 3 \to x < 5$ — and \texttt{intro x hx}
+discharges it the same way \texttt{intro} discharged any other
+implication in Chapter~\ref{ch:natural-deduction}. The set-theoretic
+vocabulary changed; the proof method did not.
+\end{experiment}
+
+\section{Unions, Intersections, Complements}
+
+De Morgan's laws hold for sets in exactly the shape they held for
+propositions in Chapter~\ref{ch:propositions}, because membership in
+a union, an intersection, or a complement is defined to unfold to
+$\lor$, $\land$, and $\lnot$ respectively — proving the set version
+is proving the propositional version, one membership check away.
+
+\begin{experiment}{De Morgan for sets, alongside De Morgan for propositions}
+\begin{lean}
+example {alpha : Type} (A B : Set alpha) :
+    (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ := by
+  ext x
+  simp only [Set.mem_compl_iff, Set.mem_union, Set.mem_inter_iff]
+  exact Iff.intro
+    (fun h => And.intro (fun hA => h (Or.inl hA)) (fun hB => h (Or.inr hB)))
+    (fun h => fun hab => hab.elim h.1 h.2)
+\end{lean}
+Set this beside \texttt{demorgan\_or} from
+Chapter~\ref{ch:propositions}: after \texttt{ext x} reduces the
+set equation to a statement about the single element \texttt{x}, and
+the three \texttt{simp} lemmas unfold membership, the two proof terms
+are the identical shape — \texttt{And.intro} built from two
+functions composing with \texttt{Or.inl}/\texttt{Or.inr}, and
+\texttt{.elim} case-splitting an \texttt{Or} in the other direction.
+Nothing new was proved; the same fact was proved again in
+different notation, and the proof noticed.
+\end{experiment}
+
+\section{Russell's Paradox: An Inconsistency, Not an Open Question}
+
+\begin{experiment}{Why unrestricted comprehension fails}
+\begin{lean}
+-- This does NOT typecheck — Lean rejects it before there is any
+-- proposition left to ask "true or false" about:
+def russellSet {alpha : Type} : Set alpha := {s | s ∉ s}
+-- Elaboration fails: `s ∉ s` needs `s : alpha` (to be a candidate
+-- element of the set being built) and also `s : Set alpha` (to be
+-- one of the sets `s` itself ranges over) at once — that is, it
+-- needs `alpha = Set alpha`. No fixed Lean `Type` can equal the
+-- type of its own subsets; the universe hierarchy is stratified
+-- precisely to rule this out.
+\end{lean}
+Naive set theory's version of this — ``let $R$ be the set of all
+sets that do not contain themselves; is $R \in R$?'' — treats the
+attempted definition as though it succeeds, and only then discovers
+a contradiction from asking whether $R \in R$. Lean's type theory
+never reaches that question: the definition of \texttt{russellSet}
+fails to elaborate at all, because $s \notin s$ is not
+well-typed for an arbitrary \texttt{s : alpha} in the first place.
+The paradox is blocked structurally, one layer before it could ever
+become a true-or-false question.
+\end{experiment}
+
+\section{Closing the Introductory Sequence}
+
+This is the last chapter of the introductory sequence.
+\textit{Inference Under Constraint} continues from here into
+non-classical logic, modality, and a broader admissibility-theoretic
+program; nothing in this book depends on that continuation, and a
+reader who stops here has a complete, self-contained introduction to
+logic through Lean.
+
+\section{Exercises}
+
+\begin{exercise}
+Prove $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ for sets over a
+common type.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+\backmatter
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/kitbash/cognitive-dynamics/proof-and-countermodel/backmatter.tex
+\appendix
+\chapter{Lean Setup and Conventions}
+\label{app:lean-setup}
+
+\section{Minimal Project Setup}
+
+Every listing in this book is ordinary Lean~4, checked against
+\texttt{mathlib} for the handful of lemmas the later chapters borrow
+(\texttt{omega}, \texttt{Set.mem\_setOf\_eq}). A reader following
+along needs no more than the following two files in a fresh
+directory managed by \texttt{lake}, Lean's build tool.
+
+\texttt{lean-toolchain} pins the compiler version so that a project
+built today keeps working:
+\begin{lean}
+leanprover/lean4:v4.11.0
+\end{lean}
+
+\texttt{lakefile.toml} declares the project and its one dependency:
+\begin{lean}
+name = "proof_and_countermodel"
+defaultTargets = ["ProofAndCountermodel"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "ProofAndCountermodel"
+\end{lean}
+Running \texttt{lake update} once, followed by \texttt{lake build},
+fetches \texttt{mathlib} and compiles it; this is the slow step, and
+only needs to happen once per toolchain version. Every
+\texttt{example}/\texttt{theorem} block quoted in this book can then
+be pasted into a single \texttt{.lean} file under
+\texttt{ProofAndCountermodel/} and checked with
+\texttt{lake env lean ThatFile.lean}, or browsed interactively with
+any Lean-aware editor (VS Code with the \texttt{lean4} extension is
+the reference setup used while writing this book).
+
+\section{\texttt{Prop} versus \texttt{Bool}}
+
+Chapter~1 introduces two different Lean citizens that both claim to
+speak for the five familiar connectives, and the distinction is worth
+restating plainly here since every later chapter leans on it without
+re-explaining it.
+
+A term of type \texttt{Prop} is a \emph{proposition}: a statement
+that may or may not be true, whose type is inhabited exactly when it
+is provable. A proof of $p \land q$ is not a fact looked up
+somewhere — it is a concrete piece of data, an \texttt{And.intro}
+structure holding a proof of $p$ and a proof of $q$ side by side.
+Two different proofs of the same proposition need not be equal as
+terms; Lean does not ask them to be, since \texttt{Prop} is
+proof-irrelevant only up to definitional equality, and the book never
+needs anything stronger than that.
+
+A term of type \texttt{Bool}, by contrast, is a \emph{computed
+value}: exactly \texttt{true} or exactly \texttt{false}, produced by
+running a decidable total function. \texttt{decide} is the tactic
+that crosses from one register to the other: given a decidable
+\texttt{Prop}, it evaluates the corresponding \texttt{Bool}
+computation and, if that computation reduces to \texttt{true}, uses
+the reduction itself as the proof. This is why every
+\texttt{by decide} in this book is doing two things at once — settling
+a finite question by brute enumeration, and silently converting that
+enumeration into a \texttt{Prop}-level proof term.
+
+The practical rule of thumb used throughout: reach for \texttt{Bool}
+and \texttt{decide} whenever the domain is finite and the question is
+a concrete instance (a specific \texttt{Fin n}, a specific truth
+table); reach for \texttt{Prop} and an explicit proof term whenever
+the claim is about \emph{all} propositions, all naturals, or any
+other domain too large to enumerate. Chapters~1, 4, and 5 mix both
+registers side by side precisely to make that boundary visible rather
+than leaving it implicit.
+
+\begin{thebibliography}{9}
+
+\bibitem{avigad2021}
+J.~Avigad, L.~de~Moura, S.~Kong, and S.~Ebner,
+\emph{Theorem Proving in Lean 4},
+online textbook, 2021.
+Available online: \url{https://leanprover.github.io/theorem_proving_in_lean4/}.
+
+\bibitem{vandalen2013}
+D.~van Dalen,
+\emph{Logic and Structure}, 5th ed.,
+Universitext, Springer, 2013.
+
+\bibitem{priest2008}
+G.~Priest,
+\emph{An Introduction to Non-Classical Logic: From If to Is}, 2nd ed.,
+Cambridge University Press, 2008.
+
+\end{thebibliography}
+
+% END RECOVERED SOURCE
+
+
+\end{document}

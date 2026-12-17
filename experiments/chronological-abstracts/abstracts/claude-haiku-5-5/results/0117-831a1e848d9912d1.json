@@ -1,0 +1,48 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 117,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "The Categorical Reconstruction of the Relativistic Scalar Vector Plenum: From Entropic Causality to Monoidal Infrastructure",
+  "manuscript_id": "b7361a28ab1a8d7db6c8489311e8deaded33dff5764e91f066281056b775e2f5",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/a66151f54943b01bc880f44c61a61b192af22818054532aa1f88d3e55e345cd3.txt",
+  "source_sha256": "bdb9dcb3e0de26401238bbfd329ccbdc6c9967f54b07b39930ec6323d33127d4",
+  "source_bytes": 8411,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Zz92p2iimHvzN17t1n",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 5071,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1016,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.795,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0117-831a1e848d9912d1.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript proposes a categorical and sheaf-theoretic reconstruction of the Relativistic Scalar Vector Plenum (RSVP), taking the scalar–vector–entropy triad (Φ, v, S) as a base layer over which successive layers are built: UFTC-SF (a sheaf of phase-locked coherence functions on a base category R), SIT (an information-density functor into monoids with a composition law ρ1 ∗ ρ2 = ρ1 + ρ2 − ρ1ρ2/Φ and a claimed adjunction with Shannon-type duality), CoM (a 2-category of agents with a claimed adjunction with a perception functor), TARTAN (a tiling functor with a cochain complex), and Yarncrawler (a monoidal functor Y: R × A → Struct with a descent–ascent adjunction). The layers are presented as a chain of functorial correspondences culminating in a self-repairing semantic infrastructure. The paper also states a semantic cohomology sequence, asserting exactness via adjunction splittings, and sketches applications to categorical quantum mechanics (entropic morphisms as CP maps, Yarncrawler as a quantum group, a Heyting-algebra topos semantics) and to quantum gravity, framing spacetime as an emergent category of entropic repair. The base category R is defined by object conditions, morphism conservation conditions, and a symmetric monoidal structure, with the entropy functor assigning Sr(Ω). Most of these constructions are asserted with brief formulas; the text gives no worked proofs, and the claims of exactness, adjunction, monoidality of the layers, and quantum-theoretic correspondences are stated rather than demonstrated. The reference list is absent and many citations are unresolved placeholders, so the status of claimed results relative to prior literature cannot be determined from the text.",
+  "genre": "Theoretical physics and category-theoretic monograph-style paper (speculative mathematical framework with an informal, expository structure)",
+  "limitations": [
+    "Most constructions are asserted with brief definitions; the text contains no complete proofs, despite the abstract's reference to expanded cohomological proofs.",
+    "Claimed exactness of the semantic cohomology sequence and the adjunctions are stated without verification.",
+    "Citations are unresolved placeholders ([?]) and the reference list is empty, so provenance of results and prior work cannot be checked.",
+    "The field equation and the definitions of R, C, I, A, T, and Y contain notational inconsistencies and undefined symbols (e.g., ∇2 S as 'lamphrodyne operator', unspecified Mon, Vect, Struct targets, and a Hopf algebra claim without structure specified).",
+    "Applications to quantum mechanics, topos semantics, and quantum gravity are asserted at a high level without developed derivations or testable predictions.",
+    "The manuscript appears to be a condensed overview rather than a complete treatment, with sections of uneven length and no discussion of limitations or empirical grounding."
+  ],
+  "source_assessment": "substantive"
+}

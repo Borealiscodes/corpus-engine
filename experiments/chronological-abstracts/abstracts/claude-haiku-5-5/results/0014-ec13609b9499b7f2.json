@@ -1,0 +1,48 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 14,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "The Field Guide to Noiselords and Yarncrawlers Practical Identification, Diagnosis, and Termination",
+  "manuscript_id": "5bf22b34a7f1a2f37f2cbfcd945961a759f5dd81c1fe5570e0b193fa4c27760a",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/cb0ff8ca110a91551f445c03df0763e6f016902f25a1304057e28410c0e2b4d0.tex",
+  "source_sha256": "cb0ff8ca110a91551f445c03df0763e6f016902f25a1304057e28410c0e2b4d0",
+  "source_bytes": 5191,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Yf4pf97ybexVYvi2sr",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 3081,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 769,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 4.537,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0014-ec13609b9499b7f2.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript is a short practical field guide, written in an instructional rather than argumentative mode, for operators, researchers, designers, and observers who interact with complex semantic systems. It explicitly assumes the correctness of Fixed-Point Causality, a framework that is named but not developed or justified within the text. The guide defines three dynamical regimes: the Yarncrawler, a system capable of lawful semantic traversal that preserves structural constraints; the Noiselord, a Yarncrawler that has lost its stopping rule and continues interpreting after meaning has converged; and the Resolved System, a Yarncrawler whose traversal halts when further interpretation produces no change. Recognition criteria are offered for each regime, centred on whether a system produces new semantic states while observable invariants remain unchanged. A termination test is proposed: if applying the admissible transformation F to a state yields a state observationally indistinguishable from the original, the system should halt. Proposed interventions are invariance detection, cost assignment, and irreversible refusal, and the notion of worldhood is put forward as an observable consequence of refusal and an empirical indicator of Fixed-Point Causality. These claims are presented as operational criteria and assertions rather than as formal derivations, experimental findings, or demonstrated results; the cross-domain examples (human rumination, institutional expansion, AI hallucination) are illustrative and unsupported by analysis in the text.",
+  "genre": "Practical field guide with conceptual definitions and prescriptive operational criteria; non-argumentative instructional essay in the register of a technical manual.",
+  "limitations": [
+    "Fixed-Point Causality is assumed throughout but never defined, formalised, or justified within the supplied text.",
+    "Key terms such as semantic space, admissible transformation, observational indistinguishability, invariance, and worldhood are used without formal definition.",
+    "The termination test and interventions are stated without derivation, proof, or worked examples.",
+    "No empirical data, implementation, or case study supports the claimed diagnostic signatures or cross-domain applicability.",
+    "The cross-domain claims for humans, institutions, and AI systems are asserted without supporting analysis or citation.",
+    "The manuscript is brief and presents itself as instructional, so the conceptual scope is limited and some claims remain unresolved."
+  ],
+  "source_assessment": "substantive"
+}

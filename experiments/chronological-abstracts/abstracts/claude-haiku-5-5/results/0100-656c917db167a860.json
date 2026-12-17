@@ -1,0 +1,51 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 100,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Extrapolated Riemannian Curvature of Semantic Manifolds",
+  "manuscript_id": "0ee86797a3e348fc5909578ab1d92467a46e4114c8d16be681ca97d747a13f97",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/b92417acc319ac02b6c09e41317cde7436792ca58632aeff3cf5af446e06f5b4.tex",
+  "source_sha256": "b92417acc319ac02b6c09e41317cde7436792ca58632aeff3cf5af446e06f5b4",
+  "source_bytes": 90549,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Zr4L4oGG6YFwwqjTL9",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 42501,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1082,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.614,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0100-656c917db167a860.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay-length manuscript proposes an extrapolated Riemannian curvature framework for semantic manifolds, defined for a smooth connector F:(X,g)→(Y,h) through the distortion tensor D_F = F*h − g and the extrapolated curvature K_F = Ric_{F*h} − Ric_g with scalar κ_F. The author links this construction to the manifold hypothesis, RSVP field notation (scalar capacity Φ, vector flow v, entropy S), functorial and sheaf-theoretic descriptions of connectors, and active-inference accounts of affect. Within the main text, the central claims concerning curvature-induced entropy production, bi-Lipschitz stability, rate–distortion budgets, and negentropic corridors are largely stated as sketches or heuristic propositions. The appendices give more explicit statements: a Jacobian sandwich under bi-Lipschitz assumptions, a differential-entropy identity for pushforward measures, a Bishop–Gromov-based bound, a Bakry–Émery/LSI stability lemma, a graph expansion under small second fundamental form, and a local Lyapunov proposition with a rate–distortion lower bound. Extensions apply the same vocabulary to therapeutic rupture and repair, hyperscanning via Forman–Ricci curvature entropy, humor as frame-shift resolution, complex emotions as recursive inoculation operators, and a developmental separation-anxiety model with a stated but unproven stability proposition. Simulation pseudocode and Python snippets accompany the hyperscanning pipeline. The proof sketches, empirical effect-size and power figures, and simulation outcomes are presented as anticipated or illustrative rather than established results.",
+  "genre": "Speculative theoretical essay with mathematical appendices, combining differential geometry, information theory, category-theoretic and sheaf-theoretic description, and applied extensions to psychology and social neuroscience",
+  "limitations": [
+    "Most central claims are offered as proof sketches, heuristic propositions, or conjectures without complete derivations in the main text.",
+    "Several formal statements contain internal inconsistencies or unjustified steps, including the entropy-production sign conventions and the inconsistent use of the notation F and F^*h.",
+    "Empirical claims such as Cohen's d thresholds, power estimates, neighbor-divergence rates, and simulation transitions near p≈10^-2 are asserted without reported data or analyses.",
+    "The developmental worked example's stability proposition is explicitly labeled a sketch and its Jacobian entries are not fully justified.",
+    "Cited empirical ranges for hyperscanning modalities are described as illustrative and are attributed to an external source not supplied here.",
+    "The bibliography is referenced but not included in the supplied source, and many citations cannot be verified from the manuscript itself.",
+    "Sections are duplicated, including the hyperscanning and affective inference sections and the modality comparison table, and the document contains a truncated worked-example heading.",
+    "The humor and emotion sections use analogies and informal category-theoretic labels whose mathematical content is not developed.",
+    "The manuscript is an unpublished preprint-style essay and its rigour varies considerably between the main text and the appendices."
+  ],
+  "source_assessment": "partial"
+}

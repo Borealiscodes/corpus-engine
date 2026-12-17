@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 90,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Memory as Generative Influence: Unifying Cognition, Cosmology, and Spectroscopy Through Non-Markovian Autoregressive Dynamics",
+  "manuscript_id": "cbc341a9f25d5d538dab42774c27f2783b86c1f28a107d2e2521066ffa433776",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/b90bb3db0bd538b90631d1dc42a64b6ce0b33e075989fb5e564586f64f4dedd4.txt",
+  "source_sha256": "5ebfc840d2112ca54ac22faa8c9bf5efcb0b43ef43b0b75ce6be0df64c9e6d6b",
+  "source_bytes": 16717,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZmwpnZZh2YGWVGJ4Vz",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 8680,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1055,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.112,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0090-29a8bd62a5b93fe9.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript, titled 'Memory as Generative Influence: Unifying Cognition, Cosmology, and Spectroscopy Through Non-Markovian Autoregressive Dynamics,' proposes that memory is best understood as a process of generative influence, in which past states exert graded, history-dependent effects on future configurations, rather than as episodic storage. It draws an analogy across three domains: cognitive science (modal multistore models versus autoregressive cognition, with a transformer-inspired attention formulation and an influence kernel K(Δt) with memory depth τ_mem), cosmology (an RSVP-based account of galaxy formation in which entropic damping, parameterized by a damping rate γ, quenches halo spin and is proposed to explain compact little red dots (LRDs)), and spectroscopy (Saha-equation ionization balance and entropy-driven line formation, including Balmer breaks and V-shaped SEDs). The text presents a set of predictions, including halo-spin decoupling, filament entropy alignment, spectral-entropy correlations, and cognitive influence metrics, along with proposed tests using JWST observations, lensing, and neuroimaging. Cited empirical anchors (H.M., Clive Wearing, EEG and fMRI studies) are used as illustrations. The formal content consists largely of proposed equations, toy Python simulations, and an appendix of phenomenological closures; these are not accompanied by derivations or data analyses, and the cross-domain claims are presented as proposals rather than demonstrated results. The conclusions are programmatic.",
+  "genre": "Interdisciplinary theoretical essay with speculative cosmological and cognitive proposals, containing formal sketches, toy simulations, and predictions",
+  "limitations": [
+    "The manuscript states that it 'demonstrates' unification, but no derivation or empirical test establishes the cross-domain claims; formal content is largely proposed or illustrative.",
+    "Predictions (halo-spin decoupling, filament entropy alignment, spectral-entropy correlations, influence metrics) are untested and are not supported by reported data.",
+    "The RSVP cosmological model, its closure parameters (γ, α, β, η), and the λ_LRD ≈ 0.015 value are asserted without derivation in the supplied text.",
+    "Appendix content (toy simulations, category-theoretic formalism, scaling laws) is sketchy; several Python snippets reference undefined functions (compute_fields, compute_torque, f) and are not runnable as given.",
+    "Several text fragments are garbled or out of order (e.g., a stray attribution line on the first page, mismatched section headings and equations such as the Saha equation rendering and misplaced kernel equations), so the source's structure is partly unreliable.",
+    "Citations are given as bare placeholders, so the manuscript's claimed literature support cannot be verified from the supplied text.",
+    "Mathematical notation is inconsistent across sections (e.g., multiple definitions of the influence kernel and of the memory model equations), and some equations are not clearly stated.",
+    "The manuscript is short and partly repetitive; the full pdf text may not represent a complete or finalized version."
+  ],
+  "source_assessment": "substantive"
+}

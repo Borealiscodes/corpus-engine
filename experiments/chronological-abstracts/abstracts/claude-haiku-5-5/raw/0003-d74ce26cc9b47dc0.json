@@ -1,0 +1,33 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci6YbKXaukh5ChenkLohV",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"abstract\":null,\"genre\":\"Mixed compilation of a 2023 manuscript fragment (titled Heterarchical Active Control through Kinematic Chains, HACK) interleaved with chatbot-generated summaries, explanations, and speculative elaborations, spanning active inference, quantum reference frames, tensor networks, and robotics\",\"limitations\":[\"The supplied text alternates between fragments of a purported paper and AI-generated commentary, summaries, and examples; the authorial content cannot be reliably separated from the generated material.\",\"The HACK framework is never formally defined in the source; the 'Heterarchical Adaptive Control' description appears only in generated text, and the title itself varies between 'Active Control' and 'Adaptive Control'.\",\"Much of the text consists of summaries of other works (Friston-style FEP papers, Resonating Minds, Flexible Intentions, Dynamic Field Theory) rather than original HACK content.\",\"Sections describing the sleep-paralysis hypothesis, Overcooked evaluation, drone and robot-arm examples, and CPG integration are generated speculation without supporting derivations or data from the source.\",\"Mathematical content is largely lost in extraction; equations are fragmentary or absent, so no derivation can be verified.\",\"No coherent central argument or results attributable to a single HACK manuscript can be established from the supplied material.\"],\"source_assessment\":\"compilation\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 44153,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 466,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

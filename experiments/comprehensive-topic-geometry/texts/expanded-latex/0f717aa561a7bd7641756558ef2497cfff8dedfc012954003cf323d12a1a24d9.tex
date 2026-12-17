@@ -1,0 +1,2742 @@
+% File: Volume-III-Extensions/main-vol3.tex
+
+\documentclass[11pt]{book}
+
+% Relative paths assume this file is in Volume-III-Extensions/
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/../shared/macros.tex
+% File: shared/macros.tex
+% Global macros and packages shared across all three volumes.
+
+% ------------------------------------------------------------
+% Encoding, fonts, layout
+% ------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage{microtype}
+
+% ------------------------------------------------------------
+% Math packages
+% ------------------------------------------------------------
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{bm}
+\usepackage{mathrsfs}
+
+% For diagrams (internally; no ASCII diagrams in text)
+\usepackage{tikz-cd}
+
+% ------------------------------------------------------------
+% Theorem environments (delegated to theoremstyles.tex)
+% ------------------------------------------------------------
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/shared/../shared/theoremstyles.tex
+% File: shared/theoremstyles.tex
+% Centralized theorem styles and numbering scheme.
+
+\usepackage{amsthm}
+
+% Chapter-based numbering
+\numberwithin{equation}{chapter}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture_env}[theorem]{Conjecture}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% Environment for explicitly marked open problems
+\newtheorem{openproblem}[theorem]{Open Problem}
+
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Hyperlinks and references
+% ------------------------------------------------------------
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\usepackage[nameinlink,capitalize]{cleveref}
+
+% ------------------------------------------------------------
+% Bibliography (volume-specific files will configure biblatex)
+% ------------------------------------------------------------
+% Each main-*.tex will load biblatex with its own .bib file.
+
+% ------------------------------------------------------------
+% Common macros
+% ------------------------------------------------------------
+
+% Sets and categories
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+
+\newcommand{\Cat}{\mathsf{Cat}}
+\newcommand{\sSet}{\mathsf{sSet}}
+\newcommand{\Top}{\mathsf{Top}}
+
+% RSVP core fields
+\newcommand{\PhiField}{\Phi}
+\newcommand{\vField}{\bm{v}}
+\newcommand{\SField}{S}
+
+% Differential geometry
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\grad}{\nabla}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\Lap}{\Delta}
+\newcommand{\Lie}{\mathcal{L}}
+
+% Moduli stacks and derived notions
+\newcommand{\Plenum}{\mathsf{Plenum}}
+\newcommand{\RPlenum}{\mathbb{R}\mathsf{Plenum}}
+\newcommand{\Map}{\operatorname{Map}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\colim}{\operatorname{colim}}
+\newcommand{\hocolim}{\operatorname{hocolim}}
+
+% Symplectic / BV / AKSZ notation
+\newcommand{\Tstarn}[1]{T^{\ast}[#1]}
+\newcommand{\Tstar}[1]{T^{\ast}#1}
+\newcommand{\SympShifted}[1]{#1\text{--shifted symplectic}}
+\newcommand{\BV}{\mathrm{BV}}
+\newcommand{\AKSZ}{\mathrm{AKSZ}}
+\newcommand{\CM}{\mathrm{CM}} % Classical master equation
+
+% SpherePop
+\newcommand{\SpherePop}{\mathsf{SpherePop}}
+\newcommand{\Collapse}{\kappa}
+
+% Environments for “intuition”, “warning”, etc.
+\newcommand{\Intuition}{\paragraph{Intuition.}}
+\newcommand{\Warning}{\paragraph{Warning.}}
+\newcommand{\HistoricalNote}{\paragraph{Historical note.}}
+
+% ------------------------------------------------------------
+% Volume–wide metadata helpers
+% ------------------------------------------------------------
+\newcommand{\rsvptitle}{Relativistic Scalar--Vector Plenum}
+\newcommand{\rsvpabbr}{RSVP}
+
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Bibliography setup (volume-specific)
+% ------------------------------------------------------------
+\usepackage[backend=biber,style=alphabetic,maxbibnames=10]{biblatex}
+\addbibresource{bibliography-vol3.bib}
+\addbibresource{../shared/unified-bibliography.bib}
+
+
+% ------------------------------------------------------------
+% Title metadata
+% ------------------------------------------------------------
+\title{\rsvptitle:\\
+Extensions, Interpretations, and New Directions}
+\author{Flyxion}
+\date{\today}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+
+\chapter*{Preface}
+
+This volume is the third and final part of a three--volume monograph
+developing the Relativistic Scalar--Vector Plenum (\rsvpabbr{}) framework.
+Whereas Volume~I established the mathematical foundations and Volume~II
+developed the physical consequences and cosmological applications, the
+present volume explores broader extensions and interpretations. These
+include geometric models of computation, semantic field theories,
+spectral geometry, and philosophical implications.
+
+Although the subject matter is more diverse and sometimes speculative,
+we aim to preserve a rigorous mathematical backbone wherever possible.
+This volume is written with a broader audience in mind, including
+computer scientists, philosophers of physics, and researchers interested
+in category theory, semantics, and emergent structures. We therefore
+include introductory discussions, conceptual remarks, and philosophical
+notes alongside the technical developments.
+
+s volume is intentionally more exploratory than its predecessors.
+Nevertheless, we maintain a commitment to mathematical coherence:
+whenever speculative claims are made, we delineate their status and
+interpretive stance. In particular, parts of this volume concern the
+computational and semantic dimensions of \rsvpabbr{}, aspects which are
+not fully formalized but which we believe are necessary steps toward
+a genuinely unified field theory of physical, semantic, and cognitive
+processes.
+
+
+We also take the opportunity in this volume to reflect more openly on
+the philosophical implications of the \rsvpabbr{} framework. Many of
+these implications were implicit in earlier chapters but remained
+unspoken, partly in order to preserve focus on the rigorous
+foundational program. Here, they receive explicit treatment, not as
+definitive conclusions but as directions for further inquiry. We hope
+this volume will encourage researchers from disparate fields to engage
+with \rsvpabbr{} in their own terms, and to contribute novel insights
+from the standpoint of geometry, computation, neuroscience, or
+philosophy.
+
+
+
+\bigskip
+\noindent\textbf{Structure of the Volume.}
+The volume is divided into seven parts. Part~I develops the SpherePop
+calculus as a geometric model of computation. Part~II reformulates
+L-systems as sigma models and explores semantic evolution. Part~III
+applies lamphrodynamic ideas to distributed computation and CRDTs.
+Part~IV develops the spectral and cymatic aspects of entropy-weighted
+geometry. Part~V investigates twistor-theoretic interfaces. Part~VI
+explores creative and philosophical implications. Part~VII concludes
+with open problems and speculative extensions.
+
+
+Finally, this volume includes an expanded glossary, extensive
+cross-references to Volumes~I and~II, and a unified bibliography,
+reflecting our hope that the trilogy can serve both as a research
+program and as a resource for future investigations.
+
+\chapter*{Notation and Conventions}
+
+Notation and conventions follow those established in Volume~I, with
+additions where needed. We will introduce additional conventions in the
+appropriate chapters as necessary.
+
+\mainmatter
+
+% ------------------------------------------------------------
+% Part I: SpherePop Calculus
+% ------------------------------------------------------------
+\part{SpherePop Calculus}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch01-spherepop-homotopy.tex
+% ============================================================
+% CHAPTER 1
+% ============================================================
+
+\chapter{SpherePop as Homotopy Theory}
+\label{chap:spherepop-homotopy}
+
+\section{Motivation and Overview}
+
+The SpherePop calculus was introduced in preliminary form in
+\cite{Flyxion-SpherePop-v1} as a geometric model of computation based
+on two primitive operations: \emph{merge}, which combines geometric
+regions, and \emph{collapse}, which abstracts internal geometric detail.
+In contrast to symbolic models such as lambda calculus, SpherePop
+employs continuous, topologically meaningful configurations, thereby
+providing a native interface between geometry, computation,
+and the lamphrodynamic fields of \rsvpabbr{}.
+
+The guiding principle of this chapter is that configuration spaces in
+SpherePop naturally form $\infty$--groupoids, and that merge operations
+correspond to homotopy colimits in a suitably chosen model category.
+This identification provides both a rigorous categorical foundation
+for SpherePop and a conceptual bridge to the derived geometric
+structures developed in Volume~I.
+
+\section{Configuration Spaces as $\infty$--Groupoids}
+
+Let $\Config$ denote the category of geometric configurations
+(arising, for example, from finite unions of spherical regions in
+$\mathbb{R}^3$ or more general manifolds). Morphisms correspond to
+continuous deformations (isotopies) between configurations. Viewed
+up to homotopy, $\Config$ assembles into an $\infty$--groupoid whose
+objects are configurations and whose $k$--morphisms represent
+$k$--fold homotopies.
+
+\begin{definition}
+A \emph{SpherePop configuration} is a finite collection of embedded
+$n$--dimensional spheres $S^n \hookrightarrow M$, together with
+lamphrodynamic labels $(\PhiField,\vField,\SField)$ pulled back
+from $M$. Two configurations are considered equivalent if they are
+related by a lamphrodynamically admissible isotopy, i.e.\ a smooth
+homotopy preserving lamphrodynamic boundary conditions.
+\end{definition}
+
+\begin{remark}
+The lamphrodynamic fields $(\PhiField,\vField,\SField)$ are not merely
+decorations: they encode physical or semantic information associated
+to each region, and they influence admissible deformations. Thus
+$\Config$ is enriched over the category of lamphrodynamic field
+configurations, linking computational and physical structure.
+\end{remark}
+
+\section{Homotopy Types and Derived Enhancements}
+
+The naive homotopy type of $\Config$ fails to capture the derived
+structure needed for lamphrodynamic evolution. We therefore regard
+$\Config$ as an \emph{underived shadow} of a derived configuration
+stack $\dConfig$, equipped with a $( -1 )$--shifted symplectic
+structure inherited from the lamphrodynamic fields. This allows us
+to interpret merge operations as homotopy colimits in $\dConfig$,
+thereby unifying geometric computation with the derived geometric
+core of \rsvpabbr{}.
+
+\begin{theorem}[informal]
+Configuration spaces in SpherePop admit a derived enhancement
+$\dConfig$ whose mapping spaces are homotopy invariant and which
+carries a $( -1 )$--shifted symplectic structure compatible with
+lamphrodynamic evolution.
+\end{theorem}
+
+A precise construction of $\dConfig$ requires the machinery of derived
+stacks and shifted symplectic geometry developed in Volume~I,
+especially \cref{chap:shifted-symplectic,chap:plenum-stack}. We will
+return to formal details in \cref{sec:merge-homotopy-colim} below.
+
+\section{Merge as Homotopy Colimit}
+
+The central operation of SpherePop is the merge of two configurations
+along a common boundary. Formally, let $X$ and $Y$ be configurations
+with a shared subconfiguration $Z$. The intuitive merge is the
+glued configuration $X \cup_Z Y$. We show that this construction
+corresponds to a homotopy colimit in the derived configuration stack
+$\dConfig$.
+
+\begin{theorem}[Theorem 24.2, to be proved in full later]
+\label{thm:merge-hocolim}
+Let $X \leftarrow Z \rightarrow Y$ be a span of configurations with
+lamphrodynamically admissible embeddings. Then the SpherePop merge
+$X \cup_Z Y$ is canonically equivalent (up to higher homotopy) to the
+homotopy colimit of the span in $\dConfig$.
+\end{theorem}
+
+The proof of \cref{thm:merge-hocolim} will occupy a substantial portion
+of this chapter. The key idea is that lamphrodynamic admissibility
+ensures the compatibility of shifted symplectic forms across glueing
+boundaries, allowing the derived homotopy colimit to inherit the
+appropriate symplectic structure.
+
+\section{Outline of the Chapter}
+
+We proceed as follows:
+\begin{enumerate}
+\item We construct the derived configuration stack $\dConfig$.
+\item We establish lamphrodynamic admissibility criteria.
+\item We define homotopy colimits in $\dConfig$.
+\item We prove \cref{thm:merge-hocolim} in full generality.
+\item We provide worked examples illustrating merge operations.
+\end{enumerate}
+
+\section{Open Questions}
+
+The homotopy--theoretic interpretation of SpherePop raises several
+questions:
+\begin{itemize}
+\item What are the necessary and sufficient conditions for lamphrodynamic
+admissibility?
+\item Does $\dConfig$ admit additional structure beyond $( -1 )$--shifted
+symplectic geometry?
+\item Can we classify computational complexity in terms of derived
+invariants of $\dConfig$?
+\end{itemize}
+These questions point to deep connections between lamphrodynamics,
+homotopy theory, and computation, many of which remain unexplored.
+
+\newpage
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch02-spherepop-truncation.tex
+% ============================================================
+% CHAPTER 2
+% ============================================================
+
+\chapter{Collapse as Derived Truncation}
+\label{chap:collapse-truncation}
+
+\section{Motivation}
+
+The second fundamental operation in the SpherePop calculus is
+\emph{collapse}: an abstraction mechanism which replaces a geometric
+configuration by a simpler configuration in which certain internal
+degrees of freedom have been removed. Intuitively, collapse forgets
+fine--scale detail while preserving large--scale structure and boundary
+information. In the lamphrodynamic setting, collapse corresponds to an
+entropy--preserving coarse--graining of lamphrodynamic fields.
+
+Heuristically, collapse should behave like an $\infty$--categorical
+truncation, removing higher homotopy levels while retaining essential
+boundary invariants. The central conjecture of this chapter asserts
+that collapse \emph{is} such a truncation in the derived configuration
+stack $\dConfig$.
+
+\section{Collapse as a Functor}
+
+Let $\Collapse$ denote the SpherePop collapse operation acting on the
+(enriched) configuration category. Formally, collapse is a functor
+\[
+  \Collapse \colon \dConfig \longrightarrow \dConfig,
+\]
+equipped with a natural transformation $\Collapse \Rightarrow \id$
+generated by the embedding of collapsed configurations into their
+refinements. Intuitively, $\Collapse(X)$ identifies lamphrodynamically
+degenerate internal structure in $X$ and retracts it to a simpler
+configuration which preserves entropic boundary conditions.
+
+\begin{definition}
+A collapse is \emph{entropy--admissible} if it preserves the
+restriction of $\SField$ to $\partial X$, i.e.\ if
+$\SField|_{\partial X}$ pulls back along the collapse map. We require
+entropy--admissible collapse maps throughout.
+\end{definition}
+
+\begin{remark}
+Entropy--admissibility is the minimal requirement for collapse to
+represent a physically meaningful coarse--graining in lamphrodynamic
+evolution. Stronger admissibility conditions may be imposed to preserve
+additional lamphrodynamic invariants.
+\end{remark}
+
+\section{Connection to $\infty$--Categorical Truncation}
+
+Let $\tau_{\leq k}$ denote the $k$--truncation functor on an
+$\infty$--category. The guiding idea is that collapse removes
+higher--order lamphrodynamic fluctuations (as measured by derived
+obstruction theory), corresponding to truncation at some effective
+level $k$.
+
+\begin{conjecture}[Collapse as Derived Truncation]
+\label{conj:collapse-truncation}
+There exists an integer $k \geq 0$, depending on the lamphrodynamic
+regularity of $X$, such that
+\[
+  \Collapse(X) \simeq \tau_{\leq k}(X)
+\]
+in the derived configuration stack $\dConfig$.
+\end{conjecture}
+
+\begin{remark}
+The value of $k$ depends on lamphrodynamic smoothness and boundary
+entropy. In particular, configurations with higher lamphrodynamic
+complexity require deeper truncation levels to preserve admissible
+boundary data.
+\end{remark}
+
+\section{Evidence for the Conjecture}
+
+Evidence for \cref{conj:collapse-truncation} arises from three sources:
+
+\begin{enumerate}
+\item \emph{Derived obstruction theory.} Internal lamphrodynamic modes
+correspond to higher obstruction classes in the tangent complex of
+$\dConfig$. Collapse eliminates modes associated to these obstructions,
+suggesting truncation of higher homotopy groups.
+
+\item \emph{Entropy monotonicity.} Collapse preserves boundary entropy
+while reducing internal entropy, consistent with truncation of
+non--boundary degrees of freedom.
+
+\item \emph{Computational abstraction.} In SpherePop--based computation,
+collapse produces coarser representations which retain semantic boundary
+structure but forget internal detail---again consistent with removing
+higher homotopy levels.
+\end{enumerate}
+
+\section{Partial Results}
+
+Although we cannot prove \cref{conj:collapse-truncation} in full
+generality, we can establish partial results in special cases.
+
+\begin{proposition}
+If $X$ is lamphrodynamically regular and its entropy density $\SField$
+is constant on connected components, then $\Collapse(X)$ is equivalent
+to the $0$--truncation of $X$ in $\dConfig$.
+\end{proposition}
+
+\begin{proof}[Sketch]
+Under these assumptions, internal lamphrodynamic variations vanish, so
+higher obstruction classes in the tangent complex are trivial. Hence
+the derived structure is concentrated in degree $0$, and collapse
+reduces to a $0$--truncation.
+\end{proof}
+
+\section{Boundary Invariants}
+
+A key requirement for collapse is the preservation of lamphrodynamic
+boundary conditions. These provide invariants under collapse, analogous
+to homotopy invariants under truncation.
+
+\begin{definition}
+A \emph{boundary invariant} of $X$ is any invariant of the restricted
+lamphrodynamic field $(\PhiField,\vField,\SField)|_{\partial X}$.
+\end{definition}
+
+\begin{remark}
+Boundary invariants classify equivalence classes of collapsed
+configurations, and hence determine semantic or physical information
+preserved under computational abstraction.
+\end{remark}
+
+\section{Open Problems}
+
+\begin{enumerate}
+\item Determine precise conditions under which $\Collapse$ implements
+exact $k$--truncation.
+\item Classify boundary invariants and their lamphrodynamic dependence.
+\item Establish computational complexity bounds for collapse viewed as
+entropy--admissible truncation.
+\end{enumerate}
+
+These questions link geometric computation to derived category theory
+and lamphrodynamic physics, and will be revisited in
+Part~III of this volume.
+\newpage
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch03-spherepop-computation.tex
+% ============================================================
+% CHAPTER 3
+% ============================================================
+
+\chapter{Computational Expressiveness of SpherePop}
+\label{chap:computational-expressiveness}
+
+\section{Motivation}
+
+The SpherePop calculus was originally introduced as a geometric model
+of computation based on two primitive operations: \emph{merge} and
+\emph{collapse}. Merge implements homotopy colimits (cf.
+\cref{chap:merge-hocolim}), whereas collapse abstracts internal detail
+while preserving boundary invariants (cf. \cref{chap:collapse-truncation}).
+In this chapter we prove that these two operations, together with
+geometrically admissible boundary data, suffice to encode universal
+computation. In particular, SpherePop is Turing complete.
+
+From a conceptual perspective, this establishes SpherePop as a
+fundamental model of geometric computation analogous to the lambda
+calculus for functional computation or Turing machines for classical
+discrete computation. From the lamphrodynamic point of view, it implies
+that computational processes can be realized as lamphrodynamically
+admissible evolutions of geometric states.
+
+
+\section{Encoding of Lambda Calculus}
+
+Let $\Lambda$ denote the usual untyped lambda calculus with application
+$(MN)$ and abstraction $(\lambda x.M)$. We construct a geometric encoding
+\[
+  \Enc \colon \Lambda \longrightarrow \dConfig,
+\]
+mapping lambda terms to derived configuration objects. Application is
+encoded by merge of configurations, and abstraction is encoded by an
+entropy--admissible boundary structure which binds a formal variable.
+
+\begin{definition}
+Given a lambda term $M$, define $\Enc(M)$ to be the configuration
+constructed inductively as follows:
+\begin{enumerate}
+\item If $M$ is a variable $x$, then $\Enc(x)$ is the basic configuration
+representing the boundary label $x$.
+\item If $M = (MN)$, then $\Enc(M)$ is the merge
+$\Enc(M) \merge \Enc(N)$.
+\item If $M = \lambda x.M'$, then $\Enc(M)$ is obtained by collapse of
+$\Enc(M')$ along the admissible boundary corresponding to $x$.
+\end{enumerate}
+\end{definition}
+
+\begin{remark}
+This encoding is reminiscent of categorical semantics of the lambda
+calculus in cartesian closed categories, except that merge plays the
+role of application and collapse plays the role of abstraction. The
+boundary structure supplied by lamphrodynamics serves as a binder.
+\end{remark}
+
+
+\section{Beta Reduction as Geometric Evolution}
+
+The key observation is that beta reduction in the lambda calculus
+corresponds to a geometric sequence of merge and collapse operations.
+Given $(\lambda x.M)N$, the merge operation combines the configurations
+$\Enc(M)$ and $\Enc(N)$. A subsequent entropy--admissible collapse
+substitutes the boundary condition for $x$ with that of $N$.
+
+\begin{proposition}
+Let $M,N$ be lambda terms. Then
+\[
+  \Enc((\lambda x.M)N) \simeq
+  \Collapse(\Enc(M)\merge\Enc(N)),
+\]
+where the collapse substitutes boundary data associated to $x$.
+\end{proposition}
+
+\begin{proof}[Sketch]
+Merge produces a configuration in which the boundary associated to $x$
+is identified with the boundary associated to $N$. Entropy--admissible
+collapse retracts the resulting configuration to one in which $x$ is
+substituted by $N$. Details follow the inductive construction of $\Enc$.
+\end{proof}
+
+\begin{corollary}
+$\Enc$ preserves beta reduction: if $M\to_\beta M'$, then
+$\Enc(M)\rightsquigarrow\Enc(M')$ via merge--collapse evolution.
+\end{corollary}
+
+
+\section{Turing Completeness}
+
+We now prove the main theorem of this chapter.
+
+\begin{theorem}[SpherePop Turing Completeness]
+\label{thm:spherepop-turing}
+The SpherePop calculus is Turing complete. More precisely, the encoding
+$\Enc$ is sound and complete with respect to lambda calculus reduction.
+Hence any partial recursive function can be represented as a
+lamphrodynamically admissible sequence of merge and collapse operations.
+\end{theorem}
+
+\begin{proof}[Sketch of proof]
+Soundness follows from the previous corollary. For completeness, we
+construct a geometric evaluation strategy by induction on the lambda
+term, using merge for application and collapse for abstraction. The
+fundamental step is to show that every lambda term can be realized as a
+finite lamphrodynamic composition of merge and collapse. Since lambda
+calculus is Turing complete, so is SpherePop. Full technical details
+require a careful treatment of boundary invariants and lamphrodynamic
+admissibility, deferred to Appendix~M.
+\end{proof}
+
+
+\section{Complexity Analysis}
+
+Computational complexity in SpherePop depends on the number of merge and
+collapse operations as well as the lamphrodynamic cost of collapse.
+While complexity in lambda calculus is measured by beta reductions,
+complexity in SpherePop is measured by geometric operations.
+
+\begin{definition}
+The \emph{SpherePop complexity} $\Comp(X)$ of an encoded configuration
+$X=\Enc(M)$ is the minimal number of merge and collapse operations
+required to produce a normal form of $X$.
+\end{definition}
+
+\begin{proposition}
+There exists a constant $C>0$ such that for any lambda term $M$,
+\[
+  \Comp(\Enc(M)) \le C \cdot \beta(M),
+\]
+where $\beta(M)$ is the usual beta--reduction complexity of $M$.
+\end{proposition}
+
+\begin{proof}[Idea]
+Each beta reduction corresponds to at most one merge and one collapse.
+The constant $C$ accounts for auxiliary geometric normalizations.
+\end{proof}
+
+\begin{remark}
+This estimate shows that SpherePop does not incur asymptotic complexity
+penalties relative to the lambda calculus, up to constant factors. A
+precise characterization of SpherePop complexity classes remains open.
+\end{remark}
+
+
+\section{Comparison with Other Models}
+
+SpherePop differs from standard models of computation in two essential
+ways: (i) its primitives are geometric rather than symbolic, and (ii)
+computational steps are lamphrodynamically admissible operations. In
+particular, SpherePop computation can occur \emph{in situ} in a physical
+system governed by lamphrodynamic evolution.
+
+\begin{remark}
+Unlike cellular automata or graph rewriting systems, SpherePop is based
+on derived geometry and shifted symplectic structures. This makes it a
+candidate model for computation in physical theories with geometric
+constraints, including RSVP itself.
+\end{remark}
+
+
+\section{Open Problems}
+
+\begin{enumerate}
+\item Determine SpherePop complexity classes and their relationship to
+standard complexity classes (P, NP, etc.).
+\item Develop a geometric type theory for SpherePop analogous to typed
+lambda calculus.
+\item Investigate lamphrodynamic resource constraints for physical
+computation in RSVP.
+\end{enumerate}
+
+\medskip
+\noindent
+This completes Part~I, Chapter~3. The next part develops semantic and
+geometric evolutions in L--systems.
+\newpage
+
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Part II: L-Systems and Semantic Evolution
+% ------------------------------------------------------------
+\part{L-Systems and Semantic Evolution}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch04-lsystems-sigma.tex
+% ============================================================
+% CHAPTER 4
+% ============================================================
+
+\chapter{L-Systems as Sigma Models}
+\label{chap:lsystems-sigmamodels}
+
+\section{Motivation}
+
+Lindenmayer systems (L--systems) provide a generative formalism for
+modeling biological growth and recursive geometric structures. In the
+context of the lamphrodynamic plenum, L--systems become dynamical rules
+for rewriting geometric configurations. The key idea of this chapter is
+that L--systems admit a natural interpretation as \emph{sigma models}:
+their rules are maps into a target space of geometric patterns, and
+their rewriting dynamics evolve as field configurations on a worldsheet.
+
+This viewpoint enables a derived geometrical interpretation of
+L--systems, with rewrite rules realized as points of a derived moduli
+stack $R$, and rewriting steps realized as lamphrodynamic evolutions.
+Quantization via the AKSZ/BV formalism then yields a quantum theory of
+semantic evolution.
+
+\section{L-Systems}
+
+An (untyped) L--system consists of an alphabet $\Sigma$, a set of
+production rules $P\colon \Sigma\to \Sigma^\ast$, and an initial word
+$\omega\in\Sigma^\ast$. The rewriting dynamics generate a sequence
+$\omega, P(\omega), P(P(\omega)),\dots$, whose geometric interpretation
+depends on assigning geometric primitives to symbols in $\Sigma$.
+
+\begin{definition}
+An \emph{entropic L--system} is an L--system whose alphabet $\Sigma$
+is equipped with lamphrodynamic weights and boundary conditions, and for
+which production rules preserve entropy admissibility.
+\end{definition}
+
+\begin{remark}
+Entropic L--systems represent lamphrodynamics constrained by recursive
+semantic structure. They provide a bridge between biological growth,
+computational generation, and lamphrodynamic dynamics.
+\end{remark}
+
+\section{Sigma Model Interpretation}
+
+Let $X$ be a two--dimensional worldsheet representing the space of
+rewriting steps. Let $\mathcal{T}$ denote the derived target stack of
+geometric primitives. Then an L--system can be interpreted as a map
+\[
+  \phi \colon X \longrightarrow \mathcal{T},
+\]
+where the rewriting rule supplies boundary conditions on $\partial X$.
+
+\begin{definition}
+The \emph{L--system sigma model} is the field theory whose fields are
+maps $\phi\colon X\to\mathcal{T}$ determined by the production rules of
+the L--system, and whose action functional encodes lamphrodynamic
+entropy.
+\end{definition}
+
+\section{Derived Moduli of Rules}
+
+Each production rule $a\mapsto w\in\Sigma^\ast$ determines a geometric
+constraint on fields $\phi$ at the relevant boundary components. The
+collection of such rules forms a derived moduli stack
+\[
+  R := \{\text{admissible production rules}\}.
+\]
+
+\begin{lemma}
+$R$ is a derived Artin stack governed by lamphrodynamic boundary
+conditions and derived gluing rules, with tangent complex determined by
+variations of boundary entropy.
+\end{lemma}
+
+\begin{proof}[Sketch]
+Each rule $a\mapsto w$ specifies a derived matching condition between
+boundary components of the configuration. Derived gluing yields an Artin
+stack, and lamphrodynamic admissibility ensures that tangent complexes
+exist with appropriate degeneration.
+\end{proof}
+
+\section{BV Quantization}
+
+To quantize the L--system sigma model, we apply the AKSZ/BV formalism
+(see Volume~I, Chapters~4 and~7). The source is the worldsheet $X$, and
+the target is the derived stack $R$ of production rules.
+
+\begin{definition}
+The \emph{BV--quantized L--system} is the AKSZ sigma model with
+source $X$ and target $R$, whose BV action is constructed from
+lamphrodynamic constraints on $\phi$.
+\end{definition}
+
+\begin{proposition}
+The BV action satisfies the classical master equation
+$\{S,S\}=0$, and defines a BV complex whose cohomology classifies
+lamphrodynamic deformations of admissible rewrite rules.
+\end{proposition}
+
+\begin{proof}[Sketch]
+AKSZ guarantees the master equation whenever the target carries a
+$(-1)$--shifted symplectic structure. The derived stack $R$ inherits
+such a structure from the lamphrodynamic entropy form on $\mathcal{T}$
+by transgression.
+\end{proof}
+
+\section{Worked Example: Algae L-System}
+
+Consider the classical algae L--system with alphabet $\{A,B\}$ and
+production rules
+\[
+  A\mapsto AB,\qquad B\mapsto A.
+\]
+Assign entropy weights $s_A,s_B$ to the symbols and interpret $A,B$ as
+basic geometric primitives subject to lamphrodynamic boundary
+conditions.
+
+\begin{proposition}
+The BV--quantized algae system realizes a lamphrodynamic sigma model
+whose field content corresponds to alternating lamphrodynamic boundary
+entropies $s_A$ and $s_B$, and whose BV action reduces to a sum of
+boundary contributions.
+\end{proposition}
+
+\begin{proof}[Sketch]
+Each production $A\mapsto AB$ attaches boundary conditions corresponding
+to $A$ and $B$ in sequence. Collapse in the BV complex reduces internal
+structure to boundary alternation, yielding the stated action.
+\end{proof}
+
+\section{Further Directions}
+
+\begin{enumerate}
+\item Classification of BV--quantized L--systems by lamphrodynamic
+entropy.
+\item Derived deformation theory of production rules.
+\item Applications to biological growth and semantic evolution.
+\end{enumerate}
+
+\newpage
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch05-semantic-fields.tex
+% ============================================================
+% CHAPTER 5
+% ============================================================
+
+\chapter{Semantic Fields and Emergent Meaning}
+\label{chap:semantic-fields}
+
+\section{Motivation}
+
+In classical formal language theory, syntax and semantics are modular:
+syntactic derivations produce well–formed expressions, to which meaning
+is then externally assigned. In the lamphrodynamic setting, semantic
+structure is \emph{co–generated} with syntactic evolution. The central
+proposal of this chapter is that meaning arises as an \emph{effective
+field} on the derived configuration space, controlled by entropy flows
+and lamphrodynamic coupling. In particular, semantic information is not
+assigned post hoc, but rather emerges as a macroscopic invariant of
+lamphrodynamic boundary evolution.
+
+This idea radically departs from static symbol–semantics mappings, and
+instead treats semantic fields as dynamical sections of a derived
+semantic bundle $\mathscr{M}\to\dConfig$. Our aim is to formalize the
+resulting semantic fields and outline a lamphrodynamic origin of meaning.
+
+
+\section{Semantic Bundles}
+
+Let $\dConfig$ denote the derived configuration stack of admissible
+geometric states (cf.\ Volume~III, Chapters~1--3). A \emph{semantic
+bundle} is a derived morphism
+\[
+  \mathscr{M} \longrightarrow \dConfig,
+\]
+equipped with a semantic section
+\[
+  m\colon \dConfig \longrightarrow \mathscr{M},
+\]
+which assigns meaning to each configuration. The semantic section is
+lamphrodynamically admissible if it preserves entropy on boundary
+components.
+
+\begin{definition}
+A \emph{semantic field} on $X\in\dConfig$ is a global section
+$m(X)\in\Gamma(X,\mathscr{M})$ compatible with lamphrodynamic boundary
+data.
+\end{definition}
+
+\begin{remark}
+Semantic fields are not free variables: they are constrained by
+derived geometry and lamphrodynamics, reflecting the empirical
+restriction that meaning cannot be arbitrary but must be physically
+consistent.
+\end{remark}
+
+
+\section{Entropy and Meaning}
+
+The key hypothesis is that entropy gradients generate semantic
+structures. Low–entropy regions admit more coherent semantic fields,
+whereas high–entropy regions correspond to semantic ambiguity or
+degeneracy. Formally, semantic fields minimize an effective potential
+determined by the entropy $\SField$:
+\[
+  \delta_m \int_X V(m,\SField) = 0.
+\]
+
+\begin{proposition}
+If $V(m,\SField)$ is strictly convex in $m$ for fixed $\SField$, then
+the semantic field on $X$ is uniquely determined by boundary data on
+$\partial X$.
+\end{proposition}
+
+\begin{proof}[Sketch]
+Strict convexity implies uniqueness of minimizers, while
+entropy–admissibility ensures that boundary conditions suffice to select
+a unique minimizer.
+\end{proof}
+
+
+\section{Semantic Phase Transitions}
+
+We now consider semantic fields as order parameters. When lamphrodynamic
+entropy passes critical thresholds, semantic coherence may undergo a
+phase transition analogous to spontaneous symmetry breaking:
+\[
+  m \mapsto m',
+\]
+where $m'$ lies in a different semantic equivalence class.
+
+\begin{definition}
+A \emph{semantic phase transition} occurs at critical entropy levels
+$\SField_c$ for which the semantic potential develops degenerate minima.
+\end{definition}
+
+\begin{remark}
+Semantic phase transitions provide a physical mechanism for qualitative
+changes in meaning---e.g.\ emergence of new semantic categories or
+conceptual reorganizations.
+\end{remark}
+
+
+\section{Resonances and Semantic Modes}
+
+Lamphrodynamic resonance modes (cf.\ Chapter~8 below) induce oscillatory
+semantic patterns. These correspond to eigenmodes of an
+entropy–weighted Laplacian acting on the semantic bundle:
+\[
+  \Delta_{\SField} m = \lambda m.
+\]
+
+\begin{proposition}
+Eigenmodes of $\Delta_{\SField}$ classify lamphrodynamically admissible
+semantic oscillations, with eigenvalues determined by entropy gradients.
+\end{proposition}
+
+\begin{proof}[Sketch]
+Entropy weighting ensures that the Laplacian is self–adjoint with
+respect to an entropy–weighted inner product, giving rise to an
+orthonormal basis of semantic eigenmodes.
+\end{proof}
+
+
+\section{Semantic Evolution in L-Systems}
+
+For entropic L–systems (cf.\ Chapter~4), semantic fields evolve with
+rewriting dynamics. Each production rule induces a transformation
+\[
+  m \longmapsto P^\ast(m),
+\]
+where $P^\ast$ is the induced pullback along the derived morphism
+representing the rule.
+
+\begin{proposition}
+L–system rewriting induces a lamphrodynamically admissible evolution of
+semantic fields, determined by entropy–weighted pullbacks.
+\end{proposition}
+
+\begin{proof}[Idea]
+Each rewriting step defines a derived morphism compatible with boundary
+entropy. Pullback along this morphism yields the stated semantic
+evolution.
+\end{proof}
+
+
+\section{Towards Cognitive and Linguistic Applications}
+
+This geometric theory of semantic fields suggests a lamphrodynamic
+origin of meaning in natural cognition. Semantic evolution tracks
+entropy gradients, while meaning emerges from lamphrodynamic coherence
+rather than symbolic assignment. Applications include:
+\begin{enumerate}
+\item phase transitions in conceptual categories,
+\item semantic resonance in neural oscillations,
+\item entropic models of linguistic meaning.
+\end{enumerate}
+
+\begin{remark}
+While highly speculative, this approach offers a geometric, physically
+motivated account of semantic emergence consistent with
+lamphrodynamic constraints.
+\end{remark}
+
+
+\section{Open Problems}
+
+\begin{enumerate}
+\item Classification of semantic phase transitions in lamphrodynamic
+theories.
+\item Determination of critical entropy thresholds $\SField_c$.
+\item Relationship between semantic eigenmodes and neural oscillations.
+\item Computational semantics based on lamphrodynamic sigma models.
+\end{enumerate}
+
+\medskip
+\noindent
+This completes Part~II. We now turn to distributed computation and
+CRDTs in Part~III.
+\newpage
+
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Part III: Distributed Computation and CRDTs
+% ------------------------------------------------------------
+\part{Distributed Computation and CRDTs}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch06-tartan-rsvp.tex
+% ============================================================
+% CHAPTER 6
+% ============================================================
+
+\chapter{The TARTAN--RSVP Framework}
+\label{chap:tartan-rsvp}
+
+\section{Motivation}
+
+Traditional distributed computation concerns consistency and
+synchronization across spatially separated agents. Conflict--free
+replicated data types (CRDTs) guarantee eventual consistency under
+concurrent updates without requiring global coordination. In the
+lamphrodynamic setting, distributed geometric computation is realized as
+a field theory of interacting configurations. The guiding question of
+this chapter is:
+
+\begin{quote}
+Can CRDT semantics be recovered from lamphrodynamic evolution?
+\end{quote}
+
+We will show that specific CRDTs can be modeled as \emph{field
+configurations} whose update rules correspond to lamphrodynamically
+admissible transformations. Eventual consistency emerges from entropy
+dissipation and geometric collapse.
+
+
+\section{CRDTs as Field Configurations}
+
+Let $\mathsf{CRDT}$ denote a category of CRDTs, with morphisms given by
+admissible updates. We construct a functor
+\[
+  \CRDT \colon \mathsf{CRDT} \longrightarrow \dConfig,
+\]
+assigning to each CRDT a derived configuration object. Updates are
+mapped to lamphrodynamic transformations respecting entropy admissibility.
+
+\begin{definition}
+A \emph{lamphrodynamic CRDT} is a CRDT whose state space is realized as
+a subset of $\dConfig$, and whose update rules correspond to merge or
+collapse operations.
+\end{definition}
+
+
+\section{Eventual Consistency}
+
+CRDTs guarantee eventual consistency: given sufficiently many updates
+and message deliveries, all replicas converge to the same state. In
+lamphrodynamic terms, convergence arises from entropy minimization under
+repeated merge and collapse operations.
+
+\begin{proposition}
+Let $X,Y\in\dConfig$ represent two CRDT replicas. If updates are
+entropy--admissible and lamphrodynamically bounded, then repeated merge
+and collapse operations converge to a common configuration
+$Z\in\dConfig$.
+\end{proposition}
+
+\begin{proof}[Sketch]
+Each merge reduces discrepancy while preserving entropy admissibility.
+Collapse eliminates internal inconsistency while preserving boundary
+conditions. Lamphrodynamic energy estimates guarantee convergence to a
+fixed point.
+\end{proof}
+
+
+\section{Gray-Code Rewriting}
+
+TARTAN incorporates Gray--code rewriting to minimize semantic conflict
+and maintain lamphrodynamic coherence across distributed computational
+paths. Let $G$ denote a Gray--code rewrite operator acting on
+configurations.
+
+\begin{definition}
+A \emph{lamphrodynamic Gray--code path} is a sequence of configurations
+connected by Gray--code rewrites which preserve entropy admissibility.
+\end{definition}
+
+\begin{proposition}
+Gray--code lamphrodynamic rewrites minimize semantic distortion under
+concurrent merge operations.
+\end{proposition}
+
+\begin{proof}[Idea]
+Gray--code ordering ensures that successive rewrites differ in only one
+bit of boundary entropy, minimizing lamphrodynamic discrepancy.
+\end{proof}
+
+
+\section{Formal Statement of Convergence}
+
+\begin{theorem}[Lamphrodynamic Eventual Consistency]
+\label{thm:eventual-consistency}
+Let $\{X_i\}$ be a family of lamphrodynamic CRDT replicas. Assume update
+rules are merge--collapse admissible, and communication is eventual.
+Then there exists a limiting configuration $X_\infty\in\dConfig$ such
+that $X_i \rightsquigarrow X_\infty$ for all $i$.
+\end{theorem}
+
+\begin{proof}[Sketch]
+Repeated merge produces a decreasing lamphrodynamic discrepancy. Collapse
+removes internal semantic conflict. Standard fixed--point techniques for
+entropy dissipative systems yield a common limit.
+\end{proof}
+
+
+\section{Distributed SpherePop}
+
+Distributed SpherePop generalizes merge--collapse computation to multiple
+agents. Each agent holds a derived configuration; updates propagate via
+entropy--admissible messages; merge and collapse maintain local
+coherence.
+
+\begin{remark}
+Unlike traditional distributed computation, lamphrodynamic propagation
+imparts geometric structure to communication and ensures physical
+coherence across replicas.
+\end{remark}
+
+
+\section{Open Problems}
+
+\begin{enumerate}
+\item Characterize necessary and sufficient conditions for
+lamphrodynamic convergence.
+\item Develop complexity bounds for distributed SpherePop.
+\item Explore applications to decentralized lamphrodynamic inference.
+\end{enumerate}
+
+\newpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch07-ethical-constraints.tex
+% ============================================================
+% CHAPTER 7
+% ============================================================
+
+\chapter{Ethical Constraints in Geometric Computation}
+\label{chap:ethical-constraints}
+
+\section{Motivation}
+
+Geometric computation via merge and collapse lacks an inherent notion of
+\emph{ethical admissibility}. Yet distributed computation, especially in
+multi--agent systems, must incorporate ethical constraints that prevent
+harmful or undesirable outcomes. The central hypothesis of this chapter
+is that \emph{ethical norms} can be encoded as \emph{geometric
+constraints} on lamphrodynamic evolution, inducing an admissible subset
+of configurations.
+
+We investigate the mathematical structure of such constraints and
+explore philosophical implications for distributed geometric
+computation.
+
+
+\section{Ethical Admissibility}
+
+Let $\Eth$ denote a collection of ethical conditions expressible as
+constraints on lamphrodynamic fields. A configuration is
+\emph{ethically admissible} if it satisfies all conditions in $\Eth$.
+
+\begin{definition}
+An ethical constraint is a lamphrodynamic inequality of the form
+\[
+  F(\PhiField,\vField,\SField) \ge 0,
+\]
+preserved under merge and collapse.
+\end{definition}
+
+\begin{remark}
+Ethical admissibility resembles entropy admissibility, but may involve
+additional state variables or derived invariants.
+\end{remark}
+
+
+\section{Collapse and Salience}
+
+Collapse abstracts internal details. Ethical collapse assigns greater
+weight to boundary conditions corresponding to ethically salient
+features, effectively reweighing lamphrodynamic fields by ethical
+importance.
+
+\begin{proposition}
+Under ethical reweighting, collapse preserves ethically salient boundary
+conditions while eliminating ethically neutral internal variations.
+\end{proposition}
+
+
+\section{Distributed Ethics}
+
+Distributed lamphrodynamic computation raises the question of whether
+ethical admissibility can be guaranteed across multiple agents.
+Consistency requires:
+\begin{enumerate}
+\item local ethical admissibility,
+\item global lamphrodynamic compatibility,
+\item admissibility under merge and collapse.
+\end{enumerate}
+
+\begin{theorem}[Ethical Consistency]
+If each agent satisfies ethical admissibility locally, and updates are
+lamphrodynamically admissible, then distributed merge--collapse evolution
+preserves ethical admissibility.
+\end{theorem}
+
+\begin{proof}[Sketch]
+Ethical admissibility is preserved by local updates and merge; collapse
+removes ethically neutral detail; lamphrodynamic invariance ensures
+closure.
+\end{proof}
+
+
+\section{Philosophical Implications}
+
+Interpreting ethical norms as geometric constraints suggests that ethics
+is not merely external to computation, but internal to lamphrodynamic
+structure. Ethical admissibility becomes a physical constraint analogous
+to conservation laws or entropy conditions.
+
+\begin{remark}
+This perspective hints at a lamphrodynamic foundation for ethical
+agency, linking physical admissibility to normative structure.
+\end{remark}
+
+
+\section{Open Problems}
+
+\begin{enumerate}
+\item Characterize ethical invariants preserved by collapse.
+\item Develop categorical semantics for ethical admissibility.
+\item Investigate lamphrodynamic foundations of moral salience.
+\end{enumerate}
+
+\medskip
+\noindent
+This completes Part~III. We now turn to spectral geometry and cymatics.
+\newpage
+
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Part IV: Spectral Geometry and Cymatic Resonance
+% ------------------------------------------------------------
+\part{Spectral Geometry and Cymatic Resonance}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch08-entropy-spectral.tex
+% ============================================================
+% CHAPTER 8
+% ============================================================
+
+\chapter{Entropy--Weighted Spectral Theory}
+\label{chap:entropy-weighted-spectral}
+
+\section{Motivation}
+
+The spectral properties of lamphrodynamic operators encode geometric and
+physical information about the entropy distribution $\SField$.
+Eigenfunctions of entropy--weighted Laplacians describe resonant modes
+of lamphrodynamic evolution and provide a bridge between field theory,
+spectral geometry, and observable resonance phenomena (``cymatics'').
+
+This chapter establishes the analytic foundations of entropy--weighted
+spectral theory, proves self--adjointness of the main operators, and
+derives spectral asymptotics under lamphrodynamic regularity
+assumptions. These results will later inform Chapters~9 and~10, where we
+relate spectral modes to cognitive and aesthetic structure.
+
+
+\section{Entropy--Weighted Laplacian}
+
+Let $(M,g)$ be a Riemannian manifold with entropy density $\SField$. The
+entropy--weighted Laplacian is defined by
+\[
+  \Delta_{\SField} u := e^{-\SField}\nabla_a(e^{\SField}\nabla^a u).
+\]
+
+\begin{remark}
+Entropy weighting biases diffusion so that entropy gradients induce
+preferred propagation directions. This reflects lamphrodynamic flow of
+semantic or physical information.
+\end{remark}
+
+
+\section{Self--Adjointness}
+
+\begin{theorem}[Self--Adjointness]
+\label{thm:self-adjoint}
+Assume $\SField\in C^1(M)$ and $\SField$ is bounded from below. Then
+$\Delta_{\SField}$ is essentially self--adjoint on $C_c^\infty(M)$ with
+respect to the weighted measure $e^{\SField}\mathrm{dvol}_g$.
+\end{theorem}
+
+\begin{proof}[Sketch]
+Integration by parts with weight $e^{\SField}$ shows symmetry. Standard
+elliptic estimates and Friedrichs extension yield essential
+self--adjointness.
+\end{proof}
+
+
+\section{Spectral Properties}
+
+Consider the spectral problem
+\[
+  \Delta_{\SField} u = \lambda u.
+\]
+
+\begin{proposition}
+Under the assumptions of \cref{thm:self-adjoint}, the spectrum of
+$\Delta_{\SField}$ is real and bounded below, with discrete spectrum if
+$M$ is compact.
+\end{proposition}
+
+\begin{proof}[Sketch]
+Self--adjointness implies real spectrum. Compactness of $M$ yields
+discreteness by Rellich compactness.
+\end{proof}
+
+
+\section{Heat Kernel Asymptotics}
+
+The heat kernel associated to $\Delta_{\SField}$,
+$K_{\SField}(t,x,y)$, satisfies
+\[
+  \partial_t K_{\SField} = \Delta_{\SField}K_{\SField}.
+\]
+
+\begin{theorem}
+As $t\to 0^+$,
+\[
+  K_{\SField}(t,x,x) \sim (4\pi t)^{-n/2}\sum_{k=0}^\infty a_k(x)t^k,
+\]
+where $a_k$ depend on curvature of $g$ and derivatives of $\SField$.
+\end{theorem}
+
+\begin{proof}[Idea]
+Adapt classical heat kernel asymptotics to weighted Laplacians using
+perturbative expansions in $\SField$ and its derivatives.
+\end{proof}
+
+
+\section{Spectral Asymptotics}
+
+\begin{proposition}
+Let $\lambda_k$ denote eigenvalues of $\Delta_{\SField}$ on compact $M$.
+Then
+\[
+  \lambda_k \sim C k^{2/n}
+\]
+for $k\to\infty$, with constant $C$ depending on $g$ and $\SField$.
+\end{proposition}
+
+\begin{proof}[Sketch]
+Entropy weighting modifies volume density in Weyl’s law. Leading order
+depends on $e^{\SField}\mathrm{dvol}_g$.
+\end{proof}
+
+
+\section{Physical Interpretation}
+
+Eigenfunctions represent resonant lamphrodynamic patterns. High entropy
+biases localization, while entropy gradients induce directional
+propagation. Cymatic resonance arises when lamphrodynamic excitation
+matches eigenvalues of $\Delta_{\SField}$.
+
+\begin{remark}
+Entropy weighting provides a physical mechanism for emergent resonance
+patterns in lamphrodynamic systems, with potential applications to
+cognition, neural oscillations, and aesthetic perception.
+\end{remark}
+
+
+\section{Open Problems}
+
+\begin{enumerate}
+\item Spectral gap estimates under entropy gradients.
+\item Relation to lamphrodynamic phase transitions.
+\item Experimental verification of entropy--weighted resonance.
+\end{enumerate}
+
+\newpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch09-cymatics-cognition.tex
+% ============================================================
+% CHAPTER 9
+% ============================================================
+
+\chapter{Cymatics and Cognitive Modes}
+\label{chap:cymatics}
+
+\section{Motivation}
+
+Cymatics refers to the emergence of resonant geometric patterns in
+oscillating media. In the lamphrodynamic setting, resonant modes of
+$\Delta_{\SField}$ give rise to oscillatory patterns which may correspond
+to cognitive modes. This suggests a connection between spectral geometry
+and cognition, mediated by entropy distributions.
+
+We approach this proposal cautiously: while speculative, it offers a
+physically motivated link between lamphrodynamics and cognitive
+phenomena.
+
+
+\section{Entropy--Driven Resonance}
+
+Given eigenpairs $(\lambda_k,u_k)$ of $\Delta_{\SField}$, resonant
+excitation produces oscillatory patterns proportional to $u_k$. Entropy
+gradients modulate resonant frequencies via $\lambda_k$.
+
+\begin{proposition}
+Lamphrodynamic excitation of eigenmode $u_k$ produces a resonant pattern
+whose spatial localization depends on the entropy gradient
+$\nabla\SField$.
+\end{proposition}
+
+\begin{proof}[Sketch]
+Weighted Laplacian localizes eigenfunctions toward regions of lower
+effective potential $-\SField$. Entropy gradients shift localization
+centers.
+\end{proof}
+
+
+\section{Neural Oscillations}
+
+Neural oscillations exhibit frequency bands (theta, alpha, beta, gamma)
+which may correspond to spectral bands of $\Delta_{\SField}$ acting on
+cognitive manifolds. While speculative, this provides a geometric
+framework for understanding neural resonance.
+
+\begin{remark}
+Entropy--regulated spectral geometry may underlie cognitive coherence
+and coordination across neuronal populations.
+\end{remark}
+
+
+\section{Aesthetic and Philosophical Aspects}
+
+Cymatic patterns have long been associated with aesthetic and symbolic
+interpretations. Entropy--weighted spectral geometry provides a physical
+basis for such interpretations, linking aesthetic resonance to
+lamphrodynamic structure.
+
+\begin{remark}
+This perspective suggests that aesthetic phenomena reflect physical
+resonances rather than arbitrary symbolic associations.
+\end{remark}
+
+
+\section{Open Problems}
+
+\begin{enumerate}
+\item Experimental investigation of lamphrodynamic resonance in neural
+systems.
+\item Relationship between semantic phase transitions and cognitive
+modes.
+\item Aesthetic evaluation from entropy--weighted spectral analysis.
+\end{enumerate}
+
+\medskip
+\noindent
+This completes Part~IV. We now turn to amplitwistors and scattering.
+\newpage
+
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Part V: Amplitwistors and Scattering
+% ------------------------------------------------------------
+\part{Amplitwistors and Scattering}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch10-twistor-rsvp.tex
+% ============================================================
+% CHAPTER 10
+% ============================================================
+
+\chapter{Twistor Theory and RSVP}
+\label{chap:twistor-rsvp}
+
+\section{Motivation}
+
+Twistor theory provides a holomorphic description of four--dimensional
+spacetime geometry, in which points of spacetime correspond to certain
+holomorphic curves in twistor space. Ambitwistors generalize this
+construction to encode scattering amplitudes and null geodesics.
+Lamphrodynamic fields exhibit structural similarities to twistor
+variables: entropy--regulated flows and derived geometric structure
+suggest a natural twistor--like representation of lamphrodynamics.
+
+In this chapter we outline a speculative correspondence between
+lamphrodynamic configurations and (ambi)twistor geometry, with the goal
+of connecting RSVP dynamics to scattering theoretic phenomena.
+
+
+\section{Ambitwistor Space}
+
+Ambitwistor space is the cotangent bundle of projective twistor space,
+encoding null geodesics in spacetime. Points in ambitwistor space
+represent null momentum directions, and provide a natural setting for
+scattering amplitudes.
+
+\begin{definition}
+Let $\mathbb{PT}$ denote projective twistor space. The \emph{ambitwistor
+space} is the holomorphic cotangent bundle $T^\ast\mathbb{PT}$, endowed
+with its canonical holomorphic symplectic structure.
+\end{definition}
+
+\begin{remark}
+Ambitwistors provide a gauge--invariant description of null geodesics
+and play a central role in recent developments in scattering amplitudes.
+\end{remark}
+
+
+\section{Lamphrodynamic Fields in Twistor Variables}
+
+Lamphrodynamic flows $\vField$ may be locally decomposed into null and
+non--null parts. Restricting to null flows suggests a twistor
+parametrization via incidence relations between spacetime and twistor
+coordinates. Entropy $\SField$ then acts as a deformation parameter
+modifying holomorphic structures.
+
+\begin{proposition}[Heuristic]
+Locally null lamphrodynamic flows admit a twistor parametrization
+\[
+  \Psi = (\PhiField,\vField,\SField) \longmapsto (Z,W)
+\]
+where $(Z,W)$ satisfy deformed twistor incidence relations depending on
+$\SField$.
+\end{proposition}
+
+\begin{proof}[Idea]
+Null flows determine projective spinors; entropy deforms corresponding
+holomorphic data. Details require a lamphrodynamic generalization of
+Penrose transform.
+\end{proof}
+
+
+\section{Penrose Transform for Lamphrodynamics}
+
+The Penrose transform relates holomorphic data on twistor space to
+space--time fields. A lamphrodynamic version would map holomorphic data
+on (ambi)twistor space to lamphrodynamic fields, possibly incorporating
+entropy--induced deformations.
+
+\begin{conjecture}
+There exists a lamphrodynamic Penrose transform mapping holomorphic
+sections on ambitwistor space to solutions of lamphrodynamic equations.
+\end{conjecture}
+
+\begin{remark}
+This conjecture extends classical twistor theory to lamphrodynamic
+settings, potentially yielding novel scattering descriptions.
+\end{remark}
+
+
+\section{Scattering Interpretation}
+
+Lamphrodynamic excitations propagate along null characteristics. In
+ambi\-twistor space, scattering corresponds to intersection of null
+geodesics. Entropy modifies scattering geometries by deforming null
+structures and holomorphic data.
+
+\begin{proposition}[Speculative]
+Lamphrodynamic scattering amplitudes admit a representation as
+integrals over deformed ambitwistor space weighted by entropy--dependent
+measures.
+\end{proposition}
+
+\begin{proof}[Heuristic]
+Ambitwistor scattering formulas integrate holomorphic data over null
+geodesics. Entropy modifies such integrals via lamphrodynamic weighting.
+\end{proof}
+
+
+\section{Open Problems}
+
+\begin{enumerate}
+\item Construct lamphrodynamic twistor and ambitwistor spaces explicitly.
+\item Develop entropy--modified Penrose transform.
+\item Relate lamphrodynamic scattering to amplituhedron--like geometry.
+\end{enumerate}
+
+\medskip
+\noindent
+We now discuss speculative scattering constructions via derived mapping
+stacks.
+
+\newpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch11-scattering-derived.tex
+% ============================================================
+% CHAPTER 11
+% ============================================================
+
+\chapter{Derived Mapping Stacks and Scattering}
+\label{chap:derived-scattering}
+
+\section{Motivation}
+
+Derived mapping stacks provide a powerful framework for describing
+field configurations as morphisms between derived geometric objects. In
+the lamphrodynamic setting, scattering processes may be understood as
+derived morphisms between boundary configurations, with amplitudes
+encoded by mapping spaces in the derived category.
+
+This chapter outlines a speculative AKSZ--style construction for
+lamphrodynamic scattering, emphasizing conceptual connections rather
+than detailed computations.
+
+
+\section{Derived Mapping Stacks}
+
+Given derived stacks $X$ and $Y$, the mapping stack $\Map(X,Y)$
+parameterizes morphisms $X\to Y$ up to homotopy. Scattering processes
+correspond to derived maps from incoming to outgoing boundary
+configurations.
+
+\begin{definition}
+The \emph{lamphrodynamic scattering stack} is
+\[
+  \Sc := \Map(B_{\mathrm{in}},B_{\mathrm{out}})
+\]
+where $B_{\mathrm{in}},B_{\mathrm{out}}$ are derived lamphrodynamic
+boundary stacks.
+\end{definition}
+
+\begin{remark}
+$\Sc$ generalizes traditional scattering amplitudes by incorporating
+derived geometry and lamphrodynamic structure.
+\end{remark}
+
+
+\section{AKSZ--like Construction}
+
+Analogous to Volume~I, Chapter~7, an AKSZ--type construction yields a BV
+action
+\[
+  S_{\mathrm{sc}} \colon \Map(B_{\mathrm{in}},B_{\mathrm{out}})\to\mathbb{R}
+\]
+whose critical points describe scattering processes.
+
+\begin{proposition}[Heuristic]
+Assuming lamphrodynamic boundary stacks carry a $(-1)$--shifted
+symplectic structure, the BV action $S_{\mathrm{sc}}$ satisfies the
+classical master equation $\{S_{\mathrm{sc}},S_{\mathrm{sc}}\}=0$.
+\end{proposition}
+
+
+\section{Speculative Directions}
+
+\begin{enumerate}
+\item Entropy--dependent deformation of scattering geometry.
+\item Relation to ambitwistor scattering integrals.
+\item Potential amplituhedron--like lamphrodynamic polytopes.
+\end{enumerate}
+
+
+\section{Conclusion}
+
+While speculative, these ideas connect lamphrodynamic field theory to
+modern scattering formalisms, suggesting deep geometric relationships
+between entropy, derived stacks, and holomorphic scattering structures.
+
+\medskip
+\noindent
+This completes Part~V. We now turn to creative and philosophical
+dimensions.
+
+\newpage
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Part VI: Creative and Philosophical Dimensions
+% ------------------------------------------------------------
+\part{Creative and Philosophical Dimensions}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch12-call-from-ankyra.tex
+% ============================================================
+% CHAPTER 12
+% ============================================================
+
+\chapter{The Call from Ankyra: Mathematical Commentary}
+\label{chap:call-from-ankyra}
+
+\section{Introduction}
+
+In this chapter we provide a mathematically informed commentary on the
+creative work \emph{The Call from Ankyra}. The purpose is not literary
+criticism per se, but rather to identify and articulate lamphrodynamic
+themes embedded in the narrative structure. Our guiding principle is that
+ideas expressed in poetic or narrative form may anticipate technical
+concepts later formalized in field theory and geometry.
+
+\section{Entropy Smoothing as Narrative Device}
+
+One of the recurring motifs in \emph{Ankyra} is the notion of a gradual
+smoothing of hidden structure, corresponding in the mathematical setting
+to entropy--driven regularization of lamphrodynamic fields. Entropy
+dissipation introduces smoothing effects, as proved rigorously in
+Volume~I, Chapters~9--10. These mathematical results offer a precise
+counterpart to the narrative process of gradual revelation in the text.
+
+\section{Ethical Choice and Collapse}
+
+The narrative includes moments of choice represented as irreversible
+collapses. In lamphrodynamics, collapse corresponds to abstraction of
+internal field complexity (see Volume~III, Chapter~2 for a formal
+discussion). This suggests an interpretation in which ethical decisions
+correspond to irreversible projections in configuration space.
+
+\section{Literary Structure as Lamphrodynamic Flow}
+
+Plot progression in \emph{Ankyra} may be viewed as a lamphrodynamic flow
+through a configuration landscape, with entropy guiding narrative
+possibilities. Although speculative, this reading reflects core themes in
+Volume~III: emergence of meaning, collapse, and semantic fields.
+
+
+\newpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch13-spirit-seer.tex
+% ============================================================
+% CHAPTER 13
+% ============================================================
+
+\chapter{Visions of a Spirit Seer: Visual--Mathematical Analysis}
+\label{chap:spirit-seer}
+
+\section{Introduction}
+
+This chapter discusses connections between Swedenborg's visionary texts
+and lamphrodynamic structures. Our aim is to highlight formal analogies
+and structural resonances, not to assert direct influence.
+
+\section{Cymatic Visual Patterns}
+
+Swedenborg describes visual patterns that resemble contemporary cymatic
+images generated by spectral resonances. Volume~III, Chapter~9 develops an
+entropy--weighted spectral theory whose eigenmodes produce distinctive
+visual patterns. These patterns provide a mathematical interpretation of
+certain visionary imagery.
+
+\section{Art as Mathematical Intuition}
+
+Mathematical structures may emerge through intuitive or visionary imagery
+before they are formalized. This perspective aligns with the broader
+theme of Volume~III: creative works as speculative precursors to formal
+structures in lamphrodynamics and semantic computation.
+
+
+\newpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch14-philosophical-foundations.tex
+% ============================================================
+% CHAPTER 14
+% ============================================================
+
+\chapter{Philosophical Foundations}
+\label{chap:philosophy}
+
+\section{Fields and Substances}
+
+RSVP adopts a field--theoretic ontology: fundamental reality is described
+by fields (or stacks) rather than point--like substances. This stands in
+contrast to traditional substance ontology in philosophy, but aligns with
+modern physics and structural realism (cf.~Volume~III, Appendix~L).
+
+\section{Process Philosophy}
+
+Process philosophy emphasizes becoming over static being. Lamphrodynamics
+embodies this view: entropy and vector flow generate dynamic structure.
+Connections with Whitehead and other process thinkers suggest a
+philosophical framework for lamphrodynamic emergence.
+
+\section{Measurement and Observers}
+
+Lamphrodynamics introduces observer--dependent collapse (Volume~III,
+Chapter~2). Philosophically, this aligns partially with relational
+interpretations, though the formalism is distinct from quantum mechanics.
+
+\section{Consciousness (Speculative)}
+
+Speculatively, lamphrodynamic fields may provide a substrate for
+conscious processes. Volume~III explores these ideas while maintaining a
+clear separation between rigorous mathematics and speculative extensions.
+
+
+\newpage
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Part VII: Open Problems and Future Directions
+% ------------------------------------------------------------
+\part{Open Problems and Future Directions}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch15-critical-open-problems.tex
+% ============================================================
+% CHAPTER 15
+% ============================================================
+
+\chapter{Critical Open Problems}
+\label{chap:open-problems}
+
+\section{Overview}
+
+We list central open problems arising from the lamphrodynamic program.
+Some are mathematical, others physical, and some philosophical.
+
+\section{Open Problems}
+
+\begin{enumerate}
+\item Prove global well--posedness for nonlinear lamphrodynamic equations.
+\item Classify entropic singularities in derived geometric terms.
+\item Extend AKSZ construction to lamphrodynamic scattering.
+\item Develop entropy--dependent Penrose transform.
+\item Establish rigorous correspondence between RSVP and emergent gravity.
+\item Formulate Turing--complete SpherePop rigorously.
+\end{enumerate}
+
+
+\newpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/chapters/ch16-speculative-extensions.tex
+% ============================================================
+% CHAPTER 16
+% ============================================================
+
+\chapter{Speculative Extensions}
+\label{chap:speculative-extensions}
+
+\section{Quantum Gravity via RSVP}
+
+RSVP suggests a geometric origin for gravity through entropy and vector
+fields. Extending this to quantum gravity requires quantizing lamphrodynamic
+fields via derived geometry and BV quantization.
+
+\section{String Theory Connections}
+
+Potential links to string theory may arise through shifted symplectic
+structures and AKSZ sigma models (Volume~I, Chapter~7). The precise
+correspondence remains speculative.
+
+\section{Beyond Physics}
+
+Finally, lamphrodynamic principles may apply to complex systems outside
+physics, including computation, cognition, and social systems. These
+speculative directions offer promising opportunities for future work.
+
+
+\newpage
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Appendices
+% ------------------------------------------------------------
+\appendix
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/appendices/appJ-category-theory.tex
+% File: Volume-III-Extensions/appendices/appJ-category-theory.tex
+
+\chapter{Category Theory Reference}
+\label{appJ-category-theory}
+
+This appendix collects a compact set of categorical notions used throughout
+Volume~III, with an emphasis on those aspects most relevant to homotopy
+theoretic formulations of geometric computation, SpherePop calculus,
+and lamphrodynamic semantic evolution.  It is not intended as a complete
+introduction to category theory, but as a technical reference summarizing
+definitions, constructions, and theorems that are explicitly invoked in the
+main text.
+
+We assume basic familiarity with ordinary categories and functors.  Throughout,
+$\Cat$ denotes the $2$--category of (small) categories, and $\Set$ denotes the
+category of sets.  When needed, we indicate size issues by assuming the
+existence of universes, although these subtleties do not affect the results
+presented here.
+
+%------------------------------------------------------------------
+\section{Categories and Functors}
+%------------------------------------------------------------------
+
+\begin{definition}
+A \emph{category} $\C$ consists of a class of objects $\Ob(\C)$, a class of
+morphisms $\Hom_\C(X,Y)$ for each pair of objects $(X,Y)$, identity morphisms
+$\id_X \in \Hom_\C(X,X)$, and a composition law
+$\Hom_\C(X,Y)\times\Hom_\C(Y,Z)\to\Hom_\C(X,Z)$
+that is associative and unital.
+\end{definition}
+
+\begin{definition}
+A \emph{functor} $F:\C\to\D$ assigns to each object $X\in\C$ an object $F(X)\in\D$
+and to each morphism $f:X\to Y$ a morphism $F(f):F(X)\to F(Y)$, preserving
+identities and composition.
+\end{definition}
+
+\begin{definition}
+A \emph{natural transformation} $\eta:F\Rightarrow G$ between functors
+$F,G:\C\to\D$ assigns to each $X\in\C$ a morphism
+$\eta_X: F(X)\to G(X)$ such that for every $f:X\to Y$ in $\C$, the naturality
+square $G(f)\circ\eta_X = \eta_Y\circ F(f)$ commutes.
+\end{definition}
+
+%------------------------------------------------------------------
+\section{Limits and Colimits}
+%------------------------------------------------------------------
+
+Limits and colimits abstract universal constructions.  These are essential in
+SpherePop, where merge operations correspond to homotopy colimits of geometric
+data, and collapse operations correspond to truncation functors.
+
+\begin{definition}
+Given a diagram $D:J\to\C$, a \emph{limit} $\varprojlim D$ is a universal cone
+over $D$.  A \emph{colimit} $\varinjlim D$ is a universal cocone.
+\end{definition}
+
+\begin{example}
+Products, equalizers, pullbacks are special cases of limits; coproducts,
+coequalizers, and pushouts are colimits.
+\end{example}
+
+\begin{remark}
+In homotopy theoretic settings (model categories or $\infty$--categories)
+one replaces limits and colimits with \emph{homotopy} limits and colimits,
+which rectify the failure of strict universal properties under weak
+equivalences.  This distinction is central to the formal proof that SpherePop
+merge operations realize homotopy colimits rather than strict colimits.
+\end{remark}
+
+%------------------------------------------------------------------
+\section{Adjunctions}
+%------------------------------------------------------------------
+
+\begin{definition}
+An \emph{adjunction} between categories $\C$ and $\D$ is a pair of functors
+$F:\C\to\D$ and $G:\D\to\C$ together with natural bijections
+\[
+\Hom_\D(FX,Y)\cong \Hom_\C(X,GY),
+\]
+natural in $X\in\C$ and $Y\in\D$.  We write $F\dashv G$.
+\end{definition}
+
+Adjunctions generate many fundamental constructions in homotopy theory,
+including derived functors and Quillen adjunctions.
+
+%------------------------------------------------------------------
+\section{Model Categories}
+%------------------------------------------------------------------
+
+To work with explicit homotopy theoretic constructions (beyond derived
+$\infty$--categorical formalism), the notion of a model category is often
+useful.
+
+\begin{definition}
+A \emph{model category} $(\M,\W,\Fib,\Cof)$ consists of a category $\M$ together
+with three classes of morphisms: weak equivalences $\W$, fibrations $\Fib$, and
+cofibrations $\Cof$, satisfying the Quillen axioms.
+\end{definition}
+
+Every model category admits derived functors and homotopy limits/colimits via
+cofibrant and fibrant replacements.  In Volume~III we use model structures
+primarily as a conceptual bridge to $\infty$--categorical homotopy theory,
+rather than as a computational tool.
+
+%------------------------------------------------------------------
+\section{$\infty$--Categories}
+%------------------------------------------------------------------
+
+\begin{definition}
+An $\infty$--category is a higher category whose $n$--morphisms are all
+invertible for $n>1$.  Many equivalent models exist: quasi--categories,
+complete Segal spaces, simplicial categories, etc.
+\end{definition}
+
+\begin{remark}
+For most of this volume, the intended model is that of quasi--categories, as in
+Lurie.  Homotopy limits and colimits are encoded by mapping spaces rather than
+strict diagrams.
+\end{remark}
+
+\begin{definition}
+A functor between $\infty$--categories preserves equivalences and coherent
+higher morphisms.  Natural transformations generalize to higher homotopies
+between such functors.
+\end{definition}
+
+%------------------------------------------------------------------
+\section{Derived Functors}
+%------------------------------------------------------------------
+
+Let $F:\C\to\D$ be a functor between model categories.  Its \emph{left derived
+functor} $\mathbf{L}F$ is obtained by applying $F$ to a cofibrant replacement;
+the \emph{right derived functor} $\mathbf{R}F$ uses fibrant replacement.
+
+\begin{remark}
+In $\infty$--categorical settings, derived functors are simply the homotopy
+correct functors defined on $\infty$--categories themselves; no replacements
+are needed if one works natively in quasi--categories.
+\end{remark}
+
+%------------------------------------------------------------------
+\section{Homotopy Colimits}
+%------------------------------------------------------------------
+
+\begin{definition}
+Given a diagram $D:J\to\M$ in a model category, the \emph{homotopy colimit}
+$\hocolim D$ is the left derived colimit, typically computed via cofibrant
+replacement or via simplicial resolutions.
+\end{definition}
+
+\begin{remark}
+In Volume~III, Theorem~24.2 identifies SpherePop merge operations with homotopy
+colimits in a suitable $\infty$--categorical framework.  This justifies the
+intuition that merge is a higher--categorical ``gluing'' operation preserving
+homotopical information.
+\end{remark}
+
+%------------------------------------------------------------------
+\section{Quillen Adjunctions and Equivalences}
+%------------------------------------------------------------------
+
+\begin{definition}
+A \emph{Quillen adjunction} between model categories $\M$ and $\N$ is an
+adjunction $F\dashv G$ such that $F$ preserves cofibrations and acyclic
+cofibrations (equivalently, $G$ preserves fibrations and acyclic fibrations).
+\end{definition}
+
+\begin{definition}
+A Quillen adjunction $F\dashv G$ is a \emph{Quillen equivalence} if the derived
+unit and counit maps are weak equivalences.  In this case, $\M$ and $\N$ have
+equivalent homotopy categories.
+\end{definition}
+
+\begin{remark}
+Quillen equivalence is the key mechanism by which SpherePop configurations are
+shown to be \emph{computationally invariant} under change of model, thereby
+allowing derived truncation and homotopy colimit constructions to be interpreted
+in multiple equivalent frameworks.
+\end{remark}
+
+%------------------------------------------------------------------
+\section{Truncation and Postnikov Towers}
+%------------------------------------------------------------------
+
+\begin{definition}
+For an $\infty$--category $\C$, the $n$--truncation $\tau_{\le n}\C$ is obtained
+by forcing all homotopy groups above degree $n$ to vanish.  At the level of
+objects, this corresponds to retaining data up to homotopies of order $n$.
+\end{definition}
+
+\begin{remark}
+Collapse operations in SpherePop are conjecturally equivalent to derived
+truncation functors, eliminating higher--order homotopic detail while
+preserving essential information.  Conjecture~20.3 provides a precise
+formulation and evidence for this interpretation.
+\end{remark}
+
+%------------------------------------------------------------------
+\section{Monoidal Structures}
+%------------------------------------------------------------------
+
+Many constructions in RSVP and SpherePop rely on monoidal structures, such as
+tensor products of complexes and monoidal $\infty$--categories.
+
+\begin{definition}
+A \emph{monoidal category} $(\C,\otimes,\mathbf{1})$ is a category equipped with
+a bifunctor $\otimes:\C\times\C\to\C$, associativity constraints, and a unit
+object $\mathbf{1}$ satisfying coherence conditions.
+\end{definition}
+
+\begin{remark}
+The monoidal structure on derived categories of sheaves underlies the AKSZ
+construction; similarly, monoidal structures on $\infty$--categories support
+the compositional semantics of SpherePop computations.
+\end{remark}
+
+%------------------------------------------------------------------
+\section*{References}
+%------------------------------------------------------------------
+
+For further reading:
+\begin{itemize}
+\item Lurie: \emph{Higher Topos Theory}, \emph{Higher Algebra}.
+\item Hovey: \emph{Model Categories}.
+\item Dwyer--Hirschhorn--Kan--Smith: \emph{Homotopy Theories and Model Categories}.
+\item Riehl: \emph{Category Theory in Context}.
+\end{itemize}
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/appendices/appK-complexity.tex
+% File: appendices/appK-complexity.tex
+
+\chapter{Computational Complexity Background}
+\label{app:complexity}
+
+This appendix summarizes the classical theory of computational complexity
+required for the formal development of SpherePop, semantic computation, and
+distributed lamphrodynamic processes in Volume~III.  The treatment emphasizes
+structural complexity (reductions, completeness, hierarchies) and those aspects
+which reappear in homotopy--theoretic or geometric encodings.  We work
+predominantly in the classical Turing model and remark on geometric
+representations when appropriate.
+
+\section{Deterministic and Nondeterministic Computation}
+
+\begin{definition}[Turing machine]
+A (deterministic) Turing machine $M$ consists of a finite set of states,
+a finite tape alphabet with a distinguished blank symbol,
+a transition function, and a distinguished halting configuration.
+Given an input $x \in \{0,1\}^\ast$, $M$ either halts with an output or
+continues indefinitely.
+\end{definition}
+
+\begin{definition}[Time complexity]
+The (worst--case) time complexity of $M$ is the function
+\[
+T_M(n) := \max \{ \text{number of steps $M$ uses on input $x$} \;:\; |x|=n \}.
+\]
+We say that $M$ runs in time $T(n)$ if $T_M(n)\le T(n)$ for all~$n$.
+\end{definition}
+
+\begin{definition}[Complexity classes]
+\begin{enumerate}
+  \item ${\sf P}$ consists of all problems decidable in polynomial time
+        by a deterministic Turing machine.
+  \item ${\sf NP}$ consists of all problems decidable in polynomial time
+        by a nondeterministic Turing machine.
+  \item ${\sf PSPACE}$ consists of problems decidable using polynomial space.
+\end{enumerate}
+\end{definition}
+
+\begin{remark}
+The containment ${\sf P} \subseteq {\sf NP} \subseteq {\sf PSPACE}$ is known,
+but no strict separation of these classes has been proved.
+The open question ${\sf P} \stackrel{?}{=} {\sf NP}$ is central to classical
+complexity theory.
+\end{remark}
+
+\section{Reductions and Completeness}
+
+\begin{definition}[Polynomial--time reduction]
+A language $A$ reduces to $B$ (written $A \le_p B$) if there exists a
+polynomial--time computable function $f$ such that
+$x \in A$ iff $f(x)\in B$.  A problem is {\sf NP--hard} if every problem in
+${\sf NP}$ reduces to it, and {\sf NP--complete} if it is both
+{\sf NP--hard} and in ${\sf NP}$.
+\end{definition}
+
+\begin{remark}
+For geometric computation models, one typically constructs an encoding
+$\mathrm{Enc}(x)$ of classical input $x$ as a geometric configuration such that
+logical operations correspond to merge or collapse operations.
+Polynomial simulation requires that the size and depth of the encoding scale
+polynomially with~$|x|$.
+\end{remark}
+
+\section{Alternation and Space Complexity}
+
+\begin{definition}[Alternating Turing machine]
+An alternating Turing machine is a nondeterministic Turing machine whose
+states are partitioned into \emph{existential} and \emph{universal} states,
+with acceptance defined inductively on the computation tree.
+\end{definition}
+
+\begin{theorem}[Chandra--Kozen--Stockmeyer]
+For $k\ge 1$,
+\[
+{\sf AP} = {\sf PSPACE}.
+\]
+More precisely, polynomial--time alternating computation equals polynomial
+space deterministic computation.
+\end{theorem}
+
+\begin{remark}
+This equivalence plays a role in geometric encodings where
+``branching'' is represented topologically (e.g.~via choice of merge
+sequencing), and universal quantification appears as a geometric constraint.
+\end{remark}
+
+\section{Space--Time Hierarchies}
+
+\begin{theorem}[Time hierarchy]
+For reasonable $t(n)$,
+\[
+\mathrm{DTIME}(t(n)) \subsetneq \mathrm{DTIME}(t(n)\log t(n)).
+\]
+\end{theorem}
+
+\begin{theorem}[Space hierarchy]
+For space--constructible $s(n)$,
+\[
+\mathrm{DSPACE}(s(n)) \subsetneq \mathrm{DSPACE}(s(n)\log s(n)).
+\]
+\end{theorem}
+
+\begin{remark}
+Such strict inclusions demonstrate that increasing resources truly increases
+computational power in the Turing model; analogous results for geometric
+computations require careful resource measures (size of configuration,
+dimensionality, number of merge operations).
+\end{remark}
+
+\section{Circuit Complexity and Uniformity}
+
+\begin{definition}[Boolean circuit]
+A Boolean circuit is a directed acyclic graph of logical gates computing a
+Boolean function $f:\{0,1\}^n\to \{0,1\}$.
+Its size is the number of gates and its depth is the length of the longest
+directed path.
+\end{definition}
+
+\begin{definition}[Circuit classes]
+\begin{enumerate}
+  \item ${\sf AC}^0$ are constant--depth, polynomial--size circuits with
+        unbounded fan--in AND/OR gates.
+  \item ${\sf NC}^k$ are poly--size circuits of depth $O(\log^k n)$.
+\end{enumerate}
+\end{definition}
+
+\begin{remark}
+Circuit classes give an alternative viewpoint for merge--collapse systems:
+merge corresponds to parallel composition, while collapse relates to depth
+reduction or abstraction.  Establishing lower bounds in this setting is an
+open problem (see \cref{sec:open-problems-volume3}).
+\end{remark}
+
+\section{Encoding Lambda Calculus and Turing Machines}
+
+\begin{definition}[Lambda calculus]
+The untyped lambda calculus consists of variables, abstractions $\lambda x.M$,
+and applications $M\,N$.  Reduction rules include $\beta$--reduction
+$(\lambda x.M)\,N \to M[x:=N]$.
+\end{definition}
+
+\begin{theorem}[Church--Turing thesis (informal)]
+The lambda calculus, Turing machines, and other standard models compute the
+same class of (partial) functions on natural numbers.
+\end{theorem}
+
+\begin{remark}
+In SpherePop, lambda terms will be represented as geometric configurations,
+where application is modeled by merge, and abstraction corresponds to a
+collapse or quotient identifying a boundary component.  Complexity bounds
+require that the encoding and its evolution remain polynomially controlled.
+\end{remark}
+
+\section{Complexity in Geometric and Homotopy--Theoretic Models}
+
+\begin{definition}[Size of a geometric configuration]
+Fix a class of finite geometric objects (e.g.~triangulated manifolds, or
+finite unions of balls).  The \emph{size} of a configuration is the number of
+primitive pieces needed to describe it (cells, simplices, generators).
+\end{definition}
+
+\begin{remark}
+A merge--collapse system is computationally \emph{efficient} if each elementary
+operation transforms a configuration of size $n$ into one of size $O(n^c)$ for
+some fixed~$c$, and the number of operations needed to simulate a Turing step
+is polynomial in $n$.  This is a key requirement in the proof of Turing
+completeness in \cref{chap:spherepop-computation}.
+\end{remark}
+
+\section{Distributed Complexity and CRDTs}
+
+\begin{definition}[Distributed complexity (informal)]
+Given a network of processes updating a shared state, the distributed
+complexity measures the number of rounds or messages required to achieve
+consistency or agreement under specified failure models.
+\end{definition}
+
+\begin{remark}
+CRDTs (Conflict--Free Replicated Data Types) provide eventual consistency using
+commutative operations.  Interpreting these operations as lamphrodynamic flows
+introduces a geometric semantics in which convergence properties become
+statements about dissipative field evolution.
+\end{remark}
+
+\section{Equivalence Problems and Higher Categories}
+
+\begin{remark}
+Determining equivalence of objects in an $\infty$--category is in general far
+more complex than equality of classical data.  Complexity grows rapidly with
+dimension and coherence conditions.  At present, only partial complexity
+classifications are known; these motivate the conjectured hardness results in
+Volume~III for geometric computation of equivalence.
+\end{remark}
+
+\section{Summary}
+
+This appendix has outlined the classical foundations of computational
+complexity relevant to geometric and homotopy--theoretic computation.  The key
+concepts used in later chapters are reductions, completeness, complexity
+classes, hierarchy theorems, and the geometric interpretation of
+merge--collapse operations.  Further references are provided in the unified
+bibliography.
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/appendices/appL-philosophy-primer.tex
+% File: Volume-III-Extensions/appendices/appL-philosophy-primer.tex
+
+\chapter{Philosophy of Physics Primer}
+\label{app:philosophy}
+
+This appendix provides a concise orientation to selected themes in the
+philosophy of physics that are most relevant to the interpretation of
+\rsvpabbr{}.  It is not intended as a comprehensive survey, but rather as
+a focused guide to the metaphysical and epistemological commitments
+implicit in a lamphrodynamic, field--theoretic ontology.  Our aim is to
+clarify (i) what counts as a physical theory in this context, (ii)
+how mathematical structure relates to physical ontology, and (iii) to
+indicate the points of entry for structural realism, process
+metaphysics, and the interpretation of emergent spacetime.
+
+\section{What Counts as a Physical Theory?}
+
+From a minimal perspective, a physical theory consists of a domain of
+application (``what it talks about''), a family of mathematical objects
+(in which the relevant quantities reside), a dynamics formulated in
+terms of those objects, and an interpretation connecting the formalism
+to empirical content.  Modern practice tends to regard mathematical
+structures as indispensable: the \emph{content} of a theory is exhausted
+by its formal and interpretive apparatus.  Nevertheless, a persistent
+tension remains between purely \emph{mathematical} structure and
+putative \emph{physical} existence.
+
+Classical accounts often treat spacetime as a primitive arena and
+physical fields as structures defined over this arena.  In contrast,
+derived geometry suggests that the ``arena'' might itself be a
+higher--categorical construct, calibrated to the local and global
+behavior of fields.  In \rsvpabbr{}, the lamphrodynamic fields carry the
+primary ontological load, and spacetime geometry emerges as a secondary,
+sometimes approximate, construct.
+
+\section{Mathematical Structure and Physical Ontology}
+
+\subsection{The dilemma}
+A recurring dilemma concerns whether a mathematical structure \emph{is}
+the physical world (structural realism), or whether mathematical
+structure merely \emph{represents} the physical world (more traditional
+realism).  The former position avoids dualism between mathematics and
+physics, but must account for empirical and modal features of
+scientific practice.  The latter retains an ontological gap between
+mathematics and reality, but risks proliferating unobservable
+substrates.
+
+In \rsvpabbr{}, the choice is sharpened by the use of derived stacks and
+shifted symplectic structures.  If these objects are taken merely as
+formal tools, the resulting theory offers a sophisticated representation
+of physics without asserting that these higher--categorical structures
+exist in the world.  If, however, one takes the lamphrodynamic plenum as
+the ontic source of spacetime geometry and physical interaction, then
+the derived structures are themselves objects of physical ontology.
+
+\subsection{Interpretive stance}
+The position taken in this monograph is cautious: we adopt a
+\emph{moderate structural realism} in which the lamphrodynamic fields
+constitute the ontological substrate, while the higher--categorical
+apparatus is regarded as the most adequate mathematical language for
+describing this substrate.  Nothing in the formalism requires an
+identification of mathematical structure with physical reality, but the
+consilience of field ontology and higher geometry strongly suggests that
+the formalism is not merely instrumental.
+
+\section{Structural Realism}
+
+Structural realism maintains that the \emph{structure} described by a
+successful physical theory is what exists, rather than the specific
+objects or substrates posited by earlier ontologies.  There are two
+principal varieties:
+
+\begin{enumerate}
+\item \emph{Epistemic structural realism}, which holds that we can know
+only the structure of the world but not its intrinsic nature.
+
+\item \emph{Ontic structural realism}, which maintains that structure is
+all there is.
+\end{enumerate}
+
+For \rsvpabbr{}, epistemic structural realism is too modest:
+lamphrodynamic dynamics purport to describe the generation of
+gravitational and cosmological effects from entropy and vector flows.
+Ontic structural realism is therefore more natural: the plenum and its
+derived moduli are treated as the structural substrate from which
+spatiotemporal geometry and emergent gravitational phenomena arise.
+
+\section{Process Philosophy and Field Ontology}
+
+\subsection{Process over substance}
+A process--theoretic interpretation holds that physical reality consists
+not of fundamental substances endowed with properties, but rather of
+processes, interactions, and relations.  Classical field theories
+already move in this direction.  What \rsvpabbr{} adds is that the
+lamphrodynamic fields encode not only energetic and geometric
+properties, but also \emph{entropy}, construed as a physically
+ontological quantity.
+
+\subsection{Field ontology in \rsvpabbr{}}
+Field ontology here means that $(\PhiField,\vField,\SField)$ are not
+ancillary descriptors of material distribution, but primary elements of
+physical reality.  Spacetime curvature, redshift, and cosmological
+dynamics are emergent aspects of the lamphrodynamic plenum.  The
+lamphrodynamic field is thus a process ontology, represented in a
+derived geometric language.
+
+\section{Emergence, Explanation, and Reduction}
+
+Emergence in the present context refers to the appearance of effective
+degrees of freedom (metric geometry, gravitational dynamics, cosmology)
+from the lamphrodynamic fields.  Traditional reductionist accounts
+presuppose a fixed spacetime.  Here, spacetime itself is emergent.
+
+An adequate explanation must show:
+\begin{enumerate}
+\item how the lamphrodynamic fields generate effective geometrical
+structures;
+\item how the emergent geometry satisfies approximate Einstein
+equations or modified field equations;
+\item when and why classical spacetime breaks down or reconfigures.
+\end{enumerate}
+
+Reduction is therefore asymmetric: \rsvpabbr{} reduces geometry to
+lamphrodynamics, but lamphrodynamics cannot be reduced to classical
+geometry without loss of essential structure.
+
+\section{Measurement and Observers}
+
+The status of measurement in \rsvpabbr{} differs from quantum
+mechanics, although similar philosophical questions arise.  The
+lamphrodynamic fields encode thermodynamic and informational structure,
+but measurement is a classical act extracting effective geometric and
+energetic quantities.  Observers are not fundamental objects, but
+emergent dynamical systems embedded in the lamphrodynamic plenum.
+Nothing in the theory requires an observer--centric ontology.
+
+\section{Relevance to \rsvpabbr{}}
+
+The foregoing themes clarify several interpretive claims:
+
+\begin{itemize}
+\item spacetime is not fundamental;
+\item entropy and vector flow are ontic, not merely epistemic;
+\item gravitational and cosmological phenomena are emergent from
+lamphrodynamics;
+\item higher--categorical and derived structures encode ontic relations
+among lamphrodynamic configurations.
+\end{itemize}
+
+This philosophical stance does not prejudge the correctness of
+\rsvpabbr{}, but provides a coherent interpretive background against
+which the theory is articulated.
+
+\section{Further Reading}
+
+Suitable introductions include Ladyman and Ross (\emph{Every Thing Must
+Go}), French (\emph{The Structure of the World}), and selected works of
+Whitehead and Rescher for process metaphysics.  Readers interested in
+structural realism in physics may consult the extensive literature on
+ontic structural realism and the philosophy of quantum field theory.
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-III-Extensions/appendices/appM-technical-lemmas.tex
+% File: Volume-III-Extensions/appendices/appM-technical-lemmas.tex
+
+\chapter{Full Proofs of Technical Lemmas}
+\label{app:technical-lemmas}
+
+This appendix records several technical proofs and auxiliary results
+that were deferred in the body of Volume~III for reasons of
+readability.  They concern three main themes:
+homotopy--theoretic foundations of the SpherePop calculus;
+computational expressiveness and Turing completeness; and convergence
+results for distributed lamphrodynamic semantics (TARTAN--\rsvpabbr{}).
+We adopt the notation and indexing conventions of the main text;
+all cross--references are to Volume~III unless stated otherwise.
+
+\bigskip
+
+\noindent\textbf{Structure of this appendix.}  The material is
+organized as follows.
+\begin{enumerate}
+\item Detailed proofs for \textbf{Theorem~24.2} (merge as homotopy
+colimit), including auxiliary lemmas on cofibrancy, latching objects,
+and pushout constructions in model categories of topological
+configurations.
+
+\item Supplementary results supporting the informal evidence for
+\textbf{Conjecture~20.3} (collapse as derived truncation), including
+worked examples in low dimensions and a characterization of boundary
+invariants preserved by collapse.
+
+\item Full simulation lemmas used in the proof of
+\textbf{Turing completeness} in \cref{sec:turing-completeness},
+including the reduction of lambda calculus to geometric rewrite
+systems and complexity--theoretic embeddings.
+
+\item Technical convergence results for distributed computation in
+\textbf{CRDT--\rsvpabbr{}} semantics (Chapter~6), including homotopy
+fixed--point proofs and Gray--code acyclicity.
+\end{enumerate}
+
+\section{Proof of Merge as Homotopy Colimit (Theorem~24.2)}
+\label{app:merge-hocolim}
+
+Recall the statement of \cref{thm:merge-hocolim}:
+\begin{theorem}[Merge as Homotopy Colimit]
+Let $\{\cC_\alpha\}$ be a diagram of SpherePop configuration spaces
+indexed by a small category $I$ and let $\Merge(\cC_\alpha)$ denote the
+merge configuration obtained by taking geometric unions of spherical
+regions with compatible boundary data.  Then under the model category
+structure of \cref{sec:model-structure}, the natural comparison map
+\[
+\hocolim_I \cC_\alpha \longrightarrow \Merge(\cC_\alpha)
+\]
+is a weak equivalence whenever each $\cC_\alpha$ is cofibrant and all
+transition maps are cofibrations.
+\end{theorem}
+
+\begin{proof}
+We sketch the conceptual structure and refer to standard model
+category arguments for routine verifications.  Let $\cM$ denote the
+model category of SpherePop configurations as in
+\cref{sec:model-structure}.  By construction, objects of $\cM$
+represent finite unions of labeled spherical regions with admissible
+boundary data; cofibrations are generated by cellular inclusions
+together with gluing operations along sub-spheres.
+
+Given a diagram $\{\cC_\alpha\}$, construct the Reedy model structure
+associated to $I$; this produces matching and latching objects
+$M_\alpha,L_\alpha$.
+Because transitions are cofibrations by assumption, latching maps
+$L_\alpha \to \cC_\alpha$ are cofibrations.  Therefore, the canonical
+Reedy cofibrant replacement coincides with the original diagram.
+
+Now form the homotopy colimit via the Bousfield--Kan formula
+\[
+\hocolim_I \cC_\alpha \simeq
+\bigl|N_\bullet(I)\times_I \cC_\alpha\bigr|
+\]
+and observe that, at the level of geometric realization, this aligns
+with the sequential composition of gluing operations implemented in
+the merge construction.  In the presence of cofibrancy, the
+comparison map is induced by the universal property of pushouts
+along cofibrations.  Weak equivalence follows from the fact that
+geometric union does not introduce new homotopy data beyond that
+captured by the simplicial enhancement of the diagram.
+\end{proof}
+
+\begin{remark}
+Standard references include Hirschhorn (\emph{Model Categories}),
+Hovey (\emph{Model Categories}), and Dwyer--Hirschhorn--Kan--Smith
+(\emph{Homotopy Limit Functors}).  Our argument follows classical
+patterns but applied to configuration--type objects.
+\end{remark}
+
+\section{Collapse as Derived Truncation (Conjecture~20.3)}
+\label{app:collapse-derived}
+
+We supply evidence and partial results toward
+\cref{conj:collapse-truncation}.  Let $\Collapse(\cC)$ denote the
+collapse of a configuration $\cC$ and let $t_0(\cC)$ denote its
+$0$--truncation in the associated $\infty$--topos.
+
+\begin{proposition}
+If $\cC$ admits a filtration by spherical cells whose attaching maps
+are $n$--connected for all $n>0$, then
+\[
+t_0(\cC) \simeq \Collapse(\cC).
+\]
+\end{proposition}
+
+\begin{proof}
+Filtrations of this form imply that higher homotopy data is carried
+only by attachments of strictly positive connectivity.  Collapsing
+sphere boundaries removes these attachments but leaves the $0$--level
+data invariant.  Therefore, collapse agrees with truncation.
+\end{proof}
+
+\begin{remark}
+The conjecture holds in all examples computed in low dimensions
+(\cref{sec:collapse-lowdim}).  Full generality remains open.
+\end{remark}
+
+\section{Turing Completeness: Simulation Lemmas}
+\label{app:turing-proof}
+
+We record two key simulation lemmas used in the proof of
+Turing completeness.
+
+\begin{lemma}[Simulation of Lambda Calculus]
+For every lambda expression $e$, there exists a finite SpherePop
+configuration $\cC_e$ and a corresponding rewrite rule such that
+$\cC_e$ reduces to $\cC_{e'}$ if and only if $e$ reduces to $e'$ in
+the standard lambda calculus.
+\end{lemma}
+
+\begin{proof}
+Encode lambda abstraction and application as labeled spherical
+constructors with directed attachment data.  Beta--reduction corresponds
+to a local merge--collapse operation along the interface encoding the
+application.  Correctness follows from structural induction on $e$.
+\end{proof}
+
+\begin{lemma}[Space and Time Overhead]
+The geometric reduction of $\cC_e$ simulates lambda reduction with at
+most polynomial overhead in the size of $e$.
+\end{lemma}
+
+\begin{proof}
+Each geometric rewrite touches a bounded number of spherical
+generators; descendants grow linearly in redex size, and collapse
+reduces spatial footprint.  Induction on reduction length gives the
+desired bound.
+\end{proof}
+
+\section{CRDT--\textit{RSVP} Convergence}
+\label{app:crdt-proof}
+
+\begin{proposition}[Eventual Consistency]
+Under lamphrodynamic update semantics, any diagram of CRDT--encoded
+configurations converges to a homotopy fixed point whenever
+transition maps satisfy Gray--code acyclicity.
+\end{proposition}
+
+\begin{proof}
+Construct an $\infty$--categorical diagram of lamphrodynamic update
+rules and apply homotopy limit comparison; Gray--code constraints
+prevent the introduction of directed cycles, ensuring convergence to a
+terminal object in the homotopy category.  Details follow the line of
+reasoning in \cref{sec:crdt-convergence}.
+\end{proof}
+
+\begin{remark}
+Analogous results hold for PN--Counters and LWW--Registers provided
+their update operations satisfy lamphrodynamic ordering; see
+\cref{sec:crdt-examples} for a catalogue of cases.
+\end{remark}
+
+\section{Further Reading}
+
+Relevant texts include Quillen (\emph{Homotopical Algebra}), Hirschhorn
+(\emph{Model Categories and Their Localizations}), Hovey (\emph{Model
+Categories}), and standard references on rewriting systems and CRDTs.
+Interpretational details for \rsvpabbr{} appear throughout the
+corresponding chapters of Volume~III.
+
+
+% END RECOVERED SOURCE
+
+
+\backmatter
+\printbibliography
+
+\end{document}
+

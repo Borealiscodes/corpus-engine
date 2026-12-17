@@ -1,0 +1,208 @@
+\documentclass[11pt]{book}
+
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+
+\usepackage[margin=1.25in]{geometry}
+\usepackage{titlesec}
+\usepackage{titling}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=black,
+    urlcolor=black,
+    pdfauthor={Flyxion},
+    pdftitle={Thinking in Vim: A Structural Reference to Modal Editing}
+}
+
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{longtable}
+\definecolor{codebg}{RGB}{245,245,245}
+\lstset{
+    basicstyle=\ttfamily\small,
+    backgroundcolor=\color{codebg},
+    breaklines=true,
+    columns=fullflexible,
+    frame=single,
+    framesep=4pt,
+    xleftmargin=4pt,
+    xrightmargin=4pt
+}
+
+\pagestyle{fancy}
+\setlength{\headheight}{14pt}
+\fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[RE]{\nouppercase{\leftmark}}
+\fancyhead[LO]{\nouppercase{\rightmark}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\titleformat{\chapter}[display]
+    {\normalfont\huge\bfseries}{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{0pt}{40pt}
+
+\title{\Huge Thinking in Vim\\[0.3em]\Large A Structural Reference to Modal Editing}
+\author{Flyxion\\[0.2em]\normalsize Independent Researcher}
+\date{2026}
+
+\begin{document}
+
+\frontmatter
+
+\maketitle
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/preface}
+
+
+\tableofcontents
+
+\mainmatter
+
+\part{Foundations}
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch01}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch02}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch03}
+
+
+\part{The Grammar of Editing}
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch04}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch05}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch06}
+
+
+\part{Transformations}
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch07}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch08}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch09}
+
+
+\part{State}
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch10}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch11}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch12}
+
+
+\part{Ex}
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch13}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch14}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch15}
+
+
+\part{Automation}
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch16}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch17}
+
+
+\part{Unix Integration}
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch18}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch19}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/ch20}
+
+
+\part{Reference}
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/part8-intro}
+
+
+\appendix
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-a}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-b}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-c}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-d}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-e}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-f}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-g}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-h}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-i}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/appendix-j}
+
+
+\end{document}

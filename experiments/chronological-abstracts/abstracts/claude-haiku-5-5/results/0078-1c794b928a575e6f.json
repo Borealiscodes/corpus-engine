@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 78,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Planetary Autocatalysis: Hierarchical Selection, Entropy Fields, and the Emergence of Complexity",
+  "manuscript_id": "cef89f12d0b46d72f12faaed063aae38bd82bbd5597abcf8d8c400b5644ce3d0",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/1387f5fd6241b24119d0741975916924b2089d0030ee3049f0502915fa237c45.tex",
+  "source_sha256": "1387f5fd6241b24119d0741975916924b2089d0030ee3049f0502915fa237c45",
+  "source_bytes": 55358,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Z8tvd9M3qZEYYFraqA",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 21852,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1049,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.093,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0078-1c794b928a575e6f.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript proposes that the origin of life should be understood as a planetary-scale process of hierarchical autocatalysis rather than a single improbable leap across an informational bottleneck. It argues that mineral catalysis (citing Hazen), wet–dry cycling and tidal trituration, and distributed energy flows could have produced incremental selection of homeostatic chemical subsystems before lipid membranes. The central framework is the Relativistic Scalar–Vector Plenum (RSVP), in which scalar free-energy density Φ, vector flux v, and entropy field S are coupled by posited evolution equations, with catalytic biasing and autocatalytic information amplification terms added. Hierarchical closure is represented in a symmetric monoidal category, with emergent modules as colimits, and an entropy-respecting merge operator is defined. A sublinear scaling law for information accumulation with catalytic area is proposed, along with a rate–distortion inequality for hierarchical levels. The manuscript contrasts this model with England's dissipative adaptation and Walker's causal information framework, critiques Endres (2025), and draws analogies to hierarchical pruning and compression in AI. Most of the formal content is stated as postulated equations, analogies, or conjectures; the coupled field equations, merge inequality, and scaling exponent are not derived from first principles or validated against data, and parameters are acknowledged as uncertain. Predictions and experimental proposals are presented as hypotheses. The argument is primarily conceptual and programmatic, with the quantitative claims largely unimplemented.",
+  "genre": "Speculative scholarly monograph in origin-of-life theory with mathematical formalism (RSVP field equations, category-theoretic and PDE models) and AI analogy; partly chapter-outline in form.",
+  "limitations": [
+    "Many chapters consist of bullet-point outlines or topic lists rather than developed argument, so substantive content is uneven across the text.",
+    "The RSVP field equations, merge operator, scaling law, and rate–distortion relations are stated without derivation or justification from stated physical principles, and parameters are unspecified.",
+    "Category-theoretic constructions (colimits, homotopy colimits, sheaf gluing, functors F_Φ, F_v, F_S) are named but not defined precisely enough to verify claims.",
+    "Several formulas are internally inconsistent in notation or meaning, including differing forms of the Φ and S equations between sections and the appendix, and an undefined symbol τ_eff/τ_effective.",
+    "Empirical and geochemical claims (mineral catalysis, tidal wet–dry cycles, timelines) are asserted with minimal citation; only a few references are given and the bibliography file is not supplied.",
+    "Predictions and experimental designs are unimplemented, and no simulations or data are presented to support the stated conclusions.",
+    "The manuscript text contains a truncated word break ('appro ach') and a stray prose fragment, and the argument is repetitive across parts.",
+    "Claims that abiogenesis is 'physically plausible' and that extraterrestrial intervention is unnecessary are asserted rather than demonstrated."
+  ],
+  "source_assessment": "substantive"
+}

@@ -1,0 +1,629 @@
+\documentclass[11pt]{book}
+
+% PRIMARY ENGINE: lualatex essay.tex (two passes mandatory for cross-references)
+% FALLBACK ENGINE: xelatex essay.tex (if LuaLaTeX microtype conflict arises)
+%
+% Known LuaLaTeX issue: microtype may conflict with TeX Gyre Pagella under
+% specific font-backend configurations. If LuaLaTeX fails, comment out
+% \usepackage{microtype} in preamble.tex and retry, or use XeLaTeX fallback.
+% Both engines supported via fontspec; no engine-specific features used.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/preamble.tex
+% preamble.tex
+% Shared preamble for "Admissible Reconstruction"
+% Engine-agnostic via fontspec (compiles under LuaLaTeX or XeLaTeX)
+
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage[margin=1.25in]{geometry}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+% ----- Theorem environments -----
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% ----- Notation macros -----
+% Admissibility relation x ~>_R y
+\newcommand{\adm}[1]{\rightsquigarrow_{#1}}
+% Reachable set of a state
+\newcommand{\reach}[1]{R(#1)}
+% Time-indexed admissibility structure
+\newcommand{\Rt}{R_t}
+% Closure functional
+\newcommand{\closure}[1]{C(#1)}
+% Generativity measure
+\newcommand{\genmeas}[1]{G(#1)}
+% Observation map
+\newcommand{\obsmap}{O}
+% History / observable / reconstruction
+\newcommand{\History}{H}
+\newcommand{\Observable}{O_t}
+\newcommand{\Reconstruction}{\hat{H}}
+
+% ----- Section numbering depth -----
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{2}
+
+% ----- No bulleted lists in body prose: enumitem loaded for the rare
+% cases (definitions, notation index) where a list is structurally
+% necessary rather than a substitute for prose. -----
+
+% END RECOVERED SOURCE
+
+
+\title{\textbf{Structural Invariance Across Modalities}}
+\author{Flyxion \\ \textit{Independent Researcher}}
+\date{August 2026}
+
+\begin{document}
+
+\frontmatter
+
+\maketitle
+
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+
+This essay applies the four theorems proven in the monograph
+\emph{Admissible Reconstruction} to a more general projection problem:
+determining which structural relations survive transformations among
+different physical, symbolic, and perceptual realizations. Speech, text,
+gesture, typography, music, spatialized audio, and other modalities differ
+in the structures they preserve and discard. The central problem is
+therefore not merely how a known latent intentional state is projected
+into different channels, but how families of physically distinct
+presentations can reveal structures that remain invariant across
+transformation.
+
+This distinction changes the ontology of representation. An utterance,
+its transcription, a particular speaker's performance, a synthesized
+voice, and a typographic rendering need not be treated either as wholly
+different objects or as interchangeable copies of one object. They may
+instead be equivalent with respect to some structures while remaining
+distinct with respect to others. Representational identity is therefore
+indexed by the relations required to survive. Changing a font may preserve
+one family of relations; changing a speaker may preserve another;
+translation, paraphrase, summarization, gesture, and cross-modal
+substitution preserve progressively different structural subsets.
+Cross-modal equivalence consequently requires neither physical resemblance
+nor identity of signal. It requires preservation of the relevant
+relations.
+
+This formulation also distinguishes invariant identity from presentation
+identity and historical event identity. One linguistic work may admit
+many performances; one performance may admit several encodings; and one
+recorded event may be transcribed, embedded, summarized, classified, or
+replayed repeatedly without thereby becoming several historical events.
+Conversely, many independent events may instantiate the same discovered
+invariant. A representation system that collapses these distinctions
+cannot reliably distinguish recurrence in the world from recurrence
+introduced by its own processing.
+
+The four theorems constrain this problem jointly. Representation
+Invariance determines when physically distinct realizations preserve the
+same admissibility structure. Admissibility Preservation determines when
+transformations preserve coherent reachable trajectories. Monotonic
+Relaxation determines when repair decreases structural inadmissibility
+without requiring reconstruction of an inaccessible original.
+Non-Identifiability establishes the complementary limit: agreement under
+an observation map does not imply identity of source, history, or
+presentation whenever that map is non-injective. Its diagnostic corollary
+therefore distinguishes correctable observational error from structural
+ambiguity.
+
+The resulting framework suggests a theory of \emph{invariance discovery}.
+Rather than requiring every invariant to be specified in advance, a system
+may compare large families of presentations and identify relations that
+persist across changes of speaker, typography, encoding, language,
+performance, sensory channel, and environment. Such discovery does not
+license destructive abstraction: the presentations and their provenance
+remain historically distinct even when they instantiate a common
+structure. The system therefore retains both transformation and
+difference.
+
+This has consequences for memory and interface design. Persistent
+information need not be repeatedly injected into an active symbolic
+context in order to remain accessible. A representation may instead
+occupy a stable relational position and admit multiple perceptual
+realizations. In a spatial auditory environment, for example, files or
+tasks may announce location, distance, class, salience, or trajectory
+through birdsong, environmental sound, speech, or approaching mechanical
+signals. An approaching train can represent an approaching deadline not
+because trains resemble tasks, but because both instantiate the same
+relevant relational structure: decreasing distance to a consequential
+boundary. In this sense, changing modality can become analogous to
+changing a font---a change in presentation under which specified
+structural relations remain invariant.
+
+The broader claim is that representation, coherence, repair,
+reconstruction, memory, and interface are not independent problems.
+They are different views of the same question: what remains invariant
+under transformation, what historical distinctions must nevertheless be
+preserved, and what cannot be reconstructed once a projection has erased
+the distinctions required to tell possible histories apart.
+
+\tableofcontents
+
+\mainmatter
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch06-essay-introduction.tex
+\chapter{Introduction}
+\label{ch:essay-intro}
+
+A spoken word, a gesture, and a musical phrase share no common physical substrate. The acoustic pressure wave that carries speech, the motor trajectory that produces a pointing motion, and the harmonic structure that constitutes a melodic contour differ not merely in details of their realization but in the kind of physical system through which each is instantiated. The puzzle arises when one observes that these heterogeneous signals may nonetheless participate in the communication of related or equivalent meanings. This becomes theoretically puzzling only if the observable signal is assumed to be identical with the structured object being communicated. Once that assumption is rejected, the problem shifts from explaining how different physical substrates could mean the same thing to determining which structural relations survive the projection from latent structure into observable signal, which are altered by the constraints of the physical channel, and which are destroyed so completely that reconstruction becomes impossible.
+
+The thesis developed here is that the observable is a potentially lossy projection of latent structure. The question is therefore not whether reconstruction is possible in general — clearly some projections preserve more structure than others, and some preservation is sufficient for successful communication — but rather what survives projection and what does not. Four theorems developed elsewhere in this research program, proven in the monograph \emph{Admissible Reconstruction}, establish the formal apparatus needed to answer this question precisely. Each theorem addresses a different aspect of the same underlying admissibility relation, examined at different points in its behavior.
+
+The first question is when two representations, possibly realized through entirely different physical or computational substrates, ought to be considered the same object. Representation Invariance, proven in Chapter~1 of \emph{Admissible Reconstruction}, establishes the conditions under which physically different representations count as semantically equivalent. The answer turns on whether the admissibility structures induced by the two representations are related by an appropriate isomorphism, independent of the substrate through which either is realized. The theorem therefore provides a criterion for deciding when substrate differences are semantically irrelevant.
+
+The second question is what it means for a trajectory through admissibility structure to remain coherent. Admissibility Preservation, proven in Chapter~2, addresses this directly. Coherence is not an additional property imposed on top of admissibility; it is what nontriviality of the admissibility relation amounts to when examined along a trajectory rather than at a single state. A trajectory degenerates, and thereby fails to be coherent, exactly when the reachable set collapses in a specific technical sense defined by the theorem. The question is therefore whether the relevant admissibility relation continues to discriminate admissible from inadmissible continuations at each step.
+
+The third question concerns the conditions under which a scalar measure of inadmissibility decreases along a trajectory. Monotonic Relaxation, proven in Chapter~3, establishes that such decrease occurs along trajectories following repair dynamics specifically — transitions selected to increase the volume of the reachable set — but not along admissible trajectories in general. The theorem thereby identifies the precise sense in which certain restorative processes exhibit convergence, while carefully distinguishing this claim from a separate ordering relation developed elsewhere in this program.
+
+The fourth question is when it becomes impossible in principle, not merely difficult in practice, to recover which of two histories actually occurred from the evidence either would have left behind. Non-Identifiability, proven in Chapter~4, establishes both an elementary direction — that when two distinct histories produce identical observables, no single-valued reconstruction function can return the correct distinct history in both cases — and a structural direction, showing that such collisions are not pathological exceptions but a generic feature of observation maps constrained to preserve only reachable-set structure. The theorem additionally provides a diagnostic criterion for distinguishing cases where reconstruction failure reflects a correctable observational error from cases where it reflects a fundamental structural limit.
+
+These four results provide the formal foundation for the cross-modal investigation that follows. Representation, coherence, repair, and the limits of recovery are not four separate phenomena requiring four independent theories. They are four consequences of a single admissibility relation, examined respectively at a single state, along a trajectory, under restorative dynamics, and under lossy projection.
+
+% END RECOVERED SOURCE
+
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch07-essay-math-foundations.tex
+\chapter{Mathematical Foundations}
+\label{ch:essay-math}
+
+The four theorems developed in \emph{Admissible Reconstruction} depend on a common apparatus that can be stated concisely. An admissibility structure $R$ on a set of states $X$ determines, for any state $x$, a reachable set $\reach{x}$ consisting of all states $y$ such that $x \adm{R} y$. Nothing about $R$ is assumed beyond this: it is a relation, not a metric, and it need not be symmetric, transitive, or total. The relation may vary with time, written $R_t$, so that what counts as admissible continuation changes as the system evolves. The four theorems below are each derivable from this minimal starting point, with no additional primitive vocabulary required.
+
+\section{Representation Invariance}
+
+Two representations built from different substrates are semantically equivalent when their admissibility structures are related by an admissibility-isomorphism. A map $\varphi : X \to X'$ between state spaces $(X, R)$ and $(X', R')$ is an admissibility-isomorphism when, for all states $x, y \in X$, the biconditional $x \adm{R} y$ if and only if $\varphi(x) \adm{R'} \varphi(y)$ holds. The definition is deliberately minimal: $\varphi$ preserves the admissibility relation in both directions, and nothing more is required.
+
+Theorem~1.1 of \emph{Admissible Reconstruction}, Chapter~1, states that if such a $\varphi$ exists, then $(X, R)$ and $(X', R')$ are semantically equivalent, regardless of the physical or computational substrate realizing either representation. The theorem is close to definitional, and this is by design. Semantic equivalence within the admissibility framework has never been defined as identity of physical encoding but as identity of what a representation permits and forbids as continuation. The theorem makes this definition explicit as an invariance statement rather than leaving it distributed across the apparatus.
+
+What is not definitional is establishing that a particular map $\varphi$ between two representations of interest actually satisfies the biconditional in both directions. This is the harder direction in practice: showing that a transformation preserves reachable-set structure exactly, rather than merely preserving some coarser statistic that happens to look similar. A claim that speech and gesture are representationally invariant, for instance, requires constructing an explicit $\varphi$ and verifying that admissible continuations in one modality correspond exactly to admissible continuations in the other, with neither modality admitting a continuation the other forbids.
+
+Corollary~1.2 of Chapter~1, which is essential to the cross-modal argument developed in later sections, establishes that no property of the state space that is not preserved by every admissibility-isomorphism can be a semantic property of the representation. In particular, substrate-specific properties such as the physical channel through which a representation is realized, its production cost, or its latency are not semantic properties unless they happen to be expressible as constraints on the admissibility relation itself. This does not render substrate properties unimportant; it provides a criterion for deciding when they are semantically relevant. If changing a physical property leaves the admissibility structure invariant, that property does not distinguish the representations at the level recognized by the theory. If changing it alters the reachable relations, then it has become structurally relevant. The corollary thereby draws a sharp boundary between what survives representational equivalence and what belongs to the study of implementation rather than meaning.
+
+\section{Admissibility Preservation}
+
+A trajectory is a sequence of states $S_0, S_1, \dots, S_t$ such that $S_i \adm{R} S_{i+1}$ for each step, where $R$ may itself vary with time. The trajectory degenerates at step $i$ if the reachable set $\reach{S_i}$ is either empty, so that no continuation is admissible, or a singleton entirely determined by the history $S_0, \dots, S_{i-1}$, so that exactly one continuation is admissible and it was already fixed before $S_i$ was reached. In the first degenerate case, the admissibility relation restricted to continuations from $S_i$ is uniformly false; in the second, it is uniformly true of exactly one candidate and uniformly false of every other. Either way, the relation is doing no discriminating work at step $i$.
+
+Theorem~2.1 of Chapter~2 states that a trajectory is coherent if and only if it does not degenerate at any step. Equivalently, the trajectory is coherent if and only if the reachable-set cardinality $|\reach{S_i}|$ exceeds a nontrivial floor relative to what has already been committed at every step along the way. Coherence has sometimes been treated informally as though it were an additional property a trajectory could possess independent of the admissibility relation itself, as though a trajectory could be admissible at every step and yet somehow incoherent, or coherent despite violating admissibility. The theorem rules this out: coherence and nondegeneracy of the admissibility relation are the same property under two names.
+
+Corollary~2.1, proven in the same chapter, addresses operational tests for coherence. Domain-specific measures such as minimum support ratios required of a discourse trajectory, consistency scores, and similar quantities are frequently introduced as though they were primitive definitions of coherence in their own right. The corollary establishes that any such test is correctly understood only as an operational proxy for the condition that $|\reach{S_i}|$ remains above a nontrivial floor, not as an independent criterion. Where a proposed proxy can be false while the reachable set remains nontrivial, or true while the reachable set has degenerated, the proxy has diverged from what coherence actually consists in and should be revised accordingly.
+
+\section{Monotonic Relaxation}
+
+A scalar functional $\closure{X} = -\log \mu(\reach{X})$, where $\mu$ is a measure on the state space assigning nonzero mass to nonempty reachable sets, provides a measure of inadmissibility: the closure functional is large when few futures remain reachable from $X$ and small when many remain. A trajectory follows repair dynamics when each transition $S_i \to S_{i+1}$ is selected, among admissible continuations, to increase reachable-set volume: $\mu(\reach{S_{i+1}}) \ge \mu(\reach{S_i})$. This characterization is inherited from the restorative branch of the modificatory-operation taxonomy developed elsewhere in this research program, where repair is already defined as the operation type that restores lost admissible continuations.
+
+Theorem~3.1 of Chapter~3 states that if a trajectory follows repair dynamics throughout, then the closure functional is nonincreasing along the trajectory: $\closure{S_{i+1}} \le \closure{S_i}$ for every step. The proof is immediate once repair is defined as volume-increasing, since $-\log$ is a strictly decreasing function on positive reals. The theorem's content is therefore not in the derivation but in the definition of repair dynamics being the correct operational characterization. The hypothesis is essential. Constitutive and regulatory modifications, the other two branches of the operation taxonomy, need not increase reachable-set volume, and ordinary state evolution under a fixed admissibility structure can move toward states with strictly smaller reachable sets without this constituting any failure of admissibility. A claim of the form ``inadmissibility always decreases'' would be false. Theorem~3.1 holds only of the restorative subclass, and its scope must be stated with this restriction.
+
+The theorem shares a name with monotonic continuation, an ordering relation $S_t \le S_{t+1}$ developed elsewhere in this program, but the two claims are distinct and should not be conflated. Monotonic continuation is an ordering asserting that later states preserve the distinctions from earlier states that remain necessary for the reachable trajectory; it says nothing about any scalar quantity increasing or decreasing. Monotonic relaxation is a claim that a specific scalar functional decreases along a specific class of trajectories. Corollary~3.1 of Chapter~3 establishes the precise relationship: the two claims coincide only under an additional hypothesis that must be checked independently, and neither implies the other in general. A trajectory can increase reachable-set volume while failing to retain the specific significant continuations required by monotonic continuation, by replacing them with an equal or greater volume of differently located reachable states. Conversely, a trajectory can satisfy monotonic continuation's retention condition while reachable-set volume decreases, if what is retained is a shrinking but still significant core. The corollary exists to prevent the two theorems from being cited interchangeably.
+
+\section{Non-Identifiability}
+
+An observation map $\obsmap : \History \to \Observable$ takes complete histories to whatever observable evidence remains available to an observer without access to the history itself. The elementary direction of the non-identifiability result is nearly definitional. If two distinct histories $H_1 \neq H_2$ satisfy $\obsmap(H_1) = \obsmap(H_2)$, then no function $f : \Observable \to \History$ can satisfy both $f(\obsmap(H_1)) = H_1$ and $f(\obsmap(H_2)) = H_2$ simultaneously, since $f$ must be single-valued. This establishes impossibility once a collision has already been shown to exist, but it says nothing about whether such collisions are rare pathological cases or generic features of realistic observation maps.
+
+The structural direction, Theorem~4.2 of Chapter~4, addresses this directly. Consider any observation map that factors through the reachable-set structure, meaning that $\obsmap(H) = \psi(\reach{H})$ for some function $\psi$, so that the observation map records only which continuations remain admissible from $H$ rather than the full state of $H$ itself. Whenever two histories $H_1 \neq H_2$ satisfy $\reach{H_1} = \reach{H_2}$, it follows immediately that $\obsmap(H_1) = \obsmap(H_2)$, and the elementary direction applies. The theorem's substantive claim is that this is not a degenerate case. The reachable-set operator $R(\cdot)$ partitions the space of histories into equivalence classes by definition: two histories lie in the same class exactly when they share a reachable set. An admissibility structure has a trivial quotient only when no two distinct histories ever share a reachable set, which would require the partition to be discrete. This is not the generic case for admissibility structures where reachable sets are determined by bounded information about the history while the history itself can vary over an unbounded space. The pigeonhole principle then guarantees that histories differing in unrecorded portions while agreeing in recorded portions will share a reachable set and thereby collide under the observation map. Non-injectivity is therefore a structural consequence of the observation map's design, not a contingent misfortune.
+
+Corollary~4.1, the diagnostic corollary, establishes that the question of why reconstruction fails in a given case admits a principled decomposition. Given an observed collision $\obsmap(H_1) = \obsmap(H_2)$ with $H_1 \neq H_2$, one can check whether $\reach{H_1} = \reach{H_2}$. If the reachable sets differ, then the observation map has discarded information that a less lossy procedure could in principle have retained, and the failure is a correctable error of the particular observation procedure. If the reachable sets are equal, then no observation map factoring through reachable-set structure can distinguish $H_1$ from $H_2$, and the failure is a structural limit rather than a procedural defect. The corollary thereby provides a criterion for deciding whether a specific case of reconstruction uncertainty is correctable or fundamental, and this criterion is in principle decidable by examining the reachable-set structure directly.
+
+Together, these four theorems establish that representation, coherence, repair, and the limits of recovery are not four independent subjects requiring separate theoretical machinery. They are four aspects of a single admissibility relation, examined at different points in its operation: Representation Invariance at a single state, Admissibility Preservation along a trajectory, Monotonic Relaxation under restorative dynamics, and Non-Identifiability under lossy projection.
+
+% END RECOVERED SOURCE
+
+% Establishes modality-relative equivalence and the distinction between
+% source, realization, presentation, and observation.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch08-essay-crossmodal.tex
+\chapter{Cross-Modal Evidence}
+\label{ch:essay-crossmodal}
+
+The formal apparatus developed in the preceding chapter applies whenever structure is projected through a physical channel. Language, gesture, and music differ in which aspects of intentional structure each modality preserves and which it discards, but the projection problem remains the same across all three: determining what survives the transformation from latent structure to observable signal. A worked example illustrates the application of Representation Invariance before turning to measured evidence from the repository's implemented experiments.
+
+Consider the communicative act of requesting transfer of an object, realized in two modalities. In speech, this might be expressed as the utterance ``give me the book,'' consisting of a verb, two pronouns, and a definite noun phrase linearized according to the grammatical constraints of English. In gesture, the same intention might be realized as a sequence consisting of a point toward the speaker, a grasping motion, and a point toward the object, with no single element corresponding uniquely to the verb or to definiteness. The question is whether these two realizations count as representationally invariant in the sense established by Theorem~1.1.
+
+Establishing invariance rigorously requires constructing an explicit admissibility-isomorphism $\varphi$ between the two state spaces and verifying that admissible continuations in one modality correspond exactly to admissible continuations in the other. The speech realization admits continuations such as ``give it to me'' or ``hand me the book,'' which preserve the request structure while varying lexical or syntactic detail. The gesture realization admits continuations such as repeating the sequence with greater emphasis or adding an upward palm orientation to mark urgency. The question is whether there exists a map $\varphi$ such that every admissible speech continuation maps to an admissible gesture continuation and conversely, in both directions, preserving the full reachable-set structure. Without exhibiting such a map and verifying the biconditional, the claim that the two realizations are invariant remains illustrative rather than proven. What can be stated without constructing $\varphi$ is that if such an isomorphism exists, then Corollary~1.2 applies: substrate-specific properties such as the acoustic-versus-motor distinction, production latency, or articulatory cost are not semantic properties unless they constrain the admissibility relation itself.
+
+The question of what information survives projection and what is lost has been investigated directly in the repository's implemented experiments, though not yet across all modalities. The measurements available as of this writing come from experiments on linguistic evolution rather than cross-modal comparison, and they should be understood as evidence concerning projection within a single modality rather than across modalities.
+
+The Phonological Drift experiment, implemented in \texttt{experiments/phonological\_drift.py}, models sound change as a population process rather than as a predetermined historical sequence. Twenty-five speakers occupy a geographical grid, and probabilistic sound changes spread through neighbor influence. Over fifteen generations, the experiment tracks lexical divergence between speakers who began with identical pronunciations. A representative run produces an average lexical divergence of $0.377$ and a maximum divergence of $0.750$ between the most distant speaker pairs. Two speakers pronouncing the ancestral word \textit{pater} may produce \textit{faθer} and \textit{pater} respectively after fifteen generations, despite both trajectories consisting entirely of admissible phonological changes at each step. The measured divergence quantifies how much phonological structure has been altered by the projection through time and population structure, though the experiment does not yet measure how much of the ancestral state remains reconstructible from the divergent outcomes.
+
+The Lexical Natural Selection experiment, implemented in \texttt{experiments/lexical\_selection.py}, models competition among synonymous forms without reducing fitness to a universal scalar. Variants differ along dimensions including length, articulatory cost, regularity, and prestige, with relative advantages depending on context. Four meanings begin with three competing variants each and evolve over one hundred fifty time steps. A representative run for the meaning \textit{father} produces a distribution in which the variant \textit{pa} accounts for $36.5\%$ of usage, \textit{papa} for $34.8\%$, and \textit{pater} for $28.7\%$. The experiment demonstrates that selection can alter the frequency distribution of competing forms without eliminating variation entirely, though again it does not yet measure how much of the selection history remains recoverable from the final distribution alone.
+
+The Reconstruct experiment, implemented in \texttt{experiments/reconstruct.py}, closes the experimental loop by attempting historical inference without access to the simulator's privileged ground truth. A proto-language is evolved into four daughter languages over twenty time steps, the ancestral state is concealed, and a simplified comparative method attempts reconstruction using only the surviving daughters. A representative run achieves correct reconstruction for six of ten test items, partial reconstruction for four items, and complete failure for zero items, yielding a sixty-percent exact-match accuracy. This is the first direct measurement of reconstruction accuracy under the complete $\History \to \Observable \to \Reconstruction$ protocol, and it demonstrates that some information survives the projection from history to observable well enough to permit reconstruction while other information is lost.
+
+The Recoverability experiment, implemented in \texttt{experiments/recoverability.py}, investigates the distinction between reconstruction error and fundamental non-identifiability. Rather than asking only whether a particular history can be reconstructed, the experiment generates multiple independent histories and searches for cases in which $H_1 \neq H_2$ but $\obsmap(H_1) \approx \obsmap(H_2)$. A representative run across ten generated histories identifies twenty-four pairs of distinct histories with similar observable outcomes, including cases where observable distance is measured as zero despite the histories differing in event count and evolutionary trajectory. These cases instantiate the structural direction of Theorem~4.2: distinct histories sharing the same reachable-set structure produce indistinguishable observables, and no reconstruction procedure operating solely on observables can recover which history actually occurred.
+
+The measurements reported above are all drawn from experiments operating within a single modality, specifically linguistic evolution under sound change, lexical competition, and historical divergence. Cross-modal measurements comparing information loss across language, gesture, music, and audio are not yet available from implemented experiments. Claims about the percentage of trajectory information lost when continuous gesture is sampled to discrete frames, or the percentage of semantic content lost when structured meaning is linearized into speech, remain hypotheses to be tested rather than measured results. A proper cross-modal comparison would require implementing projectors and inverse engines for each modality as specified in the unified framework, running controlled experiments in which the same semantic structure is projected through different channels, and measuring what fraction of the original structure remains recoverable in each case. Such experiments would test whether the information-loss patterns predicted by the four theorems manifest differently across modalities or whether the projection problem exhibits modality-independent structure.
+
+The evidence available from the repository's current experiments demonstrates that the $\History \to \Observable \to \Reconstruction$ framework can distinguish three questions that are easily conflated: what evolutionary history actually occurred, what evidence of that history survived to the present, and what an observer can legitimately infer from that surviving evidence. The Reconstruct experiment shows that reconstruction can succeed partially even when information has been lost. The Recoverability experiment shows that distinct histories can become observationally indistinguishable, instantiating the collision condition required by Theorem~4.2. Together, these results establish that the framework's epistemic distinctions are not merely definitional but measurable, and that the theorems proven in \emph{Admissible Reconstruction} apply to the implemented experiments. What remains to be measured is whether the same distinctions apply with comparable quantitative characteristics when the projection operates across modalities rather than solely through time within a single modality.
+
+% END RECOVERED SOURCE
+
+% Gives a constructive example of exact structural preservation.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch08b-essay-worked-isomorphism.tex
+\chapter{A Worked Admissibility-Isomorphism}
+\label{ch:essay-worked-isomorphism}
+
+Chapter~\ref{ch:essay-crossmodal} worked the speech/gesture request example far enough to state what proving representational equivalence would require, then stopped short of constructing $\varphi$, on the grounds that natural language and natural gesture are unbounded systems whose full admissibility structure is not something either side of this essay can specify exhaustively. That limitation is real and is not lifted here. What can be done, without pretending otherwise, is to construct and verify $\varphi$ exactly on a finite reduction of the example: a five-state model of each modality, small enough that the biconditional required by the admissibility-isomorphism definition of Chapter~1 in \emph{Admissible Reconstruction} can be checked exhaustively rather than argued informally. This upgrades the request example from illustrative to proven, at the resolution the reduction operates at, and the chapter closes by stating precisely what that qualification costs.
+
+\section{The Finite Reduction}
+
+Let the speech state space be $X = \{x_0, x_{1a}, x_{1b}, x_{1c}, x_2\}$, where $x_0$ is the null state prior to any utterance, $x_{1a}$ is the canonical realization ``give me the book,'' $x_{1b}$ is the lexical variant ``hand me the book,'' $x_{1c}$ is the pronominal variant ``give it to me,'' and $x_2$ is the terminal state in which the request has been complied with. Let the admissibility relation $R$ on $X$ consist of exactly the pairs
+\[
+x_0 \adm{R} x_{1a}, \quad x_0 \adm{R} x_{1b}, \quad x_0 \adm{R} x_{1c}, \quad x_{1a} \adm{R} x_2, \quad x_{1b} \adm{R} x_2, \quad x_{1c} \adm{R} x_2,
+\]
+and no others. In particular $x_0 \not\adm{R} x_2$: the model does not admit reaching compliance without an intervening realization of the request, which keeps $R$ a genuine constraint rather than a relation that admits everything.
+
+Let the gesture state space be $X' = \{y_0, y_{1a}, y_{1b}, y_{1c}, y_2\}$, where $y_0$ is hands at rest, $y_{1a}$ is the canonical gestural sequence (point toward self, grasping motion, point toward object), $y_{1b}$ is the emphatic variant (the same sequence with an added upward palm orientation), $y_{1c}$ is the reordered variant (point toward object, point toward self, grasping motion), and $y_2$ is the terminal state in which the addressee has handed over the object. Let $R'$ on $X'$ consist of exactly
+\[
+y_0 \adm{R'} y_{1a}, \quad y_0 \adm{R'} y_{1b}, \quad y_0 \adm{R'} y_{1c}, \quad y_{1a} \adm{R'} y_2, \quad y_{1b} \adm{R'} y_2, \quad y_{1c} \adm{R'} y_2,
+\]
+with $y_0 \not\adm{R'} y_2$ imposed for the same reason.
+
+\section{Verification}
+
+\begin{proposition}
+\label{prop:worked-iso}
+The map $\varphi : X \to X'$ defined by $\varphi(x_0) = y_0$, $\varphi(x_{1a}) = y_{1a}$, $\varphi(x_{1b}) = y_{1b}$, $\varphi(x_{1c}) = y_{1c}$, $\varphi(x_2) = y_2$ is an admissibility-isomorphism between $(X, R)$ and $(X', R')$.
+\end{proposition}
+
+\begin{proof}
+$\varphi$ is a bijection by construction. Since $X$ is finite, the biconditional $x \adm{R} x'' \iff \varphi(x) \adm{R'} \varphi(x'')$ can be checked on all $5 \times 5 = 25$ ordered pairs; it suffices to check the six pairs in $R$, the six corresponding image pairs in $R'$, and confirm no unintended collisions arise among the remaining nineteen. For each of the six pairs constituting $R$, the image under $\varphi$ is, by direct substitution, one of the six pairs constituting $R'$: $\varphi(x_0, x_{1a}) = (y_0, y_{1a}) \in R'$, and identically for the remaining five. Conversely, each of the six pairs constituting $R'$ has $\varphi^{-1}$ equal to a pair in $R$, by the same substitution run in reverse, since $\varphi$ is a bijection and its inverse is given explicitly by the labeling. For every pair not in $R$ --- including $(x_0, x_2)$, every pair with $x_2$ or $y_2$ as first coordinate, and every pair relating two states with the same first subscript, such as $(x_{1a}, x_{1b})$ --- the image pair is, by the same direct substitution, not in $R'$, since $R'$ was defined to contain exactly the six images of the six pairs in $R$ and no others. The biconditional therefore holds on all twenty-five pairs, exhaustively.
+\end{proof}
+
+\begin{corollary}
+\label{cor:worked-invariance}
+By Theorem~1.1 of \emph{Admissible Reconstruction}, $(X, R)$ and $(X', R')$ are semantically equivalent. By Corollary~1.2 of the same chapter, any property distinguishing speech from gesture that is not preserved by $\varphi$ --- acoustic versus motor production channel, articulatory cost, production latency, or the physical medium through which the signal propagates --- is not a semantic property of the request represented by $(X, R)$, but a property of implementation.
+\end{corollary}
+
+\section{What the Reduction Costs}
+
+Proposition~\ref{prop:worked-iso} is a genuine proof, not an illustration, but it is a proof about a five-state reduction, and the honesty of the result depends on being explicit about what the reduction discarded to become finite. Three lexical variants and one gestural ordering variant were chosen as representative classes standing in for what are, in unrestricted speech and gesture, unbounded continua: indefinitely many paraphrases of the request (``could you pass me the book,'' ``I'd like the book, please,'' ``the book, if you would''), indefinitely many gestural realizations varying in speed, amplitude, and handedness, and additional terminal outcomes beyond simple compliance, such as partial compliance, clarification requests, or refusal.
+
+This reduction is itself an observation map in the sense of Chapter~4 of \emph{Admissible Reconstruction}: a function $\psi$ from the unbounded space of actual utterances and gestures onto the five-element state spaces $X$ and $X'$. Theorem~4.2 of that chapter applies directly to $\psi$. Because the space of actual realizations is unbounded while $X$ has only five elements, the pigeonhole principle guarantees that $\psi$ collapses many distinct actual utterances onto the same state $x_{1a}$, $x_{1b}$, or $x_{1c}$, and correspondingly for gesture. Proposition~\ref{prop:worked-iso} therefore establishes representational equivalence at the resolution $\psi$ operates at; it does not and cannot, without further work, establish that the unbounded speech and gesture systems themselves are admissibility-isomorphic, since that would require exhibiting a $\varphi$ defined on the full, unreduced state spaces and verifying the biconditional on an infinite relation, which the method of exhaustive case-checking used here cannot do.
+
+What the worked example changes is the status of the claim, not its scope. Chapter~\ref{ch:essay-crossmodal} could previously say only that the two realizations \emph{might} be representationally invariant, pending construction of $\varphi$. It can now say that a specific, explicit reduction of the two realizations \emph{is} representationally invariant, proven by exhaustive verification, and that extending the result to the unreduced systems is an open problem of the same kind that Chapter~\ref{ch:essay-crossmodal} already identified: constructing projectors and inverse engines for each modality and testing, rather than stipulating, whether the reduction used here discards information that matters to admissibility or only information that varies freely beneath it.
+
+% END RECOVERED SOURCE
+
+% Provides rigorous proof of admissibility-isomorphism on finite reduction
+% of the speech/gesture request example.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch08c-essay-relational-invariance.tex
+\chapter{Relational Invariance and the Family of Preserved Structures}
+\label{ch:essay-relational-invariance}
+
+Theorem~1.1 of \emph{Admissible Reconstruction}, as used throughout this essay, answers a binary question: given two representations, does a single admissibility-isomorphism $\varphi$ relate them, or not. That question presupposes that the full admissibility structure $R$ is the relevant thing to preserve. This chapter generalizes the question by allowing the structure required to survive a transformation to vary, and shows that Theorem~1.1 is recovered as the finest-grained special case of the resulting family rather than displaced by it.
+
+\section{Structure-Relative Equivalence}
+
+\begin{definition}[Structure selector and $\mathcal{S}$-equivalence]
+\label{def:structure-selector}
+A \emph{structure selector} $\mathcal{S}$ is a function assigning to each representation $x$ some structural description $\mathcal{S}(x)$ --- its full admissibility structure, its propositional content, its lexical sequence, its phonetic sequence, or any other well-defined extraction from $x$. Two representations are \emph{$\mathcal{S}$-equivalent}, written $x \sim_{\mathcal{S}} y$, when $\mathcal{S}(x) = \mathcal{S}(y)$.
+\end{definition}
+
+Representation Invariance, as stated in Chapter~1 of \emph{Admissible Reconstruction}, is the special case in which $\mathcal{S}$ extracts the full admissibility structure: $x \sim_{\mathcal{S}} y$ under $\mathcal{S}(x) = (\{z : x \adm{R} z\})$ recovers exactly the condition that $x$ and $y$ share a reachable set under a common admissibility-isomorphism, which is the finest-grained member of the family, since preserving the full admissibility structure is the most demanding requirement a transformation can satisfy. Coarser selectors are obtained by extracting less: a selector that returns only propositional content ignores lexical choice; a selector that returns only lexical sequence ignores phonetic realization; a selector that returns only the character sequence of a written token, discarding typeface, recovers exactly the sense in which changing a font is meaning-preserving.
+
+This makes the font intuition invoked earlier in this essay precise rather than merely evocative. A transformation is \emph{font-like relative to $\mathcal{S}$} when it changes $x$ to some $x'$ with $x \sim_{\mathcal{S}} x'$: the transformation alters what $\mathcal{S}$ discards while leaving what $\mathcal{S}$ retains untouched. Changing typeface is font-like relative to the character-sequence selector. Changing speaker voice is font-like relative to a selector that extracts phonemic sequence but not vocal timbre. Translation from one language to another is font-like relative to a selector that extracts propositional content but not lexical form. No transformation is font-like relative to every selector simultaneously, and no selector is privileged in advance; which $\mathcal{S}$ is the relevant one depends on what question is being asked of the representations.
+
+\section{Invariance Discovery}
+
+The preceding chapters have specified $\mathcal{S}$ in advance and asked whether a given transformation preserves it. The reverse procedure --- given a corpus of realizations related by transformations, discover which structure they share --- is of at least equal practical interest and is developed here as an empirical procedure rather than a further theorem, in keeping with the distinction drawn in Chapter~\ref{ch:essay-implications} between established consequences and testable hypotheses.
+
+Given a corpus $x_1, x_2, \ldots, x_n$ of realizations connected by known transformations --- recordings by different speakers, editions in different fonts, translations into different languages, gestures by different signers --- define, for each pair, the set of structure selectors preserved between them,
+\[
+\mathrm{Preserved}(x_i, x_j) = \{\, \mathcal{S} : \mathcal{S}(x_i) = \mathcal{S}(x_j) \,\},
+\]
+and define the corpus's discovered invariant as the intersection across all pairs,
+\[
+I(X) = \bigcap_{i,j} \mathrm{Preserved}(x_i, x_j).
+\]
+$I(X)$ is the largest set of selectors under which every realization in the corpus is equivalent to every other; equivalently, it identifies the structural description that survives every transformation actually observed in the corpus, rather than the description hypothesized to survive some transformation not yet tested. As the corpus grows to include more speakers, more fonts, more encodings, more languages, and more gestural systems, $I(X)$ can only shrink or stay fixed, never grow, since each additional pair of realizations imposes a further constraint that a selector must survive to remain in the intersection. This gives invariance discovery a definite empirical signature distinct from merely accumulating examples that happen to look similar: a selector belongs to $I(X)$ only if it survives every transformation the corpus has tested, and enlarging the corpus is the only way to test whether a selector that has survived so far continues to survive.
+
+\begin{remark}
+\label{rem:invariance-discovery-limit}
+Invariance discovery does not evade Theorem~4.1 of \emph{Admissible Reconstruction}; it is subject to it. Observing $\mathcal{S}(x_1) = \mathcal{S}(x_2)$ for every $\mathcal{S} \in I(X)$ does not establish $x_1 = x_2$, since $I(X)$ is by construction only the structure that happened to survive the transformations present in the corpus, and two realizations agreeing on every selector in $I(X)$ can still differ on some selector the corpus never tested, or can differ as occurrences in the sense of Chapter~\ref{ch:essay-presentation-identity} while agreeing on every structural selector whatsoever. The audiobook case is again the clearest instance: a single work can have hundreds of performances, all $\mathcal{S}$-equivalent under any selector coarse enough to extract only the work's propositional content, while remaining distinct occurrences, distinct presentations, and in general distinct under any selector fine enough to register performance-level detail.
+\end{remark}
+
+\section{The Generalized Provenance Tuple}
+
+Definition~\ref{def:presentation-identity} in Chapter~\ref{ch:essay-presentation-identity} recorded a token as a triple $(O, \theta, \varepsilon)$: an invariant, a presentation parameter, and an occurrence. The family of selectors developed in this chapter replaces the single invariant $O$ with the discovered set $I(X)$, and the single presentation parameter $\theta$ with an explicit record of which transformation relates a given realization to the others in its corpus. A memory architecture built on this apparatus therefore has reason to retain, for each realization, the five-part record
+\[
+(\text{event}, \text{presentation}, \text{transform}, \text{invariants}, \text{provenance}),
+\]
+where \emph{event} and \emph{provenance} continue to play the role $\varepsilon$ played in Chapter~\ref{ch:essay-presentation-identity}, \emph{presentation} continues to play the role of $\theta$, \emph{transform} records which known transformation, if any, relates this realization to others already in the corpus, and \emph{invariants} records the current $I(X)$ as established by the corpus so far, subject to revision as Remark~\ref{rem:invariance-discovery-limit} requires whenever the corpus grows. Under this record, reprocessing an existing realization --- transcribing the same audio file twelve times, for instance --- adds twelve computational derivations under a single, unchanged \emph{event} and \emph{provenance}, while twelve independent readings of the same passage add twelve distinct events whose \emph{invariants} field may nonetheless coincide. The distinction Proposition~\ref{prop:presentation-collision} showed a provenance-blind observation map cannot recover is exactly the distinction this five-part record is built to retain.
+
+\section{A Relational Worked Example}
+
+The apparatus developed so far in this chapter treats structural equivalence as a matter of which extracted description survives a transformation. The clearest demonstration that this need not involve any surface resemblance between the two sides of a transformation comes from a spatial, non-visual interface design in which files are rendered as sounds: a filesystem object occupies a position in a relational structure --- proximity to other objects, urgency, frequency of use --- and that relational position is realized through an arbitrary sensory channel, such as a bird call whose species, distance, and volume encode which object it is, how far the listener currently is from engaging with it, and how much attention it currently warrants.
+
+Under Definition~\ref{def:structure-selector}, the bird call is not the object any more than a particular typeface is the sentence it renders; it is a realization of whichever relational structure a given selector $\mathcal{S}$ extracts. The strongest instance of this is not a file rendered as a sound in a way that resembles the file, since files have no intrinsic sound, but a task's approaching deadline rendered as an approaching train. The train and the deadline share no sensory property whatsoever --- one is acoustic and spatial, the other temporal and abstract --- and yet a selector that extracts only the relational structure of decreasing distance to a boundary is preserved exactly:
+\[
+d(\text{task}, \text{deadline}) \downarrow \quad \longleftrightarrow \quad d(\text{listener}, \text{train}) \downarrow.
+\]
+Both sides of this correspondence instantiate the same coarse selector, an approach-to-boundary relation, while differing on every finer selector that would register sensory modality, physical medium, or literal content. This is the sharpest available illustration of the chapter's central claim: cross-modal equivalence, in the sense this research program has been developing, requires preservation of the relevant relational structure under some selector $\mathcal{S}$, and requires nothing whatsoever by way of resemblance between the domains the selector is applied to.
+
+% END RECOVERED SOURCE
+
+% Generalizes to structure-relative equivalence via structure selectors
+% and introduces empirical invariance discovery.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch09-essay-pct.tex
+\chapter{Perceptual Control Theory}
+\label{ch:essay-pct}
+
+The four theorems established in Chapter~\ref{ch:essay-math} describe structural properties of the admissibility relation without specifying any particular mechanism for how behavioral output $B_t$ is generated from control states or intentional structures. Perceptual Control Theory, as developed by Powers and others, offers one candidate mechanism for that generation process, though it is important to state at the outset that PCT is compatible with the admissibility framework rather than derived from it. The theorems concerning representation, coherence, repair, and non-identifiability remain valid independent of whether any particular cognitive or behavioral system operates according to control principles, and the empirical hypotheses developed in this chapter require independent validation rather than following as mathematical consequences of the formal apparatus.
+
+The central claim of Perceptual Control Theory, as articulated by Powers, is that behavior should be understood not as a response emitted in reaction to external stimuli but as the continuously variable output of a negative-feedback process attempting to maintain selected perceptions near internally specified reference states. The fundamental control loop can be written schematically as a sequence in which a reference value $r$ is compared with a currently perceived value $p$ to produce an error signal $e = r - p$, which drives behavioral output $o$, which acts on the environment $E$, which in turn affects subsequent perception, closing the loop. What an organism controls, in this framework, is not its behavioral output directly but rather the perceptual consequences of that output. The behavior itself is therefore free to vary across a potentially wide range whenever different motor actions succeed equally well in maintaining the controlled perception near its reference value.
+
+If linguistic behavior is generated according to control principles rather than as a fixed stimulus-response mapping, several empirical predictions follow, though each requires stating as a hypothesis rather than as an established result. First, if speakers control perceptions such as listener comprehension, social alignment, or production effort rather than controlling linguistic forms directly, then the same communicative intention should be realizable through multiple distinct surface forms whenever those forms maintain the relevant controlled variables equally well. This predicts that synonymy, paraphrase, and stylistic variation should be widespread in natural language, which is consistent with observation but does not by itself establish that control is the generating mechanism. Second, if the reference values for controlled perceptions can be adjusted dynamically in response to environmental or social conditions, then linguistic behavior should adapt to context in ways that a fixed grammar or lexicon would not predict. For instance, if ambient noise in the environment reduces the probability that phonetic distinctions are perceived correctly, a control-based account predicts that speakers should adjust their articulation to maintain comprehensibility despite the degraded channel, which could manifest as increased articulatory precision, greater reliance on redundant cues, or shifts toward more acoustically distinct phonemes. Third, if different controlled perceptions can demand conflicting adjustments, then linguistic behavior should exhibit trade-offs rather than optimizing any single dimension. A speaker might simultaneously experience pressure to increase explicitness for comprehension, reduce articulatory effort for ease of production, and conform to community norms for social alignment, with no single adjustment satisfying all three demands optimally. The resolution of such conflicts could occur through fixed hierarchical priority, dynamic adjustment of reference levels, or independent controllers operating at different linguistic levels, and each resolution mechanism predicts a different pattern of observable linguistic behavior.
+
+The connection between control-based generation of behavior and the formal apparatus of admissibility operates through Theorem~2.1, Admissibility Preservation. Whatever mechanism generates the behavioral trajectory $B_t$, whether control-based or otherwise, the resulting trajectory through state space remains subject to the coherence condition established by that theorem. A trajectory degenerates, and thereby fails to be coherent, when the reachable set collapses to the empty set or to a singleton already determined by prior history, regardless of how the transitions were selected. A control process that drives the system into a state from which no admissible continuation exists has produced an incoherent trajectory in the technical sense defined by the theorem, even if the control loop itself remains operationally stable. The admissibility framework therefore constrains which trajectories count as coherent independent of the generative mechanism, while control theory offers one account of how a system might navigate through the space of admissible trajectories without prespecifying which particular path will be taken.
+
+The most direct connection between PCT and the projection problem addressed in this essay concerns the equivalence class of behaviors that maintain a given controlled perception. If multiple distinct surface forms can maintain listener comprehension at the same level, those forms occupy an equivalence class with respect to the comprehension controller, even if they differ substantially in other dimensions such as phonetic detail, syntactic structure, or lexical choice. This is precisely the structure addressed by Representation Invariance: if the admissibility structure induced by the comprehension constraint is preserved across the different surface forms, then those forms count as semantically equivalent in the sense established by Theorem~1.1, despite their substrate differences. The hypothesis that natural linguistic systems operate according to control principles therefore predicts that representational equivalence classes should align with the equivalence classes defined by controlled perceptual variables, which is empirically testable by measuring whether forms judged semantically equivalent by speakers maintain the same controlled variables and whether forms that differ in controlled variables are judged semantically distinct.
+
+The ecological examples mentioned earlier illustrate how control-based adaptation might interact with environmental constraints to produce linguistic change, though again each example requires marking as a hypothesis rather than an established mechanism. If ambient noise degrades the channel through which speech is transmitted, and if speakers control for listener comprehension rather than for preservation of particular phonetic forms, then the prediction is that sound systems should adapt toward greater robustness under the specific noise conditions encountered. In a maritime environment with wind and wave noise concentrated at low frequencies, this might favor consonant systems with more high-frequency distinctions. In an urban environment with broad-spectrum mechanical noise, it might favor vowel systems with greater formant separation or increased reliance on tonal contrasts less susceptible to spectral masking. The same environmental condition encountered by a population controlling different perceptual variables, such as articulatory ease rather than comprehensibility, would predict a different adaptive trajectory. Critically, these predictions concern the direction and character of adaptation rather than merely asserting that adaptation occurs, and they are in principle testable by comparing sound-system evolution across populations in documented acoustic environments, though such data are not yet available in the repository's implemented experiments.
+
+The relationship between control theory and the Non-Identifiability theorem merits explicit statement. If two populations arrive at similar observable linguistic states through different control histories, one driven primarily by environmental noise favoring robust contrasts and another driven primarily by social differentiation producing superficially similar forms, then Theorem~4.2 applies: an observer examining only the contemporary languages without access to the complete control history faces a potential collision in which $\obsmap(H_1) = \obsmap(H_2)$ despite $H_1 \neq H_2$. The diagnostic corollary, Corollary~4.1, provides a criterion for assessing whether such a case represents a structural limit or a correctable observational error by checking whether the two histories share the same reachable-set structure. If the reachable sets differ, additional evidence could in principle distinguish the histories. If they are equal, no observation map factoring through reachable-set structure can resolve the ambiguity. The hypothesis that linguistic systems are generated by control processes thereby introduces a specific class of potential collisions in which different control conditions produce the same linguistic outcomes, and the theorem establishes which such collisions are fundamentally irresolvable.
+
+These connections between control theory and the admissibility framework remain hypotheses requiring empirical validation. The theorems proven in \emph{Admissible Reconstruction} establish what follows from the admissibility relation itself, independent of any commitment to control as the generative mechanism. Control theory offers a particular account of how behavioral trajectories might be generated in a way that interacts naturally with admissibility constraints, equivalence classes, and observational limits, but that interaction is a conjecture about empirical systems rather than a mathematical consequence of the formal apparatus. The value of stating the connection explicitly is that it generates testable predictions concerning equivalence classes, environmental adaptation, conflict resolution, and historical non-identifiability that can be investigated through targeted experiments rather than remaining at the level of informal speculation.
+
+% END RECOVERED SOURCE
+
+% Connects Perceptual Control Theory to admissibility framework as
+% compatible generative mechanism for behavior.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch10-essay-synthesis.tex
+\chapter{Theoretical Synthesis}
+\label{ch:essay-synthesis}
+
+Representation Invariance, Admissibility Preservation, Monotonic Relaxation, and Non-Identifiability are not four independent results requiring separate theoretical foundations. They are four consequences of a single admissibility relation examined at different points in its operation: Theorem~1.1 at a single state, Theorem~2.1 along a trajectory, Theorem~3.1 under restorative dynamics, and Theorem~4.2 under lossy projection. What varies is not the fundamental object of study but the operation being performed on it. This unity becomes consequential when one recognizes that the same structural mechanism can manifest as apparently different phenomena depending on where in the system it is observed.
+
+Consider the reachable-set collapse that defines degeneracy in Theorem~2.1. A trajectory becomes incoherent when $\reach{S_i}$ collapses to the empty set or to a singleton already determined by prior history, because at that point the admissibility relation ceases to discriminate among continuations in any non-vacuous way. This is a forward-looking failure: the system has reached a state from which it cannot continue coherently. The same collapse, when examined retrospectively rather than prospectively, produces the observational collisions addressed by Theorem~4.2. If two distinct historical trajectories $H_1$ and $H_2$ both lead to states sharing the same reachable-set structure, then any observation map that records only what remains admissible from those states cannot distinguish which trajectory actually occurred. The forward-looking degeneracy and the backward-looking non-identifiability are therefore not separate failures but the same reachable-set structure examined from opposite temporal directions.
+
+A concrete illustration clarifies this relationship. Suppose a discourse trajectory in which a speaker's utterances progressively narrow the space of admissible next contributions until only a single continuation remains licensed by what has been said so far. At that point the trajectory has degenerated in the sense of Theorem~2.1, because $\reach{S_t}$ is a singleton already fixed by $S_0, \dots, S_{t-1}$, and the admissibility relation is no longer performing discriminative work. Now consider an observer attempting to reconstruct how the discourse arrived at state $S_t$ from evidence consisting solely of which continuations remain admissible at that point. If two different discourse histories, one that narrowed possibilities through explicit assertion and another that narrowed them through presupposition and implicature, both produce the same singleton reachable set, then the observation map $\obsmap(H) = \reach{S_t}$ produces a collision: $\obsmap(H_1) = \obsmap(H_2)$ despite $H_1 \neq H_2$. The diagnostic corollary, Corollary~4.1, then applies: since the two histories share the same reachable set by construction, no observation map factoring through reachable-set structure can distinguish them, and the reconstruction failure is a structural limit rather than a correctable observational error.
+
+The joint treatment thereby reveals that what appears as incoherence when examined forward through a trajectory and what appears as non-identifiability when examined backward through a reconstruction are related manifestations of reachable-set structure. The distinction is not merely that the same mathematical apparatus applies to both cases; it is that the collapse of discriminative structure causes both phenomena simultaneously. A system that has degenerated into a state from which only one continuation is admissible has also, by that very fact, entered a state from which its past becomes harder to recover, because the richness of the reachable set is precisely what would have allowed an observer to infer how that state was reached. Conversely, a pair of histories that produce observationally indistinguishable outcomes do so because they lead to states with identical reachable structure, and identical reachable structure is exactly the condition under which the forward trajectory from either state would be indistinguishable.
+
+This relationship extends to the repair dynamics addressed by Theorem~3.1. Repair, defined as transitions that increase reachable-set volume, moves the system away from degeneracy by expanding $\mu(\reach{S_t})$. Since degeneracy is the condition under which both coherence fails and historical non-identifiability becomes more likely, repair trajectories that successfully increase reachable-set volume thereby simultaneously restore coherence in the forward direction and create observational distinctions that make historical reconstruction more feasible in the backward direction. The scalar energy functional $\closure{S_t} = -\log \mu(\reach{S_t})$ therefore measures not only inadmissibility in an abstract sense but also, concretely, the degree to which the system has approached the dual failures of forward incoherence and backward non-identifiability. Monotonic decrease of $\closure{S_t}$ along a repair trajectory signals movement away from both failure modes at once.
+
+The cross-modal application developed in this essay benefits from this joint treatment because projection across modalities introduces opportunities for reachable-set structure to be preserved, altered, or destroyed in ways that affect representation, coherence, and recoverability simultaneously. If projecting semantic structure into speech preserves certain reachable-set relations while projecting the same structure into gesture preserves different relations, then Theorem~1.1 establishes that the two projections are representationally equivalent only to the extent that the preserved relations coincide. If either projection produces states with collapsed reachable sets, then Theorem~2.1 predicts that continuations in that modality will degenerate. If both projections lead to states sharing the same reachable structure despite originating from different semantic intentions, then Theorem~4.2 predicts that reconstructing the original intention from the projected signal will encounter non-identifiability. The four theorems thereby constrain the space of possible cross-modal behaviors jointly rather than imposing four independent constraints that must be checked separately.
+
+Treating the four theorems as aspects of a single admissibility relation does not reduce them to triviality; rather, it allows their interactions to be studied systematically. A mechanism that generates behavior, whether control-based as discussed in Chapter~\ref{ch:essay-pct} or otherwise, operates within a space of trajectories that must satisfy the coherence condition of Theorem~2.1 if they are to avoid degeneracy. The observable projection of those trajectories is subject to the non-identifiability condition of Theorem~4.2 whenever the projection discards distinctions beyond those encoded in reachable-set structure. The representational equivalences licensed by Theorem~1.1 determine which different physical realizations of behavior count as semantically interchangeable. And the repair dynamics of Theorem~3.1 provide one account of how systems might navigate toward regions of state space where reachable sets remain nontrivial, thereby avoiding the dual failures of incoherence and non-identifiability. These are not four separate constraints applied in sequence but four views of the same structural condition examined from different angles, and recognizing them as such clarifies both what the admissibility framework establishes and what it leaves open for empirical investigation.
+
+% END RECOVERED SOURCE
+
+% Develops consequences for representation systems and interfaces.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch11-essay-implications.tex
+\chapter{Implications}
+\label{ch:essay-implications}
+
+The theorems proven in \emph{Admissible Reconstruction} establish consequences that follow necessarily from the admissibility framework and generate hypotheses that require independent empirical validation. The distinction between these two categories must be maintained throughout.
+
+\section{Established Consequences}
+
+Theorem~4.2, the structural direction of Non-Identifiability proven in Chapter~4, establishes that observation maps constrained to preserve only reachable-set structure are generically non-injective whenever the space of histories exceeds what that structure can encode. This applies directly to historical linguistics. Sound change operating within a language lineage and lexical borrowing from a neighboring language can produce phonologically identical outcomes in the descendant language despite originating from entirely different historical processes. If two evolutionary histories $H_1$ and $H_2$, one involving regular sound change and the other involving contact-induced borrowing, both lead to the same phonological form in the observable contemporary language, and if that phonological form determines the same set of admissible continuations regardless of which history produced it, then the two histories share the same reachable-set structure: $\reach{H_1} = \reach{H_2}$. Under these conditions, Theorem~4.2 guarantees that any observation map $\obsmap$ factoring through reachable-set structure produces a collision: $\obsmap(H_1) = \obsmap(H_2)$. No reconstruction procedure operating solely on the observable contemporary form can determine with certainty which history actually occurred.
+
+The diagnostic corollary, Corollary~4.1, provides a criterion for assessing such cases. An observer examining a contemporary form and suspecting that it could have arisen either through inheritance with regular sound change or through borrowing from a contact language can, in principle, check whether the two candidate histories would produce the same reachable set. If the reachable sets differ, then additional evidence—perhaps from comparative data, geographical distribution, or semantic fields—could distinguish the histories, and the reconstruction uncertainty is correctable. If the reachable sets are equal, then the uncertainty is a structural limit: no observation map preserving only what remains admissible from the contemporary state can resolve the ambiguity, regardless of how much comparative data is gathered or how sophisticated the reconstruction algorithm becomes. This is not a claim about the practical difficulty of reconstruction but about what information has ceased to exist in the observable projection.
+
+The same consequence applies to any domain in which distinct processes can produce observationally equivalent outcomes. Two musical traditions that arrive at similar harmonic structures, one through independent evolution within a culture's aesthetic constraints and another through cultural contact and adoption, face the same non-identifiability condition if the contemporary harmonic structure determines the same space of admissible continuations regardless of origin. Two gestural systems that develop similar pointing conventions, one through communicative necessity in a specific ecological niche and another through deliberate pedagogical standardization, cannot be distinguished by an observer who has access only to the contemporary gestural repertoire if both produce the same reachable-set structure. In each case, Theorem~4.2 establishes that the observational collision is a property of the projection map rather than a failure of the observer's inferential capacity.
+
+\section{Empirical Hypotheses}
+
+The framework developed in this essay generates several testable predictions concerning cross-modal cognition, though each requires marking explicitly as a hypothesis rather than an established result.
+
+If gesture recognition in human cognition operates as an inverse reconstruction problem attempting to recover latent embodied semantic structure from observed motor trajectories, as discussed in Chapter~\ref{ch:essay-intro}, then the hypothesis is that recognition systems incorporating temporal trajectory information should outperform systems operating solely on isolated frames. The formal motivation is that continuous motor trajectories preserve reachable-set structure that is lost when the trajectory is sampled to discrete configurations. A recognition system that attempts to reconstruct the latent intention by inverting the projection from intention through motor planning to observable configuration should therefore perform better when given access to the continuous trajectory than when given only a sequence of static poses, because the trajectory preserves distinctions that the frame sequence discards. This is testable by comparing recognition accuracy for trajectory-aware versus frame-based algorithms on the same gesture corpus, though such data are not available in the repository's current experiments.
+
+If musical cognition involves reconstructing structured temporal relationships from acoustic projections, then a second hypothesis is that listeners should exhibit systematic reconstruction errors in cases where distinct compositional structures project to similar acoustic surfaces. Specifically, if two different harmonic progressions produce similar spectral and temporal patterns but differ in their reachable continuations—what harmonic moves remain admissible next—then listeners should be more accurate at predicting continuations when given the full compositional structure than when given only the acoustic surface. This predicts measurable differences in continuation judgment tasks depending on whether the task provides structural or surface information, and it further predicts that the error patterns should align with cases where Theorem~4.2 applies: listeners should exhibit greater uncertainty exactly when the observation map produces collisions between distinct compositional histories.
+
+If control processes in biological systems maintain reference values for perceptual variables rather than for output forms, as discussed in Chapter~\ref{ch:essay-pct}, then a third hypothesis is that neural correlates of linguistic behavior should exhibit sustained activity patterns associated with controlled perceptual goals rather than transient patterns associated with individual motor outputs. This predicts that neuroimaging studies should find persistent activation in regions associated with comprehension monitoring, social feedback processing, and effort evaluation throughout utterance production, rather than activation patterns that rise and fall with individual articulatory gestures. The prediction is testable through targeted neuroimaging protocols, though it requires careful experimental design to distinguish sustained goal-related activity from preparatory or anticipatory motor activity, and it remains an empirical hypothesis rather than a consequence of the formal framework.
+
+The distinction between the established consequences in the preceding section and these empirical hypotheses is fundamental. Theorem~4.2 proves that observation maps factoring through reachable-set structure are non-injective under the stated conditions, and this applies to any domain satisfying those conditions, including historical linguistics. The theorem does not prove that human gesture recognition operates as an inverse reconstruction problem, that musical cognition involves reachable-set recovery, or that linguistic behavior is generated by perceptual control loops. Each of these is an empirical conjecture motivated by the formal framework but requiring independent validation through targeted experiments, behavioral measurements, or neurophysiological data. The value of stating them explicitly as hypotheses is that they become testable predictions with clear success and failure conditions rather than remaining at the level of informal speculation, and they illustrate how the admissibility framework can generate empirically consequential predictions across modalities while respecting the boundary between what the mathematics establishes and what the world must be observed to determine.
+
+% END RECOVERED SOURCE
+
+% Separates invariant identity, presentation identity, and event identity,
+% including repeated derivation versus repeated occurrence.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch11b-essay-presentation-identity.tex
+\chapter{Invariant, Presentation, and Event Identity}
+\label{ch:essay-presentation-identity}
+
+The preceding chapters have treated a projection as a map from a latent structure to an observable realized in some physical channel, and have asked when that projection preserves admissibility structure. This chapter adds a distinction that the projection question, posed at that level of generality, does not yet make room for: the difference between two realizations of the same structure being \emph{another instance} of it and being \emph{a reference back to} an instance that already occurred. A recording of an utterance replayed a thousand times and a thousand independent speakers uttering the same sentence produce, under the apparatus developed so far, exactly the same observable if the observable is defined by structure and channel alone. Whether a memory or evidential system ought to treat these two cases identically is not a question the earlier chapters answer, because the apparatus as stated has no term for the distinction. This chapter supplies one, and shows that the distinction is not an addition external to the framework but a further instance of the observation map machinery already proven in Chapter~4 of \emph{Admissible Reconstruction}.
+
+\section{Three Notions of Sameness}
+
+\begin{definition}[Invariant, presentation, and occurrence]
+\label{def:presentation-identity}
+Let $O$ denote an admissibility-equivalence class in the sense of Chapter~1 of \emph{Admissible Reconstruction}: the class of all representations related by some admissibility-isomorphism $\varphi$, as established by the remark following Theorem~1.1 that representation invariance is itself an equivalence relation. Let $\theta$ denote a presentation parameter --- voice, font, accent, articulatory channel, or any other substrate-specific datum excluded from semantic content by Corollary~1.2. Write $P = \mathrm{realize}(O, \theta)$ for a particular presentation of $O$ under parameters $\theta$: a specific spoken, written, or gestured token. Let $\varepsilon$ denote an \emph{occurrence}: a location in physical time and history at which some presentation was actually produced, together with a provenance pointer that is either \textsc{original}, meaning the occurrence is itself the production of $P$, or a reference to an earlier occurrence $\varepsilon'$, meaning the occurrence is a replay, quotation, or retrieval of $P$ as originally produced at $\varepsilon'$.
+\end{definition}
+
+Three questions can now be distinguished that Definition~\ref{def:presentation-identity} keeps formally separate rather than allowing one to stand in for the other three. \emph{Invariant identity} asks whether two tokens realize the same $O$: whether ``give me the book'' and ``hand me the book'' express the same request, which Chapter~1's apparatus answers by exhibiting an admissibility-isomorphism between them, as Chapter~\ref{ch:essay-worked-isomorphism} did explicitly for a finite reduction. \emph{Presentation identity} asks the finer question of whether two tokens realize the same $O$ under the same $\theta$: the same request, in the same voice, at the same rate, in the same font. \emph{Event identity} asks whether two occurrences $\varepsilon_1$ and $\varepsilon_2$ are the same occurrence, or one is a reference to the other, or they are independent originals that happen to realize the same $(O, \theta)$. These three questions are logically independent: two tokens can share $O$ while differing in $\theta$ and in $\varepsilon$; can share $O$ and $\theta$ while differing in $\varepsilon$, as when the same recording is replayed at two different times; or, in the case this chapter is concerned with, can share $O$ and $\theta$ through entirely distinct and unrelated occurrences, as when two speakers, unknown to each other, happen to produce the identical utterance in the identical voice-independent structure.
+
+\section{The Collapse as an Observation Map}
+
+A memory or evidential system does not have direct access to $\varepsilon$; it has access only to what it recorded at the time, and what it recorded is itself the output of some observation map. Consider a system whose recording procedure is $\mathrm{obs}(\varepsilon) = (O(\varepsilon), \theta(\varepsilon))$: it stores the invariant and the presentation parameters of whatever it observes, and discards the occurrence's provenance pointer, retaining no record of whether a given presentation is an original production or a reference to an earlier one. Such a system cannot subsequently tell, from its own records, whether a given $(O, \theta)$ pair was produced by ten thousand independent occurrences or is the same occurrence recorded, retrieved, and re-presented ten thousand times.
+
+\begin{proposition}
+\label{prop:presentation-collision}
+Let $H$ be a complete history of occurrences, each tagged with $(O, \theta, \varepsilon)$, and let $\mathrm{obs}$ be any observation map of the form $\mathrm{obs}(H) = \psi\bigl(\{(O(\varepsilon), \theta(\varepsilon)) : \varepsilon \in H\}\bigr)$ for some function $\psi$ --- that is, any observation map that records the multiset of invariant-presentation pairs occurring in $H$ but not the provenance pointers distinguishing originals from references. Then there exist histories $H_1 \neq H_2$, differing only in whether a given $(O,\theta)$ pair arose from one occurrence referenced many times or from many independent original occurrences, such that $\mathrm{obs}(H_1) = \mathrm{obs}(H_2)$.
+\end{proposition}
+
+\begin{proof}
+Let $H_1$ consist of a single original occurrence $\varepsilon_0$ realizing $(O, \theta)$, together with $n - 1$ further occurrences each carrying a provenance pointer to $\varepsilon_0$. Let $H_2$ consist of $n$ occurrences, each realizing $(O, \theta)$ and each tagged \textsc{original}, with no provenance pointer relating any of them. By construction $H_1 \neq H_2$, since the occurrences differ in provenance structure even though every occurrence in both histories realizes the same $(O, \theta)$. Since $\mathrm{obs}$ is defined as a function of the multiset $\{(O(\varepsilon), \theta(\varepsilon)) : \varepsilon \in H\}$ alone, and this multiset is identical for $H_1$ and $H_2$ --- both consist of $n$ copies of the pair $(O, \theta)$, since $\mathrm{obs}$ does not read the provenance pointer at all --- it follows that $\mathrm{obs}(H_1) = \psi(\{(O,\theta)\}^{\times n}) = \mathrm{obs}(H_2)$.
+\end{proof}
+
+Proposition~\ref{prop:presentation-collision} is a direct instance of Theorem~4.1 of \emph{Admissible Reconstruction}: $H_1 \neq H_2$ with $\mathrm{obs}(H_1) = \mathrm{obs}(H_2)$ is precisely the elementary non-identifiability condition, applied here to an observation map defined not for historical linguistics but for the ordinary operation of a memory system deciding what to retain about repeated presentations. The system in Proposition~\ref{prop:presentation-collision} cannot, from its own records, recover whether $n$ occurrences of $(O,\theta)$ reflect one corroborating fact stated once and revisited, or $n$ independent corroborating facts. This is the formal content of the repeated-presentation problem: a memory architecture that defines salience or accessibility as a function of how often $(O,\theta)$ has been recorded, without separately recording $\varepsilon$, is applying Theorem~4.1's collision to its own operation whether or not it is designed with that theorem in mind.
+
+\section{Diagnosis}
+
+The question raised by Proposition~\ref{prop:presentation-collision} is precisely the one Corollary~4.1 of \emph{Admissible Reconstruction} was built to answer: is the resulting ambiguity a correctable failure of this particular observation map, or a structural limit on what any observation map could recover? The corollary's criterion is whether $\reach{H_1} = \reach{H_2}$.
+
+If the admissible continuations available to an observer of the history genuinely do not depend on whether a fact was independently corroborated $n$ times or stated once and referenced $n$ times --- if, for instance, the only thing that matters downstream is whether $(O,\theta)$ was ever asserted at all --- then $\reach{H_1} = \reach{H_2}$, the ambiguity is a structural limit under Theorem~4.2, and no redesign of the observation map that continues to factor through reachable-set structure defined this coarsely can recover the distinction; discarding $\varepsilon$ was not a design flaw but a consequence of what the reachable-set structure was ever going to track. If, on the other hand, independent corroboration and mere repetition license different admissible continuations downstream --- if, for instance, a claim independently corroborated by ten sources warrants stronger downstream commitments than the same claim repeated ten times from a single source, which is the ordinary evidential intuition the repeated-presentation problem trades on --- then $\reach{H_1} \neq \reach{H_2}$, and Corollary~4.1 classifies the failure as correctable: the observation map $\mathrm{obs}$ defined above discarded information, namely $\varepsilon$, that a less lossy observation map could have retained, and a memory architecture that tracks $(O, \theta, \varepsilon)$ jointly rather than $(O,\theta)$ alone would not face this particular collision.
+
+This gives a definite verdict rather than a general injunction to be more careful. The repeated-presentation problem is not, in general, a fundamental limit on machine memory; it is a specific, correctable consequence of choosing an observation map that discards provenance, and Theorem~4.2's own diagnostic --- checking whether provenance affects the reachable set --- is what determines, for any particular downstream use of the memory, whether that discarding was harmless or costly. A memory system is therefore not required to choose once and for all between recording every occurrence at full provenance cost and discarding provenance entirely; Corollary~4.1 supplies the criterion for deciding, use case by use case, which choice the downstream admissibility structure actually requires.
+
+% END RECOVERED SOURCE
+
+% Applies Non-Identifiability to lossy projections and collisions.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch12-essay-limits.tex
+\chapter{Fundamental Limits}
+\label{ch:essay-limits}
+
+The Non-Identifiability theorem establishes that certain failures of historical reconstruction are not contingent limitations of particular inference methods but structural properties of the observation map itself. This chapter develops that result in detail, with particular attention to the equivalence-class structure that makes non-identifiability inevitable under specified conditions and to the diagnostic criterion that distinguishes structural limits from correctable observational errors.
+
+An observation map $\obsmap : \History \to \Observable$ transforms complete histories into whatever evidence remains accessible to an observer at a given time. The map is deliberately lossy: it discards information that was present in the history but has not survived to the observable. The question is which histories can be distinguished on the basis of observables alone and which cannot. Two histories $H_1$ and $H_2$ are observationally indistinguishable when $\obsmap(H_1) = \obsmap(H_2)$ despite $H_1 \neq H_2$. Such histories form an equivalence class under the observation map, written $[H]_{\obsmap} = \{ H' : \obsmap(H') = \obsmap(H) \}$, consisting of all histories that produce the same observable outcome as $H$. The size and structure of these equivalence classes determine what can and cannot be recovered through reconstruction.
+
+The elementary direction of the non-identifiability result, Theorem~4.1 of Chapter~4 in \emph{Admissible Reconstruction}, is immediate. If $H_1$ and $H_2$ are distinct members of the same equivalence class, so that $\obsmap(H_1) = \obsmap(H_2)$, then no function $f : \Observable \to \History$ can return both $H_1$ and $H_2$ as the correct reconstruction of the single observable $\obsmap(H_1) = \obsmap(H_2)$, because functions must be single-valued. Any reconstruction procedure faced with this observable must choose one history or the other, or report that the evidence is insufficient to decide, but it cannot return both as the unique correct answer. This establishes impossibility once a collision has been demonstrated, but it does not yet explain why such collisions should be expected to occur or whether they are rare pathologies confined to contrived examples.
+
+The structural direction, Theorem~4.2, addresses this directly and constitutes the deepest result concerning reconstruction limits. Consider observation maps that factor through the reachable-set structure, meaning that the observable is determined by which continuations remain admissible from the history rather than by the full details of the history itself. Formally, $\obsmap(H) = \psi(\reach{H})$ for some function $\psi$, where $\reach{H}$ is the reachable set from the terminal state of history $H$. Such maps record what futures are possible from the current state but not which particular path was taken to arrive there. This class of observation maps is not artificially restrictive; it includes any observation procedure that determines the observable solely by examining what remains admissible continuation rather than by recovering the complete temporal trace of how the system evolved.
+
+Under this condition, whenever two histories $H_1 \neq H_2$ satisfy $\reach{H_1} = \reach{H_2}$, it follows immediately that $\obsmap(H_1) = \psi(\reach{H_1}) = \psi(\reach{H_2}) = \obsmap(H_2)$, producing a collision. The substantive claim is that such collisions are not exceptional. The reachable-set operator $R(\cdot)$ partitions the space of histories into equivalence classes by definition: histories lie in the same class exactly when they share the same reachable set. An admissibility structure induces a trivial partition, in which every equivalence class is a singleton, only when no two distinct histories ever produce the same reachable set. This would require that the reachable set encode the full history rather than merely the current admissible-continuation structure, which contradicts the premise that the observation map factors through reachable sets precisely because it discards historical detail beyond what remains relevant for future admissibility.
+
+The generic case is therefore non-trivial equivalence classes. When histories are individuated by more information than their reachable sets preserve, the pigeonhole principle applies: there are more histories than distinct reachable-set structures, so multiple histories must map to the same structure. These are not edge cases or carefully constructed counterexamples but the expected outcome of any observation map that preserves continuation structure without preserving the full temporal trace of how that structure was established. The structural direction thereby establishes that non-injectivity is a property of the observation map's design rather than a correctable defect.
+
+The equivalence-class perspective clarifies what reconstruction can and cannot achieve. A reconstruction algorithm operating on observables $o = \obsmap(H)$ without access to the hidden history $H$ can, at best, identify the equivalence class $[H]_{\obsmap}$ to which the true history belongs. If that class contains only one element, reconstruction can succeed uniquely. If it contains multiple elements, reconstruction faces an inherent ambiguity: every member of the class is consistent with the observable, and no additional evidence drawn from the same observation map can distinguish them. The question is then whether the ambiguity can be resolved by switching to a less lossy observation map or whether it persists even when the observation preserves all available continuation structure.
+
+This is where the diagnostic corollary, Corollary~4.1 of Chapter~4, becomes essential. Given a collision $\obsmap(H_1) = \obsmap(H_2)$ with $H_1 \neq H_2$, the corollary establishes a criterion for diagnosing the source of reconstruction failure. The diagnosis proceeds by checking whether $\reach{H_1} = \reach{H_2}$. If the reachable sets differ, then the two histories induce different continuation structures, and the observation map has discarded information that a less lossy procedure could in principle have retained. The failure is correctable: a different observation map that preserves more of the reachable-set structure, or that records additional features beyond reachable sets, could distinguish the histories. The reconstruction error is therefore a limitation of the particular observation procedure employed rather than a fundamental property of the histories themselves.
+
+If, conversely, $\reach{H_1} = \reach{H_2}$, then the two histories produce identical continuation structures, and no observation map that factors through reachable-set structure can distinguish them. The equivalence class $[H_1]_{\obsmap}$ contains at least $H_1$ and $H_2$ as distinct elements, and this is not an artifact of the particular $\psi$ chosen but a structural consequence of the histories sharing the same reachable set. Under these conditions, the reconstruction failure is a fundamental limit: the information required to distinguish the histories has ceased to exist in the observable continuation structure, and no refinement of the observation procedure that preserves the factorization through reachable sets can recover it.
+
+The diagnostic corollary thereby provides a principled answer to the question of whether a specific case of reconstruction uncertainty reflects insufficient evidence, inadequate inference methods, or genuine non-recoverability. The distinction is in principle decidable by examining the reachable-set structure directly. In practice, this requires access to the reachable sets $\reach{H_1}$ and $\reach{H_2}$, which may not be directly observable, but the theoretical criterion is clear: check whether the continuation structures coincide. If they do, the limit is structural. If they do not, additional evidence could resolve the ambiguity.
+
+The theorem has broader implications beyond its immediate statement. It establishes that the equivalence classes $[H]_{\obsmap}$ are not arbitrary collections of histories that happen to produce similar outcomes by coincidence but are precisely the sets of histories sharing the same reachable-set structure. The size and internal structure of these classes are therefore determined by the relationship between the space of possible histories and the space of reachable-set structures that those histories can induce. When history space is high-dimensional and reachable-set space is lower-dimensional, equivalence classes are necessarily non-trivial, containing multiple distinct histories. The observation map then performs a many-to-one projection, and reconstruction from observables becomes inherently ambiguous for any history whose equivalence class contains more than one element.
+
+This is the deepest sense in which observables are lossy projections of latent structure. The loss is not merely that some details are omitted, as though a sufficiently careful observer could in principle recover them by examining the evidence more closely. The loss is that entire dimensions of variation in the history space are collapsed into equivalence classes in the observable space, and no observation map preserving only reachable-set structure can recover those collapsed dimensions. The structural non-identifiability established by Theorem~4.2 is therefore not a limitation of observers but a property of the channel through which history is projected into observables. Different histories that induce the same continuation structure have become, from the perspective of any observation map factoring through that structure, the same observable outcome, and the distinction between them is no longer present in the evidence to be discovered.
+
+% END RECOVERED SOURCE
+
+% Develops the equivalence-class structure underlying Non-Identifiability
+% and the diagnostic corollary distinguishing correctable observational
+% error from structural reconstruction limits.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch13-essay-objections.tex
+\chapter{Objections}
+\label{ch:essay-objections}
+
+A reasonable objection to the framework developed in this essay is that historical linguistics has long acknowledged that some reconstructions remain uncertain and that not all aspects of linguistic history can be recovered with equal confidence. Comparative linguists distinguish between secure reconstructions supported by regular correspondences across multiple daughter languages and speculative reconstructions based on limited or ambiguous evidence. The field has developed explicit notation for marking reconstruction confidence, with asterisks indicating unattested reconstructed forms and question marks or parentheses indicating uncertain elements. Methodological discussions routinely address the limitations of the comparative method, acknowledging that sound change can obscure original distinctions, that borrowing can introduce forms that resist genealogical explanation, and that chance resemblances can produce spurious cognate sets. Given this existing recognition of reconstruction uncertainty, the objection runs, what does formalization through the admissibility framework add beyond restating in mathematical notation what practitioners already know from experience?
+
+The objection gains force from observing that the practical work of historical reconstruction has proceeded successfully for two centuries without requiring theorems about non-identifiability or diagnostic criteria for distinguishing structural limits from correctable errors. Indo-European comparative linguistics established sound laws, reconstructed proto-forms, and built phylogenetic trees before the formal apparatus developed in this essay existed. The comparative method identifies cognates, projects ancestral states, and assesses reconstruction confidence through procedures that are well understood and widely applied without reference to reachable-set structures or equivalence classes under observation maps. If the field's existing methodological toolkit already handles reconstruction uncertainty effectively, then formalizing that uncertainty as a theorem about observation maps factoring through reachable-set structure might appear to be an exercise in restating the obvious in unnecessarily technical language. The objection deserves serious consideration because it correctly identifies that the general fact of reconstruction uncertainty is not a novel discovery.
+
+The answer to this objection must begin by acknowledging what is correct in it. The theorem does not establish that historical reconstruction is sometimes uncertain; that fact is indeed already known and has been incorporated into linguistic methodology for generations. Theorem~4.2 does not tell historical linguists anything they did not already understand qualitatively about the difficulty of distinguishing sound change from borrowing, the challenges posed by sporadic changes, or the problems created by lexical replacement. The formalization is not intended as a corrective to a field that was previously unaware of these issues. What the theorem provides, and what existing methodology does not, is a principled criterion for diagnosing why a particular reconstruction is uncertain and whether that uncertainty is correctable or fundamental.
+
+The contribution lies specifically in Corollary~4.1, the diagnostic corollary developed in Chapter~4 of \emph{Admissible Reconstruction} and discussed in detail in Chapter~\ref{ch:essay-limits}. The corollary establishes that given a collision between two candidate histories $H_1$ and $H_2$ producing the same or similar observables, one can in principle check whether $\reach{H_1} = \reach{H_2}$. If the reachable sets differ, the reconstruction uncertainty reflects information that the particular observation procedure employed has discarded but that a less lossy procedure could retain. The failure is correctable: gathering different kinds of evidence, applying different comparative techniques, or examining features beyond those currently observed could distinguish the histories. If the reachable sets are equal, the reconstruction uncertainty reflects information that has ceased to exist in any observation preserving only continuation structure. The failure is a structural limit: no amount of additional evidence of the same kind, and no refinement of comparative methodology operating on the same observable features, can resolve the ambiguity.
+
+This distinction is not drawn by existing methodology. When a historical linguist encounters an uncertain reconstruction, current practice might note that the evidence is ambiguous, that multiple hypotheses are consistent with the data, or that the reconstruction should be marked as tentative. What current practice does not provide is a criterion for determining whether the ambiguity is in principle resolvable through additional evidence or whether it reflects a genuine limit of what the observable projection preserves. The difference is not merely academic. If an uncertain reconstruction reflects a correctable observational gap, then the appropriate response is to seek additional evidence: examine more daughter languages, investigate dialectal variation, or incorporate non-phonological data such as morphological alternations or semantic distributions. If it reflects a structural limit, then such efforts are unlikely to succeed, and the appropriate response is to acknowledge the ambiguity as irresolvable rather than treating it as a temporary gap awaiting future discovery.
+
+Consider a concrete example. Suppose a historical linguist reconstructing Proto-Polynesian encounters a lexical item that appears in some daughter languages with initial \textit{p} and in others with initial \textit{f}, and suppose two hypotheses are proposed: either the proto-form had \textit{p} with subsequent lenition to \textit{f} in some branches, or the proto-form had \textit{f} with subsequent fortition to \textit{p} in others. Current methodology would examine the broader pattern of sound correspondences, look for conditioning environments, and assess which hypothesis better fits the overall phonological system, but it might conclude that the evidence is insufficient to decide with certainty. The diagnostic corollary provides an additional step: check whether the two hypothesized histories lead to states with the same reachable-set structure. If both reconstructed proto-forms license the same set of admissible phonological developments in the daughter languages, then the two histories share a reachable set, and Theorem~4.2 applies: no observation map factoring through phonological continuation structure can distinguish them. The uncertainty is structural. If the reachable sets differ—if, for instance, reconstructing \textit{p} predicts different continuation patterns in unstudied daughter languages than reconstructing \textit{f}—then the uncertainty is correctable, and the appropriate response is to examine those unstudied languages or other evidence that would fall within the differential reachable sets.
+
+The objection is therefore correct that the field already knows reconstruction is sometimes uncertain, but it underestimates what the formalization provides. The theorem does not merely restate that uncertainty exists; it provides a diagnostic tool for classifying uncertainty into correctable and structural categories, and it establishes that this classification is in principle decidable by examining reachable-set structure. This transforms reconstruction uncertainty from an undifferentiated acknowledgment that evidence may be insufficient into a structured question with a principled answer: is this case uncertain because we have not yet gathered the right evidence, or because the evidence required to decide has ceased to exist in the observable projection? The formalization thereby adds precision to a distinction that existing methodology gestures toward but does not make explicit or decidable.
+
+% END RECOVERED SOURCE
+
+% Addresses objections concerning arbitrary equivalence relations,
+% over-abstraction, modality privilege, and semantic underdetermination.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch14-essay-future.tex
+\chapter{Future Directions}
+\label{ch:essay-future}
+
+Future work divides into extensions that strengthen the applicability of existing theorems by providing additional empirical measurements and extensions that require new theoretical machinery beyond the admissibility framework developed here. The first category includes implementing projector and inverse-engine pairs for gesture, music, and audio modalities so that the cross-modal claims of Chapter~\ref{ch:essay-crossmodal} can transition from illustrative examples to measured results, running larger-scale versions of the Recoverability experiment to establish statistical confidence intervals for collision rates under different evolutionary conditions, and extending the Reconstruct experiment to test diagnostic predictions from Corollary~4.1 by deliberately constructing histories with known reachable-set relationships and measuring whether reconstruction uncertainty aligns with the theorem's predictions. The second category includes category-theoretic reformulation of the admissibility relation to make functorial properties explicit, investigation of hierarchical control structures in which higher-level reference conditions influence lower-level admissibility constraints as discussed in the perceptual-control literature, and extension of the framework to multi-scale systems where admissibility relations at one temporal or organizational scale constrain but do not fully determine admissibility at other scales. Planned experiments in the repository that would test the framework under progressively more challenging conditions include the False Cognate Laboratory, which measures accidental resemblance rates and tests evidential requirements against false-positive thresholds; the Dialect Continuum, which challenges tree-based genealogical assumptions by modeling diffusion through continuous space; Borrowing Without Ancestry, which introduces horizontal transmission to test when contact is mistaken for common descent; the Babel Experiment, which investigates whether linguistic differentiation emerges from initially uniform populations without encoding differentiation as an explicit outcome; Maximum Language, which complements the implemented Minimum Language by beginning with excessive complexity and measuring what survives imperfect transmission; Glyph Evolution, which extends the framework to writing-system evolution; ASL Handshape Drift, which tests whether the admissibility apparatus remains useful when linguistic evolution occurs in a different articulatory and perceptual modality; The Last Similar Thing, which compares recency-based transmission against retrieval based on structural and contextual similarity; and Language Earth, the long-term integration experiment combining migration, contact, divergence, borrowing, innovation, writing, prestige, isolation, and reconnection while retaining complete ground truth for subsequent reconstruction attempts. These experimental extensions would stress-test the distinction between inference error and genuine information loss under conditions including sparse evidence, convergent evolution, modality change, and non-tree genealogy, addressing not merely whether reconstruction succeeds but why it fails when it does. The framework's implications for other domains involving inverse problems under lossy projection may prove relevant to fields as distinct as paleontology, archaeology, and signal processing, though such applications remain speculative absent domain-specific validation of the admissibility structure's appropriateness.
+
+% END RECOVERED SOURCE
+
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/chapters/ch15-essay-conclusion.tex
+\chapter{Conclusion}
+\label{ch:essay-conclusion}
+
+The four theorems examined in this essay establish that representation, coherence, repair, and reconstruction are not four independent subjects requiring separate theoretical foundations but four aspects of a single admissibility relation examined at different points in its operation. Representation Invariance addresses the question of when physically distinct substrates count as semantically equivalent, answered by checking whether the admissibility structures they induce are related by an appropriate isomorphism. Admissibility Preservation addresses the question of what makes a trajectory coherent, answered by verifying that the reachable set remains nontrivial at each step rather than degenerating to emptiness or a predetermined singleton. Monotonic Relaxation addresses the question of when inadmissibility decreases, answered conditionally for trajectories following repair dynamics that increase reachable-set volume. Non-Identifiability addresses the question of when reconstruction becomes impossible in principle, answered by showing that observation maps factoring through reachable-set structure are generically non-injective whenever history space exceeds what that structure encodes.
+
+What unifies these four results is that each derives from the same underlying apparatus: the admissibility relation $x \adm{R} y$ determining which continuations remain admissible from any given state, and the reachable set $\reach{x}$ collecting those admissible continuations into a structure that can be examined, compared, and projected. The formal development in \emph{Admissible Reconstruction} establishes that no additional primitive vocabulary is required beyond this minimal starting point. Representation equivalence is admissibility-structure isomorphism. Coherence is reachable-set nondegeneracy. Repair is reachable-set volume increase. Non-identifiability is equivalence-class structure under projection. The economy is not coincidental but reflects the fact that a single relation, when examined from different perspectives, generates all four phenomena as consequences.
+
+The cross-modal investigation developed here applies this unified apparatus to the projection problem: determining what structural relations survive when latent intentional states are realized through different physical channels. Speech, gesture, music, and audio differ in which aspects of structure each modality preserves and which it necessarily discards, but the formal question remains the same across modalities. Does the projection preserve admissibility structure completely, as required by Theorem~1.1 for representational equivalence, or does it introduce distortions that break the isomorphism? Does the projected trajectory maintain nontrivial reachable sets at each step, satisfying the coherence condition of Theorem~2.1, or does it degenerate? If the system undergoes repair, does the trajectory follow the volume-increasing dynamics required by Theorem~3.1 for monotonic relaxation? And when an observer attempts to reconstruct latent structure from observable projection, does the observation map produce collisions as predicted by Theorem~4.2, and if so, are those collisions correctable or structural as diagnosed by Corollary~4.1?
+
+The deepest result concerns the limits of reconstruction. Non-identifiability establishes that when distinct histories produce the same observable outcomes, the failure to distinguish them is not a weakness of the observer's inferential methods but a property of the observation channel itself. Two histories that share the same reachable-set structure have become, from the perspective of any observation map preserving only continuation structure, identical in the observable projection. The information required to distinguish them has not merely become difficult to access; it has ceased to exist in the projection. This is what it means for observables to be lossy: not that some details are omitted while others remain, as though careful observation could in principle recover the missing information, but that entire dimensions of variation in the history space collapse to equivalence classes in the observable space, and no refinement of observational technique operating within that space can recover the collapsed dimensions.
+
+The diagnostic corollary provides the criterion for recognizing when such collapse has occurred. Given two candidate histories producing similar observables, check whether their reachable sets coincide. If they differ, the reconstruction uncertainty is correctable, and additional evidence could in principle resolve it. If they are equal, the uncertainty is structural, and no observation map factoring through reachable-set structure can eliminate it. This transforms reconstruction failure from an undifferentiated acknowledgment that evidence may be insufficient into a structured diagnosis with decidable answers: the failure is either correctable or fundamental, and the distinction can be determined by examining the reachable-set structure directly.
+
+The framework developed here therefore addresses the projection problem not by asking whether reconstruction succeeds or fails in particular cases but by establishing what structural properties determine success and failure. Representations are equivalent when admissibility-isomorphisms exist. Trajectories are coherent when reachable sets remain nontrivial. Repair succeeds when reachable-set volume increases. Reconstruction is impossible when distinct histories share reachable-set structure. These are not four separate claims requiring independent justification but four views of one relation, and recognizing them as such clarifies both what the admissibility apparatus establishes and what it leaves for empirical investigation to determine.
+
+% END RECOVERED SOURCE
+
+
+\backmatter
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/github/language-evolution/admissible-reconstruction/references.tex
+\begin{thebibliography}{9}
+
+\bibitem{lamport1978}
+Leslie Lamport, ``Time, Clocks, and the Ordering of Events in a
+Distributed System,'' \textit{Communications of the ACM}, 1978.
+
+\bibitem{chandy1985}
+K.~Mani Chandy and Leslie Lamport, ``Distributed Snapshots: Determining
+Global States of Distributed Systems,'' \textit{ACM Transactions on
+Computer Systems}, 1985.
+
+\bibitem{shannon1948}
+Claude E.~Shannon, ``A Mathematical Theory of Communication,'' \textit{Bell
+System Technical Journal}, 1948.
+
+\bibitem{cover2006}
+Thomas M.~Cover and Joy A.~Thomas, \textit{Elements of Information
+Theory}, 2nd ed., Wiley, 2006.
+
+\bibitem{friston2010}
+Karl Friston, ``The Free-Energy Principle: A Unified Brain Theory?,''
+\textit{Nature Reviews Neuroscience}, 2010.
+
+\bibitem{aubin1991}
+Jean-Pierre Aubin, \textit{Viability Theory}, Birkh\"auser, 1991.
+
+\bibitem{powers1973}
+William T.~Powers, \textit{Behavior: The Control of Perception}, Aldine,
+1973.
+
+\end{thebibliography}
+
+% END RECOVERED SOURCE
+
+
+\end{document}

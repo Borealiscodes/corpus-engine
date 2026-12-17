@@ -1,0 +1,129 @@
+\documentclass[11pt,openany]{book}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/memnet/automated-proofs/preamble.tex
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\usepackage{amsmath,amssymb,amsthm,mathtools,centernot}
+\usepackage[a4paper,margin=1.15in]{geometry}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0.2em}
+\linespread{1.06}
+
+% theorem environments, numbered within chapters
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{convention}[theorem]{Convention}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{exercise}{Exercise}[chapter]
+
+% boxed statement of a principal result
+\newtcolorbox{principal}[1][]{breakable,colback=white,colframe=black!70,boxrule=0.5pt,arc=0pt,left=6pt,right=6pt,top=4pt,bottom=4pt,#1}
+
+% external theorem marker: stated and cited, not proved here
+\newcommand{\cited}[1]{\textsc{[cited: #1]}}
+
+% operators and notation
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\B}{\mathbb{B}}
+\newcommand{\Pop}{\mathsf{Pop}}
+\newcommand{\Refuse}{\mathsf{Refuse}}
+\newcommand{\Bind}{\mathsf{Bind}}
+\newcommand{\Collapse}{\mathsf{Collapse}}
+\newcommand{\Verify}{\mathsf{Verify}}
+\newcommand{\Hist}{\mathcal{H}}
+\newcommand{\Opt}{\Omega}
+\newcommand{\omg}{\omega}
+\newcommand{\vdashS}{\vdash_{\mathsf{S}}}
+\newcommand{\sem}[1]{\llbracket #1 \rrbracket}
+\newcommand{\Th}{\mathrm{Th}}
+\newcommand{\Cn}{\mathrm{Cn}}
+\newcommand{\Proof}{\mathsf{Proof}}
+\newcommand{\Chk}{\mathsf{Chk}}
+\newcommand{\Rew}{\to_{\mathcal{R}}}
+\newcommand{\NF}{\mathrm{NF}}
+\newcommand{\dom}{\mathrm{dom}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\fv}{\mathrm{FV}}
+\DeclareMathOperator{\Id}{Id}
+\DeclareMathOperator{\img}{im}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\newcommand{\pre}{\mathrm{pre}}
+\newcommand{\defeq}{\mathrel{:=}}
+\renewcommand{\qedsymbol}{$\blacksquare$}
+\emergencystretch=2em
+
+% END RECOVERED SOURCE
+
+
+\title{\textbf{The Residue of Proof}\\[0.6em]
+\large Sufficiency, History, and Repair in Automated Reasoning}
+\author{Flyxion\\[0.3em]\normalsize Independent Researcher}
+\date{October 2026}
+
+\newcommand{\chap}[1]{\IfFileExists{chapters/#1.tex}{
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/#1}
+}{}}
+
+\begin{document}
+\frontmatter
+\maketitle
+\chap{00-preface}
+\tableofcontents
+\mainmatter
+
+\part{Proof Systems and Search}
+\chap{01-proof-systems}
+\chap{02-search}
+\chap{03-resolution}
+\chap{04-rewriting}
+
+\part{Decision Procedures and Kernels}
+\chap{05-sat}
+\chap{06-smt}
+\chap{07-kernels}
+\chap{08-certificates}
+
+\part{Sufficiency of Verified Results}
+\chap{09-obligations}
+\chap{10-sufficiency}
+\chap{11-history-repair}
+\chap{12-inheritance}
+
+\part{Admissibility of Search}
+\chap{13-search-worlds}
+\chap{14-redundancy}
+\chap{15-guidance}
+\chap{16-lifecycle}
+
+\part{From Verified Theorem to Scientific Claim}
+\chap{17-correspondence}
+\chap{18-mutation}
+\chap{19-negative-result}
+
+\part{Synthesis}
+\chap{20-synthesis}
+
+\appendix
+\chap{A-external}
+
+\backmatter
+\chap{bib}
+\end{document}

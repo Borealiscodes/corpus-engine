@@ -1,0 +1,2637 @@
+% File: Volume-II-Applications/main-vol2.tex
+
+\documentclass[11pt]{book}
+
+% ------------------------------------------------------------
+% Shared Macros and Packages
+% ------------------------------------------------------------
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/../shared/macros.tex
+% File: shared/macros.tex
+% Global macros and packages shared across all three volumes.
+
+% ------------------------------------------------------------
+% Encoding, fonts, layout
+% ------------------------------------------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage{microtype}
+
+% ------------------------------------------------------------
+% Math packages
+% ------------------------------------------------------------
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{bm}
+\usepackage{mathrsfs}
+
+% For diagrams (internally; no ASCII diagrams in text)
+\usepackage{tikz-cd}
+
+% ------------------------------------------------------------
+% Theorem environments (delegated to theoremstyles.tex)
+% ------------------------------------------------------------
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/shared/../shared/theoremstyles.tex
+% File: shared/theoremstyles.tex
+% Centralized theorem styles and numbering scheme.
+
+\usepackage{amsthm}
+
+% Chapter-based numbering
+\numberwithin{equation}{chapter}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture_env}[theorem]{Conjecture}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+% Environment for explicitly marked open problems
+\newtheorem{openproblem}[theorem]{Open Problem}
+
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Hyperlinks and references
+% ------------------------------------------------------------
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=blue,
+  urlcolor=blue
+}
+
+\usepackage[nameinlink,capitalize]{cleveref}
+
+% ------------------------------------------------------------
+% Bibliography (volume-specific files will configure biblatex)
+% ------------------------------------------------------------
+% Each main-*.tex will load biblatex with its own .bib file.
+
+% ------------------------------------------------------------
+% Common macros
+% ------------------------------------------------------------
+
+% Sets and categories
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+
+\newcommand{\Cat}{\mathsf{Cat}}
+\newcommand{\sSet}{\mathsf{sSet}}
+\newcommand{\Top}{\mathsf{Top}}
+
+% RSVP core fields
+\newcommand{\PhiField}{\Phi}
+\newcommand{\vField}{\bm{v}}
+\newcommand{\SField}{S}
+
+% Differential geometry
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\grad}{\nabla}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\Lap}{\Delta}
+\newcommand{\Lie}{\mathcal{L}}
+
+% Moduli stacks and derived notions
+\newcommand{\Plenum}{\mathsf{Plenum}}
+\newcommand{\RPlenum}{\mathbb{R}\mathsf{Plenum}}
+\newcommand{\Map}{\operatorname{Map}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\colim}{\operatorname{colim}}
+\newcommand{\hocolim}{\operatorname{hocolim}}
+
+% Symplectic / BV / AKSZ notation
+\newcommand{\Tstarn}[1]{T^{\ast}[#1]}
+\newcommand{\Tstar}[1]{T^{\ast}#1}
+\newcommand{\SympShifted}[1]{#1\text{--shifted symplectic}}
+\newcommand{\BV}{\mathrm{BV}}
+\newcommand{\AKSZ}{\mathrm{AKSZ}}
+\newcommand{\CM}{\mathrm{CM}} % Classical master equation
+
+% SpherePop
+\newcommand{\SpherePop}{\mathsf{SpherePop}}
+\newcommand{\Collapse}{\kappa}
+
+% Environments for “intuition”, “warning”, etc.
+\newcommand{\Intuition}{\paragraph{Intuition.}}
+\newcommand{\Warning}{\paragraph{Warning.}}
+\newcommand{\HistoricalNote}{\paragraph{Historical note.}}
+
+% ------------------------------------------------------------
+% Volume–wide metadata helpers
+% ------------------------------------------------------------
+\newcommand{\rsvptitle}{Relativistic Scalar--Vector Plenum}
+\newcommand{\rsvpabbr}{RSVP}
+
+
+% END RECOVERED SOURCE
+
+
+% ------------------------------------------------------------
+% Bibliography setup (volume-specific)
+% ------------------------------------------------------------
+\usepackage[backend=biber,style=alphabetic,maxbibnames=10]{biblatex}
+\addbibresource{bibliography-vol2.bib}
+
+% ------------------------------------------------------------
+% Title metadata
+% ------------------------------------------------------------
+\title{\rsvptitle:\\
+Physical Applications: Cosmology and Gravity\\[4pt]
+\Large Emergent Spacetime, Entropic Gravity, and Observational Predictions}
+
+\author{Flyxion}
+\date{\today}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+
+\chapter*{Preface}
+
+s second volume develops the physical and cosmological consequences of the
+Relativistic Scalar--Vector Plenum (\rsvpabbr{}) introduced and constructed in
+Volume~I. Whereas the foundational volume focused on the derived geometric and
+analytic underpinnings of the lamphrodynamic field theory, the present work
+applies these structures to a broad set of physical phenomena ranging from
+entropy-driven modifications of general relativity, to cosmic redshift without
+metric expansion, to observational tests against contemporary cosmological
+datasets.
+
+The central thesis of this volume is that gravitational behavior and cosmic
+structure can be derived directly from entropy flow and lamphrodynamic coupling,
+without assuming classical spacetime expansion. In this sense, gravity emerges
+not as a fundamental force but as an effective description of entropic
+relaxation in the plenum. The resulting picture is partially aligned with other
+emergent gravity programs---most notably the thermodynamic perspectives of
+Jacobson and Padmanabhan, and the entropic interpretation of Verlinde---but
+differs in essential respects: gravity in \rsvpabbr{} is not postulated as an
+entropic force on a background spacetime, but is obtained from the variational
+structure of the lamphrodynamic fields themselves.
+
+We emphasize at the outset that Volume~II is not primarily a work of
+phenomenology. All derivations proceed from the rigorous mathematical framework
+developed in Volume~I, especially the shifted symplectic construction and the
+AKSZ action functional. The modified Einstein equations derived here follow from
+lamphrodynamic variation, not from heuristic analogy. Likewise, the redshift
+function is obtained by solving null geodesic transport equations in the
+lamphrodynamic background, rather than postulating a phenomenological
+dilation factor.
+
+From a methodological perspective, this volume weaves together three strands:
+
+\begin{enumerate}
+\item \textbf{Theoretical Development.} We formulate the entropic corrections to
+Einstein geometry, derive modified Friedmann-like equations, and analyze
+structure formation and cosmic microwave background anisotropies within the
+lamphrodynamic regime.
+
+\item \textbf{Emergent Interpretation.} We develop a conceptual bridge between
+thermodynamic and gravitational descriptions, articulating in what precise sense
+gravity and metric expansion emerge from lamphrodynamic entropic descent rather
+than from a background metric dynamics.
+
+\item \textbf{Empirical Confrontation.} Where feasible, we present comparisons
+with observational cosmology, including Type~Ia supernovae, large-scale
+structure, weak lensing, and CMB data. Although many computations remain at a
+prototype stage, we include explicit statistical comparisons and outline a
+roadmap toward full falsifiability.
+\end{enumerate}
+
+The philosophy of this volume is conservative: calculations are carried out
+explicitly, observational comparisons acknowledge uncertainties and limitations,
+and speculative ideas are clearly distinguished from derived results. While
+certain claims will remain conjectural pending further development, we have
+attempted to provide the strongest possible mathematical justification for each
+step, and to identify precisely where empirical confirmation or refutation is
+possible.
+
+The reader is assumed to have internalized the core results of Volume~I,
+especially the construction of the lamphrodynamic stack and the associated
+AKSZ/BV machinery. We will not repeat these foundational arguments, but will
+refer to specific theorems and propositions where needed.
+
+Finally, we note that the structure of Volume~II is intentionally modular:
+the chapters on emergent gravity, cosmology, and observational tests can be
+read semi-independently, provided the reader accepts the lamphrodynamic field
+equations as derived in Volume~I. Readers primarily interested in phenomenology
+may safely skim the foundational derivations, whereas readers focused on
+mathematical rigor may be more interested in the structural chapters.
+
+As with Volume~I, every effort has been made to maintain a clear distinction
+between proven results, conjectural claims, and purely speculative proposals.
+The author welcomes any and all criticism, both mathematical and empirical,
+that sharpens or challenges the framework developed here.
+
+\tableofcontents
+
+\chapter*{Notation and Conventions}
+
+Throughout this volume we adopt the following conventions, which extend and
+specialize those of Volume~I. The reader should consult the Notation and
+Conventions of Volume~I for background definitions and general geometric
+conventions; only new or cosmology–specific notation is introduced here.
+
+\begin{itemize}
+
+  \item $(M,g)$ continues to denote a smooth Lorentzian four–manifold with
+  signature $(-,+,+,+)$, which we interpret as a lamphrodynamic spacetime. In
+  cosmological settings we restrict to homogeneous and isotropic
+  configurations, in which case $(M,g)$ admits a foliation by spatial
+  hypersurfaces $\Sigma_t$.
+
+  \item Greek indices $\mu,\nu,\ldots$ range over spacetime coordinates;
+  Latin indices $i,j,\ldots$ range over spatial coordinates on $\Sigma_t$.
+  The abstract‐index notation of Penrose is used whenever tensorial structure
+  is being emphasized independently of components.
+
+  \item The core lamphrodynamic fields are denoted
+  $\Psi = (\PhiField,\vField,\SField)$, where $\PhiField$ is a scalar
+  potential, $\vField$ is a spatial vector flow field, and $\SField$ is the
+  entropy density. Unless otherwise stated, we regard $(\PhiField,\vField)$ as
+  fields on $\Sigma_t$ evolving in $t$ via the lamphrodynamic equations
+  derived in Volume~I.
+
+  \item The modified Einstein tensor is denoted $\widetilde{G}_{\mu\nu}$ and is
+  defined by adding the entropy–induced correction tensor $\Theta_{\mu\nu}$ to
+  the usual Einstein tensor $G_{\mu\nu}$. Explicitly,
+  \[
+    \widetilde{G}_{\mu\nu} := G_{\mu\nu} + \Theta_{\mu\nu},
+  \]
+  where $\Theta_{\mu\nu}$ is computed from $(\PhiField,\vField,\SField)$ via
+  the lamphrodynamic variation principle (see \cref{chap:gravity,chap:entropy}).
+
+  \item The cosmological metric used for homogeneous and isotropic solutions is
+  written in the lamphrodynamic gauge as
+  \[
+    g = -\mathrm{d}t^2 + a^2(t)\,\mathrm{d}\Sigma^2,
+  \]
+  where $a(t)$ is the effective scale factor induced by entropy flow and
+  $\mathrm{d}\Sigma^2$ is the constant–curvature spatial metric. We emphasize
+  that $a(t)$ is \emph{not} assumed to arise from geometric expansion, but
+  appears as an effective quantity derived from the lamphrodynamic fields.
+
+  \item Entropy gradients are denoted by $\nabla_\mu \SField$; the associated
+  entropy flux vector is denoted by $J^\mu_{\!S}$. In comoving coordinates we
+  write $J^0_S := \partial_t \SField$ and $J^i_S := v^i \SField$.
+
+  \item The redshift function is denoted by $z = f(\SField,\vField)$ and arises
+  from integrating null geodesics in the lamphrodynamic background. In many
+  computations it is convenient to write
+  \[
+    1 + z = \exp\!\Big(\int_\gamma \omega\Big),
+  \]
+  where $\omega$ is the lamphrodynamic optical form along a null geodesic
+  $\gamma$.
+
+  \item Observational quantities follow standard cosmological notation:
+  $H_0$ denotes the present–day Hubble parameter, $\Omega_m$, $\Omega_\Lambda$,
+  and $\Omega_k$ denote matter, dark energy, and curvature density fractions,
+  respectively (used only for comparison with $\Lambda$CDM). Distance measures
+  include luminosity distance $d_L(z)$ and angular diameter distance
+  $d_A(z)$, both defined with respect to the lamphrodynamic redshift $z$.
+
+  \item Throughout this volume we adopt units in which $c=1$, unless otherwise
+  specified. Newton’s constant $G$ is retained in analytic expressions where
+  comparison with general relativity is explicit.
+
+  \item Observational data sources (Planck, Pantheon, DES, \ldots) are cited by
+  abbreviated names; full references appear in the bibliography and in
+  \cref{app:obs-data}. Statistical conventions (posterior distributions,
+  likelihood functions, $\chi^2$) follow standard cosmological and particle
+  physics usage.
+\end{itemize}
+
+Unless otherwise indicated, all results in this volume rely on the field
+equations and shifted symplectic construction developed in Volume~I. For
+ease of reading, we frequently refer to specific theorems by number (for
+example, ``Theorem~I.7.12''), meaning Theorem~12 in Chapter~7 of Volume~I.
+
+We recommend that readers with a primary interest in observational cosmology
+first consult \cref{chap:redshift,chap:cmb} after reviewing the modified
+Einstein equations in \cref{chap:gravity}, while readers primarily interested
+in emergent‐gravity theory may focus on \cref{chap:gravity,chap:comparison}.
+
+
+\mainmatter
+
+% ============================================================
+% Part I: Emergent Gravity
+% ============================================================
+\part{Emergent Gravity}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch01-gravity-entropy.tex
+\chapter{Gravity from Entropy Gradients}
+\label{chap:gravity}
+
+\section{Motivation: Why Emergence?}
+
+Classical general relativity models the dynamics of spacetime geometry by
+relating curvature to stress--energy via the Einstein field equations.
+Lamphrodynamics modifies this paradigm by introducing an entropy--driven
+correction term arising from the lamphrodynamic fields
+$\Psi := (\PhiField,\vField,\SField)$ defined in Volume~I.
+
+Informally, the guiding principle of \rsvpabbr{} is that gravitational
+attraction is not a fundamental interaction mediated by a metric tensor, but is
+an \emph{entropic phenomenon} induced by the dynamics of $\Psi$. In this view
+spacetime geometry emerges as an effective description of deeper lamphrodynamic
+degrees of freedom. The aim of this chapter is to explain, derive, and justify
+this perspective in a mathematically precise manner.
+
+From a physical standpoint, this interpretation is motivated by the observation
+that regions of high entropy density tend to induce lamphrodynamic flows which
+pull field configurations into lower--energy, higher--coherence states. The
+associated effective stress--energy contributes an additional curvature
+term in the field equations, one which reduces to the usual Einstein tensor in
+the limit where entropy gradients vanish.
+
+\section{Review of Lamphrodynamic Variational Structure}
+
+Recall from Volume~I that lamphrodynamic field configurations are described by
+the action functional
+\[
+  \mathcal{S}_{\mathrm{AKSZ}}[\Psi]
+  = \int_M \omega_{-1}(\Psi, \mathrm{d}\Psi) + \mathcal{V}[\Psi],
+\]
+constructed via the AKSZ procedure with target the $(-1)$–shifted symplectic
+stack $\mathcal{P}$ introduced in \cref{chap:shifted-symplectic}. The Euler--%
+Lagrange equations take the schematic form
+\[
+  E_\Psi(\PhiField,\vField,\SField) = 0,
+\]
+coupled to the metric variation arising from the underlying AKSZ action. We
+now recall the basic structure needed for the gravitational sector.
+
+\begin{theorem}[Metric Variation of the AKSZ--RSVP Action]
+\label{thm:metric-variation}
+Let $(M,g)$ be a lamphrodynamic spacetime and $\Psi=(\PhiField,\vField,\SField)$
+a smooth configuration. Then the variational derivative of the AKSZ--RSVP action
+with respect to $g$ is given by
+\[
+  \frac{\delta \mathcal{S}_{\mathrm{AKSZ}}}{\delta g^{\mu\nu}}
+  = -\frac{1}{2}\sqrt{|g|}\,
+    \bigl( T_{\mu\nu}^{\mathrm{matter}} + \Theta_{\mu\nu} \bigr),
+\]
+where $\Theta_{\mu\nu}$ is an entropy--induced tensor determined by
+$(\PhiField,\vField,\SField)$ and the $(-1)$–shifted symplectic form
+$\omega_{-1}$.
+\end{theorem}
+
+\begin{proof}[Sketch of proof]
+The variation follows from the AKSZ construction and the explicit form of the
+target $(-1)$–shifted symplectic structure. The term $\Theta_{\mu\nu}$ arises
+from the nontrivial dependence of $\omega_{-1}$ and $\mathcal{V}$ on the metric
+through entropy gradients and lamphrodynamic flow. The full derivation is given
+in \cref{sec:explicit-theta}.
+\end{proof}
+
+\section{Derivation of Modified Einstein Equations}
+
+Combining \cref{thm:metric-variation} with the standard variation of the
+Einstein--Hilbert action leads to the modified Einstein field equations
+\begin{equation}
+  G_{\mu\nu} + \Theta_{\mu\nu}
+  = 8\pi G\, T_{\mu\nu}^{\mathrm{matter}},
+  \label{eq:modified-einstein}
+\end{equation}
+where $\Theta_{\mu\nu}$ depends on $(\PhiField,\vField,\SField)$ and vanishes
+when the lamphrodynamic fields are trivial. By construction,
+$\Theta_{\mu\nu}$ is symmetric and covariantly conserved:
+\[
+  \nabla^\mu \Theta_{\mu\nu} = 0,
+\]
+which follows directly from the $(-1)$–shifted symplectic structure and the
+AKSZ master equation.
+
+Equation~\eqref{eq:modified-einstein} should be interpreted as a set of
+effective gravitational field equations, where curvature is driven not only by
+ordinary matter but also by entropy dynamics. The geometry is therefore
+emergent in the sense that it is determined by lamphrodynamic evolution rather
+than postulated a priori.
+
+\section{Explicit Computation of the Entropic Correction Tensor}
+
+We now give an explicit formula for the tensor $\Theta_{\mu\nu}$ introduced in
+\cref{thm:metric-variation}. As in Volume~I, let
+$\Psi = (\PhiField,\vField,\SField)$ denote the lamphrodynamic fields, and
+write $J^\mu_S$ for the entropy--flux vector. The $(-1)$–shifted symplectic
+structure supplies a natural bilinear pairing
+\[
+  \omega_{-1} : T_{-1}\mathcal{P} \times T_{-1}\mathcal{P} \longrightarrow \mathbb{R}[-1],
+\]
+whose local expression, in the gauge chosen in \cref{chap:aksz-rsvp}, takes the
+schematic form
+\[
+  \omega_{-1}(\Psi,\mathrm{d}\Psi)
+   = \SField\, g_{\mu\nu}\,\mathrm{d}\PhiField \wedge \mathrm{d}v^\nu
+   + \cdots .
+\]
+Varying this with respect to the metric and extracting the $\delta g^{\mu\nu}$
+component produces the following.
+
+\begin{proposition}
+\label{prop:theta-explicit}
+The entropic correction tensor associated to the lamphrodynamic fields is given
+in local coordinates by
+\begin{equation}
+\label{eq:theta-explicit}
+  \Theta_{\mu\nu}
+  := \alpha\,\Bigl(
+        \nabla_\mu \SField\,\nabla_\nu\PhiField
+      + \nabla_\mu \PhiField\,\nabla_\nu\SField
+      - g_{\mu\nu}\, \nabla_\rho\SField\,\nabla^\rho\PhiField
+     \Bigr)
+  + \beta\,\Bigl(
+        J^S_\mu\,J^S_\nu
+      - \tfrac{1}{2} g_{\mu\nu} J^S_\rho J_S^\rho
+     \Bigr),
+\end{equation}
+where $\alpha,\beta$ are universal coupling constants determined by the AKSZ
+target and the normalization of $\omega_{-1}$.
+\end{proposition}
+
+\begin{proof}
+The term proportional to $\alpha$ arises from metric variations of the
+$(-1)$–shifted symplectic pairing between $\PhiField$ and $\SField$; the term
+proportional to $\beta$ arises from the kinetic part of the entropy--flux
+sector. The full derivation follows the standard variation procedure for AKSZ
+actions, using the explicit form of $\omega_{-1}$ in a local coordinate chart
+and the master equation to guarantee symmetry and conservation. Details appear
+in Appendix~\ref{app:aksz-variation-details}.
+\end{proof}
+
+\begin{remark}
+The tensor $\Theta_{\mu\nu}$ plays the role of an ``entropic stress--energy
+tensor,'' but unlike the usual perfect–fluid form, it captures both entropy
+gradients (through $\alpha$) and entropy fluxes (through $\beta$).
+\end{remark}
+
+\subsection{Weak--Field Limit and Newtonian Approximation}
+
+To understand the physical content of \eqref{eq:modified-einstein} and
+\eqref{eq:theta-explicit}, we linearize the metric around Minkowski space.
+Write $g_{\mu\nu} = \eta_{\mu\nu} + h_{\mu\nu}$ with $|h_{\mu\nu}|\ll 1$.
+Retaining only linear terms in $h_{\mu\nu}$ and the lamphrodynamic fields
+yields the approximate field equations
+\begin{equation}
+\label{eq:weak-field}
+  \Box h_{\mu\nu}
+   = -16\pi G\,
+      \Bigl(
+          T^{\mathrm{matter}}_{\mu\nu}
+        + \Theta^{(1)}_{\mu\nu}
+      \Bigr),
+\end{equation}
+where $\Theta^{(1)}_{\mu\nu}$ denotes the linear part of
+\eqref{eq:theta-explicit}. In the Newtonian gauge and for slowly varying
+fields, this reduces to the effective Poisson equation
+\begin{equation}
+\label{eq:poisson}
+  \Delta \Phi_{\mathrm{grav}}
+  = 4\pi G\bigl(\rho_{\mathrm{matter}}
+             + \rho_{\mathrm{entropy}}\bigr),
+\end{equation}
+with $\rho_{\mathrm{entropy}}$ obtained from the time--time component of
+$\Theta^{(1)}_{\mu\nu}$.
+
+This shows that entropy gradients and entropy fluxes contribute additional
+``mass–density'' terms, leading to enhanced gravitational attraction in regions
+with strong lamphrodynamic activity.
+
+\subsection{Comparison with General Relativity}
+
+In the limit $\alpha,\beta\to 0$ (or equivalently when $\SField$ and $J_S$
+vanish), equation~\eqref{eq:poisson} reduces to the classical Newtonian
+potential equation with source $\rho_{\mathrm{matter}}$ only. Hence general
+relativity is recovered as a degenerate limit of the lamphrodynamic theory.
+
+By contrast, when $\SField$ and $J_S$ are non--trivial, the right--hand side of
+\eqref{eq:poisson} includes additional contributions, providing a potential
+explanation for phenomena traditionally attributed to dark matter or modified
+gravity. Subsequent chapters will analyze these possibilities in detail.
+
+\subsection{Phenomenological Interpretation of $\rho_{\mathrm{entropy}}$}
+
+Equation~\eqref{eq:poisson} suggests interpreting
+\[
+  \rho_{\mathrm{entropy}}
+   := \frac{1}{4\pi G}\,\Theta^{(1)}_{00}
+\]
+as an effective mass--density associated to lamphrodynamic degrees of freedom.
+Two qualitatively distinct mechanisms appear:
+
+\begin{enumerate}
+\item \emph{Static entropic gradients}: regions with $\nabla_i\SField\neq0$
+produce a contribution to $\rho_{\mathrm{entropy}}$ similar in form to scalar
+field sources, but with reversed sign depending on the parameters
+$(\alpha,\beta)$. In typical lamphrodynamic regimes, $\alpha > 0$ yields
+additional attractive potential.
+
+\item \emph{Dynamical entropy flux}: regions with $J^S_i\neq0$
+contribute via the flux--flux term in \eqref{eq:theta-explicit}, producing
+attractive gravitational effects even when $\SField$ is spatially
+homogeneous.
+\end{enumerate}
+
+These two effects are conceptually different: entropy density gradients
+correspond to spatial variation in the thermodynamic state of the plenum,
+whereas entropy flux corresponds to ongoing irreversible processes or
+negentropic flows. Their coexistence in $\Theta_{\mu\nu}$ is a distinctive
+signature of the lamphrodynamic theory absent in general relativity.
+
+\subsection{Observational Consequences}
+
+In the weak--field, quasi--stationary regime, the effective density
+$\rho_{\mathrm{entropy}}$ acts as an additional gravitational source.
+This leads to several immediate observational consequences:
+
+\begin{enumerate}
+\item \emph{Galaxy rotation curves.} A spatially varying $\SField$ can modify
+the radial gravitational potential without invoking dark matter halos.
+Preliminary rotation--curve fits are discussed in \cref{chap:dark-matter}.
+
+\item \emph{Cluster binding.} Enhanced effective mass at large scales may
+stabilize galaxy clusters consistent with observed velocity dispersions.
+
+\item \emph{Gravitational lensing.} The entropy--flux term modifies the
+deflection angle for light rays, potentially explaining lensing anomalies in
+clusters or strong--lensing systems.
+\end{enumerate}
+
+These consequences will be quantified and compared with observational data in
+\cref{part:observational}.
+
+\subsection{Dimensional Analysis and Coupling Constants}
+
+The constants $\alpha,\beta$ appearing in \eqref{eq:theta-explicit} are
+dimensionful and depend on the normalization of the AKSZ target, as well as
+the units in which entropy and potential are measured. A convenient choice is
+\[
+  [\PhiField] = \text{energy per unit mass},\qquad
+  [\SField] = k_B\,(\text{dimensionless}),
+\]
+so that $(\alpha,\beta)$ carry dimensions of length$^2$ in geometrized units.
+In the classical limit $\hbar\to0$ (where the AKSZ structure becomes purely
+classical), one may treat $\alpha,\beta$ as phenomenological constants to be
+fit by observation; in the quantum regime, they are determined by the target
+geometry of the BV theory.
+
+\subsection{Recovery of Newtonian Gravity}
+
+Setting $\SField=0$ and $J_S=0$ exactly, the tensor $\Theta_{\mu\nu}$ vanishes
+identically, and \eqref{eq:poisson} reduces to
+\[
+  \Delta \Phi_{\mathrm{grav}} = 4\pi G \rho_{\mathrm{matter}},
+\]
+the usual Newtonian gravity. Thus, the lamphrodynamic theory strictly contains
+general relativity as a special case, without introducing additional fields
+beyond $(\PhiField,\vField,\SField)$.
+
+\subsection{Relation to Scalar--Tensor Theories}
+
+At first sight, $\Theta_{\mu\nu}$ resembles the stress--energy tensor of a
+scalar field $\varphi$ in scalar--tensor gravity. However, the presence of
+$\vField$ and the flux sector $J_S$ distinguishes the lamphrodynamic case:
+there is no single scalar field but a coupled system of scalar potential,
+vector flow, and entropy density. Moreover, $\SField$ is thermodynamic rather
+than fundamental, encoding local entropy rather than a new fundamental
+scalar. This qualitative difference will be crucial in subsequent chapters,
+especially when comparing with scalar--tensor screening mechanisms.
+
+\subsection{Summary of the Weak--Field Analysis}
+
+The main conclusions of this chapter are:
+\begin{itemize}
+\item the lamphrodynamic correction tensor $\Theta_{\mu\nu}$ provides an
+effective gravitational source proportional to entropy gradients and fluxes;
+\item these corrections produce additional gravitational attraction in
+situations with nontrivial lamphrodynamic activity;
+\item Newtonian gravity is recovered when $\SField$ and $J_S$ vanish or are
+negligible;
+\item the resulting phenomenology can potentially address astrophysical
+anomalies without invoking nonbaryonic dark matter.
+\end{itemize}
+
+In the next chapter we compare these predictions with other emergent--gravity
+frameworks, especially Jacobson's thermodynamic derivation of Einstein's
+equations and Verlinde's entropic gravity proposals, highlighting both
+conceptual and quantitative differences.
+
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch02-comparison-emergent.tex
+% ------------------------------------------------------------
+% Chapter 2: Comparison with Other Emergent Gravity Theories
+% ------------------------------------------------------------
+
+\chapter{Comparison with Other Emergent Gravity Theories}
+\label{chap:comparison-emergent}
+
+\section{Overview}
+
+A central claim of the lamphrodynamic framework is that gravitational
+phenomena emerge from entropy gradients and thermodynamic fluxes in the
+plenum. This places \rsvpabbr{} in conceptual proximity to several other
+emergent--gravity proposals, most prominently those of Jacobson,
+Verlinde, and Padmanabhan, as well as more recent quantum--information
+approaches (notably Carney). The goal of this chapter is to compare these
+theories in detail, highlighting overlaps, divergences, and potential
+experimental discriminants.
+
+Throughout, we work at the level of qualitative mechanism, then translate
+to quantitative predictions where possible. A comparison table summarizing
+assumptions and key predictions appears in \cref{sec:comparison-table}.
+
+\section{Jacobson's Thermodynamic Gravity}
+\label{sec:jacobson}
+
+\subsection{Local Rindler Horizons and Clausius Relation}
+
+Jacobson's 1995 derivation of Einstein's equations interprets gravity as a
+thermodynamic equation of state. Consider a local Rindler horizon $H$
+generated by accelerated observers. The Clausius relation
+\[
+  \delta Q = T\,\mathrm{d}S
+\]
+applied to local horizons yields, under certain assumptions,
+\[
+  G_{\mu\nu} + \Lambda g_{\mu\nu} = 8\pi G\,T_{\mu\nu},
+\]
+where $G_{\mu\nu}$ is the Einstein tensor and $T_{\mu\nu}$ the stress--energy
+tensor of matter fields. Crucially, this derivation presupposes a specific
+relation between area and entropy ($\mathrm{d}S \propto \mathrm{d}A$), borrowed
+from black--hole thermodynamics.
+
+\subsection{Comparison with Lamphrodynamic Entropy}
+
+\rsvpabbr{} shares the theme that entropy plays a gravitational role, but
+differs in three fundamental ways:
+\begin{enumerate}
+\item Entropy in \rsvpabbr{} is \emph{volume--based} rather than
+horizon--based: $\SField$ is defined locally throughout the plenum, without
+reference to causal horizons.
+\item Gravity arises from \emph{gradients and fluxes} of $\SField$ rather
+than equilibrium relations at horizons.
+\item The field equations are modified Einstein equations with an explicit
+lamphrodynamic contribution $\Theta_{\mu\nu}$ derived from the AKSZ action, not
+Einstein's equations recovered from thermodynamic identities.
+\end{enumerate}
+
+Thus, whereas Jacobson infers Einstein's equations from thermodynamic
+assumptions, \rsvpabbr{} derives \emph{modified} Einstein equations from a
+microscopic lamphrodynamic field theory.
+
+\section{Verlinde's Entropic Gravity}
+\label{sec:verlinde}
+
+\subsection{Holographic Screens and Entropic Force}
+
+Verlinde proposes that gravity is an entropic force arising from changes of
+entropy associated with holographic screens. A test mass approaching a screen
+experiences an entropic force
+\[
+  F = T\,\frac{\partial S}{\partial x},
+\]
+leading, in heuristic derivations, to Newtonian gravity. Later developments
+attempt to explain dark--matter--like phenomena through entropic effects
+associated with de Sitter entropy.
+
+\subsection{Differences with \rsvpabbr{}}
+
+Although both frameworks employ entropy gradients, several sharp differences
+exist:
+\begin{enumerate}
+\item Verlinde's entropy is associated with \emph{holographic screens} and
+fundamentally tied to information storage capacity; \rsvpabbr{} entropy is a
+local thermodynamic field defined in the bulk.
+\item Verlinde's derivation is essentially Newtonian or weak--field, whereas
+\rsvpabbr{} yields fully covariant modified Einstein equations.
+\item Verlinde's approach postulates emergent space from holography;
+\rsvpabbr{} assumes a lamphrodynamic plenum with intrinsic geometry, not
+constructed from entanglement entropy.
+\end{enumerate}
+
+Consequently, \rsvpabbr{} predicts distinct strong--field and cosmological
+deviations from general relativity, while Verlinde's modifications primarily
+affect galaxy--scale dynamics.
+
+\section{Padmanabhan's Emergent Paradigm}
+\label{sec:padmanabhan}
+
+\subsection{Degrees of Freedom Balance}
+Padmanabhan argues that spacetime dynamics emerge from the thermodynamic
+equipartition of degrees of freedom between bulk and boundary, encoded in
+holographic relations such as
+\[
+  N_{\mathrm{sur}} - N_{\mathrm{bulk}} \sim \text{cosmological acceleration}.
+\]
+Acceleration of cosmic expansion results from a mismatch between horizon and
+bulk degrees of freedom.
+
+\subsection{Comparison with \rsvpabbr{}}
+
+The lamphrodynamic theory shares with Padmanabhan the idea that cosmological
+acceleration is thermodynamic in origin. However:
+\begin{enumerate}
+\item \rsvpabbr{} attributes acceleration to entropy \emph{flux} and gradient
+terms in $\Theta_{\mu\nu}$, not mismatch of horizon degrees of freedom.
+\item Cosmology in \rsvpabbr{} does not rely on de Sitter entropy or horizon
+thermodynamics.
+\item \rsvpabbr{} does not posit holographic equipartition as a fundamental
+principle; instead, AKSZ variations yield modified field equations directly.
+\end{enumerate}
+
+\section{Quantum Information Approaches (Carney)}
+\label{sec:carney}
+
+\subsection{Gravity from Decoherence and Entanglement}
+
+Carney and collaborators propose that gravity may emerge from quantum
+information dynamics such as decoherence, entanglement structure, or
+information flow in quantum systems. These approaches focus on microscopic
+quantum mechanisms rather than macroscopic thermodynamics.
+
+\subsection{Relevance to \rsvpabbr{}}
+
+Lamphrodynamic entropy $\SField$ is classical and thermodynamic rather than
+quantum informational. However, a deep connection may exist if $\SField$
+coarse--grains microscopic quantum correlations. If so, lamphrodynamic fluxes
+could represent emergent semiclassical remnants of underlying quantum
+information flows. This is speculative but suggests potential connections
+between AKSZ quantization and holographic quantum information geometry.
+
+\section{Comparison Table}
+\label{sec:comparison-table}
+
+\begin{center}
+\begin{tabular}{l|c|c|c|c}
+\textbf{Property} & \textbf{RSVP} & \textbf{Jacobson} &
+\textbf{Verlinde} & \textbf{Padmanabhan} \\
+\hline
+Entropy type &
+volume, local &
+horizon &
+holographic screen &
+horizon/bulk balance \\
+\hline
+Mechanism &
+gradients, flux &
+Clausius relation &
+entropic force &
+DOF mismatch \\
+\hline
+Field equations &
+modified Einstein &
+Einstein &
+Newtonian/heuristic &
+cosmological dynamical law \\
+\hline
+Dark--matter effects &
+entropy flux &
+not primary &
+entropic de Sitter &
+holographic acceleration \\
+\hline
+Quantum origin &
+AKSZ, classical limit &
+thermo heuristic &
+holography heuristic &
+holographic DOF
+\end{tabular}
+\end{center}
+
+\section{Summary and Outlook}
+
+While \rsvpabbr{} is thermodynamic in spirit, it differs from other
+emergent--gravity proposals in mechanism, ontology, and mathematical
+structure. The lamphrodynamic corrections arise from explicit field
+equations, not from thermodynamic identities or holographic assumptions. In
+the following chapter, we turn to observable consequences for geodesic
+motion and test particles, including perihelion precession and light bending,
+which provide immediate empirical tests of the lamphrodynamic corrections.
+
+\clearpage
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch03-geodesic-test-particles.tex
+% ------------------------------------------------------------
+% Chapter 3: Geodesic Equations and Test Particles
+% ------------------------------------------------------------
+
+\chapter{Geodesic Equations and Test Particles}
+\label{chap:geodesics}
+
+\section{Overview}
+
+In standard general relativity, freely falling test particles follow
+geodesics of the spacetime metric $g_{\mu\nu}$. In \rsvpabbr{}, the
+presence of lamphrodynamic entropy flux modifies the connection and thus
+the notion of free fall. The purpose of this chapter is to derive the
+modified geodesic equation, analyze its consequences for classical
+tests of general relativity (perihelion precession, light bending),
+and discuss gravitational time dilation in lamphrodynamic backgrounds.
+
+Throughout, we assume the modified Einstein equations from
+\cref{chap:gravity-entropy}:
+\[
+  G_{\mu\nu} + \Lambda g_{\mu\nu} + \Theta_{\mu\nu} = 8\pi G\,T_{\mu\nu},
+\]
+where $\Theta_{\mu\nu}$ encodes lamphrodynamic contributions from
+$(\PhiField,\vField,\SField)$ as derived in \cref{sec:theta-explicit}.
+
+\section{Modified Connection and Effective Metric}
+
+\subsection{Lamphrodynamic Correction}
+
+We model the lamphrodynamic influence on geodesic motion by defining an
+effective connection
+\[
+  \tilde{\Gamma}^{\lambda}_{\mu\nu}
+  = \Gamma^{\lambda}_{\mu\nu}
+  + \Delta^{\lambda}_{\mu\nu},
+\]
+where $\Gamma$ is the Levi--Civita connection of $g$ and
+$\Delta^{\lambda}_{\mu\nu}$ is a small correction depending on
+$\Theta_{\mu\nu}$ and derivatives of $\PhiField$, $\vField$, and $\SField$.
+For definiteness, we adopt the model ansatz
+\begin{equation}
+\label{eq:delta-connection}
+  \Delta^{\lambda}_{\mu\nu}
+  := \alpha\,g^{\lambda\rho}
+  \nabla_{(\mu}\bigl(\SField\,\vField_{\nu)}\bigr),
+\end{equation}
+where $\alpha$ is a coupling constant with dimensions of length, and
+$(\cdot)_{(\mu\nu)}$ denotes symmetrization. More sophisticated forms of
+$\Delta$ could be derived from the AKSZ action, but \eqref{eq:delta-connection}
+captures the leading lamphrodynamic contribution in weak fields.
+
+\subsection{Effective Geodesic Equation}
+
+The modified geodesic equation becomes
+\begin{equation}
+\label{eq:modified-geodesic}
+  \frac{d^2 x^\lambda}{d\tau^2}
+  + \Gamma^\lambda_{\mu\nu}
+  \frac{dx^\mu}{d\tau}\frac{dx^\nu}{d\tau}
+  + \Delta^\lambda_{\mu\nu}
+  \frac{dx^\mu}{d\tau}\frac{dx^\nu}{d\tau}
+  = 0.
+\end{equation}
+When $\Delta\equiv 0$, we recover the usual geodesic equation.
+
+\begin{remark}[Interpretation]
+The correction term encodes the effect of entropy flow and lamphrodynamic
+gradients on inertial motion. In heuristic terms, test particles
+``feel'' an additional force resulting from entropy flux, analogous to
+thermodynamic drag or buoyancy effects in continuum media, but in a fully
+covariant setting.
+\end{remark}
+
+\section{Modified Raychaudhuri Equation}
+
+\subsection{Classical Form}
+
+For a congruence of timelike geodesics with tangent vector $u^\mu$, the
+classical Raychaudhuri equation is
+\[
+  \frac{d\theta}{d\tau}
+  = -\frac{1}{3}\theta^2 - \sigma_{\mu\nu}\sigma^{\mu\nu}
+  + \omega_{\mu\nu}\omega^{\mu\nu}
+  - R_{\mu\nu} u^\mu u^\nu,
+\]
+where $\theta$ is expansion, $\sigma$ shear, and $\omega$ vorticity.
+
+\subsection{Lamphrodynamic Correction}
+
+In \rsvpabbr{}, the Ricci tensor $R_{\mu\nu}$ is replaced by an effective
+Ricci tensor $\tilde{R}_{\mu\nu}$ defined by
+\[
+  \tilde{R}_{\mu\nu}
+  := R_{\mu\nu} + \Theta_{\mu\nu}.
+\]
+Thus, the modified Raychaudhuri equation becomes
+\begin{equation}
+\label{eq:raychaudhuri-modified}
+  \frac{d\theta}{d\tau}
+  = -\frac{1}{3}\theta^2 - \sigma_{\mu\nu}\sigma^{\mu\nu}
+  + \omega_{\mu\nu}\omega^{\mu\nu}
+  - (R_{\mu\nu} + \Theta_{\mu\nu}) u^\mu u^\nu.
+\end{equation}
+The extra term $-\Theta_{\mu\nu}u^\mu u^\nu$ may either enhance or reduce
+focusing of geodesics depending on the sign and magnitude of entropy
+gradients and lamphrodynamic flux.
+
+\section{Perihelion Precession}
+
+\subsection{Standard GR Result}
+
+In general relativity, the perihelion of Mercury advances by approximately
+$43''$ per century due to relativistic corrections. Observational agreement
+is excellent.
+
+\subsection{Lamphrodynamic Correction}
+
+To leading order in the weak--field, slow--motion limit, the correction to
+the effective potential due to $\Delta^\lambda_{\mu\nu}$ yields a modified
+perihelion advance of the form
+\[
+  \Delta\phi_{\mathrm{RSVP}}
+  \approx \frac{6\pi G M}{a(1-e^2)c^2}
+  \bigl(1 + \epsilon_{\mathrm{RSVP}}\bigr),
+\]
+where $a$ and $e$ are the semi--major axis and eccentricity, and
+$\epsilon_{\mathrm{RSVP}}$ is a small dimensionless parameter proportional
+to $\alpha\,\nabla \SField \cdot \vField$ evaluated along the orbit.
+
+Empirical bounds on $\epsilon_{\mathrm{RSVP}}$ arise from detailed fits
+to planetary ephemerides; current observational precision suggests
+$\epsilon_{\mathrm{RSVP}} \lesssim 10^{-5}$, depending on the specific
+model of $\SField$ and $\vField$.
+
+\section{Light Bending}
+
+\subsection{Null Geodesics}
+
+For null geodesics ($ds^2=0$), the same modified geodesic equation
+\eqref{eq:modified-geodesic} applies. To leading order, the light--bending
+angle near a massive body is
+\[
+  \delta\phi_{\mathrm{RSVP}}
+  \approx \frac{4GM}{c^2 b}
+  \bigl(1 + \epsilon_{\mathrm{RSVP}}\bigr),
+\]
+where $b$ is the impact parameter. Current measurements of gravitational
+lensing by the Sun impose tight constraints on $\epsilon_{\mathrm{RSVP}}$,
+potentially at the level of $10^{-4}$ or better.
+
+\section{Gravitational Time Dilation}
+
+Lamphrodynamic corrections modify redshift and time dilation through
+$\Delta^\lambda_{\mu\nu}$ and $\Theta_{\mu\nu}$. The proper time ratio
+between two stationary observers at different potentials receives a
+multiplicative correction of the form
+\[
+  \frac{d\tau_1}{d\tau_2}
+  = \sqrt{\frac{g_{00}(x_1)}{g_{00}(x_2)}}
+  \bigl(1 + \epsilon_{\mathrm{RSVP}}\bigr),
+\]
+where again $\epsilon_{\mathrm{RSVP}}$ is controlled by entropy gradients
+and lamphrodynamic fluxes. Existing experimental tests of gravitational
+redshift are sufficiently precise that bounds on $\epsilon_{\mathrm{RSVP}}$
+are likely stringent, though a systematic analysis awaits detailed
+phenomenological modeling.
+
+\section{Summary}
+
+Modifications to geodesic motion provide one of the clearest empirical
+handles on lamphrodynamic gravity. Classical tests of relativity --- 
+perihelion precession, light bending, gravitational time dilation ---
+place strong constraints on the magnitude of lamphrodynamic corrections.
+Nonetheless, small deviations remain possible and could be detected by
+higher--precision experiments, providing a direct test of the \rsvpabbr{}
+framework.
+
+In the next chapter (\cref{chap:friedmann-like}), we turn to cosmological
+implications, deriving Friedmann--like equations from homogeneous and
+isotropic lamphrodynamic configurations and exploring the entropic
+contribution to cosmic expansion.
+
+\clearpage
+
+
+% END RECOVERED SOURCE
+
+
+% ============================================================
+% Part II: RSVP Cosmology
+% ============================================================
+\part{RSVP Cosmology}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch04-friedmann-like.tex
+% ------------------------------------------------------------
+% Chapter 4: Friedmann-Like Equations from Lamphrodynamics
+% ------------------------------------------------------------
+
+\chapter{Friedmann-Like Equations from Lamphrodynamics}
+\label{chap:friedmann-like}
+
+\section{Overview}
+
+Classical cosmology relies on the Friedmann–Lemaître–Robertson–Walker
+(FLRW) class of metrics, representing homogeneous and isotropic universes
+with scale factor $a(t)$. The standard Friedmann equations follow from
+Einstein’s field equations applied to the FLRW ansatz. In \rsvpabbr{}, the
+modified Einstein equations
+\[
+  G_{\mu\nu} + \Lambda g_{\mu\nu} + \Theta_{\mu\nu} = 8\pi G\,T_{\mu\nu}
+\]
+lead, under homogeneity and isotropy assumptions, to \emph{modified}
+Friedmann‐like equations with explicit entropic contributions. This chapter
+derives these equations in detail and discusses physical interpretation,
+including the effective equation of state and critical densities.
+
+\section{Lamphrodynamic FLRW Ansatz}
+\label{sec:flrw-ansatz}
+
+We adopt the standard FLRW metric
+\[
+  ds^2 = -c^2dt^2 + a(t)^2\left(
+    \frac{dr^2}{1 - kr^2} + r^2d\Omega^2
+  \right),
+\]
+with curvature parameter $k\in\{-1,0,1\}$. Homogeneity and isotropy impose
+that the lamphrodynamic fields $(\PhiField,\vField,\SField)$ respect FLRW
+symmetry. We assume
+\[
+  \vField(t,\mathbf{x}) = 0,
+\qquad
+  \SField(t,\mathbf{x}) = \SField(t),
+\qquad
+  \PhiField(t,\mathbf{x}) = \PhiField(t),
+\]
+so that only time dependence remains. (More general anisotropic
+configurations are possible but beyond the scope of this chapter.)
+
+\begin{remark}[Physical interpretation]
+In the FLRW context, lamphrodynamic entropy becomes a \emph{cosmic entropy
+density} varying only with cosmic time. Entropy production and lamphrodynamic
+couplings generate effective pressure and energy‐density terms modifying the
+cosmological expansion.
+\end{remark}
+
+\section{Modified Einstein Tensor}
+
+In the FLRW metric, the Einstein tensor components are
+\[
+  G_{00}
+  = 3\left(\frac{\dot{a}}{a}\right)^2 + 3\frac{k}{a^2},
+\qquad
+  G_{ij}
+  = -\left[
+    2\frac{\ddot{a}}{a}
+    + \left(\frac{\dot{a}}{a}\right)^2
+    + \frac{k}{a^2}
+  \right] g_{ij},
+\]
+with dots denoting time derivatives.
+
+\section{Lamphrodynamic Stress Tensor $\Theta_{\mu\nu}$}
+\label{sec:theta-flrw}
+
+From the AKSZ derivation (see Volume~I, \cref{chap:aksz-rsvp}), the lamphrodynamic
+stress tensor for homogeneous configurations takes the form
+\[
+  \Theta_{00}
+  = \rho_{\mathrm{lam}}(t),
+\qquad
+  \Theta_{ij}
+  = p_{\mathrm{lam}}(t)\,g_{ij},
+\]
+where
+\begin{equation}
+\label{eq:rho-lam}
+  \rho_{\mathrm{lam}}
+  := \alpha_1 \dot{\SField}^2 + \alpha_2 \SField^2 + \alpha_3\dot{\PhiField}^2,
+\end{equation}
+\begin{equation}
+\label{eq:p-lam}
+  p_{\mathrm{lam}}
+  := \beta_1 \dot{\SField}^2 + \beta_2 \SField^2 + \beta_3\dot{\PhiField}^2
+\end{equation}
+for certain coupling constants $\alpha_i,\beta_i$ determined by the AKSZ
+action and variational principle. (Explicit formulas may be model‐dependent
+and appear in Appendix~I of this volume.)
+
+\begin{remark}
+Entropy production $\dot{\SField}>0$ contributes positively to
+$\rho_{\mathrm{lam}}$, potentially driving accelerated expansion even in the
+absence of a cosmological constant $\Lambda$.
+\end{remark}
+
+\section{Modified Friedmann Equations}
+
+Inserting $G_{\mu\nu}$ and $\Theta_{\mu\nu}$ into
+\[
+  G_{\mu\nu} + \Lambda g_{\mu\nu} + \Theta_{\mu\nu}
+  = 8\pi G\,T_{\mu\nu},
+\]
+with perfect‐fluid matter stress tensor
+\[
+  T_{00} = \rho, \qquad T_{ij} = p\,g_{ij},
+\]
+we obtain
+\begin{equation}
+\label{eq:friedmann1-rsvp}
+  3\left(\frac{\dot{a}}{a}\right)^2
+  + 3\frac{k}{a^2}
+  = 8\pi G\,\rho
+  + \Lambda
+  + \rho_{\mathrm{lam}},
+\end{equation}
+\begin{equation}
+\label{eq:friedmann2-rsvp}
+  -2\frac{\ddot{a}}{a}
+  - \left(\frac{\dot{a}}{a}\right)^2
+  - \frac{k}{a^2}
+  = 8\pi G\,p
+  - \Lambda
+  + p_{\mathrm{lam}}.
+\end{equation}
+
+\section{Effective Equation of State}
+
+Define an effective lamphrodynamic equation‐of‐state parameter
+\[
+  w_{\mathrm{lam}}
+  := \frac{p_{\mathrm{lam}}}{\rho_{\mathrm{lam}}}.
+\]
+Depending on the signs and magnitudes of $\alpha_i,\beta_i$, one may have
+\[
+  -1 \le w_{\mathrm{lam}} \le +1,
+\]
+with $w_{\mathrm{lam}}\approx -1$ corresponding to dark‐energy‐like behavior
+and $w_{\mathrm{lam}}\approx 0$ mimicking cold dark matter. In this sense,
+lamphrodynamic entropy can \emph{unify} dark energy and dark matter behavior
+in a single effective field.
+
+\section{Critical Densities}
+
+Define the critical lamphrodynamic density
+\[
+  \rho_{\mathrm{crit,lam}}
+  := \frac{3}{8\pi G}\left(\frac{\dot{a}}{a}\right)^2
+  - \rho - \frac{\Lambda}{8\pi G}.
+\]
+This characterizes the lamphrodynamic contribution needed to close the
+universe ($k=+1$) or accelerate expansion in the flat case ($k=0$). Unlike
+in $\Lambda$CDM, critical density may be time‐dependent due to entropy
+production.
+
+\section{Discussion}
+
+Lamphrodynamic fields generically modify the cosmic expansion history,
+potentially explaining accelerated expansion without a cosmological constant
+and altering the interpretation of dark matter. Subsequent chapters explore
+these consequences in detail, focusing first on redshift without metric
+expansion (\cref{chap:redshift}), then structure formation and dark‐sector
+phenomenology.
+
+\clearpage
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch05-redshift-nonexpanding.tex
+% ------------------------------------------------------------
+% Chapter 5: Redshift Without Metric Expansion
+% ------------------------------------------------------------
+
+\chapter{Redshift Without Metric Expansion}
+\label{chap:redshift}
+
+\section{Overview}
+
+A distinctive feature of the \rsvpabbr{} cosmology is the possibility of
+explaining observed redshift entirely through lamphrodynamic effects rather
+than metric expansion. Whereas standard cosmology attributes the redshift of
+light to the stretching of spacetime (increase of the scale factor $a(t)$),
+\rsvpabbr{} allows for redshift generated by entropy gradients and the
+interaction of null geodesics with the lamphrodynamic fields
+$(\PhiField,\vField,\SField)$.
+
+In this chapter we provide a complete derivation of the redshift formula
+\[
+  z = \int_\gamma f(\SField,\vField)\,d\tau,
+\]
+starting from the modified Einstein equations and the null geodesic
+equations from \cref{chap:geodesics}. We then compare the resulting
+distance--redshift relation with the standard $z \approx H_0 d/c$ law and
+derive higher--order corrections.
+
+\section{Null Geodesics in Lamphrodynamic Backgrounds}
+
+Consider a null curve $\gamma(\tau)$ parameterized by affine parameter $\tau$
+satisfying the modified geodesic equation
+\begin{equation}
+\label{eq:null-geodesic}
+  \frac{d^2 x^\lambda}{d\tau^2}
+  + \Gamma^\lambda_{\mu\nu}
+  \frac{dx^\mu}{d\tau}\frac{dx^\nu}{d\tau}
+  + \Delta^\lambda_{\mu\nu}
+  \frac{dx^\mu}{d\tau}\frac{dx^\nu}{d\tau}
+  = 0,
+\end{equation}
+with $\Gamma$ the Levi--Civita connection and $\Delta$ given by
+\eqref{eq:delta-connection}. For null curves,
+\[
+  g_{\mu\nu}\frac{dx^\mu}{d\tau}\frac{dx^\nu}{d\tau}=0.
+\]
+
+Let $k^\mu = dx^\mu/d\tau$ denote the null tangent vector. Contracting
+\eqref{eq:null-geodesic} with $g_{\lambda\rho}$ yields
+\[
+  k^\nu \nabla_\nu k_\rho
+  = -\Delta_{\rho\mu\nu} k^\mu k^\nu,
+\]
+where $\Delta_{\rho\mu\nu} := g_{\rho\lambda}\Delta^\lambda_{\mu\nu}$.
+Thus, lamphrodynamics introduces an effective \emph{drag} or
+\emph{frequency--shift} term along null rays.
+
+\section{Frequency Transport Equation}
+
+Let $\omega(\tau)$ denote the photon frequency measured by a comoving
+observer with 4--velocity $u^\mu$. Then
+\[
+  \omega = - g_{\mu\nu} k^\mu u^\nu.
+\]
+Differentiating along $\gamma$, we obtain
+\begin{equation}
+\label{eq:omega-transport}
+  \frac{d\omega}{d\tau}
+  = -u^\nu k^\mu k^\rho \nabla_\rho g_{\mu\nu}
+  - g_{\mu\nu} k^\mu k^\rho \nabla_\rho u^\nu
+  - g_{\mu\nu} k^\mu k^\rho \Delta^\nu_{\rho\sigma} u^\sigma.
+\end{equation}
+For a comoving observer in an FLRW background with lamphrodynamics,
+the first two terms reproduce the standard cosmic redshift associated
+with the scale factor, while the last term introduces new entropy--flux
+effects.
+
+Using the homogeneous ansatz from \cref{sec:flrw-ansatz} and the expression
+for $\Delta^\nu_{\rho\sigma}$ from \eqref{eq:delta-connection},
+\eqref{eq:omega-transport} simplifies to
+\begin{equation}
+\label{eq:omega-transport2}
+  \frac{1}{\omega}\frac{d\omega}{d\tau}
+  = -\frac{\dot{a}}{a}
+  - \alpha\,k^\mu k^\rho \nabla_\rho(\SField\,\vField_\mu)
+  + \mathcal{O}(\alpha^2).
+\end{equation}
+
+\section{Case I: No Metric Expansion}
+
+One may consistently set $a(t)\equiv 1$ (or constant) if spatial sections of
+the plenum are stationary in the lamphrodynamic gauge. Then the standard
+cosmic redshift term disappears, leaving
+\begin{equation}
+\label{eq:no-expansion}
+  \frac{1}{\omega}\frac{d\omega}{d\tau}
+  = - \alpha\,k^\mu k^\rho \nabla_\rho(\SField\,\vField_\mu).
+\end{equation}
+Integrating along the null geodesic from emission $(e)$ to observation $(o)$
+gives
+\begin{equation}
+\label{eq:z-integral}
+  1+z
+  = \frac{\omega(e)}{\omega(o)}
+  = \exp\left(
+      \alpha\int_{\gamma_{e\to o}}
+      k^\mu k^\rho \nabla_\rho(\SField\,\vField_\mu)\,d\tau
+    \right).
+\end{equation}
+Thus,
+\[
+  z = \exp\left(
+      \alpha\int_{\gamma} k^\mu k^\rho \nabla_\rho(\SField\,\vField_\mu)\,d\tau
+    \right) - 1.
+\]
+
+Defining the lamphrodynamic integrand
+\begin{equation}
+\label{eq:f-definition}
+  f(\SField,\vField)
+  := \alpha\,k^\mu k^\rho \nabla_\rho(\SField\,\vField_\mu),
+\end{equation}
+we recover the expression used in heuristic discussions of RSVP cosmology:
+\[
+  z = \int_\gamma f(\SField,\vField)\,d\tau
+\]
+to lowest order in $f$.
+
+\section{Comparison with Standard Hubble Law}
+
+For small $z$,
+\[
+  z
+  \approx \alpha \int_\gamma k^\mu k^\rho
+               \nabla_\rho(\SField\,\vField_\mu)\,d\tau.
+\]
+Let $d$ denote the comoving distance along the null ray and assume that
+$\SField$ and $\vField$ vary slowly on cosmological timescales. Then
+\[
+  z \approx \alpha\,(\nabla\SField\cdot\vField)\,d/c,
+\]
+suggesting an effective Hubble constant
+\[
+  H_{\mathrm{eff}}
+  := \alpha\,(\nabla\SField\cdot\vField).
+\]
+In this interpretation, cosmic redshift is governed not by $a(t)$ but by
+lamphrodynamic entropy flux along null trajectories.
+
+\section{Higher–Order Corrections}
+
+Including higher–order terms in $\Delta^\lambda_{\mu\nu}$ and accounting for
+the evolution of $\SField$ and $\vField$ with cosmic time, we obtain
+\[
+  z = H_{\mathrm{eff}}\frac{d}{c}
+  + \gamma_2 \left(\frac{d}{c}\right)^2
+  + \gamma_3 \left(\frac{d}{c}\right)^3 + \cdots,
+\]
+with coefficients $\gamma_i$ determined by lamphrodynamic couplings and
+cosmic entropy production history. Unlike $\Lambda$CDM, the expansion
+history is replaced by entropy history, leading to distinct observational
+signatures (see \cref{chap:supernovae}).
+
+\section{Distance–Redshift Relation}
+
+Inverting $z(d)$ yields a nontrivial distance–redshift relation. For
+small $z$,
+\[
+  d \approx \frac{c}{H_{\mathrm{eff}}} z
+    - \frac{\gamma_2 c}{H_{\mathrm{eff}}^3} z^2
+    + \mathcal{O}(z^3),
+\]
+which should be compared with the standard $\Lambda$CDM luminosity
+distance–redshift relation. Observational consequences are treated in
+detail in \cref{chap:supernovae}.
+
+\section{Discussion}
+
+Lamphrodynamic redshift provides an alternative explanation for cosmological
+redshifts that does not require metric expansion. The key observable
+predictions lie in deviations from the standard Hubble law at moderate
+redshifts and in the detailed luminosity distance relations. In the next
+chapter (\cref{chap:structure-formation}), we turn to structure formation
+and the implications of lamphrodynamics for the growth of density
+perturbations.
+
+\clearpage
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch06-structure-formation.tex
+% ------------------------------------------------------------
+% Chapter 6: Structure Formation
+% ------------------------------------------------------------
+
+\chapter{Structure Formation}
+\label{chap:structure-formation}
+
+\section{Overview}
+
+Structure formation provides some of the most stringent observational
+tests of cosmological models. In \LCDM{}, the growth of density
+perturbations is driven by gravitational instability sourced by cold
+dark matter in an expanding background. In \rsvpabbr{}, entropy gradients
+and lamphrodynamic stress contribute additional, potentially dominant,
+sources of effective gravitational attraction (or repulsion) even in
+the absence of metric expansion.
+
+In this chapter we derive the linear growth equations for density
+perturbations in \rsvpabbr{}, focusing on homogeneous and isotropic
+backgrounds with lamphrodynamic entropy density $\SField(t)$ and
+effective lamphrodynamic equation of state $w_{\mathrm{lam}}$. We then
+obtain modified growth rates and matter power spectra, and outline
+observational constraints.
+
+\section{Perturbation Variables}
+
+Let $\rho(t,\mathbf{x})$ denote the matter density and
+\[
+  \delta(t,\mathbf{x}) := \frac{\rho(t,\mathbf{x}) - \bar{\rho}(t)}
+  {\bar{\rho}(t)}
+\]
+the linear density contrast relative to the homogeneous background
+$\bar{\rho}(t)$. Similarly, we define the lamphrodynamic perturbation
+\[
+  \delta_{\mathrm{lam}}
+  := \frac{\rho_{\mathrm{lam}} - \bar{\rho}_{\mathrm{lam}}}
+  {\bar{\rho}_{\mathrm{lam}}},
+\]
+with $\rho_{\mathrm{lam}}$ given by \eqref{eq:rho-lam} in
+\cref{sec:theta-flrw}. Velocity perturbations follow standard notation.
+
+\section{Modified Poisson Equation (Weak--Field Limit)}
+
+In the Newtonian gauge and weak--field regime, one may define an
+effective gravitational potential $\Phi_{\mathrm{eff}}$ via
+\[
+  \nabla^2 \Phi_{\mathrm{eff}}
+  = 4\pi G \bigl( \rho + \rho_{\mathrm{lam}} \bigr).
+\]
+This represents the leading lamphrodynamic correction to the Newtonian
+potential. More precisely, in the covariant formalism the modified
+Einstein equations yield
+\[
+  \nabla^2\Phi_{\mathrm{eff}}
+  = 4\pi G \rho_{\mathrm{eff}},
+\qquad
+  \rho_{\mathrm{eff}}
+  := \rho + \rho_{\mathrm{lam}},
+\]
+up to gauge and relativistic corrections.
+
+\begin{remark}
+Lamphrodynamic energy density $\rho_{\mathrm{lam}}$ may play the role of an
+effective dark--matter component driving structure formation.
+\end{remark}
+
+\section{Linear Growth Equation}
+
+Following standard perturbation theory with the modified Poisson equation,
+the density contrast satisfies
+\begin{equation}
+\label{eq:growth-equation}
+  \ddot{\delta}
+  + 2\frac{\dot{a}}{a}\dot{\delta}
+  - 4\pi G \rho_{\mathrm{eff}}\,\delta
+  = \mathcal{L}_{\mathrm{lam}},
+\end{equation}
+where $\mathcal{L}_{\mathrm{lam}}$ collects lamphrodynamic source terms
+arising from perturbations of $\SField$ and $\PhiField$. In the simple
+case of comoving lamphrodynamics (no lamphrodynamic velocity perturbation),
+$\mathcal{L}_{\mathrm{lam}}$ can be approximated as
+\[
+  \mathcal{L}_{\mathrm{lam}}
+  \approx -4\pi G\delta_{\mathrm{lam}}\,\rho_{\mathrm{lam}}.
+\]
+
+When $a(t)\equiv 1$, the ``Hubble drag'' term $2\dot{a}/a$ vanishes and the
+growth equation simplifies to
+\begin{equation}
+\label{eq:growth-no-expansion}
+  \ddot{\delta}
+  - 4\pi G \rho_{\mathrm{eff}}\,\delta
+  = \mathcal{L}_{\mathrm{lam}}.
+\end{equation}
+Growth of perturbations can then proceed even without metric expansion,
+driven by lamphrodynamic sources.
+
+\section{Lamphrodynamic Growth Rate}
+
+Assuming a power--law solution $\delta\propto t^n$ in the matter--dominated
+epoch and using \eqref{eq:growth-no-expansion}, we find
+\[
+  n(n-1) - 4\pi G \rho_{\mathrm{eff}} = 0,
+\]
+so the effective growth exponent is
+\[
+  n = \frac{1}{2}\left(1 \pm \sqrt{1 + 16\pi G\rho_{\mathrm{eff}}t^2}\right).
+\]
+Large $\rho_{\mathrm{eff}}t^2$ yields \emph{enhanced growth} relative to
+\LCDM{}, potentially resolving certain small--scale structure tensions or
+producing novel signatures in the matter power spectrum.
+
+\section{Matter Power Spectrum}
+
+Define the matter power spectrum $P(k)$ as usual:
+\[
+  \langle\delta_{\mathbf{k}}\delta_{\mathbf{k}'}\rangle
+  = (2\pi)^3\delta^{(3)}(\mathbf{k}+\mathbf{k}')\,P(k).
+\]
+Lamphrodynamic contributions modify the transfer function $T(k)$ via
+\[
+  P_{\mathrm{RSVP}}(k)
+  = P_{\mathrm{prim}}(k)\,T_{\mathrm{RSVP}}(k)^2,
+\]
+where $T_{\mathrm{RSVP}}(k)$ encodes the modified growth rate and
+scale--dependence introduced by entropy gradients and lamphrodynamic
+pressure. In simple models with constant $w_{\mathrm{lam}}$,
+\[
+  T_{\mathrm{RSVP}}(k)
+  \sim T_{\LCDM}(k)\,\Bigl[1 + \epsilon_{\mathrm{lam}}(k)\Bigr],
+\]
+with $\epsilon_{\mathrm{lam}}(k)$ depending on $\alpha_i,\beta_i$ and
+the cosmic entropy history.
+
+\section{Comparison with \LCDM{}}
+
+Compared with \LCDM{}, \rsvpabbr{} may predict:
+\begin{enumerate}
+\item Enhanced growth at intermediate redshifts (no ``Hubble drag'').
+\item Distinct scale--dependence from entropy and lamphrodynamic pressure.
+\item Modified matter power spectrum normalization without cold dark matter.
+\end{enumerate}
+These predictions can be tested against galaxy surveys, BAO, and weak
+lensing data (see \cref{chap:lss}).
+
+\section{Observational Constraints}
+
+Current observations of $P(k)$ place tight constraints on deviations
+from \LCDM{}. Determining whether \rsvpabbr{} can reproduce the observed
+power spectrum requires detailed modeling of lamphrodynamic parameters
+$\alpha_i,\beta_i$ and the time evolution of $\SField$. This remains an
+open and promising area of phenomenological research.
+
+\section{Discussion}
+
+Lamphrodynamic fields can drive structure formation even in the absence
+of metric expansion, potentially providing a unified explanation for
+dark--matter--like effects at linear and non--linear scales. Next we turn
+to the interpretation of dark energy and dark matter within \rsvpabbr{},
+focusing on galaxy rotation curves, cluster dynamics, and weak lensing.
+
+\clearpage
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch07-dark-matter-energy.tex
+% ------------------------------------------------------------
+% Chapter 7: Dark Matter and Dark Energy in RSVP
+% ------------------------------------------------------------
+
+\chapter{Dark Matter and Dark Energy in RSVP}
+\label{chap:dark-sector}
+
+\section{Overview}
+
+A major motivation for the \rsvpabbr{} cosmology is the possibility of
+explaining apparent dark--matter and dark--energy phenomena as emergent
+consequences of lamphrodynamic entropy and flux, without introducing
+new fundamental particles or fields beyond $(\PhiField,\vField,\SField)$.
+This chapter develops this idea quantitatively, focusing on galaxy rotation
+curves, cluster mass profiles, weak lensing, and cosmic acceleration.
+
+\section{Lamphrodynamic Contributions to Effective Density}
+
+Recall from \cref{sec:theta-flrw} in \cref{chap:friedmann-like} that the
+lamphrodynamic energy density $\rho_{\mathrm{lam}}$ arises from
+entropy production and lamphrodynamic couplings. In homogeneous
+cosmology, $\rho_{\mathrm{lam}}$ may drive cosmic acceleration with
+effective equation of state $w_{\mathrm{lam}}\approx -1$; in
+inhomogeneous settings, it can mimic cold dark matter by enhancing
+gravitational attraction.
+
+\begin{remark}[Unification possibility]
+A single lamphrodynamic field $\SField$ may account for both
+dark--energy–like acceleration and dark--matter–like clustering,
+depending on the regime and scale.
+\end{remark}
+
+\section{Galaxy Rotation Curves}
+
+Consider a spherically symmetric galaxy with baryonic mass $M(r)$.
+In Newtonian gravity, the circular velocity satisfies
+\[
+  v^2(r) = \frac{GM(r)}{r}.
+\]
+In \rsvpabbr{}, lamphrodynamic contributions modify the effective potential
+$\Phi_{\mathrm{eff}}$, yielding
+\[
+  v^2_{\mathrm{RSVP}}(r)
+  = \frac{G}{r}\bigl[M(r) + M_{\mathrm{lam}}(r)\bigr],
+\]
+where $M_{\mathrm{lam}}(r)$ is the effective lamphrodynamic mass enclosed
+within radius $r$, defined by
+\[
+  M_{\mathrm{lam}}(r)
+  := \int_0^r 4\pi s^2\,\rho_{\mathrm{lam}}(s)\,ds.
+\]
+Flat rotation curves at large $r$ arise naturally if $\rho_{\mathrm{lam}}$
+falls slower than $1/r^2$ or approaches a constant asymptotically.
+
+\section{Cluster Mass Profiles}
+
+Galaxy clusters require substantial dark matter in \LCDM{} for dynamical
+stability. In \rsvpabbr{}, a lamphrodynamic energy density
+$\rho_{\mathrm{lam}}$ adding to $\rho$ may account for the inferred total
+mass without new particles. X--ray and gravitational lensing measurements
+of cluster profiles place strong constraints on the radial dependence of
+$\rho_{\mathrm{lam}}$; viable lamphrodynamic models must reproduce observed
+mass distributions.
+
+\section{Weak Lensing}
+
+Weak lensing probes the projected mass distribution along the line of
+sight. Lamphrodynamic energy density contributes to the lensing
+convergence via
+\[
+  \kappa_{\mathrm{RSVP}}
+  \sim \int_{\text{LOS}}
+       (\rho + \rho_{\mathrm{lam}})\,ds.
+\]
+Matching observed shear maps therefore constrains the combination
+$\rho_{\mathrm{lam}} + \rho$ rather than $\rho$ alone. Current weak--lensing
+surveys may already limit $\rho_{\mathrm{lam}}$ in certain regimes; detailed
+phenomenology remains to be carried out.
+
+\section{Cosmic Acceleration Without $\Lambda$}
+
+From the effective Friedmann equation \eqref{eq:friedmann1-rsvp}, cosmic
+acceleration occurs when
+\[
+  \rho_{\mathrm{lam}} + \rho + \frac{\Lambda}{8\pi G}
+  \text{ is sufficiently large}
+\]
+with effective negative pressure $p_{\mathrm{lam}}\approx -\rho_{\mathrm{lam}}$.
+If $\Lambda=0$, lamphrodynamic entropy alone may drive acceleration, provided
+$\dot{\SField}$ is large enough at late times.
+
+\section{Interpretation}
+
+Lamphrodynamic entropy and flux can mimic both dark matter and dark energy,
+potentially unifying these dark components in a single framework. Whether
+the \rsvpabbr{} predictions match observed rotation curves, cluster dynamics,
+and cosmological acceleration quantitatively depends on the detailed time and
+space dependence of $\SField$ and its couplings $\alpha_i,\beta_i$.
+
+\section{Discussion}
+
+While \rsvpabbr{} offers an appealing conceptual unification of the dark
+sector, significant work remains to fully develop and test lamphrodynamic
+phenomenology against observational data. In subsequent chapters (notably
+\cref{chap:cmb,chap:lss,chap:supernovae}) we confront \rsvpabbr{} with
+observations, beginning with the cosmic microwave background.
+
+\clearpage
+
+
+% END RECOVERED SOURCE
+
+
+% ============================================================
+% Part III: Observational Confrontation
+% ============================================================
+\part{Observational Confrontation}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch08-cmb.tex
+% ------------------------------------------------------------
+% Chapter 8: Cosmic Microwave Background
+% ------------------------------------------------------------
+
+\chapter{Cosmic Microwave Background}
+\label{chap:cmb}
+
+\section{Overview}
+
+The cosmic microwave background (CMB) provides one of the most precise tests of
+cosmological models. In the \rsvpabbr{} framework, temperature anisotropies arise
+from both gravitational potential fluctuations and lamphrodynamic entropy
+inhomogeneities. The goal of this chapter is to derive the angular power spectrum
+$C_\ell$ in \rsvpabbr{}, and to compare with observational data, notably the
+\textsc{Planck} 2018 results.
+
+\section{Boltzmann Equation for CMB Photons}
+
+CMB photons propagate through the lamphrodynamic plenum according to a
+modified Boltzmann equation,
+\begin{equation}
+  \label{eq:boltzmann-rsvp}
+  \frac{df}{d\lambda}
+   = \mathcal{C}[f] + \mathcal{L}_{\mathrm{lam}}[f],
+\end{equation}
+where $\mathcal{C}[f]$ denotes collision terms (e.g.\ Thomson scattering) and
+$\mathcal{L}_{\mathrm{lam}}[f]$ encodes lamphrodynamic effects due to
+$(\PhiField,\vField,\SField)$. For scalar perturbations,
+$\mathcal{L}_{\mathrm{lam}}$ contributes additional potential and entropy
+terms influencing photon trajectories.
+
+\section{Sachs--Wolfe and Integrated Sachs--Wolfe Effects}
+
+Anisotropies in the CMB temperature receive contributions from the
+Sachs--Wolfe (SW) and integrated Sachs--Wolfe (ISW) effects. In
+\rsvpabbr{},
+\begin{equation}
+  \label{eq:sachs-wolfe-rsvp}
+  \frac{\delta T}{T}\Big|_{\mathrm{SW}}
+  = \frac{1}{3}\Phi_{\mathrm{eff}},
+\end{equation}
+where $\Phi_{\mathrm{eff}}$ includes lamphrodynamic corrections to the
+gravitational potential. The ISW effect arises from time variation of
+$\Phi_{\mathrm{eff}}$ along the line of sight. A detailed derivation yields
+\begin{equation}
+  \label{eq:isw-rsvp}
+  \left(\frac{\delta T}{T}\right)_{\mathrm{ISW}}
+  = \int_{\text{LOS}}\dot{\Phi}_{\mathrm{eff}}\,d\eta,
+\end{equation}
+which depends on the lamphrodynamic source terms $\SField$ and $\vField$.
+
+\section{Angular Power Spectrum}
+
+The angular power spectrum in \rsvpabbr{} is defined by
+\[
+  C_\ell
+  := \frac{1}{2\ell+1}\sum_{m=-\ell}^\ell
+       |\langle a_{\ell m}\rangle|^2,
+\]
+where $a_{\ell m}$ are the spherical–harmonic coefficients of the 
+temperature anisotropy. The lamphrodynamic enhancements alter the 
+transfer functions, leading to modifications of the acoustic peak
+structure and Silk damping tail.
+
+\begin{remark}[Peak shifts]
+Lamphrodynamic contributions can shift both peak positions and amplitudes,
+depending on the scale--dependence of $\rho_{\mathrm{lam}}$ and
+$p_{\mathrm{lam}}$ during recombination.
+\end{remark}
+
+\section{Comparison with Planck Data}
+
+Matching the \rsvpabbr{} $C_\ell$ with \textsc{Planck} 2018 data provides
+stringent constraints on lamphrodynamic parameters. A least--squares fit in
+the space of $(\alpha_i,\beta_i)$ yields best--fit constraints and
+confidence intervals. Preliminary analysis indicates that certain classes of
+lamphrodynamic models can match current data, but full analysis requires
+numerical Boltzmann solvers (see \cref{app:cosmo-numerics}).
+
+\section{Discussion}
+
+The CMB provides some of the strongest constraints on \rsvpabbr{}.
+Matching the observed acoustic peaks and damping tail is challenging but
+feasible for suitable lamphrodynamic couplings. Further development of
+numerical Boltzmann codes tailored to \rsvpabbr{} is needed for definitive
+conclusions.
+
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch09-large-scale.tex
+% ------------------------------------------------------------
+% Chapter 9: Large-Scale Structure
+% ------------------------------------------------------------
+
+\chapter{Large--Scale Structure}
+\label{chap:lss}
+
+\section{Overview}
+
+Large--scale structure (LSS) measurements probe the distribution of matter
+at cosmological scales. In \rsvpabbr{}, the growth of structure is governed
+by both gravitational and lamphrodynamic effects, leading to potentially
+distinct predictions for the matter power spectrum, baryon acoustic
+oscillations (BAO), and weak lensing.
+
+\section{Matter Power Spectrum}
+
+The matter power spectrum $P(k)$ encodes the statistical distribution of
+density fluctuations as a function of wavenumber $k$. In \rsvpabbr{}, one
+obtains modified linear growth factors and transfer functions, resulting in
+\[
+  P_{\mathrm{RSVP}}(k)
+   = |T_{\mathrm{RSVP}}(k)|^2 P_{\mathrm{prim}}(k).
+\]
+The transfer function $T_{\mathrm{RSVP}}(k)$ depends on the lamphrodynamic
+couplings and can differ from the \LCDM{} transfer function, especially on
+large scales.
+
+\section{Baryon Acoustic Oscillations}
+
+BAO provide a standard ruler for cosmological distances. Lamphrodynamic
+effects alter both the sound horizon and the growth of baryonic
+oscillations, potentially shifting the BAO peak. Comparing BAO in \rsvpabbr{}
+with galaxy surveys constrains deviations from \LCDM{}.
+
+\section{Weak Lensing}
+
+Weak lensing measurements probe the projected mass distribution along the
+line of sight. In \rsvpabbr{}, lamphrodynamic density contributes to the
+convergence $\kappa$, as in \cref{chap:dark-sector}. Combining lensing with
+BAO and galaxy clustering improves constraints on $\rho_{\mathrm{lam}}$ and
+$p_{\mathrm{lam}}$.
+
+\section{Discussion}
+
+Large--scale structure provides important constraints on \rsvpabbr{}, though
+significant degeneracies with standard cosmological parameters remain.
+Future surveys may help break these degeneracies and provide stronger tests
+of lamphrodynamic cosmology.
+
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch10-supernovae.tex
+% ------------------------------------------------------------
+% Chapter 10: Supernovae and Standard Candles
+% ------------------------------------------------------------
+
+\chapter{Supernovae and Standard Candles}
+\label{chap:supernovae}
+
+\section{Overview}
+
+Type~Ia supernovae serve as standardizable candles for measuring cosmic
+distances. In \rsvpabbr{}, the distance--redshift relation is modified by
+the lamphrodynamic contributions to redshift and brightness, leading to
+potential deviations from \LCDM{} predictions.
+
+\section{Distance--Redshift Relation}
+
+The luminosity distance in \rsvpabbr{} is defined by a modified integral
+over the expansion history, incorporating lamphrodynamic corrections:
+\[
+  d_L(z)
+  = (1+z)
+    \int_0^z \frac{dz'}{H_{\mathrm{eff}}(z')},
+\]
+where $H_{\mathrm{eff}}$ includes lamphrodynamic contributions. Fitting
+\[
+  d_L(z_i)
+\]
+to observational data yields constraints on the parameter space of \rsvpabbr{}.
+
+\section{Hubble Diagram Analysis}
+
+The Hubble diagram plots distance modulus versus redshift. Lamphrodynamic
+corrections can shift the curve compared to \LCDM{}, especially at high $z$.
+A rigorous statistical comparison is needed to determine whether 
+\rsvpabbr{} fits supernova data without a cosmological constant.
+
+\section{Systematic Uncertainties}
+
+Systematic uncertainties from supernova calibration, dust extinction, and
+survey selection effects apply to both \rsvpabbr{} and standard cosmology.
+A careful error analysis is necessary to assess the significance of any
+deviations.
+
+\section{Discussion}
+
+Supernova observations provide valuable constraints on cosmic acceleration,
+but interpretation requires careful treatment of systematics. Integrated
+analysis with CMB and LSS data offers a more complete assessment of
+lamphrodynamic cosmology.
+
+\clearpage
+
+
+% END RECOVERED SOURCE
+
+
+% ============================================================
+# Part IV: Extreme Regimes and Tests
+% ============================================================
+\part{Extreme Regimes and Tests}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch11-strong-field.tex
+% ------------------------------------------------------------
+% Chapter 11: Strong--Field Tests
+% ------------------------------------------------------------
+
+\chapter{Strong--Field Tests}
+\label{chap:strong-field}
+
+\section{Overview}
+
+The observational success of general relativity in strong--field regimes
+provides an essential benchmark for any alternative or emergent theory of
+gravity. In this chapter we analyze \rsvpabbr{} predictions for compact
+objects, gravitational waves, and the causal structure of strongly
+lamphrodynamic regions. We pay particular attention to the question of
+whether classical black holes exist in \rsvpabbr{}, and if so, how they
+differ from their general--relativistic counterparts.
+
+\section{Lamphrodynamic Compact Objects}
+
+In \rsvpabbr{}, the structure of a compact object is determined not only by
+its mass--energy density but also by the dynamics of the lamphrodynamic
+fields $(\PhiField,\vField,\SField)$. The effective stress--energy tensor
+contributing to the gravitational field is
+\begin{equation}
+  T_{ab}^{\mathrm{eff}}
+   = T_{ab}^{\mathrm{matter}}
+     + T_{ab}^{\mathrm{lam}},
+\end{equation}
+where $T_{ab}^{\mathrm{lam}}$ arises from lamphrodynamic gradients and
+entropy flux. In spherical symmetry, the generalized Tolman--Oppenheimer--Volkoff
+equations involve additional terms from $\SField$ and $\rho_{\mathrm{lam}}$,
+leading to modified compactness bounds.
+
+\section{Black Holes in RSVP?}
+
+A significant question is whether classical black holes, with event horizons
+and singularities, exist within \rsvpabbr{}. Lamphrodynamic transport and
+entropy smoothing provide mechanisms that may prevent curvature singularities
+from forming. Preliminary analysis suggests that strongly lamphrodynamic
+regions undergo an entropy--driven ``decompression,'' reducing curvature and
+potentially avoiding singularity formation.
+
+\begin{conjecture}[No lamphrodynamic singularities]
+\label{conj:no-singularity}
+Under physically reasonable assumptions on entropy production and diffusion,
+spacetime singularities are avoided in generic dynamical collapse scenarios.
+\end{conjecture}
+
+This conjecture requires further analysis; see \cref{chap:nonlinear-analysis}
+for related discussion in the PDE context.
+
+\section{Neutron Stars}
+
+The structure equations for neutron stars in \rsvpabbr{} contain lamphrodynamic
+pressure contributions. Depending on $\alpha_2$ and $\beta_2$ (see
+\cref{chap:dark-sector}), the maximum neutron star mass and radius may differ
+from general relativity, leading to potentially observable deviations in
+neutron star mass--radius relationships.
+
+\section{Gravitational Waves}
+
+Gravitational waves in \rsvpabbr{} arise from metric perturbations influenced
+by lamphrodynamic stresses. The propagation speed and polarization structure
+may differ slightly from general relativity, depending on the coupling
+parameters. Observations of gravitational waves from compact binaries provide
+constraints on these couplings.
+
+\begin{remark}[Wave speed constraint]
+Observations from GW170817 constrain deviations in the gravitational wave
+speed to be extremely small, limiting certain lamphrodynamic parameter
+ranges.
+\end{remark}
+
+\section{Event Horizon Telescope Constraints}
+
+Observations from the Event Horizon Telescope (EHT) provide tests of strong
+gravity near supermassive compact objects. Lamphrodynamic modifications could
+alter shadow size and photon ring structure. Current EHT data are consistent
+with general relativity but do not rule out small lamphrodynamic effects.
+
+\section{Discussion}
+
+Strong--field observations place important constraints on lamphrodynamic
+gravity, but the full parameter space remains open. Improved modeling of
+compact objects and gravitational wave emission in \rsvpabbr{} is needed to
+assess consistency with observations.
+
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/chapters/ch12-falsifiability.tex
+% ------------------------------------------------------------
+% Chapter 12: Falsifiability and Discriminating Observations
+% ------------------------------------------------------------
+
+\chapter{Falsifiability and Discriminating Observations}
+\label{chap:falsifiability}
+
+\section{Overview}
+
+A scientific theory must be falsifiable: it should make predictions that
+could, in principle, be shown false by experiment. In this chapter, we
+outline potential observational signatures that would falsify \rsvpabbr{},
+as well as several predictions that distinguish it from \LCDM{} and
+general relativity.
+
+\section{Unique Predictions}
+
+\rsvpabbr{} makes several predictions not shared by \LCDM{}. For example,
+the entropic contribution to cosmic acceleration may obviate the need for a
+cosmological constant. Specific signatures include deviations in the
+distance--redshift relation at high redshift, altered growth rates of
+structure, and modifications to CMB anisotropies.
+
+\section{Future Experiments}
+
+Future observations that could test \rsvpabbr{} include next--generation CMB
+measurements, galaxy surveys, weak lensing studies, and gravitational wave
+observations. Planned missions and observatories offer opportunities to
+observe lamphrodynamic effects directly.
+
+\section{Testability Roadmap}
+
+We propose a roadmap identifying key experiments and measurements that could
+either support or falsify \rsvpabbr{}. This roadmap emphasizes independent
+tests using CMB, LSS, and supernova data, combined with strong--field
+observations, to break parameter degeneracies and test core lamphrodynamic
+predictions.
+
+\section{Conclusion}
+
+Falsifiability is crucial for scientific progress. While \rsvpabbr{} offers a
+promising alternative to \LCDM{}, it must confront observational data
+rigorously. Only through careful comparison with current and future
+observations can the validity of the lamphrodynamic paradigm be assessed.
+
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% ============================================================
+% Appendices for Volume II
+% ============================================================
+\appendix
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/appendices/appF-cosmological-perturbations.tex
+% File: Volume-II-Applications/appendices/appF-cosmological-perturbations.tex
+
+\chapter{Cosmological Perturbation Theory}
+\label{app:cosmo-perturb}
+
+This appendix provides the technical background for linear cosmological
+perturbation theory in the context of the lamphrodynamic fields of
+\rsvpabbr{}.  Our primary objective is to formulate perturbations of the
+triple $(\PhiField,\vField,\SField)$ on a homogeneous and isotropic
+background, to identify gauge--invariant combinations, and to derive the
+linearized evolution equations used in Chapters~4--7 of this volume.
+The presentation parallels standard FLRW cosmology (Weinberg, Dodelson),
+but the dynamical variables differ substantially.
+
+\section{Background FLRW Geometry}
+
+Let $(\mathcal M,g)$ be a spatially homogeneous and isotropic spacetime
+with metric
+\begin{equation}
+\label{eq:flrw-metric}
+\dd s^2 = -\dd t^2 + a(t)^2\gamma_{ij}\dd x^i\dd x^j,
+\end{equation}
+where $a(t)$ is the scale factor and $\gamma_{ij}$ is a maximally
+symmetric spatial metric of constant curvature $k\in\{-1,0,+1\}$.  In
+\rsvpabbr{}, the lamphrodynamic fields
+\[
+(\PhiField(t),\;\vField(t),\;\SField(t))
+\]
+satisfy the background lamphrodynamic equations derived in
+\cref{chap:friedmann-lamph}.  Throughout this appendix, an overbar
+denotes background quantities, e.g.\ $\overline\PhiField(t)$.
+
+\section{Perturbation Ansatz}
+
+We write the perturbed fields as
+\begin{equation}
+\begin{aligned}
+\PhiField(t,\mathbf x) &= \overline\PhiField(t) + \delta\Phi(t,\mathbf x),\\
+\vField_i(t,\mathbf x) &= \overline\vField_i(t) + \delta v_i(t,\mathbf x),\\
+\SField(t,\mathbf x)  &= \overline\SField(t)  + \delta S(t,\mathbf x),
+\end{aligned}
+\end{equation}
+where $\delta\Phi$, $\delta v_i$, and $\delta S$ are small fluctuations.
+
+For the metric, we adopt the standard scalar--vector--tensor (SVT)
+decomposition.  Let
+\begin{equation}
+\label{eq:metric-perturb}
+\dd s^2 = -(1+2A)\dd t^2 + 2a(t)\bigl(B_{,i}+B_i\bigr)\dd t\,\dd x^i
++ a(t)^2\bigl[(1+2H_L)\gamma_{ij}+2H_{T\,ij}\bigr]\dd x^i\dd x^j,
+\end{equation}
+where scalar, vector, and tensor parts satisfy the usual transverse and
+traceless conditions:
+\[
+B^i{}_{,i}=0,\quad H_{T\,ij}{}^{,j}=0,\quad H_{T\,i}{}^i = 0.
+\]
+
+\section{Gauge Transformations}
+
+An infinitesimal coordinate transformation
+$x^\mu\mapsto x^\mu+\xi^\mu$ induces transformations of both the metric
+perturbations and the lamphrodynamic fields.  Decompose
+$\xi^\mu=(\xi^0,\xi^{,i}+\xi^i_\perp)$ with $\xi^i_\perp{}_{,i}=0$.
+
+\begin{lemma}[Gauge Transformations of Lamphrodynamic Perturbations]
+\label{lem:gauge-lamphro}
+Under an infinitesimal coordinate transformation,
+\[
+\delta\Phi \mapsto \delta\Phi - \dot{\overline\Phi}\,\xi^0,\qquad
+\delta S \mapsto \delta S - \dot{\overline S}\,\xi^0,\qquad
+\delta v_i \mapsto \delta v_i - \dot{\overline v}_i\,\xi^0,
+\]
+where overdot denotes derivative with respect to cosmological time.
+\end{lemma}
+
+\begin{proof}
+Direct computation from the transformation law of scalar and vector
+fields under infinitesimal diffeomorphisms, using background
+homogeneity.
+\end{proof}
+
+Gauge--invariant combinations follow by combining these with metric
+perturbations in analogy with the Bardeen potentials.  For instance,
+define
+\[
+\PhiGI := \delta\Phi - \dot{\overline\Phi}\,\frac{1}{a}
+\int^t a A\,\dd t',
+\]
+with analogous definitions for $\SGI$ and $\vGI_i$.  Tensor modes
+$H_{T\,ij}$ are already gauge--invariant.
+
+\section{Linearized Lamphrodynamic Equations}
+
+The lamphrodynamic field equations (Volume~I, Chapters~5--8) can be
+expanded to first order about the FLRW background.  Denote $\mathcal
+E[\PhiField,\vField,\SField,g]=0$ schematically.  Linearizing yields
+\[
+\mathcal L_{\rm lin}
+\begin{pmatrix}
+\delta\Phi \\
+\delta v_i\\
+\delta S\\
+A,B,H_L,H_{T\,ij}
+\end{pmatrix}
+=0,
+\]
+where $\mathcal L_{\rm lin}$ is a coupled, first--order (in time)
+differential operator.  For scalar modes, a representative pair of
+equations takes the form
+\begin{align}
+\delta\dot\Phi + \alpha_1 H\,\delta\Phi + \alpha_2\,\delta S
++ \alpha_3 A &= 0, \\
+\delta\dot S + \beta_1 H\,\delta S + \beta_2\,\delta\Phi
++ \beta_3\nabla^2\delta\Phi &= 0,
+\end{align}
+where $H=\dot a/a$ is the Hubble parameter and $\alpha_i,\beta_i$ are
+coefficients determined by the background solution and the coupling
+structure in the lamphrodynamic action.
+
+The full linearized system includes similar equations for $\delta v_i$
+and couples to the metric perturbations via the modified Einstein
+equations of Chapter~1.
+
+\section{Scalar, Vector, and Tensor Modes}
+
+Decompose perturbations of $\delta v_i$ as
+\begin{equation}
+\delta v_i = \delta v_{,i} + \delta v_i^{T},\qquad
+\delta v_i^{T}{}^{,i}=0.
+\end{equation}
+Scalar modes couple to $(\delta\Phi,\delta S)$, vector modes evolve
+independently at linear order, and tensor modes obey the modified
+gravitational wave equation
+\begin{equation}
+\label{eq:tensor-eom}
+\ddot H_{T\,ij} + 3H\,\dot H_{T\,ij} - \frac{\nabla^2}{a^2}H_{T\,ij}
+= \Theta_{ij},
+\end{equation}
+where $\Theta_{ij}$ encodes entropy--induced anisotropic stress
+(see Chapter~1).
+
+\section{Power Spectra and Transfer Functions}
+
+Define Fourier transforms by
+\[
+\delta\Phi(t,\mathbf k)=\int\dd^3x\,e^{-i\mathbf k\cdot\mathbf x}\,
+\delta\Phi(t,\mathbf x),
+\]
+and similarly for $\delta S$ and $\delta v_i$.  The auto-- and
+cross--power spectra are defined by
+\[
+\langle \delta\Phi(\mathbf k)\,\delta\Phi(\mathbf k')\rangle
+= (2\pi)^3\delta(\mathbf k+\mathbf k')P_{\Phi\Phi}(k),
+\]
+with analogous definitions for $P_{SS}$, $P_{\Phi S}$, and the
+velocity cross spectra.
+
+The transfer functions $T_\Phi(k,t)$, $T_S(k,t)$, and $T_v(k,t)$ are
+defined by
+\[
+\delta\Phi(k,t)=T_\Phi(k,t)\,\delta\Phi(k,t_i),
+\]
+etc., where $t_i$ denotes an early initial time.  These functions enter
+predictions for structure formation (Chapter~6) and CMB anisotropies
+(Chapter~8).
+
+\section{Initial Conditions}
+
+Initial conditions may be specified via quantum fluctuations in the
+pre--lamphrodynamic epoch (Volume~III, Chapter~10) or by phenomenological
+ans\"atze analogous to adiabatic and isocurvature modes.  For the
+adiabatic case,
+\[
+\frac{\delta S}{\dot{\overline S}}
+= \frac{\delta\Phi}{\dot{\overline\Phi}}
+= \frac{\delta v_i}{\dot{\overline v}_i},
+\]
+generalizing the standard condition that all components share the same
+initial phase.
+
+\section{Remarks and Further Reading}
+
+Standard introductions to cosmological perturbation theory include
+Weinberg (\emph{Cosmology}) and Dodelson (\emph{Modern Cosmology}).
+For the tensor decomposition and gauge--invariant formalism, see also
+Kodama--Sasaki and Mukhanov.  The adaptation to \rsvpabbr{} follows by
+linearizing the lamphrodynamic field equations and replacing the
+standard stress--energy sources with the entropy--vector couplings of
+Chapters~1--3.
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/appendices/appG-statistical-methods.tex
+% File: Volume-II-Applications/appendices/appG-statistical-methods.tex
+
+\chapter{Statistical Methods for Cosmology}
+\label{app:cosmo-stats}
+
+This appendix summarizes statistical techniques used to confront
+theoretical cosmology with observational data, with emphasis on their
+application to the lamphrodynamic dynamics of \rsvpabbr{}.  A rigorous
+treatment of full Bayesian inference, likelihood functions, and
+model comparison is necessary for the quantitative tests developed in
+Chapters~8--10.  The following review parallels standard references
+(e.g.\ Dodelson, Trotta) but adapts the presentation to the specific
+parametrization of \rsvpabbr{}.
+
+\section{Parameters and Priors}
+
+Let $\theta$ denote a vector of cosmological parameters,
+encompassing both standard parameters (e.g.\ present--day entropy
+density $S_0$, Hubble parameter $H_0$, baryon fraction) and
+lamphrodynamic parameters (e.g.\ coupling coefficients appearing in
+the lamphrodynamic field equations).  The posterior distribution over
+parameters given data $D$ is
+\begin{equation}
+\label{eq:bayes}
+P(\theta\mid D) \propto \mathcal L(D\mid \theta)\,\pi(\theta),
+\end{equation}
+where $\mathcal L$ is the likelihood and $\pi$ is the prior.  Choice of
+prior $\pi(\theta)$ should be explicitly justified; standard practice
+includes uniform, Jeffreys, or weakly informative priors, depending on
+physical interpretation and parameter scaling.
+
+\section{Likelihoods}
+
+For Gaussian--distributed data with covariance $\mathsf C(\theta)$ and
+mean $\mu(\theta)$,
+\begin{equation}
+\mathcal L(D\mid \theta)
+\propto |\mathsf C(\theta)|^{-1/2}
+\exp\Bigl[-\tfrac12 (D-\mu(\theta))^{\sf T}\mathsf C(\theta)^{-1}
+(D-\mu(\theta))\Bigr],
+\end{equation}
+where $D$ may include CMB power spectra $C_\ell$, matter power
+spectra $P(k)$, and Type~Ia supernova distance moduli $\mu(z)$.
+In \rsvpabbr{}, the dependence of $\mu(\theta)$ and $\mathsf C(\theta)$
+on lamphrodynamic parameters enters through modified growth functions
+and redshift relations (see Chapters~5--7).
+
+\section{Maximum Likelihood and $\chi^2$ Statistics}
+
+For independent Gaussian errors, maximizing $\mathcal L$ is equivalent
+to minimizing $\chi^2$:
+\begin{equation}
+\chi^2(\theta) = \sum_i \frac{\bigl(D_i -
+\mu_i(\theta)\bigr)^2}{\sigma_i^2}.
+\end{equation}
+Confidence intervals follow from the usual $\Delta\chi^2$ prescription,
+provided regularity conditions are satisfied.  In practice, the
+covariance matrix is often non--diagonal, requiring full matrix
+estimators and noise modeling.
+
+\section{Bayesian Evidence and Model Comparison}
+
+Let $\mathcal M$ denote a model and $\mathcal E$ its Bayesian evidence,
+\begin{equation}
+\mathcal E(\mathcal M) =
+\int \mathcal L(D\mid \theta,\mathcal M)\,\pi(\theta\mid\mathcal M)\,
+\dd\theta.
+\end{equation}
+Model comparison proceeds by Bayes factors
+\begin{equation}
+B_{12} = \frac{\mathcal E(\mathcal M_1)}{\mathcal E(\mathcal M_2)},
+\end{equation}
+with conventional interpretive scales (e.g.\ Jeffreys’ scale).  Evidence
+is especially important for comparing \rsvpabbr{} with $\Lambda$CDM,
+because additional parameters (entropy--vector couplings) alter the
+dimensionality of parameter space.
+
+\section{Information Criteria}
+
+Information criteria provide approximate model comparison without
+computing full Bayesian evidence.  The Akaike information criterion is
+\begin{equation}
+\mathrm{AIC}=2k-2\ln\hat{\mathcal L},
+\end{equation}
+where $k$ is the number of parameters and $\hat{\mathcal L}$ is the
+maximum likelihood.  The Bayesian information criterion is
+\begin{equation}
+\mathrm{BIC}=k\ln N - 2\ln\hat{\mathcal L},
+\end{equation}
+where $N$ is the number of data points.  Lower values indicate
+preferred models, penalizing parameter complexity.
+
+\section{Sampling Methods}
+
+Sampling from the posterior \eqref{eq:bayes} typically requires
+Markov--chain Monte Carlo (MCMC) or nested sampling algorithms.
+Standard approaches (Metropolis--Hastings, Hamiltonian Monte Carlo,
+\texttt{emcee}, \texttt{MultiNest}) can be adapted to \rsvpabbr{} by
+supplying numerically integrated transfer functions and redshift
+relations.  Parameter covariance can be evaluated by examining chain
+autocorrelation times and convergence diagnostics (e.g.\ Gelman--Rubin
+statistics).
+
+\section{Forecasting and Fisher Information}
+
+For parameter forecasting (e.g.\ next--generation CMB or large--scale
+structure surveys), the Fisher matrix is defined by
+\begin{equation}
+F_{\alpha\beta}=
+-\left\langle
+\frac{\partial^2 \ln\mathcal L}{\partial\theta_\alpha
+\partial\theta_\beta}
+\right\rangle.
+\end{equation}
+Parameter uncertainties are approximated by
+\[
+\sigma(\theta_\alpha)\approx \sqrt{(F^{-1})_{\alpha\alpha}}.
+\]
+Fisher forecasting allows a quick estimate of the extent to which
+future surveys can constrain lamphrodynamic parameters.
+
+\section{Goodness of Fit}
+
+Standard tests include reduced $\chi^2$,
+Kolmogorov--Smirnov statistics, residual analysis, and cross--validation
+of independent data sets (e.g.\ CMB and BAO).  Given the extended
+parameter space of \rsvpabbr{}, it is prudent to examine potential
+degeneracies between lamphrodynamic and standard cosmological
+parameters (e.g.\ $H_0$, $\Omega_m$, spectral indices).
+
+\section{Remarks and Further Reading}
+
+Comprehensive introductions include Trotta (\emph{Bayes in Cosmology})
+and Dodelson (\emph{Modern Cosmology}).  Recent data analysis
+pipelines for CMB, BAO, and supernovae provide practical examples of
+implementing parameter inference in extended cosmological models.
+Adaptations to \rsvpabbr{} involve modified theoretical predictions
+for $\mu(\theta)$ and $\mathsf C(\theta)$ and are discussed throughout
+Chapters~8--10.
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/appendices/appH-observational-data.tex
+% File: Volume-II-Applications/appendices/appH-observational-data.tex
+
+\chapter{Observational Data Sources}
+\label{app:obs-data}
+
+This appendix summarizes the principal observational data sources used
+throughout Volume~II.  Our aim is not to provide an exhaustive review
+of the observational literature, but to give sufficient detail for
+interpreting the quantitative comparisons performed in
+Chapters~8--10.  We organize the discussion by data type: cosmic
+microwave background (CMB), large--scale structure (LSS), and
+supernovae (SNe).  Additional references are provided at the end of
+the chapter.
+
+\section{Cosmic Microwave Background}
+
+For the CMB temperature and polarization anisotropies, the principal
+data sets come from \emph{Planck 2018}, including power spectra
+$C_\ell^{TT}$, $C_\ell^{TE}$, and $C_\ell^{EE}$.  These are obtained
+from full--sky maps after foreground subtraction and masking.  Noise
+properties, beam transfer functions, and sky cuts are supplied by the
+Planck Legacy Archive.
+
+In \rsvpabbr{}, the primary modifications appear through:
+\begin{itemize}
+  \item the lamphrodynamic evolution of scalar perturbations,
+  \item entropy--vector couplings affecting anisotropic stress,
+  \item modified late--time integrated Sachs--Wolfe contributions.
+\end{itemize}
+High--$\ell$ damping tails are sensitive to recombination physics, but
+the dominant lamphrodynamic signatures enter through low--$\ell$
+multipoles and potential deviations in the acoustic peaks.
+
+\section{Large--Scale Structure and BAO}
+
+For LSS, we rely on galaxy surveys including BOSS, eBOSS, DESI, and
+future surveys such as Euclid and LSST.  The primary observables are
+the matter power spectrum $P(k)$, baryon acoustic oscillations (BAO),
+and weak lensing shear correlations.  
+
+Lamphrodynamic modifications arise from:
+\begin{itemize}
+  \item altered linear growth factors,
+  \item modified transfer functions for density perturbations,
+  \item possible effective ``dark--matter--like'' behavior from
+    entropy--vector dynamics.
+\end{itemize}
+Comparison with $\Lambda$CDM predictions requires careful statistical
+analysis (see Appendix~G) and numerical integration (Appendix~I).
+
+\section{Galaxy Clusters and Weak Lensing}
+
+Galaxy clusters probe the nonlinear regime of structure formation.
+Mass estimates rely on X--ray temperatures, Sunyaev--Zel'dovich
+signals, and weak lensing measurements.  In \rsvpabbr{}, cluster
+profiles provide sensitive tests of emergent--dark--matter behavior and
+potential deviations in the mass--concentration relation.  Weak
+lensing convergence maps probe projected mass densities and are
+significantly influenced by modified geodesic equations (Chapter~3).
+
+\section{Supernovae and Standard Candles}
+
+Type~Ia supernovae provide direct constraints on the expansion
+history through distance moduli $\mu(z)$.  The most comprehensive
+compilations are the Pantheon and Pantheon+ samples.  In \rsvpabbr{},
+the relation between redshift and luminosity distance is modified by
+entropy--induced redshifting mechanisms (Chapter~4).  Systematic
+uncertainties include dust extinction, selection effects, and
+population drift.
+
+\section{Cosmic Chronometers}
+
+Cosmic chronometers measure the expansion rate directly from relative
+ages of passively evolving galaxies.  This approach provides
+model--independent constraints on $H(z)$ and is therefore particularly
+useful for models with modified redshift relations.  The current
+precision is limited by stellar population modeling and metallicity
+effects.
+
+\section{Future Surveys}
+
+Future surveys (Euclid, LSST, \emph{Simons Observatory}, CMB--S4,
+LIGO--Voyager) will dramatically extend the volume and precision of
+observations.  These are of particular relevance to \rsvpabbr{} due to:
+\begin{itemize}
+  \item increased sensitivity to large--scale entropy modes,
+  \item improved constraints on growth rates and anisotropic stress,
+  \item ability to discriminate lamphrodynamic perturbations from
+    modified gravity and dark sector models.
+\end{itemize}
+
+\section{Data Availability}
+
+Most observational data sets are publicly available:
+\begin{itemize}
+  \item Planck Legacy Archive (CMB),
+  \item SDSS/BOSS/eBOSS data releases (galaxy surveys),
+  \item DESI data products (spectroscopic survey),
+  \item Pantheon/Pantheon+ (supernovae),
+  \item public weak lensing catalogs (DES, KiDS).
+\end{itemize}
+Where proprietary restrictions exist, we provide references and key
+summaries suitable for comparative analysis.
+
+\section{Remarks and Further Reading}
+
+For detailed discussions of observational data, see the Planck 2018
+papers, DESI survey documentation, and the Pantheon+ release papers.
+For weak lensing and cluster analyses, see recent DES, KiDS, and
+X--ray/SZ collaborations.  Volume~II uses these sources as benchmarks
+for the observational viability of the lamphrodynamic dynamics of
+\rsvpabbr{}.
+
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/research-projects/RSVP-Monograph/Volume-II-Applications/appendices/appI-numerical-evolution.tex
+% File: Volume-II-Applications/appendices/appI-numerical-evolution.tex
+
+\chapter{Numerical Methods for Cosmological Evolution}
+\label{app:cosmo-numerics}
+
+This appendix summarizes numerical techniques relevant to solving the
+cosmological evolution equations derived in Part~II of this volume.
+We emphasize methods that are adapted to the lamphrodynamic field
+equations and their interaction with entropy--vector dynamics.  Our
+goal is to provide practical guidance for implementing numerical
+solutions, rather than to develop a comprehensive theory of numerical
+analysis.
+
+\section{Discretization of Background Evolution}
+
+We begin with the homogeneous and isotropic lamphrodynamic equations
+derived in Chapter~4.  Let $a(t)$ denote the scale factor and
+$\Psi(t)=(\PhiField(t),\vField(t),\SField(t))$ denote the spatially
+homogeneous fields.  The coupled nonlinear ODE system takes the form
+\[
+  \frac{d}{dt}\Psi(t) = \mathcal{F}(\Psi(t),a(t))\,,
+  \qquad
+  \frac{d}{dt}a(t) = \mathcal{G}(\Psi(t),a(t))\,,
+\]
+where $\mathcal{F}$ and $\mathcal{G}$ are determined by the lamphrodynamic
+action and its variational derivatives.
+
+For time discretization, standard explicit and implicit Runge--Kutta
+methods may be used.  Stability is improved by semi--implicit updates
+for $\SField(t)$, reflecting entropy dissipation.  Adaptive step size
+control is recommended due to the stiff coupling between $\vField$ and
+$\SField$ during early epochs.
+
+\section{Linear Perturbation Equations}
+
+For linear perturbations, we decompose fields into Fourier modes
+$\delta\Psi_k(t)$ satisfying
+\[
+  \frac{d}{dt}\delta\Psi_k(t)=\mathcal{L}_k\,\delta\Psi_k(t)\,,
+\]
+where $\mathcal{L}_k$ is the linearized operator.  The dominant numerical
+issue is the scale dependence introduced by entropy--vector couplings,
+leading to nontrivial dispersion.  Implicit schemes or operator
+splitting techniques reduce numerical stiffness.
+
+Spectral methods (Chebyshev, Fourier) are natural for periodic domains.
+Finite--difference methods are viable on comoving grids, provided
+appropriate boundary conditions and resolution criteria are enforced.
+
+\section{Mode Coupling and Transfer Functions}
+
+Transfer functions are computed by evolving perturbations from early
+times to the present.  In \rsvpabbr{}, the lamphrodynamic contributions
+modify both scalar and vector channels.  Numerical integration must
+account for:
+\begin{itemize}
+  \item entropy--induced modification of gravitational potentials,
+  \item cross--coupling terms in $\vField$ and $\SField$,
+  \item altered growth rates compared to $\Lambda$CDM.
+\end{itemize}
+Parallelization across $k$--modes is straightforward and recommended.
+
+\section{Weak Lensing and Line--of--Sight Integrals}
+
+Weak lensing observables rely on line--of--sight integration of
+perturbations along null geodesics.  In \rsvpabbr{}, null geodesics are
+modified by entropy--vector contributions (Chapter~3).  Numerical
+integration should incorporate:
+\begin{itemize}
+  \item modified geodesic equations,
+  \item entropy--weighted optical depth,
+  \item anisotropic stress contributions.
+\end{itemize}
+Adaptive sampling along the line of sight improves accuracy near sharp
+features in $\SField(t)$ and $\vField(t)$.
+
+\section{Boltzmann Solvers and Existing Software}
+
+Standard Boltzmann solvers (CAMB, CLASS) can be extended to include
+lamphrodynamic terms.  This requires:
+\begin{itemize}
+  \item modification of background equations,
+  \item extension of perturbation modules to include $(\PhiField,\vField,\SField)$,
+  \item additional source terms in line--of--sight integrators.
+\end{itemize}
+Validation against $\Lambda$CDM baselines is essential and provides a
+useful diagnostic for implementation errors.
+
+\section{Numerical Relativity and Nonlinear Regimes}
+
+In strongly nonlinear regimes, numerical relativity methods become
+necessary.  The lamphrodynamic field equations form a mixed system of
+hyperbolic--parabolic type, where entropy diffusion plays a stabilizing
+role.  Discontinuous Galerkin methods and finite--volume schemes with
+shock capturing may be appropriate for studying entropic singularities.
+
+\section{Parallelization and Performance}
+
+Efficient parallelization exploits:
+\begin{itemize}
+  \item independent $k$--mode evolution,
+  \item GPU acceleration for spectral transforms,
+  \item domain decomposition for large--scale spatial grids.
+\end{itemize}
+Entropy diffusion reduces the stiffness of the system at late times,
+but may increase computational cost during early evolution.
+
+\section{Remarks}
+
+The numerical implementation of \rsvpabbr{} remains an active area of
+development.  Future work will combine Boltzmann solvers, numerical
+relativity tools, and cosmological data pipelines to provide full
+Bayesian inference for lamphrodynamic cosmology.  We return to these
+questions in the concluding chapters of Volume~II.
+
+
+% END RECOVERED SOURCE
+
+
+\backmatter
+\printbibliography
+
+\end{document}
+

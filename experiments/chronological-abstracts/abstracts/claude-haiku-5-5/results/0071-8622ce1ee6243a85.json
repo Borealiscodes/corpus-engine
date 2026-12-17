@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 71,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Ledger and Junk: Opacity as the Condition of Generativity in Computational Systems",
+  "manuscript_id": "4eee929b8ebe16fd77e23660aeb1b75a21c104e955f91cf0168e0be088b168c6",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/52106496780652241c3c2802de50eabfb69d6c8b3c6216abfd2d4de55ad83fb8.tex",
+  "source_sha256": "52106496780652241c3c2802de50eabfb69d6c8b3c6216abfd2d4de55ad83fb8",
+  "source_bytes": 29594,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Z5c433Bu8tWoKFQNAe",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 11377,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.979,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0071-8622ce1ee6243a85.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay argues that opaque remainders, historically dismissed as trivial, erroneous, or waste, are constitutive rather than incidental to generativity across biological, linguistic, and computational systems. It introduces a ledger/junk dichotomy in which the ledger denotes ordered, transparent, instrumentally usable outputs and junk denotes opaque, low-probability, or apparently erroneous elements that resist classification. The framework is developed through an SBD (Shock, Boredom, Demand) cycle proposed as a recurring epistemic pattern in knowledge production, illustrated by historical cases including teratological specimens, phlogiston, and Pliny's critique of quarrying. The central case study is the revaluation of 'junk DNA': the author traces its naming by Ohno, its treatment as a placeholder preserving the gene-centric ledger, and its later reassessment through conservation, regulatory elements, and the ENCODE project, while acknowledging critics' disputes over ENCODE's definition of function. The second case treats hallucinations in Large Language Models as low-probability traversals of a grammatical Directed Acyclic Graph, claimed to be structurally constrained and generative in fiction, art, and analogy. The argument rests largely on rhetorical analogy and secondary literature rather than formal derivation or empirical testing; the claim that hallucinations are structured and generative is asserted rather than demonstrated, and the connection between DNA revaluation and LLM behavior is interpretive. The paper concludes that transparency demands in AI governance risk suppressing generative opacity, a normative position it does not operationalize.",
+  "genre": "Philosophical essay in philosophy of science and STS, with historical case studies and an analogical application to computational systems",
+  "limitations": [
+    "The manuscript is a single-author essay that asserts its central thesis without formal derivation, empirical data, or systematic testing of the claim that hallucinations are structured and generative.",
+    "The SBD cycle is introduced as a recurring epistemic pattern but is supported only by selected historical examples and is not operationalized or tested against counterexamples.",
+    "The LLM analysis relies on general descriptions of transformers and sampling without specific technical citations, experiments, or measurements of low-probability traversals.",
+    "The 'grammatical Directed Acyclic Graph' is used as a metaphor and is not defined formally; the manuscript does not specify its construction or relation to transformer architectures.",
+    "The genomics discussion includes specific factual claims (e.g., ENCODE's 80 percent figure) attributed to secondary sources that are cited without page-level verification within the text.",
+    "Several citations are used loosely or repeatedly for claims they may not directly support, and the manuscript contains an unclosed bracket in a citation and an unexplained footnote on Psalm 118:22.",
+    "The governance and science-policy sections are normative recommendations without concrete proposals or evaluative criteria.",
+    "The manuscript is presented as complete, but the bibliography file is not included, so cited sources cannot be checked against the text."
+  ],
+  "source_assessment": "substantive"
+}

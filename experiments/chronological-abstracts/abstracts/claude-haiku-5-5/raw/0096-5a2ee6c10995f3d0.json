@@ -1,0 +1,33 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci6Y9GBwPVBYSzYqUiaTQ",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"abstract\":\"This markdown document presents Mem|8 as a working software substrate intended to realize the principles of a framework called xylomorphic computation. It is organized as a sequence of six problem-response sections plus a closing statement and a summary appendix table. Each section names a claimed limitation of conventional digital memory (temporal flattening, loss of resonance under compression, modal silos, absence of reflexive protection, unbounded accumulation without custodianship, and lack of tooling) and states a Mem|8 mechanism addressing it. Claimed mechanisms include segmentation of imports into temporal grains paced at 2–5 words per second for text and about 10-second spans for memory; encoding of memories as wave patterns in which amplitude represents importance, frequency represents content type, and phase represents emotional tone; cross-sensory binding within ±2-second windows; a converter registry for PDFs, audio, and images; sub-100 ms reflex sensors and a threshold-based subconscious/conscious split near 70%; a Custodian layer governing integrity, deduplication, decay, and provenance of imported bundles; and interfaces including a CLI, OpenAI-compatible endpoints, SSH/tmux capture, and an OS-level component. The document reports compression near 100:1 with semantic reconstruction and insert/search speed advantages over vector stores. These are asserted in the text and cited to external files that are not included in the supplied source, so they are reported here as the document's claims rather than as independently verified findings. The text is promotional in tone and its concluding references to an Ayian feasibility study and a Petabyte Covenant are not elaborated.\",\"genre\":\"Software project overview and promotional technical summary (markdown essay with problem-response structure and appendix table)\",\"limitations\":[\"The document's technical claims (compression ratios, latency figures, benchmark speedups, reconstruction results) are cited to external files that are not included in the supplied source and cannot be checked here.\",\"No formal definitions, equations, or algorithms are given for wave encoding, interference, reflex thresholds, or the Custodian layer; the mechanisms are described only at the level of assertions.\",\"The text is promotional and self-referential, with no peer-review material, experimental methodology, or dataset description present.\",\"The referenced Ayian feasibility study and Petabyte Covenant are mentioned but not included or summarized.\",\"The document contains duplicated content: the opening framing and the six-section body appear twice, and the appendix restates the same points.\",\"Terms such as 'xylomorphic computation' are used without definition in the supplied material, so the framework's own conceptual basis cannot be assessed from this source.\",\"Mem|8 is described as usable and benchmarked, but no implementation code, test results, or reproducible procedures are included.\"],\"source_assessment\":\"partial\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 4814,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 917,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

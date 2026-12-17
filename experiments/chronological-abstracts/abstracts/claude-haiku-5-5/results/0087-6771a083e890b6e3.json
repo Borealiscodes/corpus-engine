@@ -1,0 +1,52 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 87,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Mind at Work: Detecting Agentic Intelligence through the Effective Assembly Index and Praxicon Framework",
+  "manuscript_id": "75267abe43a7925677d476a6d1f83b06ee648f7c5fa003956b15544987cc9a5d",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/09ec4dca4a65fd528c66535a7c76854ba1140d9a3d082ca62a25c837a79b4d46.tex",
+  "source_sha256": "09ec4dca4a65fd528c66535a7c76854ba1140d9a3d082ca62a25c837a79b4d46",
+  "source_bytes": 10526,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZkHoGdytXbA1A6AVsB",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 5718,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1852,
+    "output_tokens_details": {
+      "thinking_tokens": 833
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 9.206,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0087-6771a083e890b6e3.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay proposes a framework for detecting mind-like processes by combining the Effective Assembly Index for Mind Recognition (EAIMR) with the praxicon, a cognitive construct for action representation linking perceptual, semantic, and motor domains. EAIMR is defined as a ratio of a raw assembly index A(X), adjusted by reuse, parallelism, and degeneracy factors and multiplied by a coherence factor C(X). High values are taken to indicate low likelihood under a null generative distribution P0(X). The praxicon is modeled as a bipartite graph of action and semantic nodes, and a category-theoretic functor between perceptual and motor categories is sketched. The argument is applied to neural tissue, termite mounds, forest ecosystems, and a crystal growth negative case, and to neuroscience, robotics, and ethics. Information-theoretic links are stated as approximations, such as C(X) approximately 1 plus alpha times normalized entropy reduction, and a threshold decision rule is proposed. The worked examples and simulations are described rather than presented with data, and the reuse, parallelism, degeneracy, and coherence factors lack operational definitions in the text. The framework is therefore a programmatic proposal whose empirical and formal claims remain conjectural.",
+  "genre": "Philosophical and interdisciplinary essay with programmatic formal proposals in information theory, graph theory, and category theory",
+  "limitations": [
+    "The EAIMR factors R(X), P(X), D(X), and C(X) are named but not operationally defined, and no procedure for computing them on real systems is given beyond pseudocode calls to undefined functions.",
+    "The asserted relationship between EAIMR and the null-likelihood ratio is stated qualitatively; no derivation establishes that high EAIMR implies low probability under P0(X).",
+    "The coherence approximation and the graph-stability functional contain undefined parameters (alpha, beta1-beta3) and undefined quantities such as Stab, GoalAcc, and Robust.",
+    "The appendix relation S(X) and EAIMR(X)=g(S(X)) is introduced without specifying the function g or the parameter lambda.",
+    "Worked examples for neural tissue, termite mounds, and forest ecosystems refer to simulations, entropy curves, data, and diagrams that are not included in the supplied source.",
+    "Several citations are attached to claims they are not shown to support, and EAIMR itself is attributed to a cited assembly-theory source without evidence that the cited work defines it.",
+    "The decision rule uses an unspecified threshold tau and proxies (compression ratios, resilience curves) that are not defined or validated.",
+    "The manuscript contains formatting defects, including an unclosed or mis-leveled subsection heading in the applications section, and an unfinished future-work section referring to RSVP field equations that are not introduced.",
+    "Ethical and cross-cultural claims are asserted without supporting analysis.",
+    "The source does not report any empirical validation, and its conclusions about detecting mind-like agency are not established by the material presented."
+  ],
+  "source_assessment": "substantive"
+}

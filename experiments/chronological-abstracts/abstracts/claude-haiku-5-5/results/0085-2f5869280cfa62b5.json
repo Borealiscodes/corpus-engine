@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 85,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "The RSVP Treatise: Semantic Infrastructure and Modular Computation in an Entropy-Respecting Universe",
+  "manuscript_id": "0efde9be256ebadec0be0d04977544cabc75c0236e9072be49eb7bef0585fd87",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/1dc316ae899207fab6c9b1dfa64a511037758a102b2284554ead3d06aa87326c.tex",
+  "source_sha256": "1dc316ae899207fab6c9b1dfa64a511037758a102b2284554ead3d06aa87326c",
+  "source_bytes": 39287,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZC569VTTzr5paoUhqF",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 18081,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 535,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 0.0,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0085-2f5869280cfa62b5.json",
+  "review_status": "unreviewed",
+  "abstract": null,
+  "genre": "Partial LaTeX manuscript: speculative book-length treatise combining field-theoretic, category-theoretic, and philosophical framing of the RSVP framework, with architectural and economic chapters; mixed formal and expository prose",
+  "limitations": [
+    "The supplied source is truncated mid-equation in Chapter 7 (HYDRA), so the later chapters, appendices, and the remainder of the architecture description are absent.",
+    "Many cited appendices (A through H) are referenced but not included, so claimed derivations, implementations, and numerical methods cannot be verified from the source.",
+    "Key formal objects are asserted without established definitions or proofs, including the fibered symmetric monoidal infinity-category, the TARTAN functor, and the sheaf cohomology obstruction claims.",
+    "The derivation of the scalar field equation from the stated Lagrangian contains unsupported steps and sign and term inconsistencies, and the entropy equation and Lagrangian are not reconciled with the stated variational results.",
+    "Citations are frequently mismatched to claims and several citation commands are malformed, so attributions cannot be relied upon.",
+    "Claims about empirical effects of platforms, economic outcomes, consciousness, and blockchain or Docker-based implementations are unsupported by analysis or data within the supplied text.",
+    "Terms such as HYDRA and TARTAN are given inconsistent expansions across sections, and the architecture is described without implementation evidence.",
+    "Source assessment is partial because substantive content is present but the manuscript is incomplete and its formal claims are largely unestablished."
+  ],
+  "source_assessment": "partial"
+}

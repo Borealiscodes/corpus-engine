@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 98,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Geometric Memory as Trajectory Influence on a Generative Substrate",
+  "manuscript_id": "890f56d3922ce9ffd9c4d42ac5477ecde8efacc2001ca44c86fa848814012428",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/8d04c66d03e9491cc7d12364a0a99462e1449c3f3507445454db598935b3d574.tex",
+  "source_sha256": "8d04c66d03e9491cc7d12364a0a99462e1449c3f3507445454db598935b3d574",
+  "source_bytes": 39165,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Zq8ckn7GHvVdsVraCt",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 15672,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1062,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.602,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0098-e7f95d114f627ee2.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay formalizes memory as trajectories influencing a generative substrate modeled as a smooth Riemannian manifold M of meaning-states. The central proposal is that past trajectories bias future dynamics through a nonlocal-in-time influence term, in which kernel-weighted integrals of past increments are brought into the present tangent space by parallel transport U defined by a connection, with stochastic innovation xi(t) added. Kernel families (exponential, power-law, oscillatory-consolidation, and content-based attention-like kernels) are proposed as modulators of memory span. Geometry is assigned distinct roles: the metric measures semantic proximity, curvature governs convergence into habits or divergence into novelty, and torsion is proposed to yield context-dependent reinterpretation via non-commuting transport. Plasticity is modeled by kernel-weighted Hebbian-like updates to metric and connection. A reconstruction functional E is introduced as a Lyapunov-type quantity whose minima are interpreted as attractors. Semantic ledging and semantic virtual memory are offered as analogues of Kuijper's techniques for handling partial cues and dynamic allocation. A discrete sequence version, a low-rank metric deformation, and a minimal pseudocode sketch relate the framework to transformer attention. The essay also ties its quantities to RSVP fields (Phi, v, S) by interpretive correspondence. Most claims are conceptual or conjectural: the testable predictions in neuroscience and LLMs are proposed without reported experimental results, and the text's references to empirical validation and ablation outcomes are not supported by data presented in the manuscript.",
+  "genre": "Philosophical-theoretical essay with formal mathematical sketches; speculative model proposal with interpretive cross-domain applications and proposed empirical tests",
+  "limitations": [
+    "No experiments, datasets, or quantitative results are reported; claims of empirical validation, reduced perplexity, and ablation outcomes are asserted without supporting data in the manuscript.",
+    "Mathematical constructions are largely schematic: the influence term, Hebbian tensors Pi and Psi, and transport maps are not specified or derived in enough detail to verify well-posedness or properties.",
+    "The discrete version and pseudocode use undefined or inconsistent notation (e.g., x_{s+1}-x_s indices, unspecified sigma, q, k, and noise functions), and the relation between kernel and transport definitions is not fully resolved.",
+    "Torsion is defined from the connection, but the link between torsion and non-commuting transport loops is asserted rather than derived.",
+    "Connections to RSVP, Kuijper's ledging and virtual memory, and cosmology are interpretive correspondences; the manuscript does not provide formal mappings or independent sources for these.",
+    "Several cited works are used to support claims beyond their apparent scope, and some citations (e.g., neuroimaging and LLM geometry claims) are not verifiable from the text.",
+    "Plasticity equations and energy functional are presented without established stability or convergence analysis.",
+    "The source is a complete essay, but the abstract should be read as describing a conceptual proposal rather than established findings."
+  ],
+  "source_assessment": "substantive"
+}

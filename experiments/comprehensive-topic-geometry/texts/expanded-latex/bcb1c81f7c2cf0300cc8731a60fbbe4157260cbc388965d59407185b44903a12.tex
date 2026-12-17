@@ -1,0 +1,1281 @@
+\documentclass[11pt]{book}
+\usepackage{../../shared/junior-template}
+\renewcommand{\booktitlehead}{Sorting the Living}
+\title{Sorting the Living}
+\begin{document}
+\pagestyle{fancy}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book7-source/science/book7/sections/00-front.tex
+\newcommand{\bug}[6][1]{%
+\begin{scope}[shift={(#2,#3)},scale=#1]
+  \edef\bugw{#4}\edef\bugs{#5}\edef\bugl{#6}
+  \ifx\bugl L\def\bl{0.55}\else\def\bl{0.22}\fi
+  \foreach \dy in {-0.12,0,0.12}{\draw[line width=0.7pt] (-0.2,\dy) -- (-0.42,\dy-0.1) (0.2,\dy) -- (0.42,\dy-0.1);}
+  \ifx\bugw w
+    \draw[fill=sky!35,draw=ink,line width=0.6pt] (-0.34,0.08) ellipse (0.2 and 0.1);
+    \draw[fill=sky!35,draw=ink,line width=0.6pt] (0.34,0.08) ellipse (0.2 and 0.1);
+  \fi
+  \draw[fill=tangerine!70,draw=ink,line width=0.8pt] (0,0) ellipse (0.2 and 0.3);
+  \draw[fill=tangerine!70,draw=ink,line width=0.8pt] (0,0.4) circle (0.12);
+  \draw[line width=0.7pt] (-0.04,0.5) -- (-0.12,0.5+\bl) (0.04,0.5) -- (0.12,0.5+\bl);
+  \ifx\bugs s
+    \fill[ink] (-0.07,0.05) circle (0.035); \fill[ink] (0.07,-0.08) circle (0.035); \fill[ink] (0.0,0.16) circle (0.03);
+  \fi
+\end{scope}}
+\newcommand{\bugtray}{\begin{center}\begin{tikzpicture}
+  \foreach \x/\l/\w/\s/\a in {0/A/w/s/L,2.4/B/w/n/L,4.8/C/n/s/S,7.2/D/n/n/S}{
+    \draw[ink!50,rounded corners=3pt] (\x-0.9,-0.9) rectangle (\x+0.9,1.4);
+    \bug[1.4]{\x}{0}{\w}{\s}{\a}\node[font=\sffamily\bfseries\small] at (\x,-0.7) {\l};}
+  \foreach \x/\l/\w/\s/\a in {0/E/w/s/S,2.4/F/w/n/S,4.8/G/n/s/L,7.2/H/n/n/L}{
+    \draw[ink!50,rounded corners=3pt] (\x-0.9,-3.4) rectangle (\x+0.9,-1.1);
+    \bug[1.4]{\x}{-2.3}{\w}{\s}{\a}\node[font=\sffamily\bfseries\small] at (\x,-3.2) {\l};}
+\end{tikzpicture}\end{center}}
+% ------------------------------------------------------------------ cover (page 1)
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  % rays
+  \begin{scope}
+  \clip ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \foreach \a in {0,15,...,345}{
+    \fill[sun!70,opacity=0.5] ($(current page.center)+(0,0.8in)$) -- ++(\a:9in) -- ++(\a+7.5:9in) -- cycle;
+  }
+  \end{scope}
+  \fill[sun!35,opacity=0.9] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.south east)+(-0.4in,2.4in)$);
+  \node[star,star points=18,star point ratio=0.88,fill=tangerine,draw=ink,line width=1.6pt,minimum size=2.7cm,
+        font=\sffamily\bfseries,text=white,align=center,inner sep=0]
+     at ($(current page.north west)+(1.55in,-1.7in)$) {\Large SCIENCE\\[-1pt]\large Book 7};
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.7in]
+     at ($(current page.north)+(0.4in,-1.45in)$) {\fontsize{32}{42}\selectfont Sorting\\[8pt] the\\[8pt] Living};
+  % one circle splitting into two circles of bugs
+  \draw[line width=1.4pt,color=ink,fill=white] ($(current page.center)+(-1.4in,-0.7in)$) circle (0.95in);
+  \begin{scope}[shift={($(current page.center)+(-1.4in,-0.7in)$)}]\bug[1.6]{0}{0}{w}{s}{L}\end{scope}
+  \begin{scope}[shift={($(current page.center)+(1.2in,0.7in)$)}]\bug[0.9]{0}{0}{w}{n}{L}\end{scope}
+  \begin{scope}[shift={($(current page.center)+(1.2in,-0.5in)$)}]\bug[0.9]{0}{0}{n}{s}{S}\end{scope}
+  \draw[-{Stealth},line width=3pt,color=ink] ($(current page.center)+(-0.35in,-0.7in)$) -- ($(current page.center)+(0.3in,-0.7in)$);
+  \draw[line width=1.4pt,color=ink] ($(current page.center)+(1.2in,0.7in)$) circle (0.5in);
+  \draw[line width=1.4pt,color=ink] ($(current page.center)+(1.2in,-0.5in)$) circle (0.5in);
+  \node at ($(current page.center)+(1.6in,-2.35in)$) {\scalebox{3.1}{\multixbot[wow]}};
+  \node[anchor=center,fill=white,draw=ink,line width=1.2pt,rounded corners=6pt,font=\sffamily\bfseries\small,
+        text width=2.2in,align=center,inner sep=6pt]
+    at ($(current page.center)+(-1.15in,-2.55in)$) {Look closely. Ask yes or no. Test your key.\\[2pt]
+    \footnotesize Puzzles, projects and Multix the guide robot};
+  \node[font=\sffamily\bfseries\large,text=ink] at ($(current page.south)+(0,0.8in)$) {Ages 9 to 11};
+\end{tikzpicture}
+\clearpage
+
+% ------------------------------------------------------------------ inside front (page 2)
+\thispagestyle{plain}
+\begin{center}
+{\sans\bfseries\large This book belongs to}\quad\wline[6cm]
+\end{center}
+\vspace{0.1cm}
+
+{\sans\bfseries\LARGE\color{ink} Hello. I am Multix.}\par
+\begin{multix}[wow]\multixbot[wow]\tcblower
+I am a guide robot. I read every instruction very carefully, which is why I sometimes get things wrong.
+When I make a mistake, see whether you can catch it. I never give away a puzzle answer.
+\end{multix}
+
+\subhead{How this book works}
+Every book in this series asks the same few questions, so once you have read this page you will know your way around.
+
+\begin{itemize}[leftmargin=1.6em,itemsep=0.45em]
+\item[\textcolor{leaf}{\ding{108}}] \textbf{Try it} boxes tell you what to do with a ruler, a cup, some string or a clock. You need nothing from a shop. Everything is at home or at school.
+\item[\textcolor{sun!80!black}{\ding{108}}] \textbf{What did we keep?} After you simplify something, such as keeping the same conditions in a test or averaging several throws, you say what stayed and what was set aside. Simplifying is fine. Forgetting what you set aside is not.
+\item[\textcolor{tangerine}{\ding{108}}] \textbf{What makes this correction trustworthy?} When you fix or improve an answer, a box says what you checked, what the check gives you reason to trust, and what it does \emph{not} show.
+\item[\textcolor{sky}{\ding{108}}] \textbf{Circles} show how a number was made. Page~\pageref{circlecard} explains how to read them, and Book~1 introduced them.
+\item[\textcolor{grape}{\ding{108}}] \textbf{Puzzles} come at the end of each chapter. Try them before you look at the answers on page~\pageref{answers}.
+\item[\textcolor{tomato}{\ding{108}}] \textbf{Slop check} is a page near the end. Slop is hasty, gaudy work that forgot to take care. You will learn to spot it and to fix it.
+\end{itemize}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Here is a fact about me. I sorted a pile of buttons and announced the one right way to sort them. Chapter~1 will explain why I should be embarrassed.
+\end{multix}
+\clearpage
+
+% ------------------------------------------------------------------ contents and kit (page 3)
+\thispagestyle{plain}
+{\sans\bfseries\LARGE\color{ink} In this book}\par\vspace{0.2cm}
+{\sans\large
+\begin{tabular}{@{}p{0.9cm}p{7.6cm}r@{}}
+\textcolor{tangerine}{\bfseries 1} & Many Ways to Sort & \pageref{ch1}\\[3pt]
+\textcolor{tangerine}{\bfseries 2} & Features That Matter & \pageref{ch2}\\[3pt]
+\textcolor{tangerine}{\bfseries 3} & A Yes-or-No Key & \pageref{ch3}\\[3pt]
+\textcolor{tangerine}{\bfseries 4} & Trading Keys & \pageref{ch4}\\[3pt]
+\textcolor{tangerine}{\bfseries 5} & Groups Inside Groups & \pageref{ch5}\\[3pt]
+\textcolor{tangerine}{\bfseries 6} & When Something Does Not Fit & \pageref{ch6}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Slop check & \pageref{slop}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Answers & \pageref{answers}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Words, and notes for grown-ups & \pageref{notes}\\
+\end{tabular}}
+
+\begin{tryit}{Gather your kit}
+You will use these things across the six chapters. Everything is found at home or at school. Measuring comes from Book~1 and fair testing from Book~2, and both come back here.
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+\item a ruler marked in mm
+\item twelve buttons, alike or not
+\item some leaves or shells
+\item a pencil and notebook
+\item paper and scissors
+\item a friend to trade keys with
+\item a camera, or paper to draw on
+\item some small toys or coins
+\end{itemize}
+\end{multicols}
+\end{tryit}
+\adult{Never touch or pick a plant you cannot name, and wash your hands after handling leaves. Watch animals from a distance and never pick them up. Keep buttons and small things away from little children and pets. Nothing here needs a flame or mains electricity.}
+
+{\sans\bfseries\large\color{sky!70!black} Units in this book}\par
+We use the metric system: centimetres (cm), metres (m) and seconds (s). For sorting we mostly count things, and we measure lengths in centimetres when a feature needs it.
+There are 10~mm in 1~cm and 100~cm in 1~m. If you are used to inches, one inch is about 2.5~cm. We will use that only in side notes.
+\clearpage
+
+% ------------------------------------------------------------------ circle card (page 4)
+\thispagestyle{plain}\label{circlecard}
+{\sans\bfseries\LARGE\color{ink} Reading the circles}\par\vspace{0.1cm}
+A circle holds a group of things together. There are three things you can do with circles in this series.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  % POP
+  \node[font=\sffamily\bfseries,text=tomato] at (0,2.6) {1. POP};
+  \node[bigcir,minimum size=2.2cm] (p) at (0,0.8) {};
+  \foreach \x/\y/\t in {-0.35/1.15/2.1,0.4/1.2/1.9,-0.45/0.5/2.0,0.4/0.45/2.2}{\node[cir,inner sep=1pt,font=\sffamily\bfseries\scriptsize] at (\x,\y) {\t};}
+  \node[valcir] (pv) at (0,-1.5) {2.05};
+  \draw[popA] (p) -- node[right,note] {pop} (pv);
+  % MOVE
+  \node[font=\sffamily\bfseries,text=sky!70!black] at (4.0,2.6) {2. MOVE};
+  \node[cir] (m1) at (3.0,0.8) {12}; \node[cir] (m2) at (5.0,0.8) {7};
+  \draw[moveA] (m1) -- node[above,note] {5 beans} (m2);
+  \node[note,anchor=east] at (2.35,0.8) {before};
+  \node[cir] at (3.0,-1.5) {7}; \node[cir] at (5.0,-1.5) {12};
+  \node[note,anchor=east] at (2.35,-1.5) {after};
+  % WRAP
+  \node[font=\sffamily\bfseries,text=tangerine!80!black] at (8.0,2.6) {3. WRAP};
+  \node[wrapcir,minimum size=2.5cm] (w) at (8.0,0.5) {};
+  \node[valcir,font=\sffamily\bfseries\scriptsize] at (8.0,0.9) {14.5};
+  \node[note] at (8.0,0.05) {$-\,2.0$};
+  \node[valcir] at (8.0,-1.5) {12.5};
+\end{tikzpicture}
+\end{center}
+
+\begin{description}[leftmargin=0pt,itemsep=0.4em,style=unboxed]
+\item[\textcolor{tomato}{\sans\bfseries Pop}] Squash a group down to one value that sums it up, such as an average. A pop is a \emph{summary}, so it always loses something. Every time we pop, we say what the summary keeps and what it loses.
+\item[\textcolor{sky!70!black}{\sans\bfseries Move}] An arrow that carries something from one circle to another, such as beans or water. Nothing is summarized. You will see more of moves in later books.
+\item[\textcolor{tangerine!80!black}{\sans\bfseries Wrap}] When you correct something, draw a new dashed circle around the old one and show what changed. The old work stays visible, so anyone can check it.
+\end{description}
+
+\subhead{A group is a circle that splits in two}
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.2cm] (a) at (0,0) {8};
+  \node[cir] (b) at (4.6,0.9) {4}; \node[cir] (c) at (4.6,-0.9) {4};
+  \draw[popA] (a) -- node[above,note] {wings: yes} (b);
+  \draw[popA] (a) -- node[below,note] {wings: no} (c);
+  \node[note,anchor=west,text width=4.2cm,align=left] at (5.4,0) {One yes-or-no question splits one circle into two. A group inside a group is a smaller circle inside a bigger one.};
+\end{tikzpicture}
+\end{center}
+\begin{multix}[ok]\multixbot[ok]\tcblower
+A pop is not a lie, but it is a shortcut. Any time I tell you a pop, I will tell you what it threw away.
+\end{multix}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book7-source/science/book7/sections/01-ways.tex
+\chapterhead{1}{Many Ways to Sort}{Choosing the feature that makes the groups}\label{ch1}
+
+Dump a box of buttons on a table and you will want to sort them. But sort by what? You could sort by colour, by size, by how many holes they have, or by whether they are shiny. Each choice gives different groups from the very same buttons.
+
+A feature you choose to sort by is a simplification. It keeps one thing about each button and sets aside everything else.
+
+\begin{tryit}{Sort twelve buttons two ways}
+\textbf{You need:} twelve buttons or small things such as coins, shells or toy bricks, and a sheet of paper.
+\begin{enumerate}[leftmargin=1.6em]
+\item Sort the twelve things into groups using \textbf{one} feature, such as colour. Count each group.
+\item Mix them up and sort again using a \textbf{different} feature, such as number of holes. Count each group.
+\item Check that each sort adds up to twelve.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Feature} & \textbf{Group 1} & \textbf{Group 2} & \textbf{Group 3} & \textbf{Group 4} & \textbf{Total}\\ \hline
+First sort: & & & & & \\ \hline
+Second sort: & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Buttons and other small things can be swallowed by little children and pets. Work at a table and put them away afterwards.}
+
+\begin{worked}{Practice numbers, not from a real pile}
+By colour: red 3, blue 4, white 5. Total $3+4+5=12$.\\
+By holes: two holes 7, four holes 5. Total $7+5=12$.\\
+Both sorts used all twelve buttons exactly once. A button that is red \emph{and} has two holes sits in one group in each sort, but never in two groups of the same sort.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.3cm] (a) at (0,0) {12};
+  \node[cir] (b) at (4.8,1.3) {3}; \node[cir] (c) at (4.8,0) {4}; \node[cir] (d) at (4.8,-1.3) {5};
+  \draw[popA] (a) -- (b); \draw[popA] (a) -- (c); \draw[popA] (a) -- (d);
+  \node[note,anchor=west] at (5.5,1.3) {red}; \node[note,anchor=west] at (5.5,0) {blue}; \node[note,anchor=west] at (5.5,-1.3) {white};
+  \node[note,anchor=west,text width=3cm,align=left] at (7.6,0) {\textbf{kept:} the colour of each button\\\textbf{set aside:} size, shape, holes};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+There is one correct way to sort a pile of buttons, and I know it: by colour. Anything else is wrong. I sorted them first. Right?
+\end{multix}
+
+\trust{We counted each group and added the groups to be sure every button was used once.}
+{Each sort added to twelve, so no button was missed or counted twice.}
+{That one way of sorting is the right one. Which feature is best depends on what you want to find out.}
+
+\begin{keepbox}
+We turned a pile of buttons into groups. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Count check}
+Buttons sorted by colour: red 3, blue 4, white 5. Total \wline[1.6cm]. Does it match twelve? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{A missing button}
+A student sorted 12 buttons by holes into groups of 7 and 4. Total \wline[1.6cm]. What went wrong? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{How many groups?}
+By colour the buttons made 3 groups. By holes they made 2. Which sort made more groups? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Choose features}
+List three features you could use to sort a pile of shoes. \wline[7cm]
+\end{puzzle}
+
+\begin{puzzle}{One right way?}
+Multix says there is one correct way to sort buttons. Write why that is not true. \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Draw the circles}
+Twelve buttons are sorted by holes into 7 and 5. Fill in the empty circle for the total.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0.8) {7}; \node[cir] (b) at (0,-0.8) {5};
+  \node[valcir,dashed] (c) at (4,0) {}; \draw[popA] (0.7,0.8) -- node[above,note] {add} (c); \draw[popA] (0.7,-0.8) -- (c);
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{The bug tray}
+Here is a tray of eight made-up bugs. Sort them by wings. How many have wings? \wline[1.4cm] How many do not? \wline[1.4cm]
+\bugtray
+\end{puzzle}
+
+\begin{puzzle}{A group of one}
+Can a group have only one thing in it? \wline[2cm] Give an example. \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Both groups?}
+A red button has four holes. Can it be in both the ``red'' group and the ``four holes'' group? Explain. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Your sort}
+Sort ten things at home. Name the feature and the groups, with their counts.\\
+\wline[9cm]
+\end{puzzle}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Sort log}
+Record two different sorts of the same pile. Fill in what you used and what you found.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.4cm}|X|X|X|}
+\hline
+Sort & Feature & Groups and counts & Total \\ \hline
+First & & & \\ \hline
+Second & & & \\ \hline
+Third & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Which sort was easiest to do? \wline[7cm]\\[10pt]
+Which sort told you the most about the pile? \wline[6cm]\\[10pt]
+Draw the groups of your favourite sort as circles.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,5.2);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book7-source/science/book7/sections/02-features.tex
+\chapterhead{2}{Features That Matter}{Picking a feature that really separates things}\label{ch2}
+
+Some features split a pile in a useful way and some do not. Here is the tray of eight made-up bugs again.
+
+\bugtray
+
+Look at the bugs. A feature is a \textbf{good splitter} when some bugs have it and some do not, and when everyone can tell which is which.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.2cm}p{3.6cm}p{3.6cm}@{}}
+\toprule
+\textbf{Feature} & \textbf{How many bugs have it} & \textbf{Good splitter?}\\
+\midrule
+Has wings & 4 of 8 & yes, a clear 4 and 4\\
+Has spots & 4 of 8 & yes\\
+Has long antennae & 4 of 8 & yes\\
+Has six legs & 8 of 8 & no, it splits nothing\\
+Is ``nice looking'' & depends on who looks & no, people disagree\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Rate the features}
+For each feature, count how many of the eight bugs have it. Then say whether it is a good splitter.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Feature} & \textbf{Bugs that have it} & \textbf{Good splitter? (yes/no)}\\ \hline
+Wings & & \\ \hline
+Spots & & \\ \hline
+Long antennae & & \\ \hline
+Six legs & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Check with real counts}
+Wings: A, B, E, F have wings, so 4 of 8. Spots: A, C, E, G, so 4 of 8. Long antennae: A, B, G, H, so 4 of 8. Six legs: all 8.\\
+A feature that every bug has, or no bug has, cannot split the pile. It keeps nothing about the difference between bugs.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The best feature is the one most bugs have, because then I can sort most of them at once. Six legs has all eight bugs, so it is the best of all. Is it?
+\end{multix}
+
+\trust{We counted each feature on every bug and checked that people could tell who has it.}
+{Wings, spots and long antennae each gave a clear split of 4 and 4.}
+{That these are the \emph{best} features for every purpose. A feature matters only for a particular question.}
+
+\begin{keepbox}
+We chose wings to sort the bugs. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{A clear feature, or a fuzzy one}
+``Is it big?'' is fuzzy, because people will disagree about a middle-sized bug. ``Is it longer than 2~cm?'' is clear, because anyone with a ruler gets the same answer. Book~1 showed how a ruler and a rule turn a vague idea into a clear one.
+
+\begin{tryit}{Make a fuzzy question clear}
+Write each fuzzy question as a clear one you could check with a ruler or by counting.\par\medskip
+``Is it big?'' \quad $\to$ \wline[6cm]\\[10pt]
+``Is it long?'' \quad $\to$ \wline[6cm]\\[10pt]
+``Does it have lots of spots?'' \quad $\to$ \wline[5cm]
+\end{tryit}
+
+\begin{worked}{Sample rewrites}
+``Is it big?'' becomes ``Is it wider than 2~cm?''\\
+``Does it have lots of spots?'' becomes ``Does it have more than 3 spots?''
+\end{worked}
+
+\clearpage
+
+\begin{puzzle}{Wings}
+Which bugs have wings? Write their letters. \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Legs}
+Every bug has six legs. Will asking ``six legs?'' help sort the tray? \wline[2cm] Why? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Antennae}
+Which bugs have long antennae? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{A poor feature}
+Why is ``Is it pretty?'' a poor feature for sorting? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Clearer}
+Which question is clearer? Circle it.\\
+\textbf{Is it big?} \qquad \textbf{Is it longer than 2~cm?}
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Spots}
+How many bugs have spots? \wline[1.6cm] Which are they? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Two features}
+Which bugs have wings \emph{and} spots? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{A feature that does not matter}
+You want to sort the bugs by who can fly, assuming only winged bugs can. Why does spots not help? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Wings or not?}
+Is ``has wings'' a clear feature? Explain what would make it unclear. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Your features}
+List three features of a pile of leaves you could check with a ruler or by counting. \wline[7cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Feature tally}
+Choose ten leaves, shells or small things. Tally each feature and decide whether it is a good splitter.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{3.0cm}|X|X|X|}
+\hline
+Feature & Have it (of 10) & Do not have it (of 10) & Good splitter? \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Which feature split the ten most evenly? \wline[6cm]\\[10pt]
+Which feature was hardest to judge? \wline[6cm]\\[10pt]
+Draw two of your things and mark the feature that tells them apart.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,4.2);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book7-source/science/book7/sections/03-key.tex
+\chapterhead{3}{A Yes-or-No Key}{Splitting a group with one question at a time}\label{ch3}
+
+A \textbf{key} is a list of yes-or-no questions that sorts a thing into a group. You answer the first question. The answer tells you which question to ask next. When there are no more questions, you have an answer.
+
+Every yes-or-no question splits one group into two smaller groups. Here is a key that sorts all eight bugs, one question at a time.
+
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\scriptsize,yes/.style={font=\sffamily\tiny,text=leaf!70!black},no/.style={font=\sffamily\tiny,text=tomato}]
+  \node[draw=ink,rounded corners=3pt,fill=sun!25,inner sep=3pt] (q1) at (5.7,4.2) {wings?};
+  \node[draw=ink,rounded corners=3pt,fill=sun!25,inner sep=3pt] (q2a) at (2.85,2.8) {spots?};
+  \node[draw=ink,rounded corners=3pt,fill=sun!25,inner sep=3pt] (q2b) at (8.55,2.8) {spots?};
+  \foreach \i/\x in {a/1.4,b/4.3,c/7.1,d/10.0}{\node[draw=ink,rounded corners=3pt,fill=sky!20,inner sep=3pt] (q3\i) at (\x,1.4) {long antennae?};}
+  \foreach \i/\x/\l in {1/0.7/A,2/2.1/E,3/3.6/B,4/5.0/F,5/6.4/G,6/7.8/C,7/9.3/H,8/10.7/D}{\node[draw=ink,circle,fill=white,inner sep=2pt,font=\sffamily\bfseries\small] (l\i) at (\x,0) {\l};}
+  \draw (q1) -- node[yes,above left] {yes} (q2a); \draw (q1) -- node[no,above right] {no} (q2b);
+  \draw (q2a) -- node[yes,above left] {yes} (q3a); \draw (q2a) -- node[no,above right] {no} (q3b);
+  \draw (q2b) -- node[yes,above left] {yes} (q3c); \draw (q2b) -- node[no,above right] {no} (q3d);
+  \draw (q3a) -- node[yes,left] {y} (l1); \draw (q3a) -- node[no,right] {n} (l2);
+  \draw (q3b) -- node[yes,left] {y} (l3); \draw (q3b) -- node[no,right] {n} (l4);
+  \draw (q3c) -- node[yes,left] {y} (l5); \draw (q3c) -- node[no,right] {n} (l6);
+  \draw (q3d) -- node[yes,left] {y} (l7); \draw (q3d) -- node[no,right] {n} (l8);
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Follow the key}
+Pick a bug from the tray on page~\pageref{ch2} and follow the key from the top. Write the answers.\par\medskip
+Bug \wline[1cm] \quad Wings? \wline[1.4cm] \quad Spots? \wline[1.4cm] \quad Long antennae? \wline[1.4cm] \quad Ends at: \wline[1cm]\\[8pt]
+Bug \wline[1cm] \quad Wings? \wline[1.4cm] \quad Spots? \wline[1.4cm] \quad Long antennae? \wline[1.4cm] \quad Ends at: \wline[1cm]
+\end{tryit}
+
+\begin{worked}{An example}
+Bug G has no wings, has spots and has long antennae. Wings? no. Spots? yes. Long antennae? yes. It ends at G. Each bug follows its own path, and no two bugs share one.
+\end{worked}
+
+\subhead{How many questions?}
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}cc@{}}
+\toprule
+\textbf{Questions in a row} & \textbf{Most groups you can make}\\
+\midrule
+1 & 2\\
+2 & 4\\
+3 & 8\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each question doubles the number of groups, as long as each question really splits every group.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.0cm] (a) at (0,0) {8};
+  \node[cir] (b) at (3.4,1.2) {4}; \node[cir] (c) at (3.4,-1.2) {4};
+  \node[cir] (d) at (6.4,1.9) {2}; \node[cir] (e) at (6.4,0.5) {2};
+  \node[cir] (f) at (6.4,-0.5) {2}; \node[cir] (g) at (6.4,-1.9) {2};
+  \draw[popA] (a) -- (b); \draw[popA] (a) -- (c);
+  \draw[popA] (b) -- (d); \draw[popA] (b) -- (e); \draw[popA] (c) -- (f); \draw[popA] (c) -- (g);
+  \node[note] at (1.7,2.1) {wings?}; \node[note] at (4.9,2.9) {spots?};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My key has three questions, and every bug I tried landed in the right place. So every key with three questions must sort every pile correctly. I tried it on eight bugs. Is that enough?
+\end{multix}
+
+\trust{We tried the key on every bug and checked that each ended in a different place.}
+{Eight bugs ended in eight different groups.}
+{That the key works for bugs that are not in the tray. A new bug may have a feature the questions do not cover.}
+
+\begin{keepbox}
+We turned a pile of bugs into a tree of questions. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Follow the key}
+A bug has no wings, has spots and has short antennae. Where does the key end? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{How many groups?}
+Two questions in a row can make at most how many groups? \wline[1.6cm]\\
+Three questions? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Sixteen bugs}
+How many questions in a row do you need to sort 16 different bugs, one to a group? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Fill the gap}
+A key splits four things A, B, C and D. Question 1: has legs? yes (A, B), no (C, D). Question 2 for the \emph{yes} group must separate A from B. Write a question that would. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{A wasted question}
+A key has the question ``Does it have six legs?'' for the bug tray. Why is that a wasted question? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Order of the questions}
+If the key asks ``long antennae?'' first, then ``spots?'', then ``wings?'', does it still sort all eight bugs? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the circles}
+A group of 8 is split by spots into two groups. Fill in the empty circles.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0) {8}; \node[cir,dashed] (b) at (4,0.9) {}; \node[cir,dashed] (c) at (4,-0.9) {};
+  \draw[popA] (a) -- (b); \draw[popA] (a) -- (c);
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Four things}
+You have four toys. How many questions might you need in a row? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Make a key}
+Pick four small things from home. Write a two-question key that sorts them, one to a group. \wline[7cm]
+\end{puzzle}
+
+\begin{puzzle}{Checking the end}
+When your key ends, how many things should be in each last group if you want to tell every one apart? \wline[2cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{My own key}
+Draw a key for six or eight things of your own. Put the questions in boxes, the answers on the lines, and the things at the bottom.\par\medskip
+\begin{center}\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,9);\end{tikzpicture}\end{center}
+Number of questions in a row: \wline[1.6cm] \quad Number of groups at the bottom: \wline[1.6cm]\\[10pt]
+Does every group have one thing in it? \wline[2cm]
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book7-source/science/book7/sections/04-trade.tex
+\chapterhead{4}{Trading Keys}{Seeing whether someone else gets the same answer}\label{ch4}
+
+A key can seem perfect to the person who made it, because the maker knows what every question means. A test of a key is whether \emph{someone else} using it gets the same answer.
+
+\begin{tryit}{Trade keys with a friend}
+\textbf{You need:} ten buttons or small things, a key you wrote, and a friend.
+\begin{enumerate}[leftmargin=1.6em]
+\item Write a key with three yes-or-no questions for your ten things. Sort the ten things yourself and note where each ends.
+\item Give your friend the key and the ten things, without telling them where each goes.
+\item Ask your friend to sort them using only the key.
+\item Count how many things ended in the same place for both of you.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & \textbf{Things sorted} & \textbf{Same group both times} & \textbf{Different group}\\ \hline
+\textbf{Count} & 10 & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real test}
+Ten buttons. My friend agreed with me on 8 and disagreed on 2. Agreement: 8 of 10.\\
+The two disagreements were both on the question ``Is it big?'' My friend and I drew the line in different places.\\
+I rewrote the question as ``Is it wider than 2~cm?'' and tried again. This time my friend agreed on all 10.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.4cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {``Is it big?''\\8 of 10};
+  \node[wrapcir,minimum size=2.9cm] (w) at (5.2,0) {}; \node[font=\sffamily\scriptsize,align=center] at (5.2,0) {``Wider than\\2 cm?''\\10 of 10};
+  \draw[popA] (a) -- node[above,note] {rewrite} (w);
+  \node[note,anchor=west,text width=3.2cm,align=left] at (7.1,0) {\textbf{kept:} the idea of size\\\textbf{set aside:} the fuzzy line};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My key sorted my buttons perfectly. I tried it myself, so I know it works. There is no need to ask a friend. Do you agree?
+\end{multix}
+
+\trust{A different person used the key on the same things without being told the answers.}
+{Their groups matched mine on 8 of 10, and after the rewrite on 10 of 10.}
+{That the key works for things neither of us tried, or that two other people would also agree.}
+
+\begin{keepbox}
+We changed a fuzzy question to a clear one. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Which questions cause trouble?}
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.8cm}p{3.4cm}p{3.4cm}@{}}
+\toprule
+\textbf{Question} & \textbf{Clear or fuzzy?} & \textbf{Fix}\\
+\midrule
+Is it big? & fuzzy & Is it wider than 2~cm?\\
+Is it dark? & fuzzy & Is it darker than this card?\\
+Does it have holes? & clear & none needed\\
+Is it a nice colour? & fuzzy & drop it, or name colours\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\trust{We found the questions that made two people disagree and replaced each with one both could check.}
+{After the fix, the same two people got the same answers on all ten things.}
+{That the fix is perfect. A new thing might fall right on the 2~cm line.}
+
+\begin{tryit}{Find the fuzzy question}
+Look at your own key. Which question did your friend answer differently from you? \wline[6cm]\\[8pt]
+How could you change it so a ruler or a count would decide? \wline[6cm]
+\end{tryit}
+
+\clearpage
+
+\begin{puzzle}{Agreement}
+A friend agreed on 8 of 10 things. How many disagreements? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{After the fix}
+After the rewrite the friend agreed on 10 of 10. By how many did the agreement improve? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{The unclear question}
+Which question probably caused the disagreement? Circle it.\\
+\textbf{Does it have holes?} \qquad \textbf{Is it big?} \qquad \textbf{Is it round?}
+\end{puzzle}
+
+\begin{puzzle}{Spot the unfair test}
+Ana told her friend which group each button belonged in and then asked her to use the key. They agreed on every button. Why does this not show the key is good? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Three friends}
+Three friends agreed with the maker on 7, 9 and 8 of ten things. Total \wline[1.6cm] Average \wline[1.6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Wrap the question}
+Draw a circle around ``Is it big?'' and write the better question outside.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Two keys}
+Key X and Key Y both sort the eight bugs into eight groups. Is one of them wrong? \wline[2cm] How would you decide which is better? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Clear or fuzzy?}
+Write C for clear or F for fuzzy.\\
+(a) Has four legs \wline[1cm] \quad (b) Is bright \wline[1cm] \quad (c) Longer than 5~cm \wline[1cm] \quad (d) Looks happy \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Not told}
+Why must your friend not be told the answers before using the key? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Your trade}
+Trade keys with a friend. How many of ten matched? \wline[1.6cm] Which question was the problem? \wline[4cm]
+\end{puzzle}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Trade record}
+Record each trade. Write the question that caused disagreement and the change you made.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{1.8cm}|X|X|X|}
+\hline
+Trade & Agreed (of 10) & Question that caused trouble & My fix \\ \hline
+1 & & & \\ \hline
+2 & & & \\ \hline
+3 & & & \\ \hline
+4 & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+After the last fix, did a new friend agree on all ten? \wline[3cm]\\[10pt]
+What is one thing you learned about writing questions? \wline[6cm]
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book7-source/science/book7/sections/05-groups.tex
+\chapterhead{5}{Groups Inside Groups}{Sorting real animals into smaller and smaller circles}\label{ch5}
+
+Real animals are sorted the same way as bugs, with groups inside groups. All the animals with six legs form a group. Inside that group are smaller groups, such as ones with big colourful wings. Here is a key for eight animals.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{0.6cm}p{6.6cm}p{2.9cm}@{}}
+\toprule
+\textbf{No.} & \textbf{Question} & \textbf{Yes, then / No, then}\\
+\midrule
+1 & Does it have six legs? & go to 2 / go to 3\\
+2 & Does it have large, colourful wings? & butterfly / ant\\
+3 & Does it have eight legs? & spider / go to 4\\
+4 & Does it have feathers or fur? & go to 5 / go to 6\\
+5 & Does it have feathers? & sparrow / cat\\
+6 & Does it have a hard shell on its back? & snail / go to 7\\
+7 & Does it have fins? & goldfish / frog\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=4.2cm] (a) at (0,0) {};
+  \node[font=\sffamily\scriptsize] at (0,1.7) {8 animals};
+  \node[cir,minimum size=1.6cm,font=\sffamily\tiny,align=center] at (-1.0,0.3) {six legs\\butterfly, ant};
+  \node[cir,minimum size=1.5cm,font=\sffamily\tiny,align=center] at (1.0,0.7) {eight legs\\spider};
+  \node[cir,minimum size=1.7cm,font=\sffamily\tiny,align=center] at (1.0,-0.8) {fur or feathers\\sparrow, cat};
+  \node[cir,minimum size=1.5cm,font=\sffamily\tiny,align=center] at (-1.0,-1.1) {shell, fins\\snail, fish, frog};
+  \node[note,anchor=west,text width=4.6cm,align=left] at (3.0,0) {Each smaller circle sits inside the big one. A good key makes circles that do not overlap.};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Try the key on a walk}
+\textbf{You need:} paper and a pencil, or a camera, and a safe place to look.
+\begin{enumerate}[leftmargin=1.6em]
+\item Look for three or more animals outside, from a safe distance. Draw or photograph each. Do not touch or pick up any animal.
+\item For each, follow the key from question 1. Write where it ends.
+\item If an animal does not fit, write down what question it broke.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.8}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Animal I saw} & \textbf{Where the key ended} & \textbf{Did it fit?}\\ \hline
+ & & \\ \hline
+ & & \\ \hline
+ & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Look from a safe distance. Do not touch plants or animals you cannot name, and wash hands afterwards.}
+
+\begin{worked}{Practice example}
+A sparrow: Q1 six legs? no. Q3 eight legs? no. Q4 feathers or fur? yes. Q5 feathers? yes. It ends at sparrow, after 4 questions.\\
+A frog: Q1 no, Q3 no, Q4 no, Q6 no, Q7 no. It ends at frog, after 5 questions.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+A dog has fur and no feathers, so the key puts it in the cat group. That means the key calls a dog a cat. I think the key is broken. Is it?
+\end{multix}
+
+\trust{We followed the key for two animals, counted the questions and checked each ended in a group of its own.}
+{The sparrow ended in 4 questions and the frog in 5, and each ended in a different place.}
+{That a dog or a worm would end somewhere sensible. The key only knows the eight animals it was built for.}
+
+\begin{keepbox}
+We used a key for eight animals. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{An ant}
+Follow the key for an ant. Write the question numbers you visit. \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{A frog}
+How many questions does the frog need? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{A goldfish}
+Write the question numbers for a goldfish. \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{The fewest}
+Which animal needs the fewest questions? \wline[3cm] How many? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Counting a group}
+How many of the eight animals have six legs? \wline[1.6cm] How many do not? \wline[1.6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{A dog}
+Where does the key end for a dog? \wline[3cm] What does that tell you about the ``cat'' group? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Spiders and insects}
+Insects have six legs. Use the key to say whether a spider is an insect. \wline[3cm] Why? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Another way to sort}
+Sort the eight animals by where they live instead: water, land or air. Which feature did you use? \wline[3cm] Is it the same as the key's groups? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Your walk}
+List three animals from your walk and where the key put each. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the circles}
+Eight animals are split by six legs into 2 and 6. Fill in the circles.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0) {8}; \node[cir,dashed] (b) at (4,0.9) {}; \node[cir,dashed] (c) at (4,-0.9) {};
+  \draw[popA] (a) -- (b); \draw[popA] (a) -- (c);
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Animal log}
+Record the animals you see, and follow the key for each.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.4cm}|X|X|X|}
+\hline
+Animal & Where I saw it & Where the key ended & Did it fit? \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Which animal broke the key, if any? \wline[6cm]\\[10pt]
+Draw one animal you saw.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,4.2);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book7-source/science/book7/sections/06-fit.tex
+\chapterhead{6}{When Something Does Not Fit}{Changing the key, not forcing the fit}\label{ch6}
+
+Every key is built from the things its maker had in front of them. Sooner or later a thing turns up that does not fit. There are two things you can do. You can force it into the nearest group. Or you can change the key.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+A feature & one thing about each item & every other thing\\
+A yes-or-no key & a path of answers & how items differ in other ways\\
+A group & what the members share & how they differ\\
+A nested circle & groups inside groups & the details of each item\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subhead{The bat that broke a key}
+Suppose a key says: ``Does it have wings? Yes, it is a bird. No, it is a mammal.'' A bat has wings, so the key calls it a bird. But a bat has fur and feeds its young milk. The key was built for the birds and the cats it knew.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.3cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {old key:\\``wings?''};
+  \node[wrapcir,minimum size=2.9cm] (w) at (5.4,0) {}; \node[font=\sffamily\scriptsize,align=center] at (5.4,0) {new key:\\``feathers?''};
+  \draw[popA] (a) -- node[above,note] {bat breaks it} (w);
+  \node[note,anchor=west,text width=3cm,align=left] at (7.2,0) {\textbf{kept:} the old key, wrapped\\\textbf{set aside:} the wrong question};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Break your own key}
+Take the key you wrote in Chapter~4 or~5. Find or imagine one thing that does not fit it. What happens? Write the new question that fixes it.\par\medskip
+The thing that broke it: \wline[6cm]\\[8pt]
+Which question failed? \wline[6cm]\\[8pt]
+The new question: \wline[6cm]
+\end{tryit}
+
+\begin{worked}{The worm in the animal key}
+In Chapter~5, a worm has no legs, no feathers or fur, no shell and no fins. Q1 no, Q3 no, Q4 no, Q6 no, Q7 no. It ends at frog. But a worm is not a frog.\\
+The fix: add a new question before Q7, ``Does it have legs?'' A worm answers no and goes to a new group. The old key is wrapped by the new one.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The worm ended in the frog group. The key must be right, so the worm must be a frog. I trust the key. Do you?
+\end{multix}
+
+\trust{We tried a new specimen on the old key, saw where it ended and fixed the key when the result looked wrong.}
+{The worm and the bat each exposed a missing question, and the fixes kept every earlier animal where it was.}
+{That the new key is finished. Some other animal will break it too. A key is always a model for the things it has met.}
+
+\begin{keepbox}
+We changed a key when something did not fit. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{The bat}
+A key says ``wings? yes: bird, no: mammal''. Where does it put a bat? \wline[3cm] Why is that wrong? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{The worm}
+Which new question separates the worm from the frog? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Change or force?}
+Is it better to force a surprise thing into the nearest group or to change the key? \wline[3cm] Why? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{A new bug}
+A new bug has wings, spots and antennae that are neither long nor short. Does the bug key sort it? \wline[2cm] What would you change? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Wrap the key}
+Draw the new question wrapped around the old key.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Eight groups}
+A key uses wings, spots and antennae. How many different groups can it make? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Already there}
+A new bug J has no wings, no spots and long antennae. Which bug in the tray matches J exactly? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Sentence check}
+Mark S if the evidence supports it, G if it is a guess, and B if it is too big.\\
+(a) ``The key put the bat with the birds.'' \wline[1cm]\\
+(b) ``Wings are a poor feature for sorting animals.'' \wline[1cm]\\
+(c) ``No key works for every animal ever.'' \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Flying}
+Birds and bats both fly. What feature would separate them? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Thirty-two things}
+You need to separate 32 things, one to a group. How many questions in a row? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Model or real?}
+Write M for model and R for real thing.\\
+(a) the key \wline[1cm] \quad (b) the bat \wline[1cm] \quad (c) the tray picture \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Agreement}
+Two people used a key on ten things and landed in the same group on all ten. Does that prove the key is perfect? \wline[2cm] Why not? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Trust}
+A student says her key is perfect because she used it herself. What would you ask her to do? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Draw a key for four}
+Draw a two-question key for four things you choose. Label the questions.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the split}
+Draw a circle of 16 splitting into two of 8, and one of the 8s splitting again.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the wrap}
+Draw a circle around ``wings? bird'' and write the fixed question outside.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\clearpage
+\thispagestyle{fancy}\label{slop}
+\subhead{Slop check}
+Slop is hasty, gaudy work that forgot to take care. It can be made by a person or a machine, quickly or slowly. What matters is whether the work shows care for three things:
+\begin{itemize}[leftmargin=1.6em]
+\item \textbf{Salient:} Is the main point easy to see?
+\item \textbf{Simple:} Is there anything that does nothing but get in the way?
+\item \textbf{Relevant:} Does everything on the page help answer the question?
+\end{itemize}
+
+Here is a hasty poster about sorting. Study it, then decide what is wrong.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.97]
+  \fill[yellow!40,draw=purple!80!black,line width=3pt] (0,0) rectangle (11.4,7.6);
+  \node[star,star points=12,fill=red!60,draw=blue,line width=2pt,minimum size=2.2cm,font=\bfseries\scriptsize,rotate=10,text=yellow] at (1.4,6.2) {WOW!!!};
+  \node[font=\itshape\bfseries\Large,text=teal,rotate=-4] at (6.4,6.8) {SoRtInG Is MaGiC};
+  \node[font=\ttfamily\tiny,text=orange] at (6.4,6.15) {(things maybe? who knows)};
+  \foreach \x/\h/\c in {3/1.2/red,5.3/3.2/blue,7.6/5.0/green}{
+    \fill[\c,draw=black] (\x,0.9) rectangle (\x+1.3,0.9+\h);
+  }
+  \node[font=\tiny,text=black,rotate=60] at (9.8,3) {number number number};
+  \foreach \x/\y in {1.2/1.5,1.6/4.2,10.2/5.6,0.8/3}{\node[star,star points=5,fill=yellow,draw=red,minimum size=0.6cm] at (\x,\y) {};}
+  \node[font=\tiny,text=lime!50!black] at (5.4,0.45) {sort it!!!  best sorting ever!!!  wow  wow};
+\end{tikzpicture}
+\end{center}
+
+\begin{slopbox}
+\textbf{(a)} What is the poster's main point? Can you tell?\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(b)} Name two things that are not simple, because they only distract.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(c)} Name two things that are missing, so the bars cannot be read.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(d)} Which part is not relevant to sorting at all?\\[3pt]\rule{\linewidth}{0.5pt}
+\end{slopbox}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Now you try}
+On a separate sheet, redraw a clear bar chart of how the twelve buttons were sorted by colour: red 3, blue 4 and white 5. Give it a title, label the axes with units, use one or two calm colours, and delete everything that does not help. Check it against the three words: salient, simple, relevant.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,1.0);
+  \node[font=\sffamily\small,anchor=west] at (0.2,0.5) {Title:};
+  \draw[line width=1.3pt] (1,1.6) -- (1,9.6);\draw[line width=1.3pt] (1,1.6) -- (11,1.6);
+  \foreach \y in {2.6,3.6,...,8.6}{\draw[gray!40] (1,\y) -- (11,\y);}
+  \node[font=\sffamily\scriptsize,rotate=90] at (0.3,5.6) {label and unit here};
+  \node[font=\sffamily\scriptsize] at (6,1.3) {label what the axis stands for};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{What did we keep, across the whole book?}
+For each chapter, say one thing that was simplified, what was kept, and what was set aside. A sample is done for you.
+
+\renewcommand{\arraystretch}{2.3}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|>{\bfseries}p{2.1cm}|X|X|X|}
+\hline
+\textbf{Chapter} & \textbf{What we simplified} & \textbf{What we kept} & \textbf{What we set aside} \\ \hline
+1 Many ways to sort & a pile as groups & the feature we chose & every other feature \\ \hline
+2 Features that matter & a bug as a few features & clear splitters & fuzzy features \\ \hline
+3 A yes-or-no key & a sort as questions & the path of answers & other differences \\ \hline
+4 Trading keys & a key as shared rules & agreement between people & fuzzy lines \\ \hline
+5 Groups inside groups & animals as nested circles & the groups that nest & details of each animal \\ \hline
+6 When something does not fit & & & \\ \hline
+\end{tabularx}
+\end{center}
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Everything you sorted in this book was a simplification of something. A key is allowed to drop things, as long as you say which. Next time something does not fit, you will change the key.
+\end{multix}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Write a sorting report}
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!60,boxrule=1pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt]
+\sffamily\small
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item \textbf{What I looked at.}
+\item \textbf{What I changed, measured and kept the same.}
+\item \textbf{My readings.} All of them.
+\item \textbf{My answer.} With how many agreed.
+\item \textbf{What I kept and what it hides.}
+\end{enumerate}
+\end{tcolorbox}
+\vspace{4pt}
+Pick one key from this book and write a report on it. Use the lines below.\par\medskip
+\foreach \i in {1,...,12}{\rule{\linewidth}{0.4pt}\\[18pt]}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Tests to try}
+Pick one and design it with the habits from this book: change one thing, keep the rest the same, repeat, and check with a friend.
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.5em]
+\item Does a key with fewer questions agree as often as one with more?
+\item Do two friends sort the same ten leaves the same way?
+\item Which feature best splits a pile of shells: colour, shape or size?
+\item Can a younger child use your key and agree with you?
+\item How many questions does a key need for 20 things?
+\item Does the order of the questions change how many things end up in each group?
+\end{enumerate}
+\medskip
+Write the test you pick:\par\medskip
+\foreach \i in {1,...,6}{\rule{\linewidth}{0.4pt}\\[16pt]}
+Change: \wline[3cm] Measure: \wline[3cm] Keep the same: \wline[3cm]
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{A week of sorting}
+Each day, notice one group of things and the feature that makes it a group.\par\medskip
+\renewcommand{\arraystretch}{3.2}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{1.8cm}|X|X|}
+\hline
+Day & The group & The feature \\ \hline
+Mon & & \\ \hline
+Tue & & \\ \hline
+Wed & & \\ \hline
+Thu & & \\ \hline
+Fri & & \\ \hline
+Sat & & \\ \hline
+Sun & & \\ \hline
+\end{tabularx}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Questions I still have}
+Write what you still wonder about sorting. Then pick one and think how to test it.\par\medskip
+\foreach \i in {1,...,16}{\rule{\linewidth}{0.4pt}\\[16pt]}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book7-source/science/book7/sections/07-back.tex
+\clearpage\label{answers}
+{\sans\bfseries\LARGE\color{ink} Answers}\par
+\footnotesize\linespread{0.94}\selectfont
+Try every puzzle first. Where an answer shows a calculation, check the steps, not just the result.
+
+\subhead{Chapter 1}
+\textbf{Multix on the one way.} No. Each feature gives different groups and none is the right one. Which is best depends on what you want to find out. \textbf{Keep box.} Kept: the colour of each button. Set aside: size, shape and holes.
+
+\textbf{1.1} $3+4+5=12$. Yes.\\
+\textbf{1.2} $7+4=11$. One button was left out or not counted.\\
+\textbf{1.3} The sort by colour made more groups, 3 against 2.\\
+\textbf{1.4} Examples: size, colour, laces, material.\\
+\textbf{1.5} Different features make different groups, and which sort is best depends on the question.\\
+\textbf{1.6} The empty circle is 12.\\
+\textbf{1.7} 4 have wings (A, B, E, F) and 4 do not.\\
+\textbf{1.8} Yes. For example, the only gold button in the pile.\\
+\textbf{1.9} In one sort a button is in one group only. It can be in ``red'' in a colour sort and ``four holes'' in a holes sort.\\
+\textbf{1.10} Answers vary. Check the counts add up.
+
+\subhead{Chapter 2}
+\textbf{Multix on six legs.} No. A feature every bug has splits nothing. \textbf{Keep box.} Kept: whether a bug has wings. Set aside: spots and antennae.
+
+\textbf{2.1} A, B, E, F.\\
+\textbf{2.2} No. All eight bugs answer yes, so they stay in one group.\\
+\textbf{2.3} A, B, G, H.\\
+\textbf{2.4} It is an opinion, and people disagree.\\
+\textbf{2.5} ``Is it longer than 2~cm?''\\
+\textbf{2.6} 4: A, C, E, G.\\
+\textbf{2.7} A and E.\\
+\textbf{2.8} Spots do not change whether a bug has wings.\\
+\textbf{2.9} Not always. A tiny or folded wing may be unclear, so say what counts as a wing.\\
+\textbf{2.10} Answers vary.
+
+\subhead{Chapter 3}
+\textbf{Multix on three questions.} No. Eight bugs may not include one with an unexpected feature. \textbf{Keep box.} Kept: the path of answers. Set aside: other differences.
+
+\textbf{3.1} C.\\
+\textbf{3.2} 4. 8.\\
+\textbf{3.3} 4.\\
+\textbf{3.4} Example: ``Does it have a tail?''\\
+\textbf{3.5} Every bug answers yes, so it does not split the group.\\
+\textbf{3.6} Yes. Every combination is still covered.\\
+\textbf{3.7} 4 and 4.\\
+\textbf{3.8} 2.\\
+\textbf{3.9} Answers vary.\\
+\textbf{3.10} One.
+
+\subhead{Chapter 4}
+\textbf{Multix on trading.} No. The maker knows what each question means. Someone else must try it. \textbf{Keep box.} Kept: the idea of size. Set aside: the fuzzy line.
+
+\textbf{4.1} 2.\\
+\textbf{4.2} 2 more.\\
+\textbf{4.3} ``Is it big?''\\
+\textbf{4.4} She told her friend the answers, so the friend was not using the key on her own.\\
+\textbf{4.5} $7+9+8=24$ and $24\div3=8$.\\
+\textbf{4.6} Answers vary. Check the old question is circled and a clear one is outside.\\
+\textbf{4.7} Neither is necessarily wrong. Compare how clear the questions are and how many people agree.\\
+\textbf{4.8} (a) C (b) F (c) C (d) F.\\
+\textbf{4.9} If they know the answers, their sorting may only copy them, which does not test the key.\\
+\textbf{4.10} Answers vary.
+
+\subhead{Chapter 5}
+\textbf{Multix on the dog.} The key is not broken. The ``cat'' end really means fur without feathers, and the key only knew a cat. \textbf{Keep box.} Kept: groups that nest. Set aside: details of each animal.
+
+\textbf{5.1} 1 and 2.\\
+\textbf{5.2} 5.\\
+\textbf{5.3} 1, 3, 4, 6 and 7.\\
+\textbf{5.4} Butterfly and ant, 2 questions each.\\
+\textbf{5.5} 2 have six legs and 6 do not.\\
+\textbf{5.6} It ends at cat. The ``cat'' group is really fur without feathers.\\
+\textbf{5.7} No. A spider has eight legs and the key puts it in the eight-legs group.\\
+\textbf{5.8} Answers vary, for example goldfish in water, sparrow in air, snail on land. These groups do not match the key's.\\
+\textbf{5.9} Answers vary.\\
+\textbf{5.10} 2 and 6.
+
+\subhead{Chapter 6}
+\textbf{Multix on the worm.} No. The key had no question for a worm, so it was forced into the frog group. Change the key. \textbf{Keep box.} Kept: the old key, wrapped. Set aside: the wrong question.
+
+\textbf{6.1} Bird. A bat has fur and feeds its young milk.\\
+\textbf{6.2} ``Does it have legs?''\\
+\textbf{6.3} Change the key. Forcing the fit hides the problem.\\
+\textbf{6.4} No. ``Neither long nor short'' is unclear. Add a rule such as ``longer than 1~cm''.\\
+\textbf{6.5} Answers vary. Check the old key is wrapped by the new question.\\
+\textbf{6.6} 8.\\
+\textbf{6.7} H.\\
+\textbf{6.8} (a) S (b) G (c) B.\\
+\textbf{6.9} Feathers.\\
+\textbf{6.10} 5, since $2^5=32$.\\
+\textbf{6.11} (a) M (b) R (c) M.\\
+\textbf{6.12} No. Only ten things were tried, and new things may break it.\\
+\textbf{6.13} Ask her to trade keys with a friend and compare.\\
+\textbf{6.14 to 6.16} Answers vary. Check each split matches its labels.\\
+\textbf{Slop check.} (a) You cannot tell: no title, no labels. (b) Many colours, stars, joke text. (c) A title, the colours and the counts with units. (d) The stars and jokes.
+
+\clearpage\label{notes}
+{\sans\bfseries\LARGE\color{ink} Words}\par
+\small
+\begin{multicols}{2}
+\word{feature}{one thing you can check about an item, such as wings or colour.}
+\word{group}{things that share a feature.}
+\word{key}{a list of yes-or-no questions that sorts something into a group.}
+\word{model}{a simple stand-in that keeps some things and drops others.}
+\word{nested}{one group inside another.}
+\word{specimen}{one example of a thing you are sorting.}
+\end{multicols}
+
+\vspace{0.4em}
+{\sans\bfseries\large\color{sky!70!black} Notes for grown-ups}\par
+This book teaches that a classification is a model: it keeps the features chosen for sorting and drops the rest. A key is tested by whether a second person gets the same answers, and a key is changed, not forced, when a surprise specimen does not fit. Each chapter has one activity, one worked example with made-up practice numbers, one trust box, one ``what did we keep?'' prompt and a page of puzzles.
+
+\textbf{Materials and safety.} Buttons or small objects, leaves or shells, paper, a ruler, a friend and a safe place to look at animals. Do not touch or pick up animals, and do not touch plants you cannot name. Keep small objects away from young children and pets.
+
+\textbf{The eight bugs} are made up so that every combination of three features appears once. They are not real insects. The animal key in Chapter~5 is a teaching key, and real classification uses many more features.
+
+\textbf{The practice numbers} were made up so the arithmetic is easy to check.
+
+\subhead{Sources}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.2em]
+\item N. A. Campbell, J. B. Reece and others. \emph{Campbell Biology}. Pearson. For classification and the grouping of living things.
+\item J. R. Taylor. \emph{An Introduction to Error Analysis}, 2nd edition. University Science Books, 1997. For agreement between independent readings.
+\end{itemize}
+
+\clearpage
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.4in] at ($(current page.north)+(0,-1.4in)$) {\Large Next in Science\\[6pt]\fontsize{28}{30}\selectfont Where the Energy Goes};
+  \node[align=center,font=\sffamily,text width=4.6in,text=ink] at (current page.center) {A ball rolls down a ramp, across the floor, and stops. Book 8 follows the ball's energy from start to finish and keeps a running total of where it went.};
+  \node at ($(current page.south)+(0,2.6in)$) {\scalebox{3}{\multixbot[ok]}};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.south)+(0,0.9in)$) {Ages 9 to 11 \quad$\star$\quad Science Book 7};
+\end{tikzpicture}
+
+% END RECOVERED SOURCE
+
+\end{document}

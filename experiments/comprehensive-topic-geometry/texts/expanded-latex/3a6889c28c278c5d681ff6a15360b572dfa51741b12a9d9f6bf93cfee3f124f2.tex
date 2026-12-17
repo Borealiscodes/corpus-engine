@@ -1,0 +1,1357 @@
+\documentclass[11pt]{book}
+\usepackage{../../shared/junior-template}
+\renewcommand{\booktitlehead}{Where the Energy Goes}
+\title{Where the Energy Goes}
+\begin{document}
+\pagestyle{fancy}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book8-source/science/book8/sections/00-front.tex
+% ------------------------------------------------------------------ cover (page 1)
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  % rays
+  \begin{scope}
+  \clip ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \foreach \a in {0,15,...,345}{
+    \fill[sun!70,opacity=0.5] ($(current page.center)+(0,0.8in)$) -- ++(\a:9in) -- ++(\a+7.5:9in) -- cycle;
+  }
+  \end{scope}
+  \fill[sun!35,opacity=0.9] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.south east)+(-0.4in,2.4in)$);
+  \node[star,star points=18,star point ratio=0.88,fill=tangerine,draw=ink,line width=1.6pt,minimum size=2.7cm,
+        font=\sffamily\bfseries,text=white,align=center,inner sep=0]
+     at ($(current page.north west)+(1.55in,-1.7in)$) {\Large SCIENCE\\[-1pt]\large Book 8};
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.7in]
+     at ($(current page.north)+(0.4in,-1.45in)$) {\fontsize{32}{42}\selectfont Where\\[8pt] the Energy\\[8pt] Goes};
+  % ramp, ball, bounce and warmth
+  \draw[line width=2pt,color=ink] ($(current page.center)+(-2.4in,0.1in)$) -- ($(current page.center)+(-0.3in,-1.2in)$) -- ($(current page.center)+(2.4in,-1.2in)$);
+  \fill[tangerine,draw=ink,line width=1.2pt] ($(current page.center)+(-2.1in,0.33in)$) circle (0.16in);
+  \draw[-{Stealth},line width=2.4pt,color=sky!80!black] ($(current page.center)+(-1.7in,0.05in)$) -- ($(current page.center)+(-1.0in,-0.35in)$);
+  \draw[-{Stealth},line width=2.4pt,color=leaf!70!black] ($(current page.center)+(0.0in,-1.1in)$) -- ($(current page.center)+(1.2in,-1.1in)$);
+  \foreach \x in {1.5,1.8,2.1}{
+    \draw[-{Stealth},line width=2.2pt,color=tomato,decorate,decoration={snake,amplitude=1.5pt,segment length=7pt}] ($(current page.center)+(\x in,-1.1in)$) -- ($(current page.center)+(\x in,-0.4in)$);
+  }
+  \node at ($(current page.center)+(1.6in,-2.35in)$) {\scalebox{3.1}{\multixbot[wow]}};
+  \node[anchor=center,fill=white,draw=ink,line width=1.2pt,rounded corners=6pt,font=\sffamily\bfseries\small,
+        text width=2.2in,align=center,inner sep=6pt]
+    at ($(current page.center)+(-1.15in,-2.55in)$) {Lift it. Roll it. Warm it. Keep the total.\\[2pt]
+    \footnotesize Puzzles, projects and Multix the guide robot};
+  \node[font=\sffamily\bfseries\large,text=ink] at ($(current page.south)+(0,0.8in)$) {Ages 9 to 11};
+\end{tikzpicture}
+\clearpage
+
+% ------------------------------------------------------------------ inside front (page 2)
+\thispagestyle{plain}
+\begin{center}
+{\sans\bfseries\large This book belongs to}\quad\wline[6cm]
+\end{center}
+\vspace{0.1cm}
+
+{\sans\bfseries\LARGE\color{ink} Hello. I am Multix.}\par
+\begin{multix}[wow]\multixbot[wow]\tcblower
+I am a guide robot. I read every instruction very carefully, which is why I sometimes get things wrong.
+When I make a mistake, see whether you can catch it. I never give away a puzzle answer.
+\end{multix}
+
+\subhead{How this book works}
+Every book in this series asks the same few questions, so once you have read this page you will know your way around.
+
+\begin{itemize}[leftmargin=1.6em,itemsep=0.45em]
+\item[\textcolor{leaf}{\ding{108}}] \textbf{Try it} boxes tell you what to do with a ruler, a cup, some string or a clock. You need nothing from a shop. Everything is at home or at school.
+\item[\textcolor{sun!80!black}{\ding{108}}] \textbf{What did we keep?} After you simplify something, such as keeping the same conditions in a test or averaging several throws, you say what stayed and what was set aside. Simplifying is fine. Forgetting what you set aside is not.
+\item[\textcolor{tangerine}{\ding{108}}] \textbf{What makes this correction trustworthy?} When you fix or improve an answer, a box says what you checked, what the check gives you reason to trust, and what it does \emph{not} show.
+\item[\textcolor{sky}{\ding{108}}] \textbf{Circles} show how a number was made. Page~\pageref{circlecard} explains how to read them, and Book~1 introduced them.
+\item[\textcolor{grape}{\ding{108}}] \textbf{Puzzles} come at the end of each chapter. Try them before you look at the answers on page~\pageref{answers}.
+\item[\textcolor{tomato}{\ding{108}}] \textbf{Slop check} is a page near the end. Slop is hasty, gaudy work that forgot to take care. You will learn to spot it and to fix it.
+\end{itemize}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Here is a fact about me. I watched a ball bounce lower and lower until it stopped. I announced that its energy had been destroyed. Chapter~1 will explain why I should be embarrassed.
+\end{multix}
+\clearpage
+
+% ------------------------------------------------------------------ contents and kit (page 3)
+\thispagestyle{plain}
+{\sans\bfseries\LARGE\color{ink} In this book}\par\vspace{0.2cm}
+{\sans\large
+\begin{tabular}{@{}p{0.9cm}p{7.6cm}r@{}}
+\textcolor{tangerine}{\bfseries 1} & Energy You Can Lift & \pageref{ch1}\\[3pt]
+\textcolor{tangerine}{\bfseries 2} & Where a Rolling Ball Goes & \pageref{ch2}\\[3pt]
+\textcolor{tangerine}{\bfseries 3} & Warm Things Cool Down & \pageref{ch3}\\[3pt]
+\textcolor{tangerine}{\bfseries 4} & Machines Trade Distance & \pageref{ch4}\\[3pt]
+\textcolor{tangerine}{\bfseries 5} & Keeping a Running Total & \pageref{ch5}\\[3pt]
+\textcolor{tangerine}{\bfseries 6} & Finding Missing Energy & \pageref{ch6}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Slop check & \pageref{slop}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Answers & \pageref{answers}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Words, and notes for grown-ups & \pageref{notes}\\
+\end{tabular}}
+
+\begin{tryit}{Gather your kit}
+You will use these things across the six chapters. Everything is found at home or at school. Measuring comes from Book~1, fair testing from Book~2, forces from Book~4 and the ledger from Books~5 and~6, and all of them come back here.
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+\item a bouncy ball
+\item a board and some books
+\item a ruler and a tape measure
+\item two cups, one with a lid
+\item a kitchen thermometer in \textdegree C
+\item a clock or timer
+\item a rubber band and a bag of coins
+\item dominoes or small blocks
+\item a pencil and notebook
+\item a hard floor and a rug
+\end{itemize}
+\end{multicols}
+\end{tryit}
+\adult{Use warm tap water only, never boiling water from a kettle or stove. Drop things only from low heights and keep ramps low and away from stairs. Keep small balls and coins away from little children and pets. Nothing here needs a flame or mains electricity.}
+
+{\sans\bfseries\large\color{sky!70!black} Units in this book}\par
+We use the metric system: centimetres (cm), metres (m), seconds (s) and degrees Celsius (\textdegree C). Energy is hard to measure at home, so we keep a ledger in made-up \textbf{units}: for the same ball, 1~unit is 1~cm of lift.
+There are 10~mm in 1~cm and 100~cm in 1~m. If you are used to inches, one inch is about 2.5~cm. We will use that only in side notes.
+\clearpage
+
+% ------------------------------------------------------------------ circle card (page 4)
+\thispagestyle{plain}\label{circlecard}
+{\sans\bfseries\LARGE\color{ink} Reading the circles}\par\vspace{0.1cm}
+A circle holds a group of things together. There are three things you can do with circles in this series.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  % POP
+  \node[font=\sffamily\bfseries,text=tomato] at (0,2.6) {1. POP};
+  \node[bigcir,minimum size=2.2cm] (p) at (0,0.8) {};
+  \foreach \x/\y/\t in {-0.35/1.15/2.1,0.4/1.2/1.9,-0.45/0.5/2.0,0.4/0.45/2.2}{\node[cir,inner sep=1pt,font=\sffamily\bfseries\scriptsize] at (\x,\y) {\t};}
+  \node[valcir] (pv) at (0,-1.5) {2.05};
+  \draw[popA] (p) -- node[right,note] {pop} (pv);
+  % MOVE
+  \node[font=\sffamily\bfseries,text=sky!70!black] at (4.0,2.6) {2. MOVE};
+  \node[cir] (m1) at (3.0,0.8) {12}; \node[cir] (m2) at (5.0,0.8) {7};
+  \draw[moveA] (m1) -- node[above,note] {5 beans} (m2);
+  \node[note,anchor=east] at (2.35,0.8) {before};
+  \node[cir] at (3.0,-1.5) {7}; \node[cir] at (5.0,-1.5) {12};
+  \node[note,anchor=east] at (2.35,-1.5) {after};
+  % WRAP
+  \node[font=\sffamily\bfseries,text=tangerine!80!black] at (8.0,2.6) {3. WRAP};
+  \node[wrapcir,minimum size=2.5cm] (w) at (8.0,0.5) {};
+  \node[valcir,font=\sffamily\bfseries\scriptsize] at (8.0,0.9) {14.5};
+  \node[note] at (8.0,0.05) {$-\,2.0$};
+  \node[valcir] at (8.0,-1.5) {12.5};
+\end{tikzpicture}
+\end{center}
+
+\begin{description}[leftmargin=0pt,itemsep=0.4em,style=unboxed]
+\item[\textcolor{tomato}{\sans\bfseries Pop}] Squash a group down to one value that sums it up, such as an average. A pop is a \emph{summary}, so it always loses something. Every time we pop, we say what the summary keeps and what it loses.
+\item[\textcolor{sky!70!black}{\sans\bfseries Move}] An arrow that carries something from one circle to another, such as beans or water. Nothing is summarized. You will see more of moves in later books.
+\item[\textcolor{tangerine!80!black}{\sans\bfseries Wrap}] When you correct something, draw a new dashed circle around the old one and show what changed. The old work stays visible, so anyone can check it.
+\end{description}
+
+\subhead{Energy moves between circles}
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.2cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {height\\40};
+  \node[cir] (b) at (4.8,1.0) {30}; \node[cir] (c) at (4.8,-1.0) {10};
+  \draw[moveA] (a) -- node[above,note] {motion} (b);
+  \draw[moveA] (a) -- node[below,note] {warmth} (c);
+  \node[note,anchor=west,text width=3.8cm,align=left] at (5.6,0) {Energy moves from one circle to others. The total, $30+10=40$, stays the same.};
+\end{tikzpicture}
+\end{center}
+\begin{multix}[ok]\multixbot[ok]\tcblower
+A pop is not a lie, but it is a shortcut. Any time I tell you a pop, I will tell you what it threw away.
+\end{multix}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book8-source/science/book8/sections/01-lift.tex
+\chapterhead{1}{Energy You Can Lift}{A drop and a bounce, written as heights}\label{ch1}
+
+Lift a ball and hold it up. It is not moving, yet it can do something the moment you let go: it falls, it speeds up and it hits the floor. We say a lifted ball has \textbf{stored energy}, and the higher it is lifted the more it has.
+
+Energy is hard to measure at home. So we use a stand-in. For one ball, the height of the lift tells us how much stored energy it has, and \textbf{1~unit is 1~cm of lift}. A ball held at 40~cm has 40 units. This works only for the \emph{same ball}.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+Height as energy & how much the lift stored & the ball's weight and shape\\
+A bounce height & how much came back up & where the rest went\\
+An energy unit & a number we can add & what energy really is\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Drop and bounce}
+\textbf{You need:} a bouncy ball, a ruler or tape measure stuck upright to a wall, a hard floor.
+\begin{enumerate}[leftmargin=1.6em]
+\item Hold the bottom of the ball at 40~cm. Drop it. Do not throw it.
+\item Watch how high the bottom of the ball gets on its \emph{first} bounce. Ask a helper to watch too.
+\item Repeat five times and write each bounce height. Then work out the average.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+ & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{Average}\\ \hline
+\textbf{Bounce (cm)} & & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Drop the ball from low heights only and keep clear of windows, stairs and lamps. Small balls can be swallowed by little children and pets.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Bounces: 29, 27, 28, 28, 28. Total 140, so the average is $140\div5=28$~cm.\\
+Start: 40 units. Back up: 28 units. The gap is $40-28=12$ units.\\
+Those 12 units did not vanish. We cannot measure them, but warmth in the ball and floor and the sound of the thud are the likely places.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.4cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {lift\\40};
+  \node[cir] (b) at (4.6,0.9) {28}; \node[cir] (c) at (4.6,-0.9) {12};
+  \draw[popA] (a) -- node[above,note] {bounce} (b);
+  \draw[popA] (a) -- node[below,note] {warmth, sound} (c);
+  \node[note,anchor=west,text width=2.6cm,align=left] at (5.6,0) {$28+12=40$};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The ball came back up to 28, not 40, so 12 units were destroyed. I have a very tidy way of saying it. Is it right?
+\end{multix}
+
+\trust{We dropped from the same height five times, with the same ball on the same floor, and averaged the bounces.}
+{Every bounce was within 1 or 2~cm of the others, so the average is steady.}
+{Where the other 12 units went. Warmth and sound are the likeliest places, but our kit cannot measure them.}
+
+\begin{keepbox}
+We turned a bounce into two heights. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\begin{tryit}{Three heights}
+Drop the same ball from 20~cm, 40~cm and 60~cm. Take three bounces at each height and write the average.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Drop (units)} & \textbf{Average bounce (cm)} & \textbf{Lost (units)} & \textbf{Bounce $\div$ drop}\\ \hline
+20 & & & \\ \hline
+40 & & & \\ \hline
+60 & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+Drop 20: bounce 14, lost 6. Drop 40: bounce 28, lost 12. Drop 60: bounce 42, lost 18.\\
+$14\div20=0.7$, $28\div40=0.7$ and $42\div60=0.7$. This ball gives back about 7 tenths of its lift. Three tenths go elsewhere.
+\end{worked}
+
+\clearpage
+
+\begin{puzzle}{Lost}
+A ball is dropped from 50 and bounces to 35. How many units are lost? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Average}
+Five bounces were 31, 29, 30, 30 and 30. Average \wline[1.6cm]~cm. Lost from a 40 drop \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Which form?}
+Write S for stored, M for motion or W for warmth.\\
+(a) ball held up high \wline[1cm] \quad (b) ball falling \wline[1cm] \quad (c) floor slightly warm after a hit \wline[1cm]\\
+(d) book on a top shelf \wline[1cm] \quad (e) rolling skateboard \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Unfair test}
+Ana dropped a tennis ball from 40 and Ben dropped a foam ball from 60. They say foam bounces worse. What is wrong with their test? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Next bounces}
+A ball bounces to 28, then 20, then 14. How much was lost between the 1st and 2nd bounce? \wline[1.6cm] Total lost from a 40 drop to the 3rd bounce? \wline[1.6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Fill the row}
+Drop 80, bounce 56. Lost \wline[1.6cm] units.
+\end{puzzle}
+
+\begin{puzzle}{Which sentence?}
+(a) ``12 units were destroyed.'' (b) ``12 units went somewhere we did not measure.'' Which is better supported? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the circles}
+A ball starts with 40 and bounces to 28. Fill in the empty circle.
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.4cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize] at (0,0) {lift 40};
+  \node[cir] (b) at (4,0.8) {28}; \node[cir,dashed] (c) at (4,-0.8) {};
+  \draw[popA] (a) -- (b); \draw[popA] (a) -- (c);
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Wrap}
+A student wrote ``The ball lost energy.'' Wrap it with a clearer claim. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Design a drop}
+Choose a different ball or floor and say what you would keep the same. \wline[6cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Bounce record}
+Try three balls or three floors. Keep the drop height the same each time.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.6cm}|X|X|X|X|}
+\hline
+Ball and floor & Drop (units) & Average bounce & Lost & Bounce $\div$ drop \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Which combination gave back the most? \wline[7cm]\\[10pt]
+Which lost the most, and what might it have lost it to? \wline[5cm]\\[10pt]
+Sketch your best bounce and mark the heights.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,5.2);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book8-source/science/book8/sections/02-roll.tex
+\chapterhead{2}{Where a Rolling Ball Goes}{Following the energy until the ball stops}\label{ch2}
+
+A ball at the top of a ramp has stored energy. Let go, and the stored energy turns into \textbf{motion}. The ball rolls onto the floor and keeps going, but not forever. It slows and stops. Where did its motion go?
+
+The floor and the ball rub against each other all the way. Rubbing turns motion into \textbf{warmth}, a tiny bit at every point. The warmth is too small to feel, so we follow the energy by what we can measure: the height at the start and the distance rolled.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+A ramp height & the stored energy at the start & the ball's spin\\
+A roll distance & how far the motion lasted & the speed at each point\\
+A surface & how much it rubs & its exact roughness\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Roll it out}
+\textbf{You need:} a board, books for a ramp 20~cm high, a ball, a tape measure, a bare floor, a rug and a towel.
+\begin{enumerate}[leftmargin=1.6em]
+\item Prop the board on books so its top end is 20~cm above the floor.
+\item Release the ball from the top without pushing. Measure from the bottom of the ramp to where the ball stops.
+\item Do three runs on each surface and average them.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Surface} & \textbf{Run 1} & \textbf{Run 2} & \textbf{Run 3} & \textbf{Average (cm)}\\ \hline
+Bare floor & & & & \\ \hline
+Rug & & & & \\ \hline
+Towel & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Keep the ramp low and well away from stairs, and put the books where nobody will trip on them. Wipe any dust from the board first.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Floor: 148, 152, 150, average 150~cm. Rug: 58, 52, 55, average 55~cm. Towel: 26, 24, 25, average 25~cm.\\
+The same ball started with the same 20 units. On the towel it stopped after 25~cm, on the floor after 150~cm. A rougher surface rubs more, so the motion is used up sooner.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.2cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {height\\20};
+  \node[cir] (b) at (3.6,0) {20}; \node[cir] (c) at (7.2,0) {0};
+  \node[font=\sffamily\scriptsize] at (3.6,-0.95) {motion}; \node[font=\sffamily\scriptsize] at (7.2,-0.95) {stopped};
+  \draw[popA] (a) -- node[above,note] {roll starts} (b);
+  \draw[moveA] (b) -- node[above,note] {rubbing} (c);
+  \node[note,text width=3cm,align=center] at (5.4,-1.7) {The 20 did not vanish. It became warmth in the floor and ball.};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The ball stopped, so its motion is gone. Zero left, nothing to find. I even drew a zero in the circle. Is that all?
+\end{multix}
+
+\trust{We used the same ball and the same ramp height for every surface, and did three runs on each.}
+{The three runs on each surface were close together, so the average is steady. The towel always stopped it sooner than the rug.}
+{How much warmth the ball made, because it is too small to feel. We name it, but we did not measure it.}
+
+\begin{keepbox}
+We turned a roll into one distance. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\begin{tryit}{Higher ramp}
+Use the bare floor. Set the ramp at 10~cm, 20~cm and 30~cm. Take three runs at each height and average them.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Ramp height (units)} & \textbf{Average roll (cm)} & \textbf{Roll $\div$ height}\\ \hline
+10 & & \\ \hline
+20 & & \\ \hline
+30 & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+Ramp 10: roll 75~cm. Ramp 20: roll 150~cm. Ramp 30: roll 225~cm.\\
+$75\div10=7.5$, $150\div20=7.5$ and $225\div30=7.5$. Each unit of lift gave about 7.5~cm of roll on this floor.
+\end{worked}
+
+\begin{puzzle}{Average}
+Three runs on a rug were 62, 58 and 60. Average \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Which stops first?}
+Floor 150, rug 55, towel 25. Which stops the ball soonest? \wline[2cm] How much shorter than the floor? \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Unfair test}
+Ana rolled a ball from a 10~cm ramp onto the rug. Ben used a 20~cm ramp on the floor. They say the floor is slippery. What is wrong? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Predict}
+On this floor each unit of lift gives 7.5~cm of roll. Predict the roll from a 40~cm ramp. \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Fill the account}
+A ball starts with 20 units of lift. After it stops, motion is \wline[1.6cm] and warmth gained is \wline[1.6cm].
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Which circle?}
+Write S, M or W for stored, motion or warmth.\\
+(a) ball at the top \wline[1cm] \quad (b) rolling on the floor \wline[1cm] \quad (c) stopped on the rug \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Why sooner?}
+Why does a ball stop sooner on a rug than on a bare floor? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the circles}
+Draw the ball on the floor as circles: height 20, then motion, then warmth.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (7,2.6); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Wrap}
+A student wrote ``The rug destroyed the ball's motion.'' Wrap it with a better claim. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Design a longer roll}
+Say two changes that should make a ball roll farther, and one thing you would keep the same. \wline[6cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Roll record}
+Test three balls or three surfaces. Keep the ramp the same each time.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.6cm}|X|X|X|X|}
+\hline
+Ball and surface & Run 1 & Run 2 & Run 3 & Average \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Which rolled farthest? \wline[7cm]\\[10pt]
+Which stopped soonest, and what might explain it? \wline[5cm]\\[10pt]
+Sketch your ramp and mark where each ball stopped.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,5.2);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book8-source/science/book8/sections/03-cool.tex
+\chapterhead{3}{Warm Things Cool Down}{Warmth moves from hot to cold}\label{ch3}
+
+Rub your hands together hard for twenty seconds. They warm up. You did not light a fire. The motion of your hands turned into warmth, so rubbing is a way to change motion into warmth.
+
+Warmth can also move on. A cup of warm water on a table loses warmth to the air and the table until it is as cool as the room. The cup's warmth did not disappear. It went to the room, which got a tiny bit warmer.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+Rubbing as a change & motion becoming warmth & how each rub heats\\
+A temperature drop & how much warmth left & where in the room it went\\
+A lid & how much warmth it held in & its exact thickness\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Rub and feel}
+Press your palms together and rub them quickly for 20 seconds. Then hold one palm against your cheek. Now try slow rubbing for 20 seconds and compare.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|}
+\hline
+ & \textbf{Fast rub} & \textbf{Slow rub}\\ \hline
+\textbf{Warmth (none, little, lots)} & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{tryit}{Two cups}
+\textbf{You need:} two identical cups, a thermometer in \textdegree C, a clock, warm tap water (never boiling), a lid or plate for one cup.
+\begin{enumerate}[leftmargin=1.6em]
+\item Pour the same amount of warm tap water into each cup. Put the lid on one.
+\item Read both thermometers at the start and every 5 minutes for 20 minutes.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Minutes} & \textbf{0} & \textbf{5} & \textbf{10} & \textbf{15} & \textbf{20}\\ \hline
+\textbf{Open (\textdegree C)} & & & & & \\ \hline
+\textbf{Lidded (\textdegree C)} & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Use warm tap water only, never water from a kettle or stove. An adult should check the temperature first.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Open cup: 46, 41, 37, 34, 31. Drops: 5, 4, 3, 3, total 15. Lidded cup: 46, 43, 41, 39, 38. Drops: 3, 2, 2, 1, total 8.\\
+The open cup lost 15 units of warmth and the lidded cup lost 8. The lid slowed the warmth leaving. The difference is $15-8=7$.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My hands got warm from rubbing, which means I made warmth from nothing. Free heat! I will build a heater. Is that how it works?
+\end{multix}
+
+\trust{We started both cups at the same temperature, used the same amount of water and read them at the same times.}
+{The open cup lost more warmth than the lidded cup in every interval, so the lid made the difference.}
+{Where in the room the warmth went. The room warms by too little for our thermometer to notice.}
+
+\begin{keepbox}
+We turned cooling into a list of readings. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Total drop}
+A cup reads 50, 44, 40, 37 over three intervals. Total drop \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Lid or no lid}
+Both cups start at 48. After 20 minutes the lidded cup reads 40 and the open cup reads 34. How much more did the open cup lose? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{From and to}
+Write the form before and after.\\
+(a) rubbing hands: \wline[2cm] to \wline[2cm]\\
+(b) a ball starting down a ramp: \wline[2cm] to \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Unfair test}
+Ana's lidded cup started at 55 and Ben's open cup at 45. She says lids work better. What is wrong? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Where does it go?}
+A hot cup cools on a table. Name two places its warmth goes. \wline[5cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Cold cup}
+A cold cup warms from 8 to 14. How many units did it gain? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Predict}
+Which cools faster, a small cup of warm water or a big one? Say why, then say how you would test it. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the circles}
+A cup drops 15 units. Draw a circle for the cup and a circle for the room.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,2.6); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Wrap}
+A student wrote ``The cold went into the cup.'' Wrap it with a better claim. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Design a keeper}
+Say how you would keep a drink warm for an hour, and which readings would show it worked. \wline[6cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Cooling record}
+Test three ways of keeping water warm: a lid, a cloth wrapped round, a sock. Use the same start and the same cup.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.6cm}|X|X|X|X|}
+\hline
+Cover & Start (\textdegree C) & After 20 min & Drop & Rank \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Which cover kept the warmth best? \wline[7cm]\\[10pt]
+How would a repeat make this more trustworthy? \wline[5cm]\\[10pt]
+Sketch your cups and show where the warmth escapes.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,5.2);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book8-source/science/book8/sections/04-lever.tex
+\chapterhead{4}{Machines Trade Distance}{Less push, but over farther}\label{ch4}
+
+A \textbf{lever} is a stiff bar that turns on a point called the pivot. A \textbf{pulley} is a wheel with a rope over it. A \textbf{ramp} is a slope. These simple machines do not make energy. They let you trade: you push with less force, but you push over a longer distance.
+
+For the lever the trade is easy to see. Multiply the number of coins by their distance from the pivot on each side. When the two products match, the lever balances.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+Coins $\times$ distance & the balance rule & the weight of the ruler\\
+Pull $\times$ distance & the trade a pulley makes & friction in the wheel\\
+A machine as a trade & less force for more distance & everything inside it\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Balance a ruler}
+\textbf{You need:} a 30~cm ruler, a pencil, coins of one kind and sticky tape.
+\begin{enumerate}[leftmargin=1.6em]
+\item Rest the ruler on the pencil at its 15~cm mark (the pivot).
+\item Stack 6 coins 2~cm from the pivot on one side. That is $6\times2=12$.
+\item Find where 3 coins balance, then 2 coins, then 1 coin. Write each distance and the product.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Coins on far side} & \textbf{3} & \textbf{2} & \textbf{1}\\ \hline
+\textbf{Balance distance (cm)} & & & \\ \hline
+\textbf{Coins $\times$ distance} & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real test}
+Load: 6 coins at 2~cm, so 12. Three coins balanced at 4~cm, giving $3\times4=12$. Two coins balanced at 6~cm, giving 12. One coin balanced at 12~cm, giving 12.\\
+Fewer coins needed more distance. The product stayed the same. Real balances wobble by a centimetre or so, so real products may differ slightly.
+\end{worked}
+
+\begin{tryit}{A pulley}
+Hang a bag of coins from a string over a pencil or a spool, and lift it 10~cm by pulling straight down. Use a rubber band in the line and write how far it stretches. Then loop the string under a second spool attached to the bag, fix one end above and pull up on the other end. Write the stretch and how far you had to pull the string.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & \textbf{Stretch (cm)} & \textbf{String pulled (cm)} & \textbf{Stretch $\times$ string}\\ \hline
+\textbf{Straight} & & 10 & \\ \hline
+\textbf{With pulley} & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+Straight: stretch 6, string 10, product 60. Pulley: stretch 3.2, string 20, product 64.\\
+The pulley halved the pull but needed twice the string. The product went from 60 to 64. The extra 4 is a gap, and friction in the wheel is a likely place: it turned some motion into warmth.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+A lever needs only 2 coins instead of 6. That is less energy overall, so a lever saves energy. I will lever everything. Is that right?
+\end{multix}
+
+\trust{We multiplied each side of the lever and each pull by its distance, and we compared the products.}
+{On the lever the products matched. On the pulley the products were close, and the extra was named as friction.}
+{That a machine saves energy. It saves effort for a moment and costs distance.}
+
+\begin{keepbox}
+We turned a machine into a product. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Balance}
+6 coins sit at 2~cm. Where do 4 coins balance? \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Another}
+8 coins sit at 3~cm. Where do 2 coins balance? \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Pulley}
+Lifting straight takes a pull of 5 over 10~cm, a product of 50. A pulley halves the pull. How far is the string pulled? \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Fit the job}
+Write L for lever, R for ramp, P for pulley or W for wheel.\\
+(a) raise a flag \wline[1cm] \quad (b) roll a barrel into a truck \wline[1cm] \quad (c) lift a rock a little way \wline[1cm] \quad (d) move a cart \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{The trade}
+A lever has 8 coins at 5~cm. A helper pushes 20~cm out. How many coins' worth of push is needed? \wline[1.6cm] How many times farther does the helper push? \wline[1.6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Spot the cheat}
+A diagram says a pulley lifts a load 10~cm with half the pull and only 10~cm of string. What is wrong? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Gap}
+Straight pull product 60. Pulley product 64. Gap \wline[1.6cm]. Name a likely cause. \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the circles}
+A pulley takes in 64 units. 60 lift the bag. Fill in the circle for the rest.
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.4cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize] at (0,0) {pull 64};
+  \node[cir] (b) at (4,0.8) {60}; \node[cir,dashed] (c) at (4,-0.8) {};
+  \draw[popA] (a) -- (b); \draw[popA] (a) -- (c);
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Wrap}
+A student wrote ``A lever makes work for free.'' Wrap it with a better claim. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Design a lifter}
+Plan a machine that lifts a heavy book with a light push. Say what you would measure. \wline[6cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Lever record}
+Try three loads on the same ruler. Keep the pivot at the middle.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.6cm}|X|X|X|X|}
+\hline
+Load & Distance (cm) & Balancing coins & Distance (cm) & Product match? \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Which balance was easiest to find? \wline[7cm]\\[10pt]
+Did any product differ, and by how much? \wline[5cm]\\[10pt]
+Sketch your lever with its coins and distances.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,5.2);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book8-source/science/book8/sections/05-total.tex
+\chapterhead{5}{Keeping a Running Total}{Adding up what is lost at every step}\label{ch5}
+
+A bouncing ball loses some of its lift on every bounce. To follow the energy, write the height of each bounce and keep a \textbf{running total} of what has been lost so far. The running total grows. The height left plus the total lost always adds back to the start.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+A bounce list & the height after each bounce & the sound of each thud\\
+A running total & the loss so far & what each loss became\\
+A final check & height left $+$ lost $=$ start & small errors in reading\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Bounce by bounce}
+Drop the ball from 40~cm. A helper writes down the top height of bounces 1, 2, 3 and 4 (a phone video helps). Work out the loss at each bounce and the running total.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Bounce} & \textbf{Height} & \textbf{Lost this bounce} & \textbf{Lost so far} & \textbf{Height + lost}\\ \hline
+Start & 40 & 0 & 0 & 40\\ \hline
+1 & & & & \\ \hline
+2 & & & & \\ \hline
+3 & & & & \\ \hline
+4 & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real test}
+Heights: 28, 20, 14, 10.\\
+Lost at each bounce: $40-28=12$, $28-20=8$, $20-14=6$, $14-10=4$.\\
+Running total lost: 12, then $12+8=20$, then $20+6=26$, then $26+4=30$.\\
+Check: $10+30=40$. The account balances.
+\end{worked}
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Bounce} & \textbf{Height} & \textbf{Lost now} & \textbf{Lost so far} & \textbf{Check}\\
+\midrule
+Start & 40 & 0 & 0 & 40\\
+1 & 28 & 12 & 12 & 40\\
+2 & 20 & 8 & 20 & 40\\
+3 & 14 & 6 & 26 & 40\\
+4 & 10 & 4 & 30 & 40\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+After bounce 3 I lost only 6 units, so the total lost is 6. Earlier bounces are history and do not count. Right?
+\end{multix}
+
+\trust{We wrote every bounce, and after each one we added the height left to the total lost and checked that it came back to the start.}
+{Every row gave 40, so no unit was dropped from the account.}
+{What each loss turned into. A running total says how much, not into what.}
+
+\begin{keepbox}
+We turned a bouncing ball into a table. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{tryit}{On a rug}
+Repeat on a rug, with the drop at 40~cm.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+\textbf{Bounce} & \textbf{Height} & \textbf{Lost this bounce} & \textbf{Lost so far} & \textbf{Height + lost}\\ \hline
+1 & & & & \\ \hline
+2 & & & & \\ \hline
+3 & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+Rug heights: 14, 5, 2. Lost: 26, 9, 3. Running total: 26, 35, 38. Check $2+38=40$.\\
+The rug took 26 units at the first bounce, against 12 on the floor.
+\end{worked}
+
+\clearpage
+
+\begin{puzzle}{Running total}
+Bounces from a 40 drop: 30, 22, 16. Lost each time \wline[1.2cm], \wline[1.2cm], \wline[1.2cm]. Total lost \wline[1.2cm]. Check: $16+$ total $=$ \wline[1.2cm]
+\end{puzzle}
+
+\begin{puzzle}{Fill the table}
+Start 50. Bounces 36, 26, 18. Lost so far after each bounce: \wline[1.2cm], \wline[1.2cm], \wline[1.2cm].
+\end{puzzle}
+
+\begin{puzzle}{Biggest loss}
+Lost this bounce were 12, 8, 6, 4. Which bounce lost the most? \wline[1.6cm] Why might it lose most? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Add the losses}
+Add 12, 8, 6 and 4. \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Fix the total}
+A student wrote the total lost after bounce 3 as 6. What is the right number? \wline[1.6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Chain of steps}
+Start 60. Steps lose 10, 9 and 7. How many are left? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Where did it go?}
+Name two places a ball's lost energy goes at each bounce. \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the chain}
+Draw circles for a start of 40, a bounce of 28 and a second bounce of 20, with the loss at each step as its own circle.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (10,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Wrap}
+A student wrote ``The ball ran out of energy.'' Wrap it with a better claim. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Link}
+A running total is like a savings jar. Say what you add each time and what you check at the end. \wline[6cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Bounce ledger}
+Make a full ledger for a floor of your choice, from a 40~cm drop.\par\medskip
+\renewcommand{\arraystretch}{2.8}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{2.2cm}|X|X|X|X|}
+\hline
+Bounce & Height & Lost now & Lost so far & Height + lost \\ \hline
+1 & & & & \\ \hline
+2 & & & & \\ \hline
+3 & & & & \\ \hline
+4 & & & & \\ \hline
+5 & & & & \\ \hline
+\end{tabularx}
+
+\vspace{8pt}
+Does every row come back to 40? \wline[7cm]\\[10pt]
+Which row has the biggest loss? \wline[5cm]\\[10pt]
+Draw your running total as a bar chart.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,4.4);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book8-source/science/book8/sections/06-gap.tex
+\chapterhead{6}{Finding Missing Energy}{Spotting a gap, and a diagram that cheats}\label{ch6}
+
+An energy account has a rule: what comes out adds up to what went in. When a number is short, the gap needs a name, such as warmth or sound. When a number is \emph{too big}, something is wrong, because energy cannot appear from nowhere. A good account checks both.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+Energy as heights & the stored energy of a ball & its weight and shape\\
+A roll or a cooling & what moved or left & where the warmth ended up\\
+A machine as a trade & less force for more distance & what is inside\\
+An energy ledger & where the loss happened & the cause of the loss\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Expected against found}
+Drop from 40. Use the rule from chapter~1: each bounce gives back about 7 tenths. Expected heights are about 28, 20 and 14. Measure the real bounces and compare. Does any bounce lose more than expected?\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Bounce} & \textbf{Expected} & \textbf{Found} & \textbf{Extra lost}\\ \hline
+1 & 28 & & \\ \hline
+2 & 20 & & \\ \hline
+3 & 14 & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real test}
+Found: 28, 20, 10. Extra lost: 0, 0 and $14-10=4$.\\
+The gap appeared at bounce 3. The ball had clipped a chair leg and thumped it, so the extra 4 units went into the chair and into sound.
+\end{worked}
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Bounce} & \textbf{Expected} & \textbf{Found} & \textbf{Extra lost}\\
+\midrule
+1 & 28 & 28 & 0\\
+2 & 20 & 20 & 0\\
+3 & 14 & 10 & \textbf{4}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Four units were short at bounce 3, so four units were destroyed. I wrote ``destroyed'' in the ledger. Neat. Is it?
+\end{multix}
+
+\trust{We compared what the bounce rule expected with what we found at every bounce, so the step with the gap was visible.}
+{Only bounce 3 showed extra loss, and the chair leg matched it.}
+{That every gap has such a visible cause. Gaps of 1 or 2~cm are within our reading error and cannot be traced.}
+
+\begin{keepbox}
+We turned an energy account into expected and found. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Spot the diagram that cheats}
+Here are four claims, each drawn as circles. Three balance, or have a named gap. One makes energy from nowhere.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  % A
+  \node[font=\sffamily\bfseries\small] at (0,3.3) {A: ball bounce};
+  \node[bigcir,minimum size=1.6cm] (a1) at (0,1.8) {}; \node[font=\sffamily\scriptsize] at (0,1.8) {drop 40};
+  \node[cir,inner sep=1pt] (a2) at (2.7,2.4) {28}; \node[cir,inner sep=1pt] (a3) at (2.7,1.2) {12};
+  \draw[popA] (a1) -- (a2); \draw[popA] (a1) -- (a3);
+  % B
+  \node[font=\sffamily\bfseries\small] at (6.4,3.3) {B: ball bounce};
+  \node[bigcir,minimum size=1.6cm] (b1) at (6.4,1.8) {}; \node[font=\sffamily\scriptsize] at (6.4,1.8) {drop 40};
+  \node[cir,inner sep=1pt] (b2) at (9.1,1.8) {46};
+  \draw[popA] (b1) -- (b2);
+  % C
+  \node[font=\sffamily\bfseries\small] at (0,-0.6) {C: pulley};
+  \node[bigcir,minimum size=1.6cm] (c1) at (0,-2.0) {}; \node[font=\sffamily\scriptsize] at (0,-2.0) {pull 64};
+  \node[cir,inner sep=1pt] (c2) at (2.7,-1.4) {60}; \node[cir,inner sep=1pt] (c3) at (2.7,-2.6) {4};
+  \draw[popA] (c1) -- (c2); \draw[popA] (c1) -- (c3);
+  % D
+  \node[font=\sffamily\bfseries\small] at (6.4,-0.6) {D: rolling ball};
+  \node[bigcir,minimum size=1.6cm] (d1) at (6.4,-2.0) {}; \node[font=\sffamily\scriptsize] at (6.4,-2.0) {ramp 20};
+  \node[cir,inner sep=1pt] (d2) at (9.1,-1.4) {20}; \node[cir,inner sep=1pt] (d3) at (9.1,-2.6) {0};
+  \draw[popA] (d1) -- (d2); \draw[popA] (d1) -- (d3);
+\end{tikzpicture}
+\end{center}
+
+Which diagram cheats? \wline[1.6cm] How many units appeared from nowhere? \wline[1.6cm]\\[8pt]
+Which diagram has a gap that is named? \wline[1.6cm] What is the name? \wline[3cm]
+
+\clearpage
+
+\begin{puzzle}{Find the step}
+Start 60. After step 1 expected 42, found 42. After step 2 expected 29, found 24. Which step lost extra? \wline[1.6cm] How much? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Too good}
+A ball dropped from 30 bounced to 36. Does it break the account? \wline[2cm] Name one thing that might have gone wrong. \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Lever check}
+3 coins at 10~cm are said to balance 2 coins at 10~cm. Do the products match? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Within error?}
+A bounce was found 1~cm lower than expected, and heights are read to about 1~cm. Can you tell where it went? \wline[2cm] Why? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Check one step}
+Why is checking after every bounce better than checking only the last one? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Add the gaps}
+Extra losses of 0, 2 and 1 at three steps. Total \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Model or real?}
+Write M for model and R for real thing.\\
+(a) a circle with 28 in it \wline[1cm] \quad (b) the bouncing ball \wline[1cm] \quad (c) a table of heights \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Which question?}
+The ledger can answer ``where did the energy go?'' Can it answer ``why did the ball clip the chair?'' \wline[2cm] What else would you need? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Unfair ledger}
+Ana measured bounces on a rug and Ben on a bare floor, and then they added their losses. Why does that mislead? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Recount}
+Bounces from 40 were 28, 20 and 10. Losses were 12, 8 and \wline[1.2cm]. Total lost \wline[1.2cm]
+\end{puzzle}
+
+\begin{puzzle}{Wrap}
+A student wrote ``4 units were destroyed.'' Wrap it with a better claim. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{A good habit}
+Write one habit from this book that makes an energy account more trustworthy. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Missing step}
+A student measured only the drop and the last bounce, then said all of the loss was ``warmth''. What could go wrong? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Draw the step circles}
+Draw a bounce as circles: a drop of 40, a bounce of 28 and the loss.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the gap}
+Draw bounce 3 with its 4 unit extra loss as its own circle.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the wrap}
+Draw a circle around ``4 units destroyed'' and write the corrected claim outside it.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\clearpage
+\thispagestyle{fancy}\label{slop}
+\subhead{Slop check}
+Slop is hasty, gaudy work that forgot to take care. It can be made by a person or a machine, quickly or slowly. What matters is whether the work shows care for three things:
+\begin{itemize}[leftmargin=1.6em]
+\item \textbf{Salient:} Is the main point easy to see?
+\item \textbf{Simple:} Is there anything that does nothing but get in the way?
+\item \textbf{Relevant:} Does everything on the page help answer the question?
+\end{itemize}
+
+Here is a hasty poster about a bouncing ball. Study it, then decide what is wrong.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.97]
+  \fill[yellow!40,draw=purple!80!black,line width=3pt] (0,0) rectangle (11.4,7.6);
+  \node[star,star points=12,fill=red!60,draw=blue,line width=2pt,minimum size=2.2cm,font=\bfseries\scriptsize,rotate=10,text=yellow] at (1.4,6.2) {WOW!!!};
+  \node[font=\itshape\bfseries\Large,text=teal,rotate=-4] at (6.4,6.8) {eNeRgY Is MaGiC};
+  \node[font=\ttfamily\tiny,text=orange] at (6.4,6.15) {(ball goes boing? who knows)};
+  \foreach \x/\h/\c in {3/1.2/red,5.3/3.2/blue,7.6/5.0/green}{
+    \fill[\c,draw=black] (\x,0.9) rectangle (\x+1.3,0.9+\h);
+  }
+  \node[font=\tiny,text=black,rotate=60] at (9.8,3) {number number number};
+  \foreach \x/\y in {1.2/1.5,1.6/4.2,10.2/5.6,0.8/3}{\node[star,star points=5,fill=yellow,draw=red,minimum size=0.6cm] at (\x,\y) {};}
+  \node[font=\tiny,text=lime!50!black] at (5.4,0.45) {bounce it!!!  best energy ever!!!  wow  wow};
+\end{tikzpicture}
+\end{center}
+
+\begin{slopbox}
+\textbf{(a)} What is the poster's main point? Can you tell?\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(b)} Name two things that are not simple, because they only distract.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(c)} Name two things that are missing, so the bars cannot be read.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(d)} Which part is not relevant to a bouncing ball at all?\\[3pt]\rule{\linewidth}{0.5pt}
+\end{slopbox}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Now you try}
+On a separate sheet, redraw a clear bar chart of the ball's bounce heights: drop 40, bounce 1 at 28, bounce 2 at 20 and bounce 3 at 14, all in cm. Give it a title, label the axes with units, use one or two calm colours, and delete everything that does not help. Check it against the three words: salient, simple, relevant.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,1.0);
+  \node[font=\sffamily\small,anchor=west] at (0.2,0.5) {Title:};
+  \draw[line width=1.3pt] (1,1.6) -- (1,9.6);\draw[line width=1.3pt] (1,1.6) -- (11,1.6);
+  \foreach \y in {2.6,3.6,...,8.6}{\draw[gray!40] (1,\y) -- (11,\y);}
+  \node[font=\sffamily\scriptsize,rotate=90] at (0.3,5.6) {label and unit here};
+  \node[font=\sffamily\scriptsize] at (6,1.3) {label what the axis stands for};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{What did we keep, across the whole book?}
+For each chapter, say one thing that was simplified, what was kept, and what was set aside. A sample is done for you.
+
+\renewcommand{\arraystretch}{2.3}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|>{\bfseries}p{2.1cm}|X|X|X|}
+\hline
+\textbf{Chapter} & \textbf{What we simplified} & \textbf{What we kept} & \textbf{What we set aside} \\ \hline
+1 Energy you can lift & a bounce as two heights & the drop and the bounce & sound and warmth, not measured \\ \hline
+2 A rolling ball & a roll as one distance & the roll for a ramp height & the rubbing at each point \\ \hline
+3 Warm things cool & cooling as readings & start, end and the drop & where in the room it went \\ \hline
+4 Machines & a machine as a product & effort times distance & friction inside \\ \hline
+5 Running total & bounces as a list & the total lost so far & what each loss became \\ \hline
+6 Missing energy & & & \\ \hline
+\end{tabularx}
+\end{center}
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Every number in this book stood in for energy that we could not measure directly. A stand-in is allowed to drop things, as long as you say which. Next time something seems to stop, you will know to ask where it went.
+\end{multix}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Write an energy report}
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!60,boxrule=1pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt]
+\sffamily\small
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item \textbf{What I looked at.}
+\item \textbf{What I changed, measured and kept the same.}
+\item \textbf{My readings.} All of them.
+\item \textbf{My answer.} With the gap named.
+\item \textbf{What I kept and what it hides.}
+\end{enumerate}
+\end{tcolorbox}
+\vspace{4pt}
+Pick one test from this book and write a report on it. Use the lines below.\par\medskip
+\foreach \i in {1,...,12}{\rule{\linewidth}{0.4pt}\\[18pt]}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Tests to try}
+Pick one and design it with the habits from this book: change one thing, keep the rest the same, repeat, and keep a running total.
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.5em]
+\item Does a ball bounce higher from a table or from the floor?
+\item Does a heavier ball roll farther down the same ramp?
+\item Which cover keeps a warm cup warm the longest?
+\item Where on a ruler does one coin balance two coins?
+\item How many bounces does a ball make before it is under 5~cm?
+\item Does a longer ramp, at the same height, change how far a ball rolls?
+\end{enumerate}
+\medskip
+Write the test you pick:\par\medskip
+\foreach \i in {1,...,6}{\rule{\linewidth}{0.4pt}\\[16pt]}
+Change: \wline[3cm] Measure: \wline[3cm] Keep the same: \wline[3cm]
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{A week of energy}
+Each day, notice one place where energy changes form and say from what to what.\par\medskip
+\renewcommand{\arraystretch}{3.2}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{1.8cm}|X|X|}
+\hline
+Day & What I saw & From and to \\ \hline
+Mon & & \\ \hline
+Tue & & \\ \hline
+Wed & & \\ \hline
+Thu & & \\ \hline
+Fri & & \\ \hline
+Sat & & \\ \hline
+Sun & & \\ \hline
+\end{tabularx}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Questions I still have}
+Write what you still wonder about energy. Then pick one and think how to test it.\par\medskip
+\foreach \i in {1,...,16}{\rule{\linewidth}{0.4pt}\\[16pt]}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book8-source/science/book8/sections/07-back.tex
+\clearpage\label{answers}
+{\sans\bfseries\LARGE\color{ink} Answers}\par
+\footnotesize\linespread{0.94}\selectfont
+Try every puzzle first. Where an answer shows a calculation, check the steps, not just the result.
+
+\subhead{Chapter 1}
+\textbf{Multix on the 12 units.} No. They went somewhere we did not measure, most likely warmth and sound. ``Destroyed'' claims more than we know. \textbf{Keep box.} Kept: the drop height and the bounce height. Set aside: sound and warmth, not measured.
+
+\textbf{1.1} $50-35=15$.\\
+\textbf{1.2} $150\div5=30$~cm. Lost $40-30=10$.\\
+\textbf{1.3} (a) S (b) M (c) W (d) S (e) M.\\
+\textbf{1.4} Different balls and different drop heights, so the ball could not be the only reason.\\
+\textbf{1.5} $28-20=8$. $40-14=26$.\\
+\textbf{1.6} $80-56=24$.\\
+\textbf{1.7} (b).\\
+\textbf{1.8} The empty circle is 12.\\
+\textbf{1.9} ``About 12 of the ball's 40 units went into sound and warmth.''\\
+\textbf{1.10} Answers vary. Keep the drop height and the floor the same.
+
+\subhead{Chapter 2}
+\textbf{Multix on the zero.} No. The motion became warmth in the floor and ball, too small to feel. The zero shows the motion is gone, not the energy. \textbf{Keep box.} Kept: the roll distance for a ramp height. Set aside: the rubbing at each point.
+
+\textbf{2.1} $180\div3=60$~cm.\\
+\textbf{2.2} Towel. $150-25=125$~cm.\\
+\textbf{2.3} The ramp height and the surface both differed, so the floor and the ramp could not be separated.\\
+\textbf{2.4} $40\times7.5=300$~cm.\\
+\textbf{2.5} Motion 0, warmth gained 20 (about, in the ledger's units).\\
+\textbf{2.6} (a) S (b) M (c) W.\\
+\textbf{2.7} A rug rubs more, so the motion becomes warmth sooner.\\
+\textbf{2.8} Circles: 20, then 20 as motion, then 0 motion and 20 warmth.\\
+\textbf{2.9} ``On the rug, the ball's motion turned into warmth sooner than on the floor.''\\
+\textbf{2.10} Answers vary. A higher ramp or a smoother surface roll farther. Keep the ball the same.
+
+\subhead{Chapter 3}
+\textbf{Multix on free heat.} No. The warmth came from the motion of the hands, and that came from your body's own energy. Nothing was made from nothing. \textbf{Keep box.} Kept: start and end readings. Set aside: where in the room the warmth went.
+
+\textbf{3.1} $50-37=13$.\\
+\textbf{3.2} Open lost 14, lidded lost 8. $14-8=6$ more.\\
+\textbf{3.3} (a) motion to warmth (b) stored to motion.\\
+\textbf{3.4} The starts differed by 10, so a lid was not the only difference.\\
+\textbf{3.5} The air and the table.\\
+\textbf{3.6} $14-8=6$.\\
+\textbf{3.7} Usually the small cup, since there is less water to hold the warmth. Test both with the same start and lid.\\
+\textbf{3.8} Cup circle 15, room circle gains the same 15.\\
+\textbf{3.9} ``Warmth left the cup and went into the surroundings.''\\
+\textbf{3.10} Answers vary. A lid and a wrap, with readings every 10 minutes.
+
+\subhead{Chapter 4}
+\textbf{Multix on saving energy.} No. A lever needs less push but the push is over a longer distance, so the product stays the same or grows. \textbf{Keep box.} Kept: effort times distance. Set aside: friction inside.
+
+\textbf{4.1} $12\div4=3$~cm.\\
+\textbf{4.2} $8\times3=24$. $24\div2=12$~cm.\\
+\textbf{4.3} Half the pull is 2.5. $50\div2.5=20$~cm.\\
+\textbf{4.4} (a) P (b) R (c) L (d) W.\\
+\textbf{4.5} $8\times5=40$. $40\div20=2$ coins. The helper pushes 4 times farther.\\
+\textbf{4.6} Half the pull needs twice the string, 20~cm.\\
+\textbf{4.7} Gap 4. Friction in the wheel.\\
+\textbf{4.8} The empty circle is 4.\\
+\textbf{4.9} ``A lever trades a smaller push for a longer push.''\\
+\textbf{4.10} Answers vary. Measure the pull and the distance, and compare the products.
+
+\subhead{Chapter 5}
+\textbf{Multix on the running total.} No. The total lost is $12+8+6=26$. Earlier losses count. \textbf{Keep box.} Kept: the total lost so far. Set aside: what each loss became.
+
+\textbf{5.1} $10$, $8$, $6$. Total 24. $16+24=40$.\\
+\textbf{5.2} 14, 24, 32.\\
+\textbf{5.3} Bounce 1. The ball has the most energy there, so there is more to lose.\\
+\textbf{5.4} $12+8+6+4=30$.\\
+\textbf{5.5} 26.\\
+\textbf{5.6} $60-26=34$.\\
+\textbf{5.7} Warmth and sound.\\
+\textbf{5.8} Circles: 40; 28 with 12; then 20 with 8.\\
+\textbf{5.9} ``After 4 bounces the ball had 10 units left and 30 had gone into warmth and sound.''\\
+\textbf{5.10} Answers vary. You add each deposit and check the jar's total.
+
+\subhead{Chapter 6}
+\textbf{Multix on ``destroyed''.} No. The ledger placed the gap at bounce 3 and a chair leg matched it. The energy went into the chair and into sound. \textbf{Keep box.} Kept: where the loss happened. Set aside: the cause of the loss.
+
+\textbf{Spot the cheat.} B. 6 units appeared from nowhere. C has a named gap, friction (warmth).\\
+\textbf{6.1} Step 2. $29-24=5$.\\
+\textbf{6.2} Yes. Energy appeared from nowhere. The ball may have been pushed down, or the heights misread.\\
+\textbf{6.3} No. $3\times10=30$ and $2\times10=20$.\\
+\textbf{6.4} No. A 1~cm gap is within reading error.\\
+\textbf{6.5} Checking each bounce shows the step where a gap appeared.\\
+\textbf{6.6} $0+2+1=3$.\\
+\textbf{6.7} (a) M (b) R (c) M.\\
+\textbf{6.8} No. The ledger shows where, not why. You would need to watch or repeat the drop.\\
+\textbf{6.9} The floors differ, so losses are not comparable.\\
+\textbf{6.10} $20-10=10$. $12+8+10=30$.\\
+\textbf{6.11} ``4 extra units were lost at bounce 3 and went into the chair and sound.''\\
+\textbf{6.12} Check after every step, use the same ball and floor, or name each gap.\\
+\textbf{6.13} Calling the whole loss ``warmth'' hides a bounce that lost extra to something else.\\
+\textbf{6.14 to 6.16} Answers vary. Check that every circle's number is accounted for.\\
+\textbf{Slop check.} (a) You cannot tell: no title, no labels. (b) Many colours, stars, joke text. (c) A title, the heights and the units. (d) The stars and jokes.
+
+\clearpage\label{notes}
+{\sans\bfseries\LARGE\color{ink} Words}\par
+\small
+\begin{multicols}{2}
+\word{energy}{what lets something move, warm up or lift; it changes form but the total stays.}
+\word{friction}{rubbing between two things that turns motion into warmth.}
+\word{ledger}{a list of numbers that adds up to a total.}
+\word{lever}{a stiff bar that turns on a point called the pivot.}
+\word{model}{a simple stand-in that keeps some things and drops others.}
+\word{pulley}{a wheel with a rope that changes the direction or size of a pull.}
+\word{ramp}{a slope that trades distance for effort.}
+\word{stored energy}{energy a thing has because of where it is, like a lifted ball.}
+\end{multicols}
+
+\vspace{0.4em}
+{\sans\bfseries\large\color{sky!70!black} Notes for grown-ups}\par
+This book teaches that an energy account is trustworthy when what came out adds up to what went in and any gap is named. Each chapter has one activity, one worked example with made-up practice numbers, one trust box, one ``what did we keep?'' prompt and a page of puzzles.
+
+\textbf{Materials and safety.} A bouncy ball, a board and books, a ruler and tape measure, two cups and a lid, a thermometer, coins, a rubber band, string and spools. Use warm tap water only. Keep ramps low and away from stairs. Keep small balls and coins away from young children and pets.
+
+\textbf{Energy units.} Energy is hard to measure at home. The book uses the lift height of the same ball as a stand-in, with 1 unit for each centimetre. The stand-in works only for one ball and one test. Gaps are named, not measured.
+
+\textbf{The practice numbers} were made up so the arithmetic is easy to check. Real results will vary with the ball, the floor and the equipment.
+
+\subhead{Sources}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.2em]
+\item R. P. Feynman, R. B. Leighton and M. Sands. \emph{The Feynman Lectures on Physics}, Volume I, Chapter~4, ``Conservation of Energy''. For the idea of an energy account.
+\item P. G. Hewitt. \emph{Conceptual Physics}. Pearson. For simple machines and for energy changing form.
+\item J. R. Taylor. \emph{An Introduction to Error Analysis}, 2nd edition. University Science Books, 1997. For measurement error and repeats.
+\end{itemize}
+
+\clearpage
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.4in] at ($(current page.north)+(0,-1.4in)$) {\Large Next in Science\\[6pt]\fontsize{28}{30}\selectfont Small Models, Big Things};
+  \node[align=center,font=\sffamily,text width=4.6in,text=ink] at (current page.center) {A map is smaller than a street. A model is smaller than a room. Book 9 builds one, lists what it keeps and what it drops, and repairs it when it gives a wrong answer.};
+  \node at ($(current page.south)+(0,2.6in)$) {\scalebox{3}{\multixbot[ok]}};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.south)+(0,0.9in)$) {Ages 9 to 11 \quad$\star$\quad Science Book 8};
+\end{tikzpicture}
+
+% END RECOVERED SOURCE
+
+
+
+
+
+
+
+
+\end{document}

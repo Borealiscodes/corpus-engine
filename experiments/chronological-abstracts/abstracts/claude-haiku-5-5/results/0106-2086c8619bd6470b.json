@@ -1,0 +1,48 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 106,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "The Bicameral Illusion: Spectral Attractors and Autoregressive Cognition",
+  "manuscript_id": "f1d1c12cde0538d3c681e5fe581c9b17fcce24b8d8a8b31cee34dc0ec3f12044",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/5fa0355120275cc36afa5980cb07bf94ddfc5daaffeb2d1e47f80f47490b17bb.tex",
+  "source_sha256": "5fa0355120275cc36afa5980cb07bf94ddfc5daaffeb2d1e47f80f47490b17bb",
+  "source_bytes": 114526,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Ztsfx4Wj4zW2mNpFTN",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 52775,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1018,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.316,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0106-2086c8619bd6470b.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript argues that the bicameral mind, as described by Jaynes, is best understood as a recurrent cognitive illusion of duality rather than a discrete evolutionary stage. Within a proposed Relativistic Scalar--Vector Plenum (RSVP) framework, cognitive states are modeled as spectral attractors of a field (Phi, v, S), with two named regimes: leftedness (warbled--receptive, high torsion and entropy, weak alignment) and rightedness (aligned--direct, low torsion, strong alignment). Warbling and flow-alignment are defined as control operators that move the system between these regimes, and a Lyapunov-like functional is offered to suggest their monotone effects. The paper then proposes that autoregressive cognition, following Barenholtz, is a sequential projection R of continuous field states, so that voice-like and command-like outputs alternate without two separate minds. Extensions include an amplitwistor-cascade hypothesis linking order parameters to cortical oscillations, a hierarchical Ising model of developmental synchronization with mean-field fixed-point and threshold analysis, a CPG-chain toy search model, and a torsion--Landauer filter on eigenmodes. Most of these elements are formulated as conjectures, toy models, or unimplemented designs; the paper states that empirical testing remains indirect and that RSVP is a theoretical scaffold. Mathematical sketches (e.g., the claimed monotonicity of the Lyapunov functional and the torsion-distance calculation) are not verified here beyond their presentation, and the physiological and phenomenological mappings are explicitly speculative.",
+  "genre": "Speculative theoretical essay with formal sketches (cognitive science and philosophy of mind), with supplementary toy models and design proposals",
+  "limitations": [
+    "Substantial portions are conjectural, speculative, or presented as unimplemented designs (amplitwistor cascades, CPG simulations, RSVP lattice simulations), and the source reports no empirical results.",
+    "Several lemmas and propositions are given only as sketches, and key constants and mappings (e.g., Landauer-scale thresholds, the operator R, the twist-flow consistency relation) are not rigorously derived.",
+    "The torsion-distance worked example contains internal inconsistencies in its geometric approximations and sign conventions that are not resolved in the text.",
+    "The RSVP field equations are stated without specified well-posedness, parameter values, or validation against data; the relationship to the cited literature (Jaynes, Barenholtz, McVeigh, Dawes, Nedergaard) is asserted rather than analyzed.",
+    "The manuscript contains duplicated sections (the torsion--Landauer spectral filter appears twice with minor variations), an unresolved figure placeholder with no graphic content, and a satirical section whose evaluative status is ambiguous.",
+    "External citations, including the referenced prior work on amplitwistors and RAT, are not supplied in the source, so those claims cannot be checked from the manuscript itself."
+  ],
+  "source_assessment": "substantive"
+}

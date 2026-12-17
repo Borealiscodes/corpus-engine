@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 131,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "The Geometry of Spherepop A Calculus of Mutual Corrigibility in Intelligence Ecologies With Applications to AGI Safety and the Paradox of Precaution",
+  "manuscript_id": "e5695fa36d5e3d75407d1b5caf387e3d10ddf4ccf39f3918bd6eb780dabccec1",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/a49aa92847da586e4f046a56d309218cfb814e44d6d72790e36a414e3a8dc3c4.txt",
+  "source_sha256": "f7bb83d028a61cc45ef3a1ef8a1bf39967a5043da6535a439e8f9ff29b58d4ea",
+  "source_bytes": 11131,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6a5rzaF5XDc8oMSkCy1",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 6027,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 882,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.764,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0131-87a5e45b6f7005dd.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript combines a philosophical argument about AGI safety with a formal proposal. Part I argues that precautionary controls on machines mirror and may erode the mistrust-based coordination failures already present among humans; it holds that human alignment is achieved through continuous, recursive correction rather than proof, and proposes integration principles (dialogic transparency, bounded autonomy through resource coupling, and continuously negotiated ethical feedback) in place of containment. Part II introduces the Spherepop Calculus (SPC), a typed term language with Sphere, Pop, Merge, Nest and stochastic Choice constructors, a beta-style reduction rule Pop(Sphere(x:A.t),u) to t[u/x], and typing rules for Pi-typed spheres, merge and choice. Its DSL lowering from scene syntax to core terms is presented as a deterministic translation, and a Haskell data sketch is given. Appendix A reinterprets alignment through a Relativistic Scalar-Vector Plenum field (Phi, v, S), with trust modeled as entropy permeability and precaution as frozen boundary conditions. These field equations and the claim that trust and cooperation are negentropic are asserted conceptually; they are not derived or tested in the supplied text, and no implementation, proof of the calculus properties, or empirical evidence is presented. The work should be read as a speculative theoretical proposal.",
+  "genre": "Philosophical essay with an accompanying speculative formal calculus and theoretical appendices; a hybrid of AI-governance argument, type-theoretic specification and metaphorical field theory.",
+  "limitations": [
+    "Metatheoretic properties of the Spherepop Calculus (type safety, normalization, confluence, decidability of typing) are not stated or proved.",
+    "The stochastic Choice semantics is described only informally; no probability space or sampling semantics is specified.",
+    "The RSVP field equations (1)-(6) are asserted without derivation, definitions of the operators, units, or boundary conditions, and no empirical validation is given.",
+    "The Haskell backend is a fragment only, lacking evaluation, typing, or the Merge, Nest and Choice semantics.",
+    "Several operator definitions (link operators, Sigma-pair versus Merge for shared scope) are ambiguous in the source.",
+    "Some text is corrupted by extraction artifacts (broken ligatures, interleaved abstract fragments), so parts of the abstract and intended formal statements may be incompletely recovered.",
+    "Central claims about human cooperation and AGI risk rest on rhetorical argument and a small number of cited works rather than systematic analysis."
+  ],
+  "source_assessment": "substantive"
+}

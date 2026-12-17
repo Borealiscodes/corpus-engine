@@ -1,0 +1,1194 @@
+\documentclass[11pt,oneside]{book}
+
+\usepackage[margin=1.2in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[expansion=false]{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{fancyhdr}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black]{hyperref}
+
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\linespread{1.08}
+\emergencystretch=2em
+\setlist{itemsep=2pt,topsep=4pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[chapter]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{exercise}{Exercise}[chapter]
+\renewcommand{\theexercise}{\thechapter.\arabic{exercise}}
+
+% notation
+\newcommand{\cir}[1]{\langle #1\rangle}
+\newcommand{\pop}{\longrightarrow}
+\newcommand{\popstar}{\longrightarrow^{*}}
+\newcommand{\Num}{\mathsf{Num}}
+\newcommand{\Color}{\mathsf{Color}}
+\newcommand{\Sym}{\mathsf{Sym}}
+\newcommand{\Image}{\mathsf{Image}}
+\newcommand{\Nat}{\mathsf{Nat}}
+\newcommand{\dom}{\operatorname{dom}}
+\newcommand{\nf}{\operatorname{nf}}
+\newcommand{\size}{\operatorname{size}}
+\newcommand{\depth}{\operatorname{depth}}
+\newcommand{\op}[1]{\mathsf{#1}}
+\newcommand{\Meta}{\mathit{Meta}}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  columns=fullflexible,
+  keepspaces=true,
+  frame=single,
+  framerule=0.3pt,
+  xleftmargin=0.5em,
+  xrightmargin=0.5em,
+  aboveskip=8pt,
+  belowskip=6pt,
+  language=Python,
+  keywordstyle=\bfseries,
+  commentstyle=\itshape,
+  showstringspaces=false
+}
+
+\title{\Huge An Introduction to SpherePOP\\[10pt]
+\Large Nested Circles, Typed Operators, and Reduction}
+\author{Flyxion\\[2pt]\normalsize Independent Researcher}
+\date{October 2026}
+
+\begin{document}
+
+\frontmatter
+\maketitle
+\tableofcontents
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/preface.tex
+\chapter*{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+\markboth{Preface}{Preface}
+
+This book is an introduction to SpherePOP, a notation for writing computations as nested circles. Every circle names an operator and encloses its operands, and a computation proceeds by popping circles whose contents are ready, each popped circle being replaced by the value that its operator produces. The notation is small enough to be specified completely in a few pages, and yet it is rich enough to carry arithmetic, symbolic expressions, operations on pictures, and systems of rewriting rules. For that reason it makes a good setting in which to learn several ideas that recur throughout the study of programming languages: the difference between syntax and evaluation, the role of explicit grouping, the properties that make an evaluation order irrelevant, the way a system of sorts separates meaningful terms from meaningless ones, and the point at which rewriting becomes difficult.
+
+The book is written for readers who know ordinary arithmetic notation, who have met proof by induction, and who are willing to follow a definition through a few examples before trusting it. No prior knowledge of lambda calculus, term rewriting, or type theory is assumed, although readers who have met these subjects will recognize familiar structures at several points and are told where to look for the standard treatments. Programming experience is helpful in the last chapter, where a complete reference interpreter of under three hundred lines is presented and its output is reproduced.
+
+\paragraph{Organization.}
+The first chapter motivates explicit grouping and introduces the circle drawings informally. Chapters 2 and 3 give the formal syntax and the single reduction rule. Chapter 4 proves the central structural results, namely that every computation terminates and that the order in which circles are popped does not affect the outcome. Chapter 5 introduces sorts and shows exactly where a well-sorted term can still fail to compute. Chapter 6 treats symbols and substitution, which allow a term to be partly evaluated before all of its inputs are known. Chapter 7 shows how the same machinery handles pictures and colours. Chapter 8 lets operators return circles instead of values, turning the notation into a rewriting system, and uses the classical criteria of termination and critical pairs to decide when the result is well behaved. Chapter 9 compares the notation with several neighbouring formalisms and indicates directions for extension. Chapter 10 presents the interpreter. The appendices contain solutions to selected exercises and a summary of notation.
+
+\paragraph{Conventions.}
+A circle is drawn as a closed curve, but in running text it is written $\cir{o\; t_1 \cdots t_n}$, with the operator name first and the operands following. The two forms are interchangeable. Operator names are set in sans-serif type, for example $\op{add}$ and $\op{rotate}$. Definitions, theorems, and examples are numbered within each chapter, and exercises are numbered by chapter. Exercises whose number is followed by a dagger have a solution in Appendix~A. Each proof ends with a square, and each example ends with a small triangle.
+
+\paragraph{Using the interpreter.}
+All numerical examples in the text have been computed with the interpreter of Chapter~10, and the transcript of a complete test run is reproduced there. Readers are encouraged to run the program, to change the examples, and to attempt the extensions suggested in the exercises at the end of that chapter.
+
+% END RECOVERED SOURCE
+
+
+\mainmatter
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch01.tex
+\chapter{Grouping and Evaluation}
+\label{ch:grouping}
+
+\section{The problem with implicit grouping}
+
+Ordinary mathematical notation is compact because it leaves a great deal unsaid. The string $2 + 3 \times 4$ does not state which operation is to be performed first. A reader supplies the answer from a convention, according to which multiplication binds more tightly than addition, and obtains $14$ and not $20$. The convention is so thoroughly learned that it is rarely noticed, and yet it is part of the meaning of the expression. A reader who did not know it, or who applied a different one, would compute a different number from the same marks on the page.
+
+Conventions of this kind multiply as notation grows. Subtraction and division associate to the left, so that $8 - 3 - 2$ is read as $(8-3)-2 = 3$ and not as $8-(3-2) = 7$. Exponentiation is conventionally read from the top down, so that $a^{b^c}$ means $a^{(b^c)}$ and not $(a^b)^c$. The two readings are not the same in general. With $a = 2$, $b = 3$, $c = 2$ the first gives $2^{9} = 512$ and the second gives $8^{2} = 64$. Programming languages add further layers, with tables of operator precedence that may run to a dozen levels, and with different languages making different choices about the same symbols.
+
+There are two standard responses to this situation. One is to fully parenthesize, writing $2 + (3 \times 4)$ and $a^{(b^c)}$, so that nothing is left to convention. The other is to change the order of writing, as in the prefix notation $(\mathtt{+}\ 2\ (\mathtt{*}\ 3\ 4))$ used by Lisp-family languages, where the operator comes first and the grouping is carried entirely by brackets. Both responses make the structure of the expression explicit. Both also make it harder to read at a glance, because a bracket is a small mark that must be matched against a distant partner.
+
+\section{Circles}
+
+SpherePOP takes the second response and replaces the brackets by a visual boundary. An expression is drawn as a closed curve with the name of an operator written on it, and the operands of the operator are drawn inside. An operand may itself be a circle. A circle that encloses nothing but plain values, such as numbers, is the simplest kind of computation, and a circle that encloses other circles describes a computation whose inner parts must be completed before the outer one can be.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\draw[thick] (0,0) circle (1.75cm);
+\node[font=\small] at (0,1.35) {$\op{add}$};
+\node at (-0.85,-0.1) {$2$};
+\draw[thick] (0.55,-0.1) circle (0.95cm);
+\node[font=\small] at (0.55,0.5) {$\op{mul}$};
+\node at (0.15,-0.2) {$3$};
+\node at (0.95,-0.2) {$4$};
+\end{tikzpicture}
+\caption{The expression $2 + 3\times 4$ as nested circles. The inner circle labelled $\op{mul}$ encloses the operands $3$ and $4$, and is itself an operand of the outer circle labelled $\op{add}$.}
+\label{fig:first-circle}
+\end{figure}
+
+Figure~\ref{fig:first-circle} shows $2 + 3 \times 4$ in this form. Nothing in the drawing refers to a precedence table. The multiplication is inside the addition because the drawing puts it there, and the drawing for $(2 + 3) \times 4$ would put the addition inside the multiplication. The two expressions are different pictures, and so the question of which one is meant never arises.
+
+In running text a circle is written $\cir{o\; t_1 \cdots t_n}$, where $o$ is the operator and $t_1,\dots,t_n$ are the enclosed operands, each of which is a value or another circle. The expression of Figure~\ref{fig:first-circle} is written $\cir{\op{add}\; 2\; \cir{\op{mul}\; 3\; 4}}$. The angle brackets are a typographical stand-in for the drawn boundary and carry no meaning of their own beyond marking where a circle begins and ends.
+
+\section{Popping}
+
+A circle is a description of a computation, and it is carried out by popping. A circle may be popped when everything inside it is already a value. Popping replaces the entire circle by the value that its operator produces from the enclosed operands. For the circle of Figure~\ref{fig:first-circle} only the inner circle can be popped at first, since the outer circle encloses an operand that is not yet a value. Popping the inner circle replaces it by $12$, which leaves the circle $\cir{\op{add}\; 2\; 12}$, and popping that circle gives $14$. Written as a sequence,
+\[
+\cir{\op{add}\; 2\; \cir{\op{mul}\; 3\; 4}}
+\;\longrightarrow\;
+\cir{\op{add}\; 2\; 12}
+\;\longrightarrow\;
+14 .
+\]
+Each arrow is one pop, and each pop removes exactly one circle from the expression. These two facts, that a pop needs all operands to be values and that a pop removes exactly one circle, are the foundation of the results proved in Chapter~\ref{ch:order}.
+
+Several circles may be ready at the same time. In $\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{mul}\; 4\; 5}}$ both multiplications can be popped, and the notation does not say which one comes first. The choice turns out to be irrelevant: whichever is popped first, the other is still ready afterward, and the final value is $26$ either way. Making this precise, and proving it, is the main business of Chapter~\ref{ch:order}.
+
+\section{What the notation leaves out}
+
+It is worth being explicit about what SpherePOP does not provide, because the omissions are deliberate. There are no precedence rules, since grouping is always drawn. There is no implicit conversion between kinds of value, since a circle either accepts the operands it is given or does not. There is no assignment, no loop, and no hidden state, since popping only replaces a circle by a value. And there is no fixed list of operators, since the notation does not care what an operator does, only that it takes some values in and gives a value back.
+
+That last point is what makes the notation more than a curiosity of arithmetic. The operators in this book include the usual numerical ones, but also operators that rotate a picture, recolour it, and place two pictures side by side. The same circles, the same popping rule, and the same theorems apply to all of them. An expression such as $\cir{\op{rotate}\; \cir{\op{recolor}\; I\; \mathrm{red}}\; 90}$ is read exactly as the arithmetic expression above: the inner circle is popped first, yielding a picture, and the outer circle then rotates that picture. The distinction between numbers and pictures is handled by sorts, which are introduced in Chapter~\ref{ch:sorts}, and not by changing the evaluation rule.
+
+A second kind of generality concerns what is allowed inside a circle. A circle may enclose a symbol, a name standing for a value that is not yet known. Such a circle cannot be popped, because its operator has nothing to compute with, and so it simply stays in the expression. This is how the notation keeps an expression such as $x^{2}$ unevaluated until $x$ is supplied, and it is the subject of Chapter~\ref{ch:symbols}.
+
+\section{Reading a nested circle}
+
+A useful habit is to read a nested expression from the inside out. The innermost circles, the ones that enclose no other circle, are the first candidates for popping. After they are replaced, a new set of innermost circles appears, and the process repeats. The number of times the process repeats is the greatest depth of nesting in the original expression, a quantity that reappears in Chapter~\ref{ch:order} as the number of rounds needed if all ready circles are popped simultaneously.
+
+\begin{example}
+Consider $\cir{\op{pow}\; \cir{\op{add}\; 1\; 1}\; \cir{\op{mul}\; 2\; \cir{\op{sub}\; 5\; 2}}}$. The innermost circles are $\cir{\op{add}\; 1\; 1}$ and $\cir{\op{sub}\; 5\; 2}$, and they pop to $2$ and $3$. The expression is now $\cir{\op{pow}\; 2\; \cir{\op{mul}\; 2\; 3}}$, whose only innermost circle pops to $6$, leaving $\cir{\op{pow}\; 2\; 6}$, which pops to $64$. The expression contains four circles, and four pops were needed. \hfill$\triangleright$
+\end{example}
+
+\section*{Exercises}
+
+\begin{exercise}[\dag]\label{ex:ch1-write}
+Write $2 + 3 \times 4$ and $(2+3)\times 4$ as circle expressions in the linear notation, and compute both values.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch1-tower}
+Write the two groupings of $a^{b^c}$ as circle expressions using the operator $\op{pow}$. Compute both for $(a,b,c) = (2,3,2)$.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch1-pops}
+Give every pop sequence for $\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{sub}\; 9\; 4}}$. How many are there, and do they reach the same value?
+\end{exercise}
+
+\begin{exercise}
+Convert $((1+2)\times(3+4)) - 5$ to a circle expression, draw it as nested circles, and list the circles in an order in which they could be popped.
+\end{exercise}
+
+\begin{exercise}
+Explain in a few sentences why the expression $8 - 3 - 2$ requires a convention in ordinary notation but has two distinct circle expressions. Write both.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch02.tex
+\chapter{Terms}
+\label{ch:terms}
+
+This chapter gives the precise syntax of the notation. The definitions are short, but they are used throughout the rest of the book, and the habit of reasoning by structural induction, which is introduced here, is the main proof technique of the chapters that follow.
+
+\section{Sorts, values, and operators}
+
+Every value has a sort, which says what kind of thing it is. The core fragment of the notation uses four sorts: $\Num$ for integers, $\Color$ for colour names, $\Image$ for finite rectangular grids of colours, and $\Sym$ for symbols, which are names of values not yet known. The set of sorts is not closed. A different application may add sorts for strings, for booleans, or for any other kind of data, and nothing in the development below depends on the particular four chosen here. For each sort $\sigma$ there is a set $V_\sigma$ of values of that sort, and the set of all values is the union of these sets.
+
+An \emph{operator} $o$ has a name, a \emph{signature} $\sigma_1 \times \cdots \times \sigma_n \to \sigma$ giving the sorts of its operands and of its result, and a partial function $\delta_o$ from tuples of values to values. The number $n$ is the arity of the operator. The function $\delta_o$ is the meaning of the operator. It is partial because some operand tuples with the right sorts are nonetheless unsuitable. Raising an integer to a negative power does not give an integer, for example, and placing two pictures of different heights side by side does not give a rectangle. The tuples on which $\delta_o$ is defined are called the \emph{admissible} operands of $o$, and the set of admissible tuples is written $\dom(\delta_o)$.
+
+Two requirements are placed on operators throughout the book. First, $\delta_o$ is a function, so that the same operands always give the same result. This is the property that makes the notation deterministic. Second, if $(v_1,\dots,v_n)\in\dom(\delta_o)$ then the sorts of $v_1,\dots,v_n$ are those of the signature and $\delta_o(v_1,\dots,v_n)$ is a value whose sort is the result sort of the signature. Chapter~\ref{ch:rewriting} relaxes the requirement that the result be a value.
+
+\begin{example}
+The operator $\op{add}$ has signature $\Num\times\Num\to\Num$, and $\delta_{\op{add}}(a,b) = a+b$ for all integers. The operator $\op{pow}$ has the same signature, but $\delta_{\op{pow}}(a,b) = a^{b}$ is defined only when $b \ge 0$, so that the result is an integer. The operator $\op{rotate}$ has signature $\Image\times\Num\to\Image$, and it is admissible only when the number is a multiple of $90$. \hfill$\triangleright$
+\end{example}
+
+\section{Terms}
+
+\begin{definition}[Terms]\label{def:terms}
+The set of \emph{terms} is the smallest set such that
+\begin{enumerate}[label=(\roman*)]
+\item every value is a term, and
+\item if $o$ is an operator of arity $n$ and $t_1,\dots,t_n$ are terms, then $\cir{o\; t_1\cdots t_n}$ is a term, called a \emph{circle}.
+\end{enumerate}
+\end{definition}
+
+A term that is not a circle is a value. A circle is drawn as a closed curve labelled $o$ enclosing the drawings of $t_1,\dots,t_n$, and the linear notation $\cir{o\; t_1\cdots t_n}$ is an abbreviation for that drawing. Because the brackets are explicit and the arity of every operator is fixed, every term has exactly one way of being read: there is no question of where a circle ends or which operands belong to it. This property, often called unique readability, is not a theorem to be proved but a consequence of the definition, and it is the reason that no precedence rules are needed.
+
+Two quantities of a term are used repeatedly. The \emph{size} of a term is the number of circles it contains, and the \emph{depth} is the greatest number of circles that lie one inside another along any path from the outside of the term to a value. Formally,
+\[
+\size(v) = 0,\qquad \size\cir{o\; t_1\cdots t_n} = 1 + \sum_{i=1}^{n}\size(t_i),
+\]
+\[
+\depth(v) = 0,\qquad \depth\cir{o\; t_1\cdots t_n} = 1 + \max_{1\le i\le n}\depth(t_i).
+\]
+For an operator of arity zero the maximum is taken over the empty set and is read as $0$, so that a nullary circle has depth $1$. For every term $\depth(t)\le\size(t)$, because a chain of nested circles is a set of distinct circles.
+
+\begin{example}
+Let $t = \cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{pow}\; \cir{\op{sub}\; 5\; 1}\; 2}}$. The circles are $\op{add}$, $\op{mul}$, $\op{pow}$, and $\op{sub}$, so $\size(t)=4$. The circle $\op{sub}$ has depth $1$, the circle $\op{pow}$ containing it has depth $2$, the circle $\op{mul}$ has depth $1$, and the outer circle has depth $1+\max(1,2)=3$. Hence $\depth(t)=3$. \hfill$\triangleright$
+\end{example}
+
+\section{Positions and replacement}
+
+To talk about a particular circle inside a larger term it is convenient to give it an address. A \emph{position} is a finite sequence of positive integers. The empty sequence $\varepsilon$ is a position of every term and denotes the whole term. If $t = \cir{o\; t_1\cdots t_n}$ and $p = i\cdot q$ with $1\le i\le n$, then $p$ is a position of $t$ and the subterm of $t$ at $p$ is the subterm of $t_i$ at $q$. Writing $t|_p$ for the subterm at $p$, and $t[p\leftarrow s]$ for the term obtained from $t$ by replacing the subterm at $p$ by $s$, one has the usual identities, for example $t[p\leftarrow t|_p] = t$.
+
+Two positions are \emph{disjoint} if neither is a prefix of the other. If $p$ and $q$ are disjoint positions of $t$, then replacements at $p$ and at $q$ do not interfere, and
+\[
+\bigl(t[p\leftarrow s]\bigr)[q\leftarrow s'] \;=\; \bigl(t[q\leftarrow s']\bigr)[p\leftarrow s].
+\]
+This elementary fact is the heart of the argument for order independence in Chapter~\ref{ch:order}.
+
+\begin{example}
+In $t = \cir{\op{add}\; 1\; \cir{\op{mul}\; 2\; 3}}$ the positions are $\varepsilon$, $1$, $2$, $2\cdot1$, and $2\cdot2$. The subterm at $2$ is $\cir{\op{mul}\; 2\; 3}$, and $t[2\leftarrow 6] = \cir{\op{add}\; 1\; 6}$. The positions $1$ and $2$ are disjoint, but $2$ and $2\cdot1$ are not. \hfill$\triangleright$
+\end{example}
+
+\section{Structural induction}
+
+Because terms are defined as the smallest set closed under two constructions, one may prove that every term has a property $P$ by proving two things: that every value has $P$, and that a circle has $P$ whenever all of its operands do. This is the principle of structural induction. A parallel principle, structural recursion, justifies definitions such as those of size and depth, in which the value for a circle is computed from the values for its operands.
+
+\begin{proposition}\label{prop:leaves}
+In a term every circle of which has exactly two operands, the number of value occurrences is $\size(t)+1$.
+\end{proposition}
+\begin{proof}
+By structural induction. A value is a term with one value occurrence and size $0$, and $1 = 0+1$. For a circle $\cir{o\; t_1\; t_2}$ the number of value occurrences is the sum of those in $t_1$ and $t_2$, which by hypothesis is $(\size(t_1)+1)+(\size(t_2)+1)$. The size of the circle is $1+\size(t_1)+\size(t_2)$, and the number of value occurrences is therefore $\size(t)+1$.
+\end{proof}
+
+\section*{Exercises}
+
+\begin{exercise}[\dag]\label{ex:ch2-size}
+Compute the size and depth of $\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{pow}\; \cir{\op{sub}\; 5\; 1}\; 2}}$ and of the term obtained by replacing $2$ in the last operand by $\cir{\op{add}\; 1\; 1}$.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch2-bound}
+Prove that in a term all of whose circles are binary, $\size(t)\le 2^{\depth(t)}-1$.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch2-positions}
+List all positions of $\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; 4}$ and compute $t[1\cdot2\leftarrow 7]$.
+\end{exercise}
+
+\begin{exercise}
+Prove, using structural induction, that $\depth(t)\le\size(t)$ for every term, and give a term for which equality holds and a term for which the inequality is strict.
+\end{exercise}
+
+\begin{exercise}
+Show that the disjointness identity displayed above can fail when $p$ is a prefix of $q$. Which side, if either, is defined?
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch03.tex
+\chapter{Popping}
+\label{ch:popping}
+
+\section{The reduction relation}
+
+A computation in SpherePOP is a sequence of pops. A single pop is described by a relation $t\pop t'$ between terms, read \emph{$t$ pops to $t'$}, which is defined by two rules. The first, called (Pop), states what happens to a circle that is ready. The second, called (Arg), lets a pop happen anywhere inside a term.
+
+\begin{definition}[Popping]\label{def:pop}
+A circle $\cir{o\; v_1\cdots v_n}$ whose operands are all values and satisfy $(v_1,\dots,v_n)\in\dom(\delta_o)$ is called a \emph{redex}. The relation $\pop$ is the smallest relation satisfying
+\begin{align}
+\cir{o\; v_1\cdots v_n} &\pop \delta_o(v_1,\dots,v_n) &&\text{if }(v_1,\dots,v_n)\in\dom(\delta_o), \tag{Pop}\\
+\cir{o\; t_1\cdots t_i\cdots t_n} &\pop \cir{o\; t_1\cdots t_i'\cdots t_n} &&\text{if } t_i\pop t_i'. \tag{Arg}
+\end{align}
+The reflexive and transitive closure of $\pop$ is written $\popstar$.
+\end{definition}
+
+The first rule needs no commentary beyond the observation that it applies only when every operand is already a value. The second rule states that popping is allowed at any depth. Taken together they say that a pop replaces, at some position $p$ of the term, a redex $t|_p$ by the value $\delta_o(v_1,\dots,v_n)$, so that $t' = t[p\leftarrow\delta_o(v_1,\dots,v_n)]$. This description is often more convenient than the pair of rules, and the two are equivalent by a routine induction on the position $p$.
+
+\begin{example}\label{ex:trace}
+Let $t=\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{mul}\; 4\; 5}}$. The redexes of $t$ are the two multiplications, at positions $1$ and $2$. Popping the first gives $\cir{\op{add}\; 6\; \cir{\op{mul}\; 4\; 5}}$ and popping the second gives $\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; 20}$. Each of these has exactly one redex left, and popping it in either case gives $\cir{\op{add}\; 6\; 20}$, which pops to $26$. The two derivations are
+\begin{align*}
+t &\pop \cir{\op{add}\; 6\; \cir{\op{mul}\; 4\; 5}} \pop \cir{\op{add}\; 6\; 20} \pop 26,\\
+t &\pop \cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; 20} \pop \cir{\op{add}\; 6\; 20} \pop 26. \tag*{$\triangleright$}
+\end{align*}
+\end{example}
+
+\section{Where redexes are}
+
+A redex is a circle all of whose operands are values. Such a circle contains no other circle as a subterm, and this observation gives a clean description of where redexes can occur. Call a circle \emph{innermost} if none of its operands is a circle.
+
+\begin{lemma}\label{lem:redex}
+The redexes of a term are exactly its innermost circles whose operands are admissible. Every term that is not a value has at least one innermost circle.
+\end{lemma}
+\begin{proof}
+A redex has only values as operands, so it is innermost, and by definition its operands are admissible. Conversely an innermost circle has only values as operands, and if they are admissible it is a redex. For the second claim, choose in a non-value term a circle of greatest depth along some path from the outside. If one of its operands were a circle, that circle would lie deeper still, contradicting the choice. Hence all operands are values.
+\end{proof}
+
+\section{Normal forms and inert circles}
+
+A term is in \emph{normal form} if no pop applies to it. Every value is in normal form. A term that is in normal form but is not a value is called \emph{blocked}. By Lemma~\ref{lem:redex}, a term is in normal form exactly when every innermost circle in it has inadmissible operands, and a blocked term is one in which at least one circle is innermost and inadmissible, so that popping stops with a circle still present.
+
+A circle with inadmissible operands is called \emph{inert}. Inert circles are not errors. Nothing is signalled and nothing is discarded. The circle simply remains in the term, and every circle that encloses it remains too, since an enclosing circle cannot be popped until all of its operands are values. This is a feature of the design. An inert circle is visible, it can be inspected, and it can sometimes be repaired later, as when a symbol inside it is replaced by a number in Chapter~\ref{ch:symbols}.
+
+\begin{example}
+The circle $\cir{\op{pow}\; 2\; -1}$ is inert, because $\delta_{\op{pow}}$ is not defined for a negative exponent. The term $\cir{\op{add}\; 1\; \cir{\op{pow}\; 2\; -1}}$ is therefore blocked: its only innermost circle is inert, and the outer circle is not a redex because one of its operands is a circle and not a value. Both circles remain after popping stops. \hfill$\triangleright$
+\end{example}
+
+\section{Counting pops}
+
+The most important feature of a pop is that it removes exactly one circle. A redex $\cir{o\;v_1\cdots v_n}$ is one circle, and it is replaced by a value, which is no circle at all. No other part of the term changes.
+
+\begin{proposition}\label{prop:size-drop}
+If $t\pop t'$ then $\size(t')=\size(t)-1$.
+\end{proposition}
+\begin{proof}
+Write $t' = t[p\leftarrow v]$ where $t|_p$ is a redex and $v$ is a value. The redex contributes $1+\sum\size(v_i)=1$ to the size of $t$, since its operands are values, and $v$ contributes $0$ to the size of $t'$. The remaining circles of $t$ and $t'$ are the same.
+\end{proof}
+
+\begin{corollary}\label{cor:length}
+If $t\popstar t'$ in $k$ steps then $\size(t')=\size(t)-k$. In particular a term that pops to a value does so in exactly $\size(t)$ steps.
+\end{corollary}
+
+The corollary has a pleasant practical reading. The cost of evaluating a term to a value, counted in pops, is its size and nothing else. It does not depend on the order of popping, on which of several ready circles is chosen first, or on the values involved. A term whose operators are expensive may of course be slow to evaluate, but the number of pops is fixed in advance by the shape of the term.
+
+\section*{Exercises}
+
+\begin{exercise}[\dag]\label{ex:ch3-redexes}
+List the redexes of $\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{mul}\; 4\; \cir{\op{sub}\; 9\; 4}}}$ and give all pop sequences that reach a value.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch3-eval}
+Evaluate $\cir{\op{pow}\; \cir{\op{add}\; 1\; 1}\; \cir{\op{mul}\; 2\; \cir{\op{sub}\; 5\; 2}}}$ to a value, state the number of pops, and compare it with the size of the term.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch3-blocked}
+Is $\cir{\op{mul}\; 3\; \cir{\op{pow}\; 0\; \cir{\op{sub}\; 2\; 3}}}$ a value, a blocked term, or a term with a redex? Evaluate as far as possible and list the circles that remain.
+\end{exercise}
+
+\begin{exercise}
+Show that if $t$ is blocked then $t$ contains an innermost circle $c$ whose operands are inadmissible, and that every circle containing $c$ is also present in every term to which $t$ pops.
+\end{exercise}
+
+\begin{exercise}
+Prove that the (Arg) rule is redundant if the relation is instead defined by the statement ``$t\pop t[p\leftarrow\delta_o(v_1,\dots,v_n)]$ whenever $t|_p=\cir{o\;v_1\cdots v_n}$ is a redex.'' That is, show that the two definitions give the same relation.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch04.tex
+\chapter{Order, Termination, and Confluence}
+\label{ch:order}
+
+A definition of evaluation is only trustworthy if it answers three questions. Does evaluation always stop? If it stops, does it give one answer, or can the answer depend on arbitrary choices made along the way? And how much work does it take? For the notation of the preceding chapters all three questions have complete and simple answers, and this chapter proves them. The proofs are short, but they are worth reading closely, because the same three questions are asked of every system in later chapters and the answers there are less comfortable.
+
+\section{Termination}
+
+\begin{theorem}[Termination]\label{thm:termination}
+There is no infinite sequence $t_0\pop t_1\pop t_2\pop\cdots$. Every sequence of pops starting from a term $t$ has at most $\size(t)$ steps.
+\end{theorem}
+\begin{proof}
+By Proposition~\ref{prop:size-drop}, each pop reduces the size by exactly one. Sizes are non-negative integers, so a sequence starting from size $n$ cannot have more than $n$ steps.
+\end{proof}
+
+The argument uses nothing about the operators except that popping replaces a circle by a value. It is therefore insensitive to what the operators compute, and it would survive the addition of any number of new sorts and operators, provided each new operator returns a value. In Chapter~\ref{ch:rewriting} operators are allowed to return circles, and this is exactly the point at which the argument breaks.
+
+\section{The diamond property}
+
+Suppose two different circles of a term are both ready. Popping one leaves the other ready, and the order of the two pops cannot be detected afterward. The following lemma states this precisely.
+
+\begin{lemma}[Diamond property]\label{lem:diamond}
+If $t\pop t_1$ and $t\pop t_2$ then either $t_1=t_2$, or there is a term $t_3$ with $t_1\pop t_3$ and $t_2\pop t_3$.
+\end{lemma}
+\begin{proof}
+Let the first pop replace the redex at position $p$ and the second the redex at position $q$. If $p=q$ then $t_1=t_2$, because $\delta_o$ is a function. Otherwise suppose, for a contradiction, that $p$ is a proper prefix of $q$. Then the redex at $p$ contains the redex at $q$ as a proper subterm. But a redex has only values as operands, and a circle is not a value, so a redex contains no circle as a proper subterm. The same argument excludes the case that $q$ is a proper prefix of $p$. Hence $p$ and $q$ are disjoint. Write $v_p$ and $v_q$ for the values that the two redexes pop to, so that $t_1=t[p\leftarrow v_p]$ and $t_2=t[q\leftarrow v_q]$. Because the positions are disjoint, the redex at $q$ is still present in $t_1$ and the redex at $p$ is still present in $t_2$, and popping them gives
+\[
+t_1[q\leftarrow v_q] \;=\; t[p\leftarrow v_p][q\leftarrow v_q] \;=\; t[q\leftarrow v_q][p\leftarrow v_p] \;=\; t_2[p\leftarrow v_p],
+\]
+the middle equality being the disjointness identity of Chapter~\ref{ch:terms}. Taking $t_3$ to be this common term completes the proof.
+\end{proof}
+
+\section{Unique normal forms}
+
+\begin{theorem}[Unique normal form]\label{thm:unique}
+Every term $t$ has exactly one normal form $\nf(t)$, and every maximal sequence of pops starting from $t$ ends in $\nf(t)$.
+\end{theorem}
+\begin{proof}
+By Theorem~\ref{thm:termination} every sequence of pops from $t$ can be extended until no pop applies, so a normal form exists. For uniqueness, argue by strong induction on $\size(t)$ that all maximal sequences from $t$ end in the same term. If $t$ is in normal form, the only maximal sequence is the empty one. Otherwise take two maximal sequences, the first beginning $t\pop a$ and the second beginning $t\pop b$. If $a=b$ the induction hypothesis applies to $a$, since $\size(a)<\size(t)$, and the two sequences end in the same term. If $a\neq b$ then Lemma~\ref{lem:diamond} provides $c$ with $a\pop c$ and $b\pop c$. Let $n$ be the end of some maximal sequence from $c$. Then $a\pop c\popstar n$ is a maximal sequence from $a$, so by the induction hypothesis the first sequence ends in $n$, and in the same way $b\pop c\popstar n$ shows that the second sequence ends in $n$ as well.
+\end{proof}
+
+\begin{corollary}[Order independence]\label{cor:order}
+All maximal sequences of pops from $t$ have the same length, namely $\size(t)-\size(\nf(t))$.
+\end{corollary}
+\begin{proof}
+By Theorem~\ref{thm:unique} all of them end in $\nf(t)$, and by Corollary~\ref{cor:length} the number of steps is determined by the sizes of the first and last terms.
+\end{proof}
+
+The practical meaning is considerable. A program written in this notation has no evaluation order to get wrong. An implementation may choose the leftmost ready circle, the rightmost, a random one, or all of them at once, and it will obtain the same normal form in the same number of pops. A reader, human or mechanical, who works through the term in a different order from the author's will not disagree about the result. If two readers do disagree, one of them has made an arithmetic mistake.
+
+\section{Strategies and parallel popping}
+
+A \emph{strategy} is a rule for choosing which ready circle to pop. Theorem~\ref{thm:unique} says that every strategy is correct. Strategies differ only in how they use time. The simplest is the \emph{leftmost} strategy, which pops the first redex found in a left-to-right scan, and it is the one used by the interpreter of Chapter~\ref{ch:interpreter}. A more interesting one is \emph{parallel popping}, which pops every redex of the current term in a single round. Lemma~\ref{lem:diamond} guarantees that the redexes do not interfere, so a round is well defined and gives a term that is reachable by ordinary pops.
+
+\begin{proposition}[Parallel rounds]\label{prop:parallel}
+If every circle that arises during evaluation is admissible, then parallel popping evaluates $t$ to a value in exactly $\depth(t)$ rounds.
+\end{proposition}
+\begin{proof}
+Let $t$ be a term that is not a value, and let $t'$ be the term obtained by one round of parallel popping, in which every innermost circle is replaced by a value. It suffices to show $\depth(t')=\depth(t)-1$, since a term of depth $0$ is a value. The claim is proved by structural induction on $t$. For a circle all of whose operands are values the depth is $1$ and the circle is replaced by a value of depth $0$. For a circle $\cir{o\; t_1\cdots t_n}$ with some operand not a value, each operand $t_i$ of depth $d_i\ge1$ becomes a term of depth $d_i-1$ by the induction hypothesis, while operands that are values stay as they are with depth $0$. The greatest operand depth $m=\max d_i\ge1$ therefore becomes $m-1$, and the depth of the circle changes from $1+m$ to $1+(m-1)=m$, a decrease of exactly one.
+\end{proof}
+
+The proposition shows that the number of rounds, the parallel time, is governed by depth and not by size. A balanced expression of depth $d$ has $2^{d}-1$ binary circles, and parallel popping needs only $d$ rounds, whereas sequential popping needs $2^{d}-1$ pops. A tall tower of nested circles, by contrast, has depth equal to its size, and parallelism gives no benefit at all.
+
+\begin{example}
+Let $E_3$ be the balanced expression
+\[
+\cir{\op{add}\; \cir{\op{add}\; \cir{\op{add}\; 1\; 1}\; \cir{\op{add}\; 1\; 1}}\; \cir{\op{add}\; \cir{\op{add}\; 1\; 1}\; \cir{\op{add}\; 1\; 1}}} .
+\]
+It has seven circles and depth three. Sequential popping takes seven pops, and parallel popping takes three rounds: the four innermost circles at once, then the two above them, then the outermost. The value is $8$. \hfill$\triangleright$
+\end{example}
+
+\section{Towers}
+
+A particularly instructive family of terms is the family of right-nested towers of exponentiation. Writing $x$ for a fixed operand, let
+\[
+T_1 = x,\qquad T_{n+1}=\cir{\op{pow}\; x\; T_n}.
+\]
+Then $T_2=\cir{\op{pow}\; x\; x}$, $T_3=\cir{\op{pow}\; x\; \cir{\op{pow}\; x\; x}}$, and in general $T_n$ has $n-1$ circles, each enclosing the next, so $\size(T_n)=\depth(T_n)=n-1$. If $x$ is the number $2$ the sequence of values is $2$, $4$, $16$, $65536$, and then $2^{65536}$, and each is obtained by $n-1$ pops. The towers grow in value with extraordinary speed, while they grow in size, and therefore in cost, only linearly. They also show that the depth bound of Proposition~\ref{prop:parallel} cannot be improved: nothing can be popped in parallel in a tower, because at every stage there is only one ready circle. By Corollary~\ref{cor:length}, the number of pops needed to reach the value is always $n-1$, no matter how large the value turns out to be.
+
+The same operands arranged the other way, as the left-nested term $\cir{\op{pow}\; \cir{\op{pow}\; \cir{\op{pow}\; 2\; 2}\; 2}\; 2}$, give a very different value, namely $256$ and not $65536$. The notation makes the two groupings different terms from the outset, and so there is nothing to disambiguate.
+
+\section*{Exercises}
+
+\begin{exercise}[\dag]\label{ex:ch4-diamond}
+For $t=\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{mul}\; 4\; 5}}$ write out the two terms $t_1$, $t_2$ reached by popping each redex and exhibit the common term $t_3$ required by Lemma~\ref{lem:diamond}.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch4-rounds}
+A term has size $15$ and is a balanced binary expression. How many sequential pops and how many parallel rounds does it need?
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch4-tower}
+Compute the value of $\cir{\op{pow}\; 3\; \cir{\op{pow}\; 3\; 3}}$ and of $\cir{\op{pow}\; \cir{\op{pow}\; 3\; 3}\; 3}$, and state the number of pops for each.
+\end{exercise}
+
+\begin{exercise}
+The proof of Theorem~\ref{thm:unique} uses induction on size. Where does it use that $\delta_o$ is a function? Where would it fail if $\delta_o$ were allowed to return different values on different occasions?
+\end{exercise}
+
+\begin{exercise}
+Prove that any set of redexes in a term may be popped in any order, by induction on the number of redexes, using Lemma~\ref{lem:diamond}. What is the relation to Proposition~\ref{prop:parallel}?
+\end{exercise}
+
+\begin{exercise}
+Find a term $t$ with $\size(t)=5$ for which parallel popping takes $5$ rounds and a term with $\size(t)=5$ for which it takes $3$.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch05.tex
+\chapter{Sorts and Admissibility}
+\label{ch:sorts}
+
+The previous chapters allowed an operator to refuse a tuple of operands without saying why. In practice the refusals fall into two quite different kinds. Some are failures of kind: a colour has been supplied where a number is wanted. Others are failures of detail: the operands are numbers, as required, but one of them is a negative exponent. This chapter separates the two. Sorts catch the first kind before any popping begins, and a precise accounting of the second kind shows exactly what a sort system does and does not guarantee.
+
+\section{Sorting terms}
+
+Each operator has a signature $\sigma_1\times\cdots\times\sigma_n\to\sigma$. A term is \emph{well-sorted} with sort $\tau$, written $\vdash t:\tau$, according to the following rules.
+\begin{align}
+&\vdash v:\mathrm{sort}(v) \tag{Val}\\
+&\frac{\vdash t_1:\sigma_1\quad\cdots\quad\vdash t_n:\sigma_n\qquad o:\sigma_1\times\cdots\times\sigma_n\to\sigma}{\vdash\cir{o\; t_1\cdots t_n}:\sigma} \tag{Circ}
+\end{align}
+A term is \emph{well-sorted} if $\vdash t:\tau$ for some $\tau$, and the sort, when it exists, is unique, since each rule has only one conclusion for a given term. Sorting is checked from the inside out and takes a number of steps proportional to the size of the term. It does not require popping anything.
+
+\begin{example}
+The term $\cir{\op{rotate}\; \cir{\op{recolor}\; I\; \mathrm{red}}\; 90}$ is well-sorted with sort $\Image$, if $I$ is an image: the inner circle has sort $\Image$ because $I:\Image$ and $\mathrm{red}:\Color$, and the outer circle has sort $\Image$ because its operands have sorts $\Image$ and $\Num$. The term $\cir{\op{rotate}\; \cir{\op{add}\; 1\; 2}\; I}$ is not well-sorted. Its first operand has sort $\Num$ where $\Image$ is required, and its second has sort $\Image$ where $\Num$ is required. \hfill$\triangleright$
+\end{example}
+
+\section{Preservation}
+
+Popping must not change the sort of a term, or the sort system would tell the reader nothing about what to expect from evaluation. The requirement is stated for operators in the following form: whenever $(v_1,\dots,v_n)\in\dom(\delta_o)$, the value $\delta_o(v_1,\dots,v_n)$ has the result sort of the signature of $o$. This is part of the definition of an operator given in Chapter~\ref{ch:terms}.
+
+\begin{theorem}[Preservation]\label{thm:preservation}
+If $\vdash t:\tau$ and $t\pop t'$ then $\vdash t':\tau$.
+\end{theorem}
+\begin{proof}
+By induction on the derivation of $t\pop t'$. If the last rule is (Pop) then $t=\cir{o\; v_1\cdots v_n}$ with admissible operands, and by the sorting rule the sort $\tau$ is the result sort of $o$. The term $t'=\delta_o(v_1,\dots,v_n)$ is a value of exactly that sort. If the last rule is (Arg), then $t=\cir{o\; t_1\cdots t_i\cdots t_n}$ and $t'$ replaces $t_i$ by a term $t_i'$ with $t_i\pop t_i'$. The sort of $t_i$ is the $i$-th operand sort of $o$ because $t$ is well-sorted, and by the induction hypothesis $t_i'$ has the same sort. The sorting rule therefore applies to $t'$ with the same result.
+\end{proof}
+
+\section{Progress and its limits}
+
+A well-sorted term may still fail to evaluate. To find out how, one needs the converse of preservation, which says that a well-sorted term is either a value or can be popped. That statement is false in general, and the way in which it fails is informative.
+
+\begin{theorem}[Progress, in two parts]\label{thm:progress}
+Let $t$ be well-sorted and not a value.
+\begin{enumerate}[label=(\alph*)]
+\item If every operator is \emph{total on its signature}, meaning that $\delta_o$ is defined on every tuple of values of the right sorts, then $t$ can be popped.
+\item In general, if $t$ is in normal form, then $t$ contains an innermost circle whose operands have the right sorts but are not in $\dom(\delta_o)$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:redex} the term $t$ contains an innermost circle $c=\cir{o\; v_1\cdots v_n}$. Since $t$ is well-sorted, so is $c$, and therefore each $v_i$ has the $i$-th operand sort of $o$. If $\delta_o$ is total on its signature the tuple is admissible, so $c$ is a redex and $t$ can be popped, which gives (a). If $t$ is in normal form then no innermost circle is a redex, so each has operands of the right sorts that are not admissible, which gives (b).
+\end{proof}
+
+Part (b) is the precise statement of what a sort system buys. In a well-sorted term, evaluation can stop short of a value for exactly one reason: some operator was offered operands of the correct sorts that fall outside its domain of definition. Failures of kind do not occur after sorting succeeds. The remaining failures are failures of detail, and they are visible as inert circles that name the operator at fault.
+
+\begin{example}
+The term $\cir{\op{pow}\; 2\; \cir{\op{sub}\; 0\; 1}}$ is well-sorted with sort $\Num$. Popping the inner circle gives $\cir{\op{pow}\; 2\; -1}$, which is inert, since $\op{pow}$ is not defined for negative exponents. The term is blocked although it was well-sorted, in accordance with part (b) of the theorem. \hfill$\triangleright$
+\end{example}
+
+\section{Making operators total}
+
+Part (a) of the theorem suggests a design goal: choose signatures so that every operator is total on its signature, and then every well-sorted term evaluates to a value. This can be achieved in some cases by refining the sorts. Adding a sort $\Nat$ of non-negative integers and giving $\op{pow}$ the signature $\Num\times\Nat\to\Num$ makes $\op{pow}$ total, since $a^{b}$ is an integer for every integer $a$ and every non-negative $b$. Likewise, $\op{rotate}$ becomes total if its second operand has a sort whose values are exactly the multiples of $90$.
+
+The price is that the refined sorts must be tracked through the rest of the system. The result of $\op{sub}$ cannot be given sort $\Nat$, because $0-1$ is negative, and so the term $\cir{\op{pow}\; 2\; \cir{\op{sub}\; 5\; 2}}$ becomes ill-sorted, even though it evaluates without any difficulty. A sort system is conservative in this sense: it rejects some terms that would have evaluated, in order to guarantee that all of the terms it accepts do. The conservatism can be reduced by supplying more operators, for instance a truncated subtraction with result sort $\Nat$, but it cannot in general be removed. Whether to enforce totality by refined sorts or to accept inert circles for the leftover cases is a design decision, and different applications settle it differently.
+
+\section{Ill-sorted terms in practice}
+
+An ill-sorted term is still a term, and the reduction relation applies to it unchanged. The term $\cir{\op{rotate}\; \cir{\op{add}\; 1\; 2}\; I}$ of the example above pops its inner circle to give $\cir{\op{rotate}\; 3\; I}$, which is inert, because the number $3$ is not an image. The failure shows up late, after some work has already been done, and the inert circle that results mixes the original operands with the partial result. A static sort check catches the same fault before any pop occurs, and for this reason sorting is normally run first. The inert-circle convention then acts as a second line of defence, covering the failures that sorting is not designed to exclude.
+
+\section*{Exercises}
+
+\begin{exercise}[\dag]\label{ex:ch5-sorting}
+Decide whether $\cir{\op{rotate}\; \cir{\op{add}\; 1\; 2}\; I}$ is well-sorted, and trace its evaluation. Explain which operand sorts are wrong.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch5-blocked}
+Give a well-sorted term that is blocked, and say which operator fails and why.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch5-nat}
+With the sort $\Nat$ and the signature $\op{pow}:\Num\times\Nat\to\Num$, is $\cir{\op{pow}\; 2\; \cir{\op{sub}\; 5\; 2}}$ well-sorted if $\op{sub}$ has signature $\Num\times\Num\to\Num$? What operator could be added to make it well-sorted again?
+\end{exercise}
+
+\begin{exercise}
+Prove that sorting is decidable and give an algorithm whose running time is linear in the size of the term.
+\end{exercise}
+
+\begin{exercise}
+Let $t$ be well-sorted and let every operator be total on its signature. Show that $\nf(t)$ is a value, and that it has the same sort as $t$. Which earlier results do you need?
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch06.tex
+\chapter{Symbols and Substitution}
+\label{ch:symbols}
+
+All the terms considered so far have used concrete numbers, colours, and images. A computation is more useful if some of its inputs are left open and supplied later, and the notation provides for this with the sort $\Sym$. A value of sort $\Sym$ is a symbol, a name that stands for a value not yet known. This chapter shows how symbols interact with popping, how they are replaced by values, and why evaluating a term in stages gives the same result as evaluating it all at once.
+
+\section{Symbols in circles}
+
+A symbol is a value, so a circle containing symbols is a legitimate term. What a symbol cannot do is take part in any numerical or pictorial operation, because no operator in the core fragment has $\Sym$ in its signature. The operators $\op{add}$, $\op{mul}$, $\op{pow}$, and the rest expect numbers or images, and a symbol is neither. A circle with a symbol as an operand is therefore inert in the sense of Chapter~\ref{ch:popping}, and every circle enclosing it stays unpopped as well.
+
+\begin{example}
+The term $\cir{\op{add}\; 1\; x}$, in which $x$ is a symbol, is in normal form. So is every tower $T_n=\cir{\op{pow}\; \Meta\; T_{n-1}}$ built on a symbol $\Meta$, as in Chapter~\ref{ch:order}. The term $\cir{\op{pow}\; \Meta\; \cir{\op{pow}\; \Meta\; \Meta}}$ has two circles, both inert, and the structure of the term is available for inspection even though no number has been computed. \hfill$\triangleright$
+\end{example}
+
+The observation is worth stating separately, because it contrasts with the way many programming languages treat an unknown. There the unknown is typically an error, or a null, or a value that must be supplied before evaluation can begin. Here the term simply stays as it is, and nothing is lost. The term is a perfectly good description of a computation that has not yet been carried out.
+
+\section{Substitution}
+
+A \emph{substitution} is a finite map $\sigma$ from symbols to values. Applying $\sigma$ to a term $t$ gives the term $\sigma(t)$ obtained by replacing each occurrence of a symbol $x$ in the domain of $\sigma$ by the value $\sigma(x)$. Formally,
+\[
+\sigma(v)=
+\begin{cases}
+\sigma(x) & \text{if } v \text{ is a symbol } x \text{ in the domain of } \sigma,\\
+v & \text{otherwise,}
+\end{cases}
+\qquad
+\sigma\cir{o\; t_1\cdots t_n}=\cir{o\; \sigma(t_1)\cdots\sigma(t_n)} .
+\]
+The values assigned by $\sigma$ are values, so substitution never introduces a circle, and $\size(\sigma(t))=\size(t)$ for every $t$.
+
+\begin{example}
+Let $\sigma$ send $\Meta$ to $2$. Then $\sigma(T_4)=\cir{\op{pow}\; 2\; \cir{\op{pow}\; 2\; \cir{\op{pow}\; 2\; 2}}}$, which pops in three steps to $65536$. With a different substitution, sending $\Meta$ to $3$, the tower $T_3$ becomes $\cir{\op{pow}\; 3\; \cir{\op{pow}\; 3\; 3}}$, which pops to $3^{27}=7625597484987$. A single symbolic tower thus describes a family of numerical computations, one for each value assigned to the symbol. \hfill$\triangleright$
+\end{example}
+
+\section{Substitution commutes with popping}
+
+Substituting before or after popping should lead to the same place, at least where popping is possible both ways. The following lemma makes that precise. It requires that no operator has $\Sym$ in its signature and that no operator returns a symbol, so that symbols are always passive.
+
+\begin{lemma}[Substitution commutes with popping]\label{lem:subst}
+If $t\pop t'$ then $\sigma(t)\pop\sigma(t')$, for every substitution $\sigma$.
+\end{lemma}
+\begin{proof}
+Let the pop replace the redex $\cir{o\; v_1\cdots v_n}$ at position $p$ by the value $w=\delta_o(v_1,\dots,v_n)$. Since the operands are admissible they have the sorts required by the signature, none of which is $\Sym$, so none of $v_1,\dots,v_n$ is a symbol and $\sigma$ leaves them unchanged. Hence $\sigma(t)|_p=\cir{o\; v_1\cdots v_n}$ is still a redex of $\sigma(t)$ and pops to $w$. The value $w$ is not a symbol, since no operator returns one, and so $\sigma(w)=w$. Finally, the parts of $t$ outside position $p$ are acted on by $\sigma$ in the same way in $t$ and in $t'$. Therefore $\sigma(t)\pop\sigma(t[p\leftarrow w])=\sigma(t')$.
+\end{proof}
+
+\begin{theorem}[Staged evaluation]\label{thm:staged}
+For every term $t$ and substitution $\sigma$, $\sigma(\nf(t))\popstar\nf(\sigma(t))$.
+\end{theorem}
+\begin{proof}
+Since $t\popstar\nf(t)$, repeated use of Lemma~\ref{lem:subst} gives $\sigma(t)\popstar\sigma(\nf(t))$. Continuing to pop $\sigma(\nf(t))$ until no pop applies yields a normal form of $\sigma(t)$, and by Theorem~\ref{thm:unique} this normal form is $\nf(\sigma(t))$.
+\end{proof}
+
+In practical terms: evaluating as far as possible with symbols present, then supplying values and finishing, always gives the same result as supplying the values first. The first stage does work that need not be repeated when the same term is used with many different substitutions. This is the idea of partial evaluation, in its simplest form.
+
+\begin{example}
+Let $t=\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{mul}\; x\; 4}}$. The first stage pops the circle $\cir{\op{mul}\; 2\; 3}$ and stops, since the remaining circle $\cir{\op{mul}\; x\; 4}$ is inert. The normal form is $\cir{\op{add}\; 6\; \cir{\op{mul}\; x\; 4}}$ after one pop. If $x$ is later given the value $5$, two more pops give $20$ and then $26$. The total number of pops is $3=\size(t)$, as it must be by Corollary~\ref{cor:length}, and for each further value of $x$ only two pops are needed, not three. \hfill$\triangleright$
+\end{example}
+
+\section{Substitution does not preserve normal forms}
+
+The inclusion in Theorem~\ref{thm:staged} cannot be strengthened to an equality. In general $\sigma(\nf(t))\neq\nf(\sigma(t))$, because substitution can make inert circles ready. If $t=\cir{\op{pow}\; x\; 2}$ then $t$ is in normal form, and $\sigma(\nf(t))=\cir{\op{pow}\; 3\; 2}$ for the substitution sending $x$ to $3$, while $\nf(\sigma(t))=9$. The two differ by one pop. The theorem says that the difference can always be closed by further popping, in some number of steps, and never leaves a gap that cannot be closed.
+
+\section{Free symbols and what comes next}
+
+A symbol that occurs in a term is \emph{free}, since nothing in the term binds it. The core notation has no binding construct. If the notation is extended with a form that introduces a name, as in the circle $\cir{\op{let}\; x\; t\; s}$ meaning that $x$ is to stand for $t$ inside $s$, then questions of scope arise, and the ordinary difficulties of renaming and capture appear. They are well understood, and Chapter~\ref{ch:comparisons} indicates where to read about them. Everything in this book can be done with free symbols and substitution alone.
+
+\section*{Exercises}
+
+\begin{exercise}[\dag]\label{ex:ch6-tower}
+Evaluate $\sigma(T_3)$ for $\sigma(\Meta)=3$, and state the number of pops.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch6-staged}
+Evaluate $\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{mul}\; x\; 4}}$ in two stages for $x=5$, giving the term after each stage and the pop counts.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch6-noteq}
+Find a term $t$ and substitution $\sigma$ with $\sigma(\nf(t))\ne\nf(\sigma(t))$ other than $\cir{\op{pow}\; x\; 2}$, and verify that $\sigma(\nf(t))\popstar\nf(\sigma(t))$.
+\end{exercise}
+
+\begin{exercise}
+Show that Lemma~\ref{lem:subst} fails if some operator is allowed to accept symbols. Construct an operator $\op{show}$ of signature $\Sym\to\Num$, giving the number of letters in a name, and a term and substitution for which the lemma breaks.
+\end{exercise}
+
+\begin{exercise}
+Compose two substitutions, $\sigma$ followed by $\tau$. Prove that $\tau(\sigma(t))$ is a substitution instance of $t$ and describe it.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch07.tex
+\chapter{Colours and Images}
+\label{ch:images}
+
+Nothing in the development so far depends on the values being numbers. A sort is a collection of values together with whatever operators are defined on it, and the notation, the popping rule, and the theorems of Chapters~\ref{ch:terms} to \ref{ch:symbols} apply unchanged to any collection of sorts and operators that meets the two requirements stated in Chapter~\ref{ch:terms}. This chapter shows the claim at work on a second family of operators, which act on colours and on pictures. The point of the chapter is not the picture operations themselves, which are deliberately simple, but the fact that mixing sorts costs nothing in the theory.
+
+\section{The sorts}
+
+A \emph{colour} is a name such as $\mathrm{red}$ or $\mathrm{blue}$. An \emph{image} is a finite rectangular grid of cells, each cell holding either a colour or the blank marker, written $\cdot$. An image with $h$ rows and $w$ columns is said to have height $h$ and width $w$. Rows are listed from top to bottom and cells within a row from left to right. In running text an image is written as its rows separated by slashes, so that $\mathtt{x\cdot x/\cdot x\cdot}$ is the image of height $2$ and width $3$ whose top row is a filled cell, a blank, and another filled cell, and whose bottom row has the filled cell in the middle. Cells marked $\mathtt{x}$ in a drawing are understood to hold some colour whose name is not important for the example.
+
+\section{Three operators}
+
+The operators of the picture fragment have the following signatures and meanings.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Operator & Signature & Meaning\\
+\midrule
+$\op{rotate}$ & $\Image\times\Num\to\Image$ & rotate clockwise by the given number of degrees\\
+$\op{recolor}$ & $\Image\times\Color\to\Image$ & give every non-blank cell the given colour\\
+$\op{beside}$ & $\Image\times\Image\to\Image$ & place the second image to the right of the first\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The operator $\op{rotate}$ is admissible only when the angle is a multiple of $90$, and the operator $\op{beside}$ only when the two images have the same height. Negative angles are allowed and mean anticlockwise rotation, and an angle of $360$ gives back the original. A rotation by $90$ clockwise turns the leftmost column, read from bottom to top, into the top row, and so on across the columns.
+
+\begin{example}\label{ex:rotate}
+Let $I=\mathtt{abc/def}$, with six distinct colours. Then
+\[
+\cir{\op{rotate}\; I\; 90}=\mathtt{da/eb/fc},\quad
+\cir{\op{rotate}\; I\; 180}=\mathtt{fed/cba},\quad
+\cir{\op{rotate}\; I\; 270}=\mathtt{cf/be/ad}.
+\]
+Rotation by $90$ changes the height and the width, exchanging them, while rotation by $180$ does not. \hfill$\triangleright$
+\end{example}
+
+\section{Composing operators}
+
+Nested circles of different sorts compose in exactly the way that nested numerical circles do. The term
+\[
+\cir{\op{rotate}\; \cir{\op{recolor}\; I\; \mathrm{red}}\; 90}
+\]
+is well-sorted of sort $\Image$ for any image $I$. Popping the inner circle gives an image of the same shape as $I$ with every non-blank cell coloured red, and popping the outer circle rotates that image. If $I=\mathtt{x\cdot x/\cdot x\cdot}$ then the result is the image of height $3$ and width $2$ whose rows are $\mathtt{\cdot r}$, $\mathtt{r\cdot}$, $\mathtt{\cdot r}$, with $\mathtt{r}$ standing for a red cell.
+
+A term with two independent inner circles shows the diamond property in a pictorial setting. In
+\[
+\cir{\op{beside}\; \cir{\op{rotate}\; J\; 90}\; \cir{\op{recolor}\; J\; \mathrm{blue}}}
+\]
+the rotation and the recolouring are both ready. By Lemma~\ref{lem:diamond} they may be popped in either order, or together, and the final circle then places the rotated copy of $J$ next to the blue copy. For this to be admissible the two images must have the same height, which holds, for instance, when $J$ is square.
+
+\section{Persistence}
+
+Popping a circle never changes the image it was given. A circle such as $\cir{\op{recolor}\; I\; \mathrm{red}}$ is replaced by a \emph{new} image, and any other part of the term that mentions $I$ continues to mention the original. The values of the notation are persistent in this sense, and the property is not an extra feature but a consequence of the single rule: popping replaces a circle by a value, and nothing else is touched. A practical consequence is that every intermediate term in a sequence of pops is still available. A user who has popped too far can return to an earlier term, and nothing needs to be undone.
+
+\section{Equations between terms}
+
+The confluence results of Chapter~\ref{ch:order} give a sensible meaning to equality between terms. Say that terms $s$ and $t$ are \emph{equivalent}, written $s\equiv t$, when they have the same normal form. By Theorem~\ref{thm:unique} the relation is well defined, and it is an equivalence relation. Equivalences between picture terms can then be proved by calculation.
+
+\begin{proposition}\label{prop:image-laws}
+For every image $I$, colours $c$ and $d$, and angles $a$ and $b$ that are multiples of $90$:
+\begin{enumerate}[label=(\alph*)]
+\item $\cir{\op{rotate}\; \cir{\op{rotate}\; I\; a}\; b}\equiv\cir{\op{rotate}\; I\; (a+b)}$;
+\item $\cir{\op{rotate}\; I\; 360}\equiv I$;
+\item $\cir{\op{rotate}\; \cir{\op{recolor}\; I\; c}\; a}\equiv\cir{\op{recolor}\; \cir{\op{rotate}\; I\; a}\; c}$;
+\item $\cir{\op{recolor}\; \cir{\op{recolor}\; I\; c}\; d}\equiv\cir{\op{recolor}\; I\; d}$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Part (a): rotation by $a$ degrees is a power of the quarter-turn $Q$, namely $Q^{a/90}$, and the powers of $Q$ satisfy $Q^m Q^n=Q^{m+n}$ and $Q^4=\mathrm{id}$. Part (b) is the case $Q^4=\mathrm{id}$, which is checked directly: four quarter-turns return every cell to its starting position. Part (c): rotation moves cells without altering their contents, and recolouring alters the contents of non-blank cells without moving them, so the two operations act on independent aspects of the image and commute. Part (d): the second recolouring overwrites the colour of every non-blank cell with $d$, and the cells that are non-blank are the same before and after the first recolouring, so the colour $c$ leaves no trace.
+\end{proof}
+
+\section{Derived operators}
+
+A circle expression can be given a name and used as an operator, if the name is understood as an abbreviation. Stacking one image above another is not among the three operators listed, but it can be defined from them. Place $A$ above $B$ by rotating each anticlockwise by a quarter-turn, putting them side by side, and rotating back:
+\[
+\cir{\op{above}\; A\; B}\;:=\;\cir{\op{rotate}\; \cir{\op{beside}\; \cir{\op{rotate}\; A\; 270}\; \cir{\op{rotate}\; B\; 270}}\; 90}.
+\]
+For $A=\mathtt{ab/cd}$ and $B=\mathtt{ef}$, the anticlockwise quarter-turns give $\mathtt{bd/ac}$ and $\mathtt{f/e}$, which are placed side by side as $\mathtt{bdf/ace}$, and the final clockwise turn gives $\mathtt{ab/cd/ef}$, as desired. The definition is admissible exactly when $A$ and $B$ have the same width, because the widths become the heights after the first rotation. A derived operator introduces no new reduction behaviour, since every use of it can be replaced by its definition, and the theorems of the earlier chapters apply to terms that use it.
+
+\section{Why the circle is not the picture}
+
+A circle in a term is a computational boundary. It records which operands belong to which operator, and it plays no part in the appearance of the result. A circle containing a rotation has no visible counterpart in the rotated image, and an image that happens to be shaped like a ring has no particular relation to any circle in a term that produced it. The two uses of the word should be kept apart, even though the notation can be drawn with circles around pictures, so that the structure of a computation sits visually on top of the objects it operates on. The separation is what lets the notation stay general, and the same circles that enclose picture operands in this chapter enclosed numbers in the preceding ones.
+
+\section*{Exercises}
+
+\begin{exercise}[\dag]\label{ex:ch7-rotate}
+Let $I=\mathtt{abc/def}$. Compute $\cir{\op{rotate}\; I\; 90}$, $\cir{\op{rotate}\; I\; 180}$, and $\cir{\op{rotate}\; I\; 270}$, and check that three quarter-turns agree with $\cir{\op{rotate}\; I\; 270}$.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch7-commute}
+Prove part (c) of Proposition~\ref{prop:image-laws} by describing the effect of each operator on a single cell.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch7-beside}
+Let $I$ have height $2$ and width $3$ and let $K$ have height $3$ and width $3$. Is $\cir{\op{beside}\; I\; K}$ a redex? What happens if it is placed inside a larger term?
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch7-above}
+Compute $\cir{\op{above}\; A\; B}$ for $A=\mathtt{ab/cd}$ and $B=\mathtt{ef}$ by popping the defining term step by step, and count the pops.
+\end{exercise}
+
+\begin{exercise}
+Define an operator $\op{flip}$ that reflects an image left to right. Express a clockwise rotation by $90$ as a composition of $\op{flip}$ and another operation of your choosing, and decide which further operators, if any, are needed.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch08.tex
+\chapter{Rewriting}
+\label{ch:rewriting}
+
+Up to this point every operator has returned a value. An operator may instead be allowed to return a circle, so that popping transforms one expression into another expression and does not necessarily bring the computation closer to a number. This is the step from evaluation to rewriting, and it is the step at which the clean results of Chapter~\ref{ch:order} stop being automatic. This chapter introduces rewriting in the setting of the notation, shows a system of rules for which the good properties can be proved, and exhibits three small variations that destroy them.
+
+\section{Rules}
+
+A \emph{rewriting rule} has the form $\ell\to r$, where $\ell$ and $r$ are terms that may contain \emph{variables}, written $x$, $y$, and standing for arbitrary terms. The left-hand side $\ell$ is the pattern. A term $t$ \emph{matches} the rule at a position $p$ if $t|_p$ is obtained from $\ell$ by replacing each variable by some term, and the rule then allows $t$ to be rewritten by replacing $t|_p$ by $r$ with the same replacements made. The variables of $r$ are required to occur in $\ell$. Values are written in rules as themselves and are matched only by themselves.
+
+Consider the following eight rules, which describe the usual identities of arithmetic and are added to the (Pop) rule of Chapter~\ref{ch:popping}.
+\begin{align*}
+&\text{(R1)}\ \cir{\op{pow}\; x\; 1}\to x &&\text{(R2)}\ \cir{\op{pow}\; x\; 0}\to 1\\
+&\text{(R3)}\ \cir{\op{add}\; x\; 0}\to x &&\text{(R4)}\ \cir{\op{add}\; 0\; x}\to x\\
+&\text{(R5)}\ \cir{\op{mul}\; x\; 1}\to x &&\text{(R6)}\ \cir{\op{mul}\; 1\; x}\to x\\
+&\text{(R7)}\ \cir{\op{mul}\; x\; 0}\to 0 &&\text{(R8)}\ \cir{\op{mul}\; 0\; x}\to 0
+\end{align*}
+Because the variable $x$ may stand for any term, the rules apply to circles that (Pop) cannot touch. The term $\cir{\op{pow}\; y\; 1}$, with $y$ a symbol, is inert under (Pop), but rule (R1) rewrites it to $y$. Similarly $\cir{\op{mul}\; \cir{\op{pow}\; y\; 2}\; 0}$ is rewritten by (R7) to $0$, discarding the inert circle inside it.
+
+\begin{example}
+The term $\cir{\op{add}\; \cir{\op{mul}\; x\; 1}\; 0}$, with $x$ a symbol, rewrites by (R5) to $\cir{\op{add}\; x\; 0}$ and then by (R3) to $x$. The expression has two circles and the symbolic computation removes both, without ever assigning $x$ a value. The term $\cir{\op{pow}\; \cir{\op{pow}\; x\; 1}\; 0}$ rewrites to $\cir{\op{pow}\; x\; 0}$ by (R1) and to $1$ by (R2). \hfill$\triangleright$
+\end{example}
+
+\section{What changes}
+
+Two of the properties established in Chapter~\ref{ch:order} no longer follow from the same arguments. A rule need not replace a circle by a value, so the reduction of a term can leave the size of the term fixed or even increase it, and Theorem~\ref{thm:termination} has nothing to say. Rules also may overlap, in the sense that two different rules, or one rule at two different positions of the same term, may apply to the same circle, and the redexes then no longer sit at disjoint positions, so Lemma~\ref{lem:diamond} cannot be applied directly. Order independence of length, finally, is lost, even where the normal form is still unique.
+
+\begin{example}\label{ex:lengths}
+Let $t=\cir{\op{mul}\; \cir{\op{add}\; x\; 0}\; 0}$. Rewriting the inner circle first, by (R3), gives $\cir{\op{mul}\; x\; 0}$, and (R7) then gives $0$, for a total of two steps. Rewriting the outer circle first, by (R7), gives $0$ immediately, in one step. The normal form is the same, but the lengths of the two sequences differ, and so Corollary~\ref{cor:order} does not extend to rewriting. \hfill$\triangleright$
+\end{example}
+
+\section{Termination of the arithmetic rules}
+
+For the eight rules above, termination is easy to prove, and the proof shows the general method: find a quantity that decreases with every step.
+
+\begin{theorem}\label{thm:rewrite-term}
+Every sequence of rewrites using (Pop) and (R1)--(R8) is finite.
+\end{theorem}
+\begin{proof}
+The size of a term decreases at every step. For (Pop) this is Proposition~\ref{prop:size-drop}. For a rule among (R1)--(R8), the left-hand side has size $1+\size(x)$ and the right-hand side is $x$, of size $\size(x)$, or a numeral, of size $0$, so the replacement lowers the size of the subterm by at least one. The size of the whole term is then lowered by the same amount, since the context is unchanged.
+\end{proof}
+
+\section{Confluence by critical pairs}
+
+Showing that the normal form is unique requires a different argument. Two rules overlap when a single term can be rewritten by either. The \emph{critical pairs} of a system are the pairs of terms obtained by applying each of two overlapping rules to the overlap. If both terms of every critical pair can be rewritten to a common term, the pair is said to be \emph{joinable}. A theorem of Knuth and Bendix states that a terminating rewriting system is locally confluent if and only if all of its critical pairs are joinable, and a lemma of Newman states that a terminating, locally confluent system is confluent, and therefore has unique normal forms. The two results together give a practical test for uniqueness of normal forms: check the critical pairs.
+
+\begin{theorem}\label{thm:rewrite-conf}
+The system consisting of (Pop) and (R1)--(R8) is confluent, and every term has a unique normal form.
+\end{theorem}
+\begin{proof}
+The system terminates by Theorem~\ref{thm:rewrite-term}, so by the two results quoted it suffices to check that every critical pair is joinable. The left-hand sides of (R1)--(R8) each have one circle, with operands that are variables or numerals, so there is no overlap below the root of a left-hand side, and every critical pair comes from two rules applying to the same circle. Rules with different operators cannot overlap. For the same operator there are the following cases.
+
+\emph{Addition.} Rules (R3) and (R4) both apply to $\cir{\op{add}\; 0\; 0}$ and give $0$ in both cases.
+
+\emph{Multiplication.} Rules (R5) and (R6) both apply to $\cir{\op{mul}\; 1\; 1}$ and give $1$. Rules (R5) and (R8) both apply to $\cir{\op{mul}\; 0\; 1}$ and give $0$. Rules (R6) and (R7) both apply to $\cir{\op{mul}\; 1\; 0}$ and give $0$. Rules (R7) and (R8) both apply to $\cir{\op{mul}\; 0\; 0}$ and give $0$. The other pairs cannot overlap, since they require the same operand to be both $1$ and $0$.
+
+\emph{Powers.} Rules (R1) and (R2) require the exponent to be $1$ and $0$ respectively and so cannot overlap.
+
+\emph{Overlaps with (Pop).} The rule (Pop) applies to a circle whose operands are all numbers, and the rules (R1)--(R8) may apply to the same circle when an operand is $0$ or $1$. The two results agree in every such case, by the identities $a+0=0+a=a$, $a\cdot1=1\cdot a=a$, $a\cdot0=0\cdot a=0$, $a^{1}=a$, and $a^{0}=1$.
+
+All critical pairs are therefore joinable.
+\end{proof}
+
+The theorem justifies using any strategy at all for simplification. The interpreter of Chapter~\ref{ch:interpreter} uses the leftmost innermost strategy, and by the theorem it reaches the same normal form as any other, although, as Example~\ref{ex:lengths} shows, possibly in a different number of steps.
+
+\section{When rewriting goes wrong}
+
+Three small variations show how fragile the conclusions of the previous section are.
+
+\paragraph{Non-termination.}
+Add the rule $\cir{\op{add}\; x\; y}\to\cir{\op{add}\; y\; x}$, which expresses commutativity of addition. Then $\cir{\op{add}\; a\; b}\to\cir{\op{add}\; b\; a}\to\cir{\op{add}\; a\; b}\to\cdots$ is an infinite sequence, for symbols $a$ and $b$, and no term of this shape has a normal form. The identity is true and a perfectly good equation, but as a rule applied in one direction it makes the system loop. Systems that must use commutative operators handle the difficulty by rewriting modulo the commutativity, an extension not pursued here.
+
+\paragraph{Growth without non-termination.}
+Add the distributive rule $\cir{\op{mul}\; a\; \cir{\op{add}\; b\; c}}\to\cir{\op{add}\; \cir{\op{mul}\; a\; b}\; \cir{\op{mul}\; a\; c}}$. The right-hand side has three circles where the left has two, so the size of a term can increase at a step, and the argument by size no longer applies. The system restricted to $\op{add}$ and $\op{mul}$ nonetheless terminates. Interpret each value as the number $2$, each circle $\cir{\op{add}\; s\; t}$ as $[s]+[t]+1$, and each circle $\cir{\op{mul}\; s\; t}$ as $[s]\cdot[t]$, where $[s]$ denotes the interpretation of $s$. All interpretations are at least $2$, and both operations are strictly increasing in each argument at such values. For the distributive rule with $[a]$, $[b]$, $[c]$ the interpretations of the three subterms, the left-hand side has interpretation $[a]([b]+[c]+1)=[a][b]+[a][c]+[a]$, and the right-hand side has $[a][b]+[a][c]+1$, which is smaller by $[a]-1\ge1$. Every use of the rule, in any context, therefore lowers the interpretation of the whole term. The rule (Pop) lowers it as well, since a circle whose two operands are values has interpretation at least $4$ and is replaced by a value, whose interpretation is $2$. A strictly decreasing sequence of integers that are at least $2$ must be finite.
+
+\paragraph{Loss of confluence.}
+Replace (R2) by the pair of rules $\cir{\op{pow}\; x\; 0}\to1$ and $\cir{\op{pow}\; 0\; x}\to0$. Both rules apply to $\cir{\op{pow}\; 0\; 0}$ and give $1$ and $0$ respectively. These are different values, and so both are normal forms. The critical pair is not joinable, the system is not confluent, and the term $\cir{\op{pow}\; 0\; 0}$ has two normal forms. The conflict is a genuine disagreement between two reasonable-looking identities, and no choice of evaluation strategy can repair it.
+
+\section{Orthogonality and the earlier results}
+
+The results of Chapter~\ref{ch:order} can be recovered in the more general setting under stronger hypotheses. A rewriting system is \emph{orthogonal} if its left-hand sides are linear, meaning that no variable occurs twice, and no two of its rules overlap. For orthogonal systems confluence holds without any termination assumption, a result going back to Rosen and to Huet. The core fragment of the notation is orthogonal, since (Pop) rules for distinct operators or distinct operand tuples cannot overlap, which is the reason that confluence there came so cheaply. The rules (R1)--(R8) are not orthogonal, because they overlap, and their confluence rests on the combination of termination and joinable critical pairs.
+
+\section*{Exercises}
+
+\begin{exercise}[\dag]\label{ex:ch8-lengths}
+Normalize $\cir{\op{mul}\; \cir{\op{add}\; x\; 0}\; 0}$ using the leftmost innermost strategy and using the outermost strategy. Compare the lengths and the results.
+\end{exercise}
+
+\begin{exercise}
+Show that the commutativity rule produces an infinite sequence from $\cir{\op{add}\; a\; b}$, and explain why the rule (Pop) does not prevent this when $a$ and $b$ are symbols.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch8-nonconf}
+Verify that the modified rule pair $\cir{\op{pow}\; x\; 0}\to1$, $\cir{\op{pow}\; 0\; x}\to0$ has a critical pair that is not joinable, and give the two normal forms of $\cir{\op{pow}\; 0\; 0}$.
+\end{exercise}
+
+\begin{exercise}[\dag]\label{ex:ch8-dist}
+Carry out the interpretation argument for the distributive rule on the term $\cir{\op{mul}\; 2\; \cir{\op{add}\; 3\; 4}}$, treating the numerals as values of interpretation $2$, and show that the interpretation of the rewritten term is smaller.
+\end{exercise}
+
+\begin{exercise}
+Find all critical pairs of the system obtained by adding the rule $\cir{\op{add}\; x\; x}\to\cir{\op{mul}\; 2\; x}$ to (R1)--(R8), and decide which are joinable.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch09.tex
+\chapter{Neighbours and Extensions}
+\label{ch:comparisons}
+
+The notation developed in the preceding chapters is a small member of a large family of formalisms for expressions, and it is useful to see where it sits. This chapter compares it briefly with several neighbours, indicates what must be added to reach them, and records the results from the literature that the reader will need. It is a map and not a survey, and the references at the end of the book are the places to go for the details.
+
+\section{Symbolic expressions}
+
+A circle $\cir{o\; t_1\cdots t_n}$ corresponds exactly to the parenthesized prefix form $(o\ t_1\ \cdots\ t_n)$ of Lisp-family languages, and a term of the notation can be read as a symbolic expression in which the first element of every list is an operator name drawn from a fixed table. The correspondence is useful in practice, because it means that the terms of the notation can be stored, printed, and exchanged in an existing and well-supported syntax, and the interpreter of Chapter~\ref{ch:interpreter} could equally well have been written in a Lisp. The differences are in what is allowed. In a Lisp-family language the head of a list may itself be a computed expression, a function may be passed as an argument and returned as a result, and names may be bound by the program. None of these is present in the core fragment. Operators here are constants of the signature, not values, and the operators cannot be built by the program that uses them.
+
+\section{Many-sorted term rewriting}
+
+Viewed abstractly, the sorts, operators, and terms of Chapter~\ref{ch:terms} form a many-sorted signature, and the terms are the ground terms over that signature extended with a constant for every value. The (Pop) rule is a family of ground rewriting rules, one for each admissible tuple of values. In this light the notation is a specific term rewriting system, and the results of Chapters~\ref{ch:order} and \ref{ch:rewriting} are instances of the standard theory of such systems: termination by a measure that decreases at every step, confluence from orthogonality or from joinable critical pairs, and the rest. Readers who wish to follow these ideas further will find the subject treated systematically in the book of Baader and Nipkow, and the original results of Knuth and Bendix, Newman, Rosen, and Huet are cited at the end of this book.
+
+\section{The lambda calculus}
+
+The most important neighbour is the lambda calculus, in which every computation is built from variables, abstractions $\lambda x.\,M$ that introduce a name, and applications $M\,N$ that supply an argument. To reach it from the present notation one adds two kinds of term, an abstraction form that binds a symbol and an application form that substitutes for it, with one new reduction rule,
+\[
+\cir{\op{app}\; \cir{\op{lam}\; x\; M}\; N}\;\pop\; M[x:=N].
+\]
+Substitution now has to be \emph{capture-avoiding}: when $N$ contains a symbol that is bound inside $M$, the bound symbol must be renamed first, or the substitution changes the meaning of the term. The details are standard, and they are treated in the books of Barendregt and of Pierce.
+
+Two of the results of this book survive the addition and one does not. The diamond property in its present form fails, because a single substituted argument may be duplicated, so that the redexes it contains are copied and a single pop on one side requires several on the other. A weaker form, confluence, remains true, and is the Church--Rosser theorem, so normal forms are still unique when they exist. Termination, however, is lost. The term $(\lambda x.\,x\,x)(\lambda x.\,x\,x)$ pops to itself forever. Termination can be restored by a sort discipline: the simply typed lambda calculus, in which every abstraction and application is given a sort of function type, is strongly normalizing, a theorem usually attributed to Tait. The comparison with Chapter~\ref{ch:sorts} is instructive. There, sorts served to separate failures of kind from failures of detail. In the lambda calculus, sorts are the very thing that tames self-application.
+
+\section{Evaluation order}
+
+The core fragment is pure, and every circle is evaluated before the circle enclosing it. A different design, used in some languages for conditional expressions, evaluates an operand only when it is needed. In the present setting an operator $\op{if}$ of three operands, a test and two branches, would pop only when all three operands were values, so that both branches would be evaluated whichever one was selected. For a pure notation this has no effect on the value, by the results of Chapter~\ref{ch:order}, but it can have an effect on the cost, and on whether the evaluation blocks. If the discarded branch contains an inert circle, then the whole conditional is blocked even though its value is perfectly well determined by the selected branch. A lazy variant that pops the conditional as soon as the test is a value would avoid this, at the price of a slightly more complicated reduction relation, and the diamond property must be rechecked for it.
+
+\section{Operators as commitments}
+
+A last direction concerns the status of a circle that has been popped. In the present notation a pop is final, in that the circle disappears and the value takes its place, and nothing records that the circle was ever there. For some purposes this is too little. A circle might stand for a commitment to carry out an operation, whose lifecycle involves several stages: the commitment is opened, its operands are bound, the operation is applied, the result is verified against some condition, and only then is the commitment collapsed into its value. A commitment may also be refused at any of the earlier stages, and a failed verification is a state of its own and does not by itself discharge the commitment. A development of this kind turns the notation into a calculus of staged and checked computation, with the (Pop) rule of the present book corresponding to the final collapse in the case where nothing can go wrong. It requires a notion of history to be added to the semantics, and it requires types that record the stage of each commitment. These extensions are beyond the scope of an introduction, and they are mentioned here only to indicate that the core fragment is the first layer of a larger structure and not the whole of it.
+
+\section*{Exercises}
+
+\begin{exercise}
+Write the term $\cir{\op{add}\; 2\; \cir{\op{mul}\; 3\; 4}}$ as a symbolic expression in prefix form and as a function-application expression of the form $\mathrm{add}(2,\mathrm{mul}(3,4))$.
+\end{exercise}
+
+\begin{exercise}
+Explain why the diamond property of Lemma~\ref{lem:diamond} fails for the $\op{app}$--$\op{lam}$ rule in this chapter. Give a term in which a single pop on one side requires two pops to join with the other.
+\end{exercise}
+
+\begin{exercise}
+Suppose an operator $\op{if}$ of signature $\mathsf{Bool}\times\Num\times\Num\to\Num$ is added, with $\delta_{\op{if}}(\mathrm{true},a,b)=a$ and $\delta_{\op{if}}(\mathrm{false},a,b)=b$. Give a well-sorted term that is blocked although the selected branch has a value.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/ch10.tex
+\chapter{A Reference Interpreter}
+\label{ch:interpreter}
+
+This chapter presents a complete interpreter for the core fragment of the notation, together with the symbolic simplifier of Chapter~\ref{ch:rewriting}. The program is written in Python, uses only the standard library, and runs in well under a second. It is intended to be read alongside the definitions: each function is a few lines long, and each corresponds closely to a definition or a lemma in the text. The file is \texttt{spherepop.py}, and the transcript at the end of the chapter is the output of running it.
+
+\section{Values and terms}
+
+A value is an integer, a colour, a symbol, or an image. A circle is a pair of an operator name and a tuple of operand terms, and a term is either a value or a circle. The classes are declared \emph{frozen}, which makes instances immutable and hashable, so that the persistence property discussed in Chapter~\ref{ch:images} holds by construction: no operation can change a value that another part of a term is holding.
+
+\lstinputlisting[linerange={13-58}]{spherepop.py}
+
+The function \texttt{sort\_of} reports the sort of a value, and \texttt{is\_value} distinguishes values from circles. Python's booleans are excluded explicitly, because they are a subclass of the integers and would otherwise be accepted as numbers.
+
+\section{Operators and admissibility}
+
+An operator is a record containing its name, its signature, its result sort, and a function \texttt{delta} that computes $\delta_o$. The table \texttt{OPERATORS} holds the seven operators used in the text. The function \texttt{admissible} decides whether an operand tuple lies in $\dom(\delta_o)$, by checking the arity and sorts against the signature and then the side conditions of the particular operator: a non-negative exponent for \texttt{pow}, an angle divisible by $90$ for \texttt{rotate}, and equal heights for \texttt{beside}.
+
+\lstinputlisting[linerange={60-123}]{spherepop.py}
+
+The rotation is implemented by reversing the rows and transposing, which is the clockwise quarter-turn; repeating it gives the other angles, and Python's treatment of negative remainders makes negative angles behave as anticlockwise rotations, in accordance with the convention of Chapter~\ref{ch:images}.
+
+\section{Popping}
+
+The function \texttt{step} performs one pop. It searches the operands from left to right for a circle that can be popped, and if it finds one it rebuilds the enclosing circle around the result. If none of the operands can be popped, and all of them are values, it tries rule (Pop) on the circle itself. The function returns \texttt{None} when no pop applies, which is the test for a normal form. The function \texttt{normalize} repeats \texttt{step} until it returns \texttt{None}, counting the pops, and the function \texttt{size} counts circles. The step limit guards against runaway computation, although by Theorem~\ref{thm:termination} it can never be reached by a term of fewer circles than the limit.
+
+\lstinputlisting[linerange={125-157}]{spherepop.py}
+
+The strategy is leftmost innermost. By Theorem~\ref{thm:unique} it makes no difference to the normal form, and by Corollary~\ref{cor:order} none to the number of pops.
+
+\section{Substitution}
+
+Substitution is a direct transcription of the definition in Chapter~\ref{ch:symbols}. A substitution is a dictionary from symbol names to values.
+
+\lstinputlisting[linerange={161-167}]{spherepop.py}
+
+\section{Rewriting}
+
+The function \texttt{rewrite\_step} extends \texttt{step} with the rules (R1)--(R8) of Chapter~\ref{ch:rewriting}. As before it first looks for a step inside the operands, and only then tries the rules on the circle itself, so the strategy remains leftmost innermost. Comparing it with \texttt{step} shows exactly what rewriting adds: the rules fire on circles whose operands are not all values, which is what allows inert circles to be simplified.
+
+\lstinputlisting[linerange={185-226}]{spherepop.py}
+
+\section{A test run}
+
+The remaining part of the file builds the examples of the text and prints the results. Running it with \texttt{python3 spherepop.py} produces the following transcript. The first line shows the evaluation of $2+3\times4$ in two pops. The tower section confirms that each $T_n$ over a symbol is already in normal form, with $n-1$ circles, and the next section shows the same towers with $\Meta$ replaced by $2$, giving $2$, $4$, $16$, $65536$ in $0$, $1$, $2$, $3$ pops, and checking that the fifth tower is $2^{65536}$, a number of $65537$ bits. The left-nested term with four twos gives $256$. The two picture terms of Chapter~\ref{ch:images} follow, and then two blocked terms, which stop at once with zero pops. The last section shows the simplifier of Chapter~\ref{ch:rewriting}.
+
+\lstinputlisting[basicstyle=\ttfamily\footnotesize,language={}]{output.txt}
+
+\section*{Exercises}
+
+\begin{exercise}
+Add an operator \texttt{min} of signature $\Num\times\Num\to\Num$ to the table and check that terms using it normalize as expected. Which parts of the proofs in Chapter~\ref{ch:order} need to be revisited? (None should.)
+\end{exercise}
+
+\begin{exercise}
+Implement the operator $\op{flip}$ of Exercise~7.5 and test the identity you found there on several images.
+\end{exercise}
+
+\begin{exercise}
+Write a function that performs one round of parallel popping, and use it to confirm Proposition~\ref{prop:parallel} on balanced and unbalanced terms.
+\end{exercise}
+
+\begin{exercise}
+Write a version of \texttt{normalize} that, at each step, chooses a random redex instead of the leftmost one. Run it many times on a term of your choice and check that the result and the number of pops never vary, as Theorem~\ref{thm:unique} and Corollary~\ref{cor:order} predict. Then do the same for the simplifier, using the term of Example~\ref{ex:lengths}, and observe that the number of steps does vary.
+\end{exercise}
+
+% END RECOVERED SOURCE
+
+
+\appendix
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/appA.tex
+\chapter{Solutions to Selected Exercises}
+\label{app:solutions}
+
+\noindent Solutions are given for the exercises marked with a dagger.
+
+\paragraph{Exercise~\ref{ex:ch1-write}.}
+$2+3\times4$ is $\cir{\op{add}\; 2\; \cir{\op{mul}\; 3\; 4}}$, with value $14$. $(2+3)\times4$ is $\cir{\op{mul}\; \cir{\op{add}\; 2\; 3}\; 4}$, with value $20$.
+
+\paragraph{Exercise~\ref{ex:ch1-tower}.}
+The groupings are $\cir{\op{pow}\; a\; \cir{\op{pow}\; b\; c}}$ and $\cir{\op{pow}\; \cir{\op{pow}\; a\; b}\; c}$. For $(a,b,c)=(2,3,2)$ the first is $2^{(3^2)}=2^9=512$ and the second is $(2^3)^2=8^2=64$.
+
+\paragraph{Exercise~\ref{ex:ch1-pops}.}
+There are two sequences, according to whether $\cir{\op{mul}\; 2\; 3}$ or $\cir{\op{sub}\; 9\; 4}$ is popped first. Both pass through the term $\cir{\op{add}\; 6\; 5}$ after two pops and reach $11$ after three.
+
+\paragraph{Exercise~\ref{ex:ch2-size}.}
+The first term has four circles and depth $3$, as computed in the text. In the second term, the exponent $2$ is replaced by $\cir{\op{add}\; 1\; 1}$, which adds one circle at depth $1$ beneath $\op{pow}$. The size is $5$. The depth is still $3$, because $\op{pow}$ has operands of depths $1$ and $1$, so its depth is $2$, and the outer circle has depth $1+\max(1,2)=3$.
+
+\paragraph{Exercise~\ref{ex:ch2-bound}.}
+By induction on the depth $d$. If $d=0$ the term is a value of size $0=2^{0}-1$. If $d\ge1$ the term is $\cir{o\; t_1\; t_2}$ and each operand has depth at most $d-1$, hence by the induction hypothesis size at most $2^{d-1}-1$. The size of the term is therefore at most $1+2(2^{d-1}-1)=2^{d}-1$.
+
+\paragraph{Exercise~\ref{ex:ch2-positions}.}
+The positions are $\varepsilon$, $1$, $2$, $1\cdot1$, and $1\cdot2$. The subterm at $1\cdot2$ is $3$, and $t[1\cdot2\leftarrow7]=\cir{\op{add}\; \cir{\op{mul}\; 2\; 7}\; 4}$.
+
+\paragraph{Exercise~\ref{ex:ch3-redexes}.}
+The innermost circles are $\cir{\op{mul}\; 2\; 3}$ at position $1$ and $\cir{\op{sub}\; 9\; 4}$ at position $2\cdot2$, and both are redexes. The circle $\cir{\op{mul}\; 4\; \cir{\op{sub}\; 9\; 4}}$ is not a redex until the subtraction has been popped. The term has four circles. Denote the pops by $m_1$ (for $\op{mul}\;2\;3$, value $6$), $s$ (for $\op{sub}\;9\;4$, value $5$), $m_2$ (for $\op{mul}\;4\;5$, value $20$), and $a$ (the final addition). The constraints are that $s$ precedes $m_2$ and that $a$ comes last, so there are three sequences: $m_1,s,m_2,a$; $s,m_1,m_2,a$; and $s,m_2,m_1,a$. All reach $26$.
+
+\paragraph{Exercise~\ref{ex:ch3-eval}.}
+$\cir{\op{sub}\; 5\; 2}\to3$, then $\cir{\op{mul}\; 2\; 3}\to6$, $\cir{\op{add}\; 1\; 1}\to2$, and finally $\cir{\op{pow}\; 2\; 6}\to64$. There are four pops, equal to the size of the term, as required by Corollary~\ref{cor:length}.
+
+\paragraph{Exercise~\ref{ex:ch3-blocked}.}
+The term is neither a value nor a term with a pending redex after the first pop. It starts with one redex, $\cir{\op{sub}\; 2\; 3}$, which pops to $-1$. The circle $\cir{\op{pow}\; 0\; -1}$ is then innermost and inadmissible, since the exponent is negative, and so the term is blocked. The remaining term is $\cir{\op{mul}\; 3\; \cir{\op{pow}\; 0\; -1}}$, with two circles.
+
+\paragraph{Exercise~\ref{ex:ch4-diamond}.}
+$t_1=\cir{\op{add}\; 6\; \cir{\op{mul}\; 4\; 5}}$, $t_2=\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; 20}$, and $t_3=\cir{\op{add}\; 6\; 20}$, reached from $t_1$ by popping the remaining multiplication and from $t_2$ by popping the other.
+
+\paragraph{Exercise~\ref{ex:ch4-rounds}.}
+A balanced binary term of size $15=2^{4}-1$ has depth $4$. Sequential popping takes $15$ pops, and parallel popping takes $4$ rounds, by Proposition~\ref{prop:parallel}.
+
+\paragraph{Exercise~\ref{ex:ch4-tower}.}
+$\cir{\op{pow}\; 3\; \cir{\op{pow}\; 3\; 3}}$ pops to $\cir{\op{pow}\; 3\; 27}$ and then to $3^{27}=7625597484987$, in two pops. $\cir{\op{pow}\; \cir{\op{pow}\; 3\; 3}\; 3}$ pops to $\cir{\op{pow}\; 27\; 3}$ and then to $27^{3}=19683$, also in two pops.
+
+\paragraph{Exercise~\ref{ex:ch5-sorting}.}
+The term is not well-sorted: the first operand has sort $\Num$ where $\op{rotate}$ requires $\Image$, and the second operand has sort $\Image$ where it requires $\Num$. Evaluation pops $\cir{\op{add}\; 1\; 2}$ to $3$ and stops at the inert circle $\cir{\op{rotate}\; 3\; I}$, after one pop.
+
+\paragraph{Exercise~\ref{ex:ch5-blocked}.}
+The term $\cir{\op{pow}\; 2\; \cir{\op{sub}\; 0\; 1}}$ is well-sorted, with sort $\Num$. It pops to $\cir{\op{pow}\; 2\; -1}$, which is blocked because $\op{pow}$ is not defined for negative exponents.
+
+\paragraph{Exercise~\ref{ex:ch5-nat}.}
+No. The second operand of $\op{pow}$ is $\cir{\op{sub}\; 5\; 2}$, whose sort is $\Num$, but the signature requires $\Nat$. An operator of truncated subtraction, $\op{monus}:\Nat\times\Nat\to\Nat$, with $\delta(a,b)=\max(a-b,0)$, would restore well-sortedness, provided the numerals $5$ and $2$ are accepted as values of sort $\Nat$.
+
+\paragraph{Exercise~\ref{ex:ch6-tower}.}
+$\sigma(T_3)=\cir{\op{pow}\; 3\; \cir{\op{pow}\; 3\; 3}}$, which pops to $\cir{\op{pow}\; 3\; 27}$ and then to $7625597484987$, in two pops.
+
+\paragraph{Exercise~\ref{ex:ch6-staged}.}
+The first stage pops $\cir{\op{mul}\; 2\; 3}$ and gives $\cir{\op{add}\; 6\; \cir{\op{mul}\; x\; 4}}$, after one pop. For $x=5$, the second stage gives $\cir{\op{add}\; 6\; \cir{\op{mul}\; 5\; 4}}$, then $\cir{\op{add}\; 6\; 20}$, then $26$, in two pops. The total is three pops, equal to the size of the original term.
+
+\paragraph{Exercise~\ref{ex:ch6-noteq}.}
+Take $t=\cir{\op{add}\; 1\; x}$ and $\sigma(x)=2$. Then $\nf(t)=t$ and $\sigma(\nf(t))=\cir{\op{add}\; 1\; 2}$, whereas $\nf(\sigma(t))=3$. They differ, but $\cir{\op{add}\; 1\; 2}\to3$.
+
+\paragraph{Exercise~\ref{ex:ch7-rotate}.}
+The results are $\mathtt{da/eb/fc}$, $\mathtt{fed/cba}$, and $\mathtt{cf/be/ad}$. Three successive quarter-turns are the same as a rotation by $270$.
+
+\paragraph{Exercise~\ref{ex:ch7-commute}.}
+A rotation sends the cell at position $(i,j)$ to a new position $\pi(i,j)$ determined by the rotation alone, and leaves its contents unchanged. A recolouring replaces the contents $k$ of a cell by $c$ if $k$ is a colour and leaves a blank unchanged, and does not depend on the position. So both orders send the contents $k$ at $(i,j)$ to $c$ or blank at $\pi(i,j)$, according to whether $k$ was a colour or blank.
+
+\paragraph{Exercise~\ref{ex:ch7-beside}.}
+No. The heights are $2$ and $3$, so the tuple is not admissible and the circle is inert. Inside a larger term the circle remains, and so do all enclosing circles, so the larger term is blocked.
+
+\paragraph{Exercise~\ref{ex:ch7-above}.}
+The defining term has four circles. Popping the two inner rotations gives $\mathtt{bd/ac}$ and $\mathtt{f/e}$, and the $\op{beside}$ circle then gives $\mathtt{bdf/ace}$. The final rotation by $90$ gives $\mathtt{ab/cd/ef}$. There are four pops.
+
+\paragraph{Exercise~\ref{ex:ch8-lengths}.}
+Leftmost innermost: $\cir{\op{add}\; x\; 0}\to x$ by (R3), then $\cir{\op{mul}\; x\; 0}\to0$ by (R7), two steps. Outermost: (R7) applies at the root at once and gives $0$, in one step. The normal form is $0$ in both cases and the lengths are $2$ and $1$.
+
+\paragraph{Exercise~\ref{ex:ch8-nonconf}.}
+Both rules apply to $\cir{\op{pow}\; 0\; 0}$, the first giving $1$ and the second giving $0$. Neither $1$ nor $0$ can be rewritten further, so the critical pair is not joinable, and the term has the two distinct normal forms $1$ and $0$.
+
+\paragraph{Exercise~\ref{ex:ch8-dist}.}
+With each numeral interpreted as $2$, the term $\cir{\op{mul}\; 2\; \cir{\op{add}\; 3\; 4}}$ has interpretation $2\cdot(2+2+1)=10$. The rewritten term $\cir{\op{add}\; \cir{\op{mul}\; 2\; 3}\; \cir{\op{mul}\; 2\; 4}}$ has interpretation $(2\cdot2)+(2\cdot2)+1=9$. The decrease is $[a]-1=1$, as predicted.
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/appB.tex
+\chapter{Summary of Notation and Rules}
+\label{app:summary}
+
+\section*{Syntax}
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Symbol & Meaning\\
+\midrule
+$\cir{o\; t_1\cdots t_n}$ & circle with operator $o$ and operands $t_1,\dots,t_n$\\
+$\Num,\ \Color,\ \Image,\ \Sym$ & sorts of the core fragment; $\Nat$ is introduced in Chapter~\ref{ch:sorts}\\
+$\delta_o$ & the partial function giving the meaning of operator $o$\\
+$\dom(\delta_o)$ & the admissible operand tuples of $o$\\
+$\size(t)$ & number of circles in $t$\\
+$\depth(t)$ & greatest nesting of circles in $t$\\
+$t|_p$ & subterm of $t$ at position $p$\\
+$t[p\leftarrow s]$ & $t$ with the subterm at $p$ replaced by $s$\\
+$\sigma(t)$ & substitution $\sigma$ applied to $t$\\
+$t\pop t'$ & $t$ pops to $t'$ in one step\\
+$t\popstar t'$ & $t$ pops to $t'$ in zero or more steps\\
+$\nf(t)$ & the normal form of $t$\\
+$s\equiv t$ & $s$ and $t$ have the same normal form\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Reduction}
+
+\begin{align*}
+\cir{o\; v_1\cdots v_n} &\pop \delta_o(v_1,\dots,v_n) &&\text{if }(v_1,\dots,v_n)\in\dom(\delta_o) &&\text{(Pop)}\\
+\cir{o\; \dots t_i\dots} &\pop \cir{o\; \dots t_i'\dots} &&\text{if } t_i\pop t_i' &&\text{(Arg)}
+\end{align*}
+
+\section*{Operators used in the text}
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Operator & Signature & Admissible when\\
+\midrule
+$\op{add},\ \op{sub},\ \op{mul}$ & $\Num\times\Num\to\Num$ & always\\
+$\op{pow}$ & $\Num\times\Num\to\Num$ & exponent is non-negative\\
+$\op{rotate}$ & $\Image\times\Num\to\Image$ & angle is a multiple of $90$\\
+$\op{recolor}$ & $\Image\times\Color\to\Image$ & always\\
+$\op{beside}$ & $\Image\times\Image\to\Image$ & images have equal height\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Main results}
+
+\begin{center}
+\begin{tabular}{@{}lp{0.68\textwidth}@{}}
+\toprule
+Result & Statement\\
+\midrule
+Proposition~\ref{prop:size-drop} & Each pop lowers the size by exactly one.\\
+Theorem~\ref{thm:termination} & Every sequence of pops is finite, of length at most the size.\\
+Lemma~\ref{lem:diamond} & Two different pops from the same term join in one step each.\\
+Theorem~\ref{thm:unique} & Every term has a unique normal form.\\
+Corollary~\ref{cor:order} & All maximal pop sequences have the same length.\\
+Proposition~\ref{prop:parallel} & Parallel popping needs exactly as many rounds as the depth.\\
+Theorem~\ref{thm:preservation} & Popping preserves sorts.\\
+Theorem~\ref{thm:progress} & A well-sorted blocked term has an inadmissible innermost circle.\\
+Theorem~\ref{thm:staged} & Evaluating with symbols first, then substituting, agrees with substituting first.\\
+Theorem~\ref{thm:rewrite-conf} & The arithmetic simplification rules are terminating and confluent.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+% END RECOVERED SOURCE
+
+
+\backmatter
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/spherepop-book-source/chapters/refs.tex
+\chapter*{References and Further Reading}
+\addcontentsline{toc}{chapter}{References and Further Reading}
+\markboth{References}{References}
+
+\begin{thebibliography}{9}\setlength{\itemsep}{3pt}
+
+\bibitem{baader1998} F.~Baader and T.~Nipkow. \emph{Term Rewriting and All That}. Cambridge University Press, 1998. The standard textbook on termination, confluence, and critical pairs, and the source for the criteria used in Chapter~\ref{ch:rewriting}.
+
+\bibitem{barendregt1984} H.~P.~Barendregt. \emph{The Lambda Calculus: Its Syntax and Semantics}. North-Holland, revised edition, 1984. The reference for the Church--Rosser theorem and for the substitution lemmas mentioned in Chapter~\ref{ch:comparisons}.
+
+\bibitem{huet1980} G.~Huet. Confluent reductions: abstract properties and applications to term rewriting systems. \emph{Journal of the ACM} 27(4):797--821, 1980. Source of the critical-pair lemma and of confluence for orthogonal systems in their modern form.
+
+\bibitem{knuthbendix1970} D.~E.~Knuth and P.~B.~Bendix. Simple word problems in universal algebras. In J.~Leech, editor, \emph{Computational Problems in Abstract Algebra}, pages 263--297. Pergamon, 1970. The original source of critical pairs.
+
+\bibitem{newman1942} M.~H.~A.~Newman. On theories with a combinatorial definition of ``equivalence''. \emph{Annals of Mathematics} 43(2):223--243, 1942. The lemma that a terminating and locally confluent system is confluent.
+
+\bibitem{pierce2002} B.~C.~Pierce. \emph{Types and Programming Languages}. MIT Press, 2002. An introduction to sorts and types, preservation and progress, and the simply typed lambda calculus.
+
+\bibitem{rosen1973} B.~K.~Rosen. Tree-manipulating systems and Church--Rosser theorems. \emph{Journal of the ACM} 20(1):160--187, 1973. Confluence for orthogonal rewriting systems.
+
+\bibitem{tait1967} W.~W.~Tait. Intensional interpretations of functionals of finite type I. \emph{Journal of Symbolic Logic} 32(2):198--212, 1967. The proof that the simply typed lambda calculus is strongly normalizing.
+
+\end{thebibliography}
+
+% END RECOVERED SOURCE
+
+
+\end{document}

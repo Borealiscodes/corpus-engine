@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 111,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Yarncrawler in Action",
+  "manuscript_id": "84af71d913c9ea170bbd069f61cf06b8382bd9e5a93d55bfdc9e848ed78a42c2",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/1a7010fb418cdf7368be71f5839c05599692953676040ec3d370791a2c628ad6.tex",
+  "source_sha256": "1a7010fb418cdf7368be71f5839c05599692953676040ec3d370791a2c628ad6",
+  "source_bytes": 87278,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZwQ2NhgWWaiUEcqZDD",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 37299,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1014,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.35,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0111-7b04dd73b848c31e.json",
+  "review_status": "unreviewed",
+  "abstract": "This manuscript presents the Yarncrawler Framework, a self-refactoring semantic polycompiler proposed as a unifying account of ecological, cultural, and artificial systems that maintain viability through stigmergic reinforcement and repair of boundaries (Markov blankets). The framework is positioned within the Relativistic Scalar Vector Plenum (RSVP) theory, with scalar density (Φ), vector flow (v), and entropy (S) fields serving as bookkeeping variables. Ecological and cultural examples (squirrel caching, cairns, berms, terra preta) are developed through heuristic field equations and a reaction–advection–diffusion sketch for berm dynamics, which includes a stigmergic threshold stated as a conditional expectation under stated approximations and a minimal ODE growth model with a threshold condition α>δθ. Artificial instances are formalized as partitions of unity over mixture-of-experts charts with retrieval-weighted gluing, and a sheaf-theoretic reading treats semantic tears as nontrivial cocycles repaired by local morphisms. A Chain of Memory paradigm is proposed as an alternative to chain-of-thought reasoning. The appendix states assumptions, definitions, and theorems with proof sketches; these are largely informal and rely on unspecified conditions, so their status as established results is limited. Later sections propose synthetic terra preta, sanitation, and speculative 'terra preta rain' infrastructures, with protocol tables whose parameters are not empirically validated. The paper largely presents conceptual proposals, conjectures, and design sketches rather than tested findings.",
+  "genre": "Speculative theoretical essay with mathematical sketches, proposing an interdisciplinary framework and applied design proposals; blends philosophy of systems, formal modelling, and protocol-style guidance.",
+  "limitations": [
+    "Many formal statements (theorems, propositions, corollaries) are given only as informal sketches with unstated or vague hypotheses, so they cannot be verified as established results.",
+    "Field equations, parameter choices, and calibration procedures for terra preta and squirrel models are not implemented or tested against data; validation metrics are listed as plans only.",
+    "The appendix's convergence and homeorhetic stability theorems rely on assumptions (strong convexity, ISS stabilization) not connected to the model, and the RAG and MoE constructions are not demonstrated computationally.",
+    "Key terms (Yarncrawler, semantic tear, homeorhesis, semantic entropy) are introduced by analogy and are not operationally defined against prior literature.",
+    "Several sections contain internal inconsistencies in notation (e.g., S used for both an entropy field and the sensory node set and affordance function) and in the treatment of entropy, which are not reconciled.",
+    "Empirical and archaeological claims about Amazonian dark earths and cultural practices are stated without citations in most places.",
+    "The protocol sections and speculative infrastructure proposals are design suggestions without evidence of feasibility."
+  ],
+  "source_assessment": "substantive"
+}

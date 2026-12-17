@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 79,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Quantifying Paradox and Coherence in Structured Systems",
+  "manuscript_id": "7fe541c2acf7db21993a1e4615b60cd3db5e8abcdd774e80fc64abab660e8571",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/0c6992d0102e81c279234338022e3694a0e163147b125148c3fedceaf30fff6a.tex",
+  "source_sha256": "0c6992d0102e81c279234338022e3694a0e163147b125148c3fedceaf30fff6a",
+  "source_bytes": 43764,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Z9Mr8NAASkPByC3Jim",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 21427,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1063,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.917,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0079-c5500736a59247c6.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript proposes a framework for quantifying paradox and coherence in structured symbolic systems, framed within the RSVP (scalar, vector, entropy field) theory and linked to Yuan et al.'s causal emergence framework. Paradoxes are treated as representational rather than physical artifacts, and candidate diagnostics are defined: functorial defects D_F built from a projection functor's failure to preserve composition, cohomological obstruction classes Obs in H^2 of a sheaf-type cover with an infimum-based norm, and phase-coherence leakage sigma_phi derived from a Kuramoto-type order parameter. These are combined into a total entropy measure sigma_total and threshold-based paradox detection criteria. The text also proposes a taxonomy of paradox types (self-referential, semantic ambiguity, rule-conflict, combinatorial) and appendices introducing time-dependent defects, hierarchical aggregation with decay factors, stochastic bounds, multi-layer entropy flow, and an optimization scheme. Most results are stated as propositions, corollaries, or proof sketches without complete derivations; several assertions, such as geometric decay of paradox intensity, convergence guarantees, and paradox suppression through causal emergence, are presented as theoretical claims rather than demonstrated findings. The illustrative numerical chain example is arithmetic only. Empirical validation is explicitly deferred to future work.",
+  "genre": "Speculative theoretical essay with formal appendices, situated in mathematical philosophy and applied category/sheaf-theoretic modelling of symbolic systems",
+  "limitations": [
+    "Many central constructs (D_F, Obs, sigma_phi, sigma_total) are defined heuristically; their well-definedness, normalization, and relation to the cited frameworks are not established.",
+    "Key results (e.g., Proposition E.1, Corollary E.2, Proposition F.1, Lemma F.2, Proposition G.3) are supported only by sketches or are stated without proof; some appear to rely on unstated assumptions.",
+    "Cited sources (Rutt 2025, Yuan et al. 2024, RSVP theory) are referenced but not supplied; the bibliography file is not included, so claims attributed to them cannot be verified from the source.",
+    "Section 6 'Extended Case Studies' includes entries that are headings or assertions without worked analysis (e.g., Cretan Liar has no content), and the 'Analytical Insight' inequality is not derived.",
+    "Several passages are internally inconsistent or unclear, including the definition of the Berry paradox variant (twenty versus ten words), the mapping of RSVP fields to diagnostics, and the stated sign conventions in the entropy-production equations.",
+    "Discussion, practical applications, and long-term vision sections make claims about AI, cognitive modeling, and verification that are not supported by implemented or tested designs.",
+    "Appendix D notation table is incomplete and not fully rendered; the text contains a stray line-break artifact in the Discussion section.",
+    "No empirical data, simulations, or implementations are reported; the only numerical content is a hand-specified three-node example."
+  ],
+  "source_assessment": "substantive"
+}

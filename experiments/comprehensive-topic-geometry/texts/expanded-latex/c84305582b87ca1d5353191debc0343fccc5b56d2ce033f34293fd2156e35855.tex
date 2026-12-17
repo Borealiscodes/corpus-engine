@@ -1,0 +1,1691 @@
+\documentclass[11pt]{book}
+\usepackage{../../shared/junior-template}
+\renewcommand{\booktitlehead}{The Ruler Is Never Exact}
+\title{The Ruler Is Never Exact}
+\begin{document}
+\pagestyle{fancy}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book1-source/science/book1/sections/00-front.tex
+% ------------------------------------------------------------------ cover (page 1)
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  % rays
+  \begin{scope}
+  \clip ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \foreach \a in {0,15,...,345}{
+    \fill[sun!70,opacity=0.5] ($(current page.center)+(0,0.8in)$) -- ++(\a:9in) -- ++(\a+7.5:9in) -- cycle;
+  }
+  \end{scope}
+  \fill[sun!35,opacity=0.9] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.south east)+(-0.4in,2.4in)$);
+  \node[star,star points=18,star point ratio=0.88,fill=tangerine,draw=ink,line width=1.6pt,minimum size=2.7cm,
+        font=\sffamily\bfseries,text=white,align=center,inner sep=0]
+     at ($(current page.north west)+(1.55in,-1.7in)$) {\Large SCIENCE\\[-1pt]\large Book 1};
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.7in]
+     at ($(current page.north)+(0.4in,-1.45in)$) {\fontsize{40}{50}\selectfont The\hspace{0.3em}Ruler\\[8pt] Is\hspace{0.3em}Never\\[8pt] Exact};
+  % big ruler across the middle
+  \begin{scope}[shift={($(current page.center)+(-2.6in,-0.9in)$)},xscale=0.77]
+    \ruler{0}{14}
+  \end{scope}
+  \node at ($(current page.center)+(1.6in,-2.35in)$) {\scalebox{3.1}{\multixbot[wow]}};
+  \node[anchor=center,fill=white,draw=ink,line width=1.2pt,rounded corners=6pt,font=\sffamily\bfseries\small,
+        text width=2.2in,align=center,inner sep=6pt]
+    at ($(current page.center)+(-1.15in,-2.55in)$) {Measure it. Round it. Guess it. Check it.\\[2pt]
+    \footnotesize Puzzles, projects and Multix the guide robot};
+  \node[font=\sffamily\bfseries\large,text=ink] at ($(current page.south)+(0,0.8in)$) {Ages 9 to 11};
+\end{tikzpicture}
+\clearpage
+
+% ------------------------------------------------------------------ inside front (page 2)
+\thispagestyle{plain}
+\begin{center}
+{\sans\bfseries\large This book belongs to}\quad\wline[6cm]
+\end{center}
+\vspace{0.1cm}
+
+{\sans\bfseries\LARGE\color{ink} Hello. I am Multix.}\par
+\begin{multix}[wow]\multixbot[wow]\tcblower
+I am a guide robot. I read every instruction very carefully, which is why I sometimes get things wrong.
+When I make a mistake, see whether you can catch it. I never give away a puzzle answer.
+\end{multix}
+
+\subhead{How this book works}
+Every book in this series asks the same few questions, so once you have read this page you will know your way around.
+
+\begin{itemize}[leftmargin=1.6em,itemsep=0.45em]
+\item[\textcolor{leaf}{\ding{108}}] \textbf{Try it} boxes tell you what to do with a ruler, a cup, some string or a clock. You need nothing from a shop except, maybe, a bag of dried beans.
+\item[\textcolor{sun!80!black}{\ding{108}}] \textbf{What did we keep?} After you simplify something, such as rounding a number or averaging many readings, you say what stayed and what was set aside. Simplifying is fine. Forgetting what you set aside is not.
+\item[\textcolor{tangerine}{\ding{108}}] \textbf{What makes this correction trustworthy?} When you fix or improve an answer, a box says what you checked, what the check gives you reason to trust, and what it does \emph{not} show.
+\item[\textcolor{sky}{\ding{108}}] \textbf{Circles} show how a number was made. Page~\pageref{circlecard} explains how to read them.
+\item[\textcolor{grape}{\ding{108}}] \textbf{Puzzles} come at the end of each chapter. Try them before you look at the answers on page~\pageref{answers}.
+\item[\textcolor{tomato}{\ding{108}}] \textbf{Slop check} is a page near the end. Slop is hasty, gaudy work that forgot to take care. You will learn to spot it and to fix it.
+\end{itemize}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Here is a fact about me. I measured my own foot and wrote down 25. Twenty-five what? Hold that thought. Chapter~1 will explain why I should be embarrassed.
+\end{multix}
+\clearpage
+
+% ------------------------------------------------------------------ contents and kit (page 3)
+\thispagestyle{plain}
+{\sans\bfseries\LARGE\color{ink} In this book}\par\vspace{0.2cm}
+{\sans\large
+\begin{tabular}{@{}p{0.9cm}p{7.6cm}r@{}}
+\textcolor{tangerine}{\bfseries 1} & Two Careful People, Two Answers & \pageref{ch1}\\[3pt]
+\textcolor{tangerine}{\bfseries 2} & Round on Purpose & \pageref{ch2}\\[3pt]
+\textcolor{tangerine}{\bfseries 3} & Guess First & \pageref{ch3}\\[3pt]
+\textcolor{tangerine}{\bfseries 4} & Ten Readings, One Answer & \pageref{ch4}\\[3pt]
+\textcolor{tangerine}{\bfseries 5} & Reading the Instrument & \pageref{ch5}\\[3pt]
+\textcolor{tangerine}{\bfseries 6} & Reporting What You Found & \pageref{ch6}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Slop check & \pageref{slop}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Answers & \pageref{answers}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Words, and notes for grown-ups & \pageref{notes}\\
+\end{tabular}}
+
+\begin{tryit}{Gather your kit}
+You will use these things across the six chapters. Everything is found at home or at school.
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+\item a ruler marked in centimetres and millimetres
+\item a second, different ruler
+\item a piece of string, about 1 metre
+\item a pencil and a notebook
+\item a clock, watch or timer that shows seconds
+\item a small cup
+\item a jar or tub, bigger than the cup
+\item a cup of dried beans or rice
+\item scrap paper
+\item a calculator (optional)
+\end{itemize}
+\end{multicols}
+\end{tryit}
+\adult{Dried beans and rice are a choking risk for little children and pets, so keep them off the floor and put them away after each try. No one should eat the beans from the experiments. Everything else in this book is safe to do at a desk or table.}
+
+{\sans\bfseries\large\color{sky!70!black} Units in this book}\par
+We use the metric system: millimetres (mm), centimetres (cm), metres (m), grams (g) and seconds (s).
+There are 10~mm in 1~cm and 100~cm in 1~m. If you are used to inches, one inch is about 2.5~cm. We will use that only in side notes.
+\clearpage
+
+% ------------------------------------------------------------------ circle card (page 4)
+\thispagestyle{plain}\label{circlecard}
+{\sans\bfseries\LARGE\color{ink} Reading the circles}\par\vspace{0.1cm}
+A circle holds a group of things together. There are three things you can do with circles in this series.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.22]
+  % POP
+  \node[font=\sffamily\bfseries,text=tomato] at (0,2.6) {1. POP};
+  \node[bigcir,minimum size=2.2cm] (p) at (0,0.8) {};
+  \foreach \x/\y/\t in {-0.35/1.15/2.1,0.4/1.2/1.9,-0.45/0.5/2.0,0.4/0.45/2.2}{\node[cir,inner sep=1pt,font=\sffamily\bfseries\scriptsize] at (\x,\y) {\t};}
+  \node[valcir] (pv) at (0,-1.5) {2.05};
+  \draw[popA] (p) -- node[right,note] {pop} (pv);
+  % MOVE
+  \node[font=\sffamily\bfseries,text=sky!70!black] at (4.0,2.6) {2. MOVE};
+  \node[cir] (m1) at (3.0,0.8) {12}; \node[cir] (m2) at (5.0,0.8) {7};
+  \draw[moveA] (m1) -- node[above,note] {5 beans} (m2);
+  \node[note,anchor=east] at (2.35,0.8) {before};
+  \node[cir] at (3.0,-1.5) {7}; \node[cir] at (5.0,-1.5) {12};
+  \node[note,anchor=east] at (2.35,-1.5) {after};
+  % WRAP
+  \node[font=\sffamily\bfseries,text=tangerine!80!black] at (8.0,2.6) {3. WRAP};
+  \node[wrapcir,minimum size=2.5cm] (w) at (8.0,0.5) {};
+  \node[valcir,font=\sffamily\bfseries\scriptsize] at (8.0,0.9) {14.5};
+  \node[note] at (8.0,0.05) {$-\,2.0$};
+  \node[valcir] at (8.0,-1.5) {12.5};
+\end{tikzpicture}
+\end{center}
+
+\begin{description}[leftmargin=0pt,itemsep=0.4em,style=unboxed]
+\item[\textcolor{tomato}{\sans\bfseries Pop}] Squash a group down to one value that sums it up, such as an average. A pop is a \emph{summary}, so it always loses something. Every time we pop, we say what the summary keeps and what it loses.
+\item[\textcolor{sky!70!black}{\sans\bfseries Move}] An arrow that carries something from one circle to another, such as beans or water. Nothing is summarized. You will see more of moves in later books.
+\item[\textcolor{tangerine!80!black}{\sans\bfseries Wrap}] When you correct something, draw a new dashed circle around the old one and show what changed. The old work stays visible, so anyone can check it.
+\end{description}
+
+\subhead{A measurement is a circle with a note}
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.9cm] (c) at (0,0) {};
+  \node[cir] at (0,0.45) {61 cm};
+  \node[note,text width=2.3cm] at (0,-0.55) {ruler moved 3 times, read to the nearest cm};
+  \node[note,anchor=west,text width=7.4cm,align=left] at (2.2,0)
+    {Inside the circle there are always two things: the \textbf{number} and a \textbf{note on how it was taken}. A number with no note is a number we cannot check.};
+\end{tikzpicture}
+\end{center}
+\vfill
+\begin{multix}[ok]\multixbot[ok]\tcblower
+A pop is not a lie, but it is a shortcut. Any time I tell you a pop, I will tell you what it threw away.
+\end{multix}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book1-source/science/book1/sections/01-two-answers.tex
+\chapterhead{1}{Two Careful People, Two Answers}{Why the same desk can have two different lengths}\label{ch1}
+
+Mia and Omar share a desk at school. On Monday their teacher gives each of them the same 30~cm ruler and asks them to measure the desk, edge to edge.
+
+Mia writes \textbf{62~cm}. Omar writes \textbf{61~cm}.
+
+Both of them went slowly. Both of them have good eyes. Neither one is careless. So who is right?
+
+The surprising answer is that it may be \emph{both}, and that the desk has no single, perfect length for anyone to find. Here are four reasons the numbers can differ, and not one of them is a mistake.
+
+\begin{enumerate}[leftmargin=1.8em,itemsep=0.35em]
+\item \textbf{The ruler has to be moved.} A 30~cm ruler cannot reach across a desk in one go. Each time it is slid along, there can be a gap or an overlap about as thin as a pencil line.
+\item \textbf{The edges are not sharp.} A desk corner is a little rounded. Where does the desk ``start''? That is a judgement.
+\item \textbf{Between two marks, you guess.} A ruler's smallest marks are 1~mm apart. If the desk ends between two marks, the reader must choose one.
+\item \textbf{The ruler itself may start oddly.} Some rulers have a small gap before the zero mark, or a worn end.
+\end{enumerate}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My hand span is 11~cm. This desk is 6 of my hand spans. So it is 66~cm, and it is also 6 of \emph{your} hand spans. Oh, that cannot be right. Can you see why?
+\end{multix}
+
+\subhead{A measurement is more than a number}
+Look at Mia's and Omar's answers as circles. Each circle holds the number and a note on how it was taken.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=3.1cm] at (0,0) {};
+  \node[cir] at (0,0.5) {62 cm};
+  \node[note,text width=2.5cm] at (0,-0.6) {Mia: ruler moved 3 times, read to the nearest cm};
+  \node[bigcir,minimum size=3.1cm] at (4.4,0) {};
+  \node[cir] at (4.4,0.5) {61 cm};
+  \node[note,text width=2.5cm] at (4.4,-0.6) {Omar: ruler moved 3 times, started at the table edge};
+  \node[note,anchor=west,text width=3.3cm,align=left] at (6.3,0) {Two circles, two notes. With the notes, we can start to see \emph{why} they differ.};
+\end{tikzpicture}
+\end{center}
+
+When we write a measurement without its note, we throw away the part that lets someone else check it. A scientist always keeps the note.
+
+\begin{keepbox}
+Mia and Omar each wrote a length in centimetres. \textbf{We kept:} the number and the unit. \textbf{We set aside:} the tiny gaps, overlaps and judgements made along the way. That is why we write a \emph{note on how it was taken}.
+\end{keepbox}
+
+\subhead{A closer look at a ruler}
+Before we go on, look hard at your ruler. Here is a piece of one, much bigger than life.
+
+\begin{center}
+\begin{tikzpicture}[x=3.9cm,y=1cm]
+  \fill[sun!35,draw=ink,line width=0.9pt] (-0.04,-1.5) rectangle (3.04,0.5);
+  \foreach \m in {0,...,30}{
+    \pgfmathsetmacro{\xx}{\m/10}
+    \pgfmathtruncatemacro{\kind}{ifthenelse(mod(\m,10)==0,1,ifthenelse(mod(\m,5)==0,2,3))}
+    \ifnum\kind=1\draw[line width=1pt] (\xx,0.5) -- (\xx,-0.55);\node[font=\sffamily\bfseries\small,anchor=north] at (\xx,-0.58) {\pgfmathprintnumber{\xx}};\fi
+    \ifnum\kind=2\draw[line width=0.8pt] (\xx,0.5) -- (\xx,-0.38);\fi
+    \ifnum\kind=3\draw[line width=0.5pt] (\xx,0.5) -- (\xx,-0.22);\fi
+  }
+  \draw[-{Stealth},line width=1pt,tomato] (0.2,1.45) -- (0.2,0.55);
+  \node[font=\sffamily\scriptsize,text=tomato,anchor=south] at (0.2,1.45) {smallest mark: 1 mm};
+  \draw[-{Stealth},line width=1pt,sky] (1.5,1.45) -- (1.5,0.55);
+  \node[font=\sffamily\scriptsize,text=sky!70!black,anchor=south] at (1.5,1.45) {longer mark: 5 mm};
+  \fill[tangerine!70,draw=ink,line width=0.8pt] (0,-1.35) rectangle (2.7,-1.1);
+  \draw[dashed,line width=0.9pt,leaf!70!black] (2.7,-1.1) -- (2.7,0.5);
+  \node[font=\sffamily\scriptsize,text=leaf!70!black,anchor=north] at (2.7,-1.4) {pencil end: 2.7 cm};
+\end{tikzpicture}
+\end{center}
+
+Between the 0 and the 1 there are ten small spaces, and each one is 1 millimetre. So 1~cm is 10~mm. The pencil end above lines up with the seventh small mark after the 2, so it is 2~cm and 7~mm long, which we write as \textbf{2.7~cm}.
+
+\begin{tryit}{Ruler detective}
+Look closely at your own ruler and fill in the lines.\\[4pt]
+(a) How many small spaces are there between the 0 and the 1? \wline[1.5cm]\\[3pt]
+(b) Is there a gap before the 0, or does the ruler start right at its edge? \wline[2.5cm]\\[3pt]
+(c) How many millimetres are there from the 2 to the 3? \wline[1.5cm]~mm\\[3pt]
+(d) Which units are written on the ruler? \wline[3cm]
+\end{tryit}
+
+\subhead{Why we agreed on units}
+Long ago, people measured with their own bodies. A \emph{hand} was a hand, a \emph{foot} was a foot, a \emph{cubit} was the length of a forearm. That was handy, but a big person's foot is not a small person's foot. Two shopkeepers using ``one foot'' could mean different amounts.
+
+So people agreed on shared units. Today the \textbf{metre} is defined using the speed of light, which means a metre means the same thing in every country. A \textbf{centimetre} is one hundredth of a metre, and a \textbf{millimetre} is one tenth of a centimetre.
+
+Your hand span is still useful. It tells you roughly how big something is when you have no ruler. It is just not a unit a shop could use.
+
+\begin{tryit}{Measure one desk three ways}
+\textbf{You need:} a ruler, a piece of string, a pencil, and a friend. Use a table or desk about 1 metre long.
+\begin{enumerate}[leftmargin=1.6em]
+\item \textbf{Guess first.} Write your guess for the length in the table below, before you measure.
+\item \textbf{Ruler.} Put a pencil dot at the end of the ruler each time you slide it along. Add up the pieces. Write down how many times you moved the ruler.
+\item \textbf{Hand span.} Spread your hand wide and walk it along the desk, thumb tip to little-finger tip. Count your spans.
+\item \textbf{String.} Lay the string along the desk and pinch where the desk ends. Straighten the string and measure it against the ruler.
+\item \textbf{Swap.} Ask a friend to measure the same desk. Write their numbers in the second column.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.9}
+\begin{tabularx}{\linewidth}{|>{\sffamily\bfseries\small}p{2.3cm}|X|X|X|}
+\hline
+ & \textbf{My result} & \textbf{My friend's} & \textbf{Note on how it was taken}\\ \hline
+Guess & & & \\ \hline
+Ruler (cm) & & & \\ \hline
+Hand spans & & & \\ \hline
+String (cm) & & & \\ \hline
+\end{tabularx}
+\end{tryit}
+
+\subhead{What to notice}
+Did your ruler and your string agree? Did your friend get the same number? If you were within 2 or 3~cm of each other, you did well. If you were far apart, look at the notes. A gap in the ruler path or a stretched string is usually the reason.
+
+\begin{multix}[ok]\multixbot[ok]\tcblower
+Hand spans are great for guessing but poor for deals. If you trade a desk to a friend and say ``6 spans'', ask whose spans!
+\end{multix}
+
+\subhead{Measure yourself}
+Your body gave people their first units. Now you can find out how big yours are.
+
+\begin{tryit}{Body measures}
+Measure each of these on yourself, in centimetres. Then ask a grown-up to measure theirs.
+\par\medskip
+\renewcommand{\arraystretch}{1.9}
+\begin{tabularx}{\linewidth}{|>{\sffamily\bfseries\small}p{4.6cm}|X|X|}
+\hline
+ & \textbf{Me (cm)} & \textbf{A grown-up (cm)}\\ \hline
+Hand span, thumb tip to little finger tip & & \\ \hline
+Foot, heel to longest toe & & \\ \hline
+Forearm, elbow to the tip of the middle finger (a \emph{cubit}) & & \\ \hline
+One big step, heel to heel & & \\ \hline
+\end{tabularx}
+\par\medskip
+If you and the grown-up each measured the same desk in hand spans, who would get the bigger number? Explain.\\[2pt]\rule{\linewidth}{0.5pt}
+\end{tryit}
+
+\subhead{When the ruler lies a little}
+Mia's 62~cm and Omar's 61~cm might both be fair readings of the same desk. A 1~cm difference over about 60~cm is small. What matters is that the note is written down and that anyone who cares can try again.
+
+Here is a simple habit that scientists use all the time:
+\begin{center}
+\sans\bfseries\large\color{ink}
+Write the number. Write the unit. Write how you took it.
+\end{center}
+
+If a friend tells you a length is ``21'' and nothing else, you cannot tell whether that is 21~cm, 21~mm, or 21 hand spans. A number alone is a half-finished answer.
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Remember my foot, from page 2? I wrote ``25''. I should have written ``25~cm, ruler, heel to toe, read to the nearest cm.'' A number without its unit is like a robot without its antenna.
+\end{multix}
+
+\clearpage
+
+\begin{puzzle}{Whose report is clearest?}
+Three students measured the same book. Read their reports.
+\begin{description}[leftmargin=1.6em,itemsep=0.25em,style=sameline]
+\item[A] ``The book is 21.''
+\item[B] ``The book is 21.2~cm long. I used a 30~cm ruler marked in mm, edge to edge, and read to the nearest mm.''
+\item[C] ``The book is about 20~cm long.''
+\end{description}
+\textbf{(a)} Which report hides how the book was measured? \wline[2cm]\\
+\textbf{(b)} Which report tells you the most? \wline[2cm]\\
+\textbf{(c)} What is missing from report A besides the note? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Read the pencils}
+Each pencil starts at the zero mark. Read the length where each pencil ends, to the nearest millimetre.
+\begin{center}
+\begin{tikzpicture}[x=0.97cm]
+  \fill[tangerine!60,draw=ink] (0,0.25) rectangle (5.3,0.65);
+  \fill[leaf!50,draw=ink] (0,0.75) rectangle (8.8,1.15);
+  \fill[sky!50,draw=ink] (0,1.25) rectangle (11.6,1.65);
+  \node[note,anchor=east] at (-0.2,0.45) {A};\node[note,anchor=east] at (-0.2,0.95) {B};\node[note,anchor=east] at (-0.2,1.45) {C};
+  \begin{scope}[shift={(0,-0.05)}]
+    \ruler{0}{12}
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+A \wline[1.5cm] cm \quad B \wline[1.5cm] cm \quad C \wline[1.5cm] cm
+\end{puzzle}
+
+\begin{puzzle}{Odd one out}
+Four friends measured the same pencil. Each used a ruler marked in mm.
+\begin{center}\sans
+Ana: 17.4~cm \quad Ben: 17.5~cm \quad Cleo: 17.4~cm \quad Dev: 18.4~cm
+\end{center}
+Dev's number is not like the others. Write one way Dev may have measured that gives 18.4~cm. How could Dev check?\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Match the tool}
+Choose the best tool for each job. Tools: \textbf{mm ruler}, \textbf{30~cm ruler for a desk}, \textbf{long tape measure}.
+\begin{center}\sans\small
+\begin{tabular}{@{}lc@{}}
+(a) the width of a dried bean & \wline[3cm]\\[3pt]
+(b) the length of a classroom & \wline[3cm]\\[3pt]
+(c) the height of a door & \wline[3cm]\\
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Treasure routes}
+Two routes lead from the start S to the treasure T. The lengths are in centimetres. The map is \emph{not} drawn to scale, so trust the numbers.
+\begin{center}
+\begin{tikzpicture}[scale=0.95,font=\sffamily\small]
+  \node[circle,fill=leaf!40,draw=ink,minimum size=0.7cm] (S) at (0,0) {S};
+  \node[circle,fill=sun,draw=ink,minimum size=0.7cm] (T) at (10,0) {T};
+  \coordinate (a1) at (2.2,1.8); \coordinate (a2) at (5,2.4); \coordinate (a3) at (8,1.5);
+  \draw[line width=1.5pt,sky] (S) -- node[above left] {3.5} (a1) -- node[above] {2.0} (a2) -- node[above] {4.5} (a3) -- node[above right] {1.5} (T);
+  \coordinate (b1) at (2.5,-1.4); \coordinate (b2) at (5.5,-1.9); \coordinate (b3) at (8,-1.2);
+  \draw[line width=1.5pt,tomato] (S) -- node[below left] {2.5} (b1) -- node[below] {3.5} (b2) -- node[below] {2.0} (b3) -- node[below right] {3.0} (T);
+  \node[text=sky!70!black,font=\sffamily\bfseries\small] at (5,3.1) {Route 1};
+  \node[text=tomato,font=\sffamily\bfseries\small] at (5,-2.7) {Route 2};
+\end{tikzpicture}
+\end{center}
+(a) Length of Route 1: \wline[1.5cm]~cm \quad (b) Length of Route 2: \wline[1.5cm]~cm\\
+(c) Which is shorter, and by how many millimetres? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Same length, different units}
+Circle the longer one in each pair.
+\begin{center}\sans
+(a) 25~mm \quad or \quad 2.4~cm\\[4pt]
+(b) 0.8~m \quad or \quad 75~cm\\[4pt]
+(c) 3~cm \quad or \quad 28~mm
+\end{center}
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book1-source/science/book1/sections/02-round.tex
+\chapterhead{2}{Round on Purpose}{Choosing a number that says no more than you know}\label{ch2}
+
+Mia's pencil ends exactly halfway between the 17 and 18 marks on her ruler. The ruler has no mark there. She has to choose.
+
+Choosing the nearest mark is called \textbf{rounding}. It is not cheating, and it is not sloppy. It is a way of saying: \emph{this is as close as my ruler lets me get.}
+
+\subhead{Which mark is nearest?}
+Every reading sits somewhere between two marks. Rounding picks the nearer one. Look at a number line for lengths between 61 and 62~cm.
+
+\begin{center}
+\begin{tikzpicture}[x=9cm]
+  \draw[line width=1.2pt] (0,0) -- (1,0);
+  \foreach \x/\l in {0/61,0.5/61.5,1/62}{
+    \draw[line width=1.2pt] (\x,-0.15) -- (\x,0.15);
+    \node[font=\sffamily\bfseries\small,below=4pt] at (\x,-0.15) {\l};
+  }
+  \foreach \x in {0.1,0.2,0.3,0.4,0.6,0.7,0.8,0.9}{\draw (\x,-0.07) -- (\x,0.07);}
+  \fill[sky] (0.2,0) circle (3pt) node[above=6pt,font=\sffamily\small\bfseries] {61.2};
+  \fill[tangerine] (0.5,0) circle (3pt) node[above=6pt,font=\sffamily\small\bfseries] {61.5};
+  \fill[leaf] (0.8,0) circle (3pt) node[above=6pt,font=\sffamily\small\bfseries] {61.8};
+  \draw[-{Stealth},line width=1.1pt,color=sky] (0.2,0.9) -- (0.02,0.9) node[midway,above,font=\sffamily\scriptsize] {rounds to 61};
+  \draw[-{Stealth},line width=1.1pt,color=leaf] (0.8,0.9) -- (0.98,0.9) node[midway,above,font=\sffamily\scriptsize] {rounds to 62};
+\end{tikzpicture}
+\end{center}
+
+61.2 is closer to 61, so it rounds \emph{down} to 61. 61.8 is closer to 62, so it rounds \emph{up}. Exactly halfway, at 61.5, we have to agree on a rule. In this book, \textbf{halves round up}, so 61.5 becomes 62.
+
+\begin{tcolorbox}[colback=sun!14,colframe=sun!85!black,boxrule=1.2pt,arc=2mm,left=6pt,right=6pt,top=4pt,bottom=4pt,before skip=8pt,after skip=8pt]
+\sans\bfseries\color{ink} The rounding rule\par
+\normalfont\sffamily\small Look at the digit just after the place you want to keep.\\
+\textbf{0, 1, 2, 3, 4:} the number stays. \qquad \textbf{5, 6, 7, 8, 9:} the number goes up by one.\\
+Example: 38.4 to the nearest whole number is 38. 38.5 is 39. 38.6 is 39.
+\end{tcolorbox}
+
+\subhead{Rounding is a pop}
+When we round 17.4~cm to 17~cm, we squash a number into a simpler one. That is a pop, so we must say what we kept and what we lost.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.9cm] (a) at (0,0) {};
+  \node[cir] at (0,0.35) {17.4 cm};
+  \node[note,text width=2.2cm] at (0,-0.6) {pencil, read with an mm ruler};
+  \node[valcir] (b) at (5.2,0) {17 cm};
+  \draw[popA] (a) -- node[above,note,text width=2.2cm] {round to the nearest cm} (b);
+  \node[note,align=left,anchor=west,text width=3.4cm] at (6.4,0) {\textbf{kept:} about how long\\\textbf{lost:} the 0.4 cm};
+\end{tikzpicture}
+\end{center}
+
+\trust{We compared 17.4 with the rounded 17.}
+{A number rounded to the nearest whole is never more than half a unit away from the original. The gap here is 0.4~cm, which is less than 0.5.}
+{Whether the 17.4 reading itself was right, and whether adding up many rounded numbers stays close to the true total. It may not. You will see why in a moment.}
+
+\subhead{Rounding to the nearest ten}
+You can round to bigger steps too. To round to the nearest ten, look at the ones digit: 34 becomes 30, and 35 becomes 40. People round a distance of 487~m to ``about 490~m'' or ``about 500~m'', depending on how much detail the listener needs.
+
+\subhead{Rounding in the news}
+Suppose a town has exactly 12\,482 people on counting day. Here is what different people might write. Each one is honest, as long as it says ``about''.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}lr@{\qquad}l@{}}
+\toprule
+\textbf{Rounded to the nearest} & \textbf{Number} & \textbf{Who might use it}\\
+\midrule
+ten & 12\,480 & the town hall\\
+hundred & 12\,500 & the local paper\\
+thousand & 12\,000 & a national newspaper\\
+ten thousand & 10\,000 & a map of a whole country\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Every step up throws away more detail, but each one keeps the answer to ``about how big?'' for a different audience.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The newspaper said 12\,000 people live in the town. So the real number is exactly 12\,000. I am an expert reader of newspapers. Or am I?
+\end{multix}
+
+\begin{tryit}{Round and add}
+\textbf{You need:} a ruler marked in mm, and five small things such as a pencil, an eraser, a paper clip, a key and a crayon.
+\begin{enumerate}[leftmargin=1.6em]
+\item Measure each thing to the nearest millimetre, in centimetres (for example 17.4~cm). Write each in the first column.
+\item Round each length to the nearest centimetre. Write it in the second column.
+\item Add the first column. Then add the second column.
+\item Compare the two totals.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.7}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small}p{2.6cm}|X|X|}
+\hline
+\textbf{Thing} & \textbf{To the nearest mm (cm)} & \textbf{Rounded to the nearest cm}\\ \hline
+ & & \\ \hline
+ & & \\ \hline
+ & & \\ \hline
+ & & \\ \hline
+ & & \\ \hline
+\textbf{Total} & & \\ \hline
+\end{tabularx}
+\end{tryit}
+
+\begin{worked}{Practice numbers (made up for practice, not from a real measurement)}
+Pencil 17.4, eraser 5.2, paper clip 3.4, key 5.7, crayon 9.1.\\
+Exact total: $17.4+5.2+3.4+5.7+9.1=40.8$~cm. \textbf{Rounded to the nearest cm:} 41.\\
+Round each first: $17+5+3+6+9=40$. The total of the rounded numbers is \emph{off by 1} from the rounded total of the exact ones.
+\end{worked}
+
+Each rounding threw away a little bit, and the little bits added up. That is why careful people round \emph{at the end}, not at every step.
+
+\begin{keepbox}
+When we rounded each of the five lengths, \textbf{we kept} \wline[4cm] \textbf{and we set aside} \wline[4cm].
+\end{keepbox}
+
+\subhead{How many digits are worth writing?}
+Here is a puzzle that fools many grown-ups. You cut a 17~cm piece of string into 3 equal pieces. How long is each piece?
+
+Your calculator says $17\div3=5.6666667$.
+
+But your ruler only has marks every millimetre. The very last digit of 5.6666667 is about a millionth of a millimetre! No ruler can show that, so writing it pretends you know something you cannot know. The honest answer is \textbf{5.7~cm}.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The calculator gave me 5.6666667, so my string piece is 5.6666667~cm. More digits means more exact. Right? I think that is wrong. Can you say why?
+\end{multix}
+
+\begin{center}
+\sans\bfseries\large\color{ink}
+Do not write more digits than your tool can honestly give.
+\end{center}
+
+\clearpage
+
+\begin{puzzle}{Round the number}
+Round each number. Remember: halves round up.\medskip
+
+\renewcommand{\arraystretch}{1.8}
+\begin{tabular}{@{}l>{\sffamily\bfseries}cl>{\sffamily\bfseries}c@{}}
+\multicolumn{2}{@{}l}{\textbf{To the nearest whole number}} & \multicolumn{2}{l}{\textbf{To the nearest ten}}\\
+(a) 23.4 & \wline[1.8cm] & (f) 45.2 & \wline[1.8cm]\\
+(b) 23.5 & \wline[1.8cm] & (g) 81 & \wline[1.8cm]\\
+(c) 7.49 & \wline[1.8cm] & (h) 135 & \wline[1.8cm]\\
+(d) 99.6 & \wline[1.8cm] & & \\
+(e) 12.51 & \wline[1.8cm] & & \\
+\end{tabular}
+\end{puzzle}
+
+\begin{puzzle}{Sensible digits}
+Your calculator shows a long answer. Your ruler is marked in millimetres. Write each answer in centimetres, to the nearest millimetre.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.8}
+\begin{tabular}{@{}lll@{}}
+(a) $17\div3=5.6666667$ & write: & \wline[2cm]~cm\\
+(b) $33\div7=4.7142857$ & write: & \wline[2cm]~cm\\
+(c) $50\div8=6.25$ & write: & \wline[2cm]~cm\\
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Which rounding is wrong?}
+Four people rounded these lengths to the nearest centimetre. Only one rounding is wrong.
+\begin{center}\sans
+17.4 $\to$ 17 \qquad 8.5 $\to$ 8 \qquad 26.7 $\to$ 27 \qquad 3.2 $\to$ 3
+\end{center}
+Which one is wrong? \wline[2.5cm] What should it be? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Ribbons}
+Three pieces of ribbon are each 1.4~cm long.\\
+(a) What is their total length, exactly? \wline[2cm]~cm\\
+(b) Round each piece to the nearest centimetre first, then add. What do you get? \wline[2cm]~cm\\
+(c) The two answers are different. Which total is closer to the truth, and why?\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Draw the pop}
+Fill in the empty circle for each pop. Then write what was kept and what was lost.
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\small]
+  \foreach \y/\from/\rl in {0/8.7 cm/nearest cm,-2.1/46/nearest ten,-4.2/2.35 m/nearest 0.1 m}{
+    \node[bigcir,minimum size=1.5cm] (a) at (0,\y) {\bfseries\from};
+    \node[valcir,dashed,minimum size=1.5cm] (b) at (5,\y) {};
+    \draw[popA] (a) -- node[above,note,text width=2.6cm] {round to the \rl} (b);
+    \node[anchor=west,align=left,text width=5.2cm,font=\sffamily\scriptsize] at (6.2,\y) {kept: \wline[3.4cm]\\[5pt]lost: \wline[3.4cm]};
+  }
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Rounding maze}
+Start at the top left. Move only \textbf{right} or \textbf{down}, one square at a time. You may step only on a number that rounds to \textbf{50} when rounded to the nearest ten. Reach the bottom right.
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\bfseries\large]
+  \foreach \r/\c/\n in {0/0/47,0/1/61,0/2/38,1/0/52,1/1/54,1/2/29,2/0/33,2/1/49,2/2/45}{
+    \node[draw=ink,line width=1pt,fill=white,minimum size=1.35cm] at (\c*1.35,-\r*1.35) {\n};
+  }
+  \node[font=\sffamily\bfseries\scriptsize,text=leaf!70!black] at (-1.2,0) {START};
+  \node[font=\sffamily\bfseries\scriptsize,text=tomato] at (3.9,-2.7) {END};
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book1-source/science/book1/sections/03-guess.tex
+\chapterhead{3}{Guess First}{Estimating before you measure, then correcting}\label{ch3}
+
+Before you measure anything, you can guess. A guess is not a wild shot. It is a quick, rough answer that tells you what size of answer to expect.
+
+Why bother? Suppose you measure a pencil and your ruler says 1.7~m. If you had guessed first, you would know at once that something is off, because a pencil is not as long as a person's arm. A guess is a smoke alarm for silly slips.
+
+\begin{tryit}{Guess, then measure}
+Pick three things in the room. Write a guess for each length in centimetres. Then measure and see how far off you were.
+\par\medskip
+\renewcommand{\arraystretch}{1.8}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small}p{2.2cm}|X|X|X|}
+\hline
+\textbf{Thing} & \textbf{My guess (cm)} & \textbf{Measured (cm)} & \textbf{Off by (guess $-$ measured)}\\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+\end{tabularx}
+\end{tryit}
+
+A negative ``off by'' means you guessed too small. A positive one means you guessed too big. Over time, most people's guesses get better, because they learn what 10~cm, 30~cm or 1~m looks like.
+
+\subhead{Benchmarks: rulers you carry in your head}
+A \textbf{benchmark} is a thing whose size you know well. When you have no ruler, you can compare an unknown length to a benchmark.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Benchmark} & \textbf{About how big}\\
+\midrule
+A bank card or bus pass card & 8.6~cm by 5.4~cm\\
+A sheet of letter paper & 21.6~cm by 27.9~cm (A4 paper: 21.0~cm by 29.7~cm)\\
+A new, unsharpened pencil & about 19~cm\\
+A room door & about 2~m high\\
+\bottomrule
+\end{tabular}
+\end{center}
+Real things vary a little, so check yours with a ruler once and remember the number.
+
+\begin{tryit}{Estimate with a sheet of paper}
+Lay sheets of paper end to end along a desk, long side along the desk. Count how many sheets and part-sheets it takes. Multiply by 27.9~cm if you use letter paper, or by 29.7~cm if you use A4. Write the estimate, then check with your ruler.\\[4pt]
+Sheets: \wline[1.6cm] \quad Estimate: \wline[1.6cm]~cm \quad Ruler: \wline[1.6cm]~cm
+\end{tryit}
+
+\subhead{Beans in a jar}
+Now for a bigger guess. How many beans are in a jar? You could count them all, but if the jar is big that takes ages. Instead we can \textbf{estimate}: count a small scoop, and use the scoop to work out the whole jar.
+
+\begin{tryit}{Estimate the beans}
+\textbf{You need:} a cup of dried beans, a small cup, a jar or tub, a spoon or ruler to level the cup.
+\begin{enumerate}[leftmargin=1.6em]
+\item Fill the small cup with beans and level the top. Tip them out and \textbf{count} them. That is one scoop.
+\item Pour beans from the small cup into the jar, one level cup at a time, until the jar is full. Count the cups.
+\item Multiply: beans in one scoop $\times$ number of cups $=$ \textbf{estimate}.
+\item Now take two more scoops and count each. Average the three scoops (add them, divide by 3).
+\item Multiply the \textbf{average} by the number of cups. This is your corrected estimate.
+\item Only now, count every bean in the jar and compare.
+\end{enumerate}
+\end{tryit}
+\adult{Beans can be a choking hazard for little children and pets. Count them at a table and put them away afterwards. Do not eat them.}
+
+\subhead{Practice numbers}
+\begin{worked}{Made-up numbers for practice, not from a real jar}
+\textbf{One scoop} had 24 beans. The jar took \textbf{9} level cups.\\
+First estimate: $24\times9=216$.\\
+Two more scoops: 28 and 23. Three scoops: 24, 28, 23. Total $24+28+23=75$. \textbf{Average:} $75\div3=25$.\\
+Corrected estimate: $25\times9=225$. The correction is $+9$ beans.\\
+Real count: 231. The corrected estimate was off by $231-225=6$.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.92]
+  \node[cir] (s1) at (0,1.2) {24};
+  \node[cir] (s2) at (0,0) {28};
+  \node[cir] (s3) at (0,-1.2) {23};
+  \node[bigcir,minimum size=3.2cm] (big) at (0,0) {};
+  \node[cir] at (0,1.0) {24}; \node[cir] at (0,0) {28}; \node[cir] at (0,-1.0) {23};
+  \node[valcir] (avg) at (3.8,0) {25};
+  \node[note] at (3.8,-0.75) {average scoop};
+  \draw[popA] (big) -- node[above,note] {pop} (avg);
+  \node[note,anchor=east,align=right,text width=2.6cm] at (-1.9,0) {\textbf{kept:} the typical scoop\\\textbf{lost:} which scoop was which};
+  \node[cir] (old) at (7.0,0.9) {216};
+  \node[wrapcir,minimum size=2.35cm] (w) at (7.0,0.9) {};
+  \node[valcir] (new) at (7.0,-1.4) {225};
+  \draw[popA] (w) -- node[right,note] {$\times$ using the average} (new);
+  \node[note] at (7.0,2.35) {old estimate, wrapped};
+  \node[note,font=\sffamily\scriptsize] at (7.0,0.2) {$+9$};
+\end{tikzpicture}
+\end{center}
+
+\trust{We took three scoops instead of one, and we compared the corrected estimate, 225, with a full count, 231.}
+{The average of three scoops is steadier than one scoop, and the final answer was only 6 away from the real count, which is under 3 beans in every hundred.}
+{That a different jar, a different kind of bean or a heaped cup would give the same result. One careful jar shows that the method \emph{can} work, not that it always does.}
+
+\subhead{The ladder from seen to concluded}
+Scientists keep four kinds of statement apart. We will use this ladder in every science book.
+
+\begin{center}\ladder[0.8]\end{center}
+
+In the bean jar, ``there were 24 beans in my first scoop'' is a \textbf{count}. ``There are about 225 beans in the jar'' is an \textbf{estimate}, because we counted a few and reasoned about all. Notice the word ``about''. We do not say there are exactly 225.
+
+\begin{keepbox}
+We used three scoops to estimate the whole jar. \textbf{We kept} \wline[3cm], \textbf{and we set aside} \wline[3.5cm].
+\end{keepbox}
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Three scoops gave 24, 28 and 23, and the jar holds 9 cups. So $24+28+23=75$ beans in the jar! That was easy. Why do you think the real count was so much bigger?
+\end{multix}
+
+\subhead{No peeking}
+Do not count the whole jar first and then ``estimate''. An estimate made after peeking at the answer proves nothing. Write the estimate down \emph{before} the full count, so the correction is honest.
+
+\subhead{Pacing it out}
+You do not need a tape measure to estimate a long distance. You can walk it. First find out how long \emph{your} walking step is, then count steps.
+
+\begin{tryit}{Pace a hallway}
+\textbf{You need:} a long tape measure or a long piece of string and a ruler, plus a hallway or a path.
+\begin{enumerate}[leftmargin=1.6em]
+\item Walk 10 normal steps in a straight line. Measure the distance. Divide by 10 to get the length of one pace.
+\item Do it three times and average the three distances. Your pace length is that average divided by 10.
+\item Walk the hallway and count your paces. Multiply the paces by your pace length.
+\item Measure the hallway with the tape and compare.
+\end{enumerate}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real hallway}
+\textbf{First try.} 10 paces measured 7.2~m, so one pace is $0.72$~m. The hallway took 31 paces. $31\times0.72=22.32$, so \textbf{about 22~m}.\\
+\textbf{Corrected.} Two more tries: 7.7~m and 7.4~m. Total $7.2+7.7+7.4=22.3$, and $22.3\div3\approx7.43$~m for 10 paces. One pace is $0.743$~m. $31\times0.743\approx23.0$, so \textbf{about 23~m}.\\
+\textbf{Tape measure.} 22.9~m. The first estimate was off by about 0.6~m. The corrected one was off by about 0.1~m.
+\end{worked}
+
+\begin{keepbox}
+When we walked a hallway to measure it, \textbf{we kept} \wline[3.2cm] \textbf{and we set aside} \wline[3.2cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Which guess was closer?}
+A jar really had 231 beans. Three people guessed.
+\begin{center}\sans
+Priya: 190 \qquad Sam: 260 \qquad Tomas: 225
+\end{center}
+For each, work out how far off the guess was.\\
+Priya \wline[1.5cm] \quad Sam \wline[1.5cm] \quad Tomas \wline[1.5cm]\\
+Whose guess was closest? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Fill the jar}
+Four scoops of lentils had 18, 20, 19 and 19 lentils. The jar holds 12 scoops.\\
+(a) Total of the four scoops: \wline[1.8cm]\\
+(b) Average scoop: \wline[1.8cm]\\
+(c) Estimate for the jar: \wline[1.8cm]
+\end{puzzle}
+
+\begin{puzzle}{Scoop detective}
+Four scoops of beans were counted: \textbf{24, 28, 23 and 52}.\\
+One count looks strange. Which one? \wline[2cm]\\
+Write one way it might have happened, and what you would do about it.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Smoke alarm}
+Each measurement has a slip. Use a quick guess to spot it.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{@{}ll@{}}
+(a) ``My pencil is 175 cm long.'' & Slip? \wline[3.5cm]\\
+(b) ``This classroom door is 2 mm tall.'' & Slip? \wline[3.5cm]\\
+(c) ``My shoe is 25 m long.'' & Slip? \wline[3.5cm]\\
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Dots in a field}
+There are far too many dots to count one by one. The field is split into 8 equal squares, A to H. A to D are along the top and E to H along the bottom.
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book1-source/science/book1/sections/dotfield.tex
+\begin{center}
+\begin{tikzpicture}[x=1.14cm,y=1.14cm]
+  \draw[line width=1.4pt,fill=white] (0,0) rectangle (12,6);
+  \foreach \x in {3,6,9}{\draw[line width=0.9pt,ink!60] (\x,0) -- (\x,6);}
+  \draw[line width=0.9pt,ink!60] (0,3) -- (12,3);
+  \node[font=\sffamily\bfseries\small,text=sky!70!black] at (1.5,6.3) {A};
+  \node[font=\sffamily\bfseries\small,text=sky!70!black] at (4.5,6.3) {B};
+  \node[font=\sffamily\bfseries\small,text=sky!70!black] at (7.5,6.3) {C};
+  \node[font=\sffamily\bfseries\small,text=sky!70!black] at (10.5,6.3) {D};
+  \node[font=\sffamily\bfseries\small,text=sky!70!black] at (1.5,-0.3) {E};
+  \node[font=\sffamily\bfseries\small,text=sky!70!black] at (4.5,-0.3) {F};
+  \node[font=\sffamily\bfseries\small,text=sky!70!black] at (7.5,-0.3) {G};
+  \node[font=\sffamily\bfseries\small,text=sky!70!black] at (10.5,-0.3) {H};
+  \fill[ink] (5.448,3.335) circle (1.1mm);
+  \fill[ink] (10.921,2.808) circle (1.1mm);
+  \fill[ink] (7.507,4.641) circle (1.1mm);
+  \fill[ink] (1.292,1.899) circle (1.1mm);
+  \fill[ink] (1.252,4.734) circle (1.1mm);
+  \fill[ink] (8.244,0.435) circle (1.1mm);
+  \fill[ink] (11.593,5.603) circle (1.1mm);
+  \fill[ink] (7.786,3.647) circle (1.1mm);
+  \fill[ink] (2.027,0.284) circle (1.1mm);
+  \fill[ink] (6.329,0.533) circle (1.1mm);
+  \fill[ink] (2.406,1.555) circle (1.1mm);
+  \fill[ink] (0.549,2.798) circle (1.1mm);
+  \fill[ink] (5.310,4.918) circle (1.1mm);
+  \fill[ink] (6.222,3.786) circle (1.1mm);
+  \fill[ink] (5.505,1.758) circle (1.1mm);
+  \fill[ink] (11.773,5.776) circle (1.1mm);
+  \fill[ink] (9.947,4.164) circle (1.1mm);
+  \fill[ink] (3.857,1.486) circle (1.1mm);
+  \fill[ink] (3.553,0.593) circle (1.1mm);
+  \fill[ink] (10.020,2.364) circle (1.1mm);
+  \fill[ink] (11.313,4.945) circle (1.1mm);
+  \fill[ink] (0.206,1.374) circle (1.1mm);
+  \fill[ink] (11.572,2.426) circle (1.1mm);
+  \fill[ink] (1.047,3.725) circle (1.1mm);
+  \fill[ink] (9.231,1.711) circle (1.1mm);
+  \fill[ink] (11.383,4.445) circle (1.1mm);
+  \fill[ink] (1.569,1.580) circle (1.1mm);
+  \fill[ink] (1.372,0.535) circle (1.1mm);
+  \fill[ink] (9.445,1.195) circle (1.1mm);
+  \fill[ink] (6.688,2.706) circle (1.1mm);
+  \fill[ink] (2.412,4.299) circle (1.1mm);
+  \fill[ink] (1.719,3.805) circle (1.1mm);
+  \fill[ink] (1.551,2.556) circle (1.1mm);
+  \fill[ink] (2.669,1.711) circle (1.1mm);
+  \fill[ink] (11.463,4.699) circle (1.1mm);
+  \fill[ink] (3.728,5.155) circle (1.1mm);
+  \fill[ink] (2.644,2.408) circle (1.1mm);
+  \fill[ink] (10.111,3.794) circle (1.1mm);
+  \fill[ink] (1.364,5.740) circle (1.1mm);
+  \fill[ink] (9.163,2.042) circle (1.1mm);
+  \fill[ink] (1.245,3.463) circle (1.1mm);
+  \fill[ink] (4.512,2.738) circle (1.1mm);
+  \fill[ink] (6.865,5.053) circle (1.1mm);
+  \fill[ink] (2.321,1.063) circle (1.1mm);
+  \fill[ink] (10.738,4.780) circle (1.1mm);
+  \fill[ink] (8.777,5.466) circle (1.1mm);
+  \fill[ink] (2.480,5.521) circle (1.1mm);
+  \fill[ink] (10.433,3.580) circle (1.1mm);
+  \fill[ink] (5.089,0.782) circle (1.1mm);
+  \fill[ink] (0.649,5.591) circle (1.1mm);
+  \fill[ink] (3.181,4.813) circle (1.1mm);
+  \fill[ink] (7.119,1.843) circle (1.1mm);
+  \fill[ink] (0.998,1.479) circle (1.1mm);
+  \fill[ink] (10.841,1.342) circle (1.1mm);
+  \fill[ink] (0.392,1.707) circle (1.1mm);
+  \fill[ink] (5.370,0.539) circle (1.1mm);
+  \fill[ink] (2.245,2.265) circle (1.1mm);
+  \fill[ink] (6.837,0.937) circle (1.1mm);
+  \fill[ink] (4.401,5.189) circle (1.1mm);
+  \fill[ink] (11.574,3.879) circle (1.1mm);
+  \fill[ink] (8.218,3.473) circle (1.1mm);
+  \fill[ink] (0.408,5.297) circle (1.1mm);
+  \fill[ink] (8.331,5.592) circle (1.1mm);
+  \fill[ink] (0.447,3.763) circle (1.1mm);
+  \fill[ink] (5.794,4.291) circle (1.1mm);
+  \fill[ink] (3.899,5.796) circle (1.1mm);
+  \fill[ink] (1.073,3.258) circle (1.1mm);
+  \fill[ink] (8.750,4.141) circle (1.1mm);
+  \fill[ink] (9.402,5.324) circle (1.1mm);
+  \fill[ink] (4.281,4.037) circle (1.1mm);
+  \fill[ink] (10.650,5.078) circle (1.1mm);
+  \fill[ink] (5.039,4.627) circle (1.1mm);
+  \fill[ink] (10.216,3.408) circle (1.1mm);
+  \fill[ink] (7.450,2.341) circle (1.1mm);
+  \fill[ink] (6.959,3.610) circle (1.1mm);
+  \fill[ink] (11.723,5.127) circle (1.1mm);
+  \fill[ink] (8.647,2.375) circle (1.1mm);
+  \fill[ink] (8.726,3.453) circle (1.1mm);
+  \fill[ink] (1.172,4.401) circle (1.1mm);
+  \fill[ink] (5.779,1.489) circle (1.1mm);
+  \fill[ink] (7.328,5.355) circle (1.1mm);
+  \fill[ink] (3.168,0.263) circle (1.1mm);
+  \fill[ink] (3.692,3.998) circle (1.1mm);
+  \fill[ink] (2.550,1.150) circle (1.1mm);
+  \fill[ink] (10.706,3.896) circle (1.1mm);
+  \fill[ink] (5.326,5.194) circle (1.1mm);
+  \fill[ink] (3.993,3.929) circle (1.1mm);
+  \fill[ink] (2.503,2.613) circle (1.1mm);
+  \fill[ink] (10.411,2.353) circle (1.1mm);
+  \fill[ink] (9.910,4.953) circle (1.1mm);
+  \fill[ink] (3.411,1.147) circle (1.1mm);
+  \fill[ink] (3.858,4.899) circle (1.1mm);
+  \fill[ink] (11.592,2.734) circle (1.1mm);
+  \fill[ink] (1.066,0.376) circle (1.1mm);
+  \fill[ink] (10.325,0.432) circle (1.1mm);
+  \fill[ink] (3.785,4.632) circle (1.1mm);
+  \fill[ink] (0.422,0.961) circle (1.1mm);
+  \fill[ink] (9.824,1.529) circle (1.1mm);
+  \fill[ink] (1.834,0.463) circle (1.1mm);
+  \fill[ink] (7.498,2.700) circle (1.1mm);
+  \fill[ink] (7.508,3.868) circle (1.1mm);
+  \fill[ink] (9.566,5.567) circle (1.1mm);
+  \fill[ink] (8.140,1.316) circle (1.1mm);
+  \fill[ink] (5.712,1.201) circle (1.1mm);
+  \fill[ink] (8.484,1.203) circle (1.1mm);
+  \fill[ink] (3.359,2.136) circle (1.1mm);
+  \fill[ink] (7.328,4.435) circle (1.1mm);
+  \fill[ink] (4.765,4.635) circle (1.1mm);
+  \fill[ink] (10.712,0.688) circle (1.1mm);
+  \fill[ink] (11.018,4.245) circle (1.1mm);
+  \fill[ink] (1.707,2.740) circle (1.1mm);
+  \fill[ink] (4.571,3.385) circle (1.1mm);
+  \fill[ink] (10.400,4.662) circle (1.1mm);
+  \fill[ink] (7.755,1.347) circle (1.1mm);
+  \fill[ink] (8.574,4.783) circle (1.1mm);
+  \fill[ink] (7.643,4.219) circle (1.1mm);
+  \fill[ink] (2.674,5.240) circle (1.1mm);
+  \fill[ink] (6.429,4.628) circle (1.1mm);
+  \fill[ink] (1.160,2.669) circle (1.1mm);
+  \fill[ink] (9.586,0.559) circle (1.1mm);
+  \fill[ink] (4.086,4.612) circle (1.1mm);
+  \fill[ink] (1.830,1.033) circle (1.1mm);
+  \fill[ink] (6.192,4.252) circle (1.1mm);
+  \fill[ink] (11.210,0.682) circle (1.1mm);
+  \fill[ink] (3.566,4.282) circle (1.1mm);
+  \fill[ink] (9.986,3.336) circle (1.1mm);
+  \fill[ink] (3.816,2.335) circle (1.1mm);
+  \fill[ink] (10.005,5.243) circle (1.1mm);
+  \fill[ink] (2.616,4.964) circle (1.1mm);
+  \fill[ink] (6.847,1.325) circle (1.1mm);
+  \fill[ink] (7.221,0.355) circle (1.1mm);
+  \fill[ink] (6.449,2.517) circle (1.1mm);
+  \fill[ink] (11.300,5.371) circle (1.1mm);
+  \fill[ink] (9.662,5.243) circle (1.1mm);
+  \fill[ink] (5.728,1.976) circle (1.1mm);
+  \fill[ink] (2.421,3.660) circle (1.1mm);
+  \fill[ink] (10.933,0.925) circle (1.1mm);
+  \fill[ink] (9.240,0.328) circle (1.1mm);
+  \fill[ink] (8.170,2.004) circle (1.1mm);
+  \fill[ink] (4.322,3.671) circle (1.1mm);
+  \fill[ink] (1.417,4.293) circle (1.1mm);
+  \fill[ink] (6.340,1.094) circle (1.1mm);
+  \fill[ink] (7.606,3.166) circle (1.1mm);
+  \fill[ink] (10.138,1.503) circle (1.1mm);
+  \fill[ink] (10.671,1.969) circle (1.1mm);
+  \fill[ink] (3.854,5.367) circle (1.1mm);
+  \fill[ink] (2.730,5.791) circle (1.1mm);
+  \fill[ink] (10.495,0.950) circle (1.1mm);
+  \fill[ink] (3.210,0.743) circle (1.1mm);
+  \fill[ink] (9.853,2.561) circle (1.1mm);
+  \fill[ink] (9.363,0.906) circle (1.1mm);
+  \fill[ink] (4.872,4.037) circle (1.1mm);
+  \fill[ink] (8.116,5.304) circle (1.1mm);
+  \fill[ink] (11.433,0.846) circle (1.1mm);
+  \fill[ink] (2.392,0.595) circle (1.1mm);
+  \fill[ink] (9.946,5.746) circle (1.1mm);
+  \fill[ink] (0.919,5.528) circle (1.1mm);
+  \fill[ink] (5.560,4.482) circle (1.1mm);
+  \fill[ink] (3.991,2.815) circle (1.1mm);
+  \fill[ink] (6.177,2.608) circle (1.1mm);
+  \fill[ink] (8.332,4.928) circle (1.1mm);
+  \fill[ink] (3.196,5.303) circle (1.1mm);
+  \fill[ink] (8.835,4.557) circle (1.1mm);
+  \fill[ink] (8.260,4.497) circle (1.1mm);
+  \fill[ink] (8.583,0.595) circle (1.1mm);
+  \fill[ink] (0.323,2.192) circle (1.1mm);
+  \fill[ink] (7.927,2.092) circle (1.1mm);
+  \fill[ink] (7.853,3.390) circle (1.1mm);
+  \fill[ink] (11.569,0.328) circle (1.1mm);
+  \fill[ink] (3.177,2.449) circle (1.1mm);
+  \fill[ink] (0.785,1.294) circle (1.1mm);
+  \fill[ink] (4.558,0.751) circle (1.1mm);
+  \fill[ink] (11.419,3.381) circle (1.1mm);
+  \fill[ink] (11.165,2.556) circle (1.1mm);
+  \fill[ink] (6.310,3.548) circle (1.1mm);
+  \fill[ink] (4.441,1.800) circle (1.1mm);
+  \fill[ink] (3.634,0.278) circle (1.1mm);
+  \fill[ink] (2.016,4.426) circle (1.1mm);
+  \fill[ink] (4.723,5.226) circle (1.1mm);
+  \fill[ink] (1.053,5.271) circle (1.1mm);
+  \fill[ink] (11.489,1.565) circle (1.1mm);
+  \fill[ink] (6.271,5.449) circle (1.1mm);
+  \fill[ink] (8.584,2.823) circle (1.1mm);
+  \fill[ink] (7.202,0.845) circle (1.1mm);
+\end{tikzpicture}
+\end{center}
+
+% END RECOVERED SOURCE
+
+
+(a) Count the dots in squares \textbf{B}, \textbf{C} and \textbf{F}. B: \wline[1.1cm] \quad C: \wline[1.1cm] \quad F: \wline[1.1cm]\\
+(b) Average per square: \wline[1.8cm] \quad (c) Estimate for the whole field (average $\times$ 8): \wline[1.8cm]\\
+(d) Now count every dot if you dare. Was your estimate close? \wline[1.8cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book1-source/science/book1/sections/04-ten-readings.tex
+\chapterhead{4}{Ten Readings, One Answer}{Why careful scientists measure again and again}\label{ch4}
+
+Try this: hold a sheet of paper flat, let it go, and time how long it takes to reach the floor. Do it again. Did you get the same time?
+
+Almost nobody does. Your thumb is sometimes quick on the stopwatch and sometimes slow. The paper wobbles a different way each time. Every reading is a little different, even though you did everything carefully.
+
+Scientists do not get upset about this. They plan for it. If one reading wanders a little, many readings tend to wander in different directions and cancel out. So they measure again and again, and they report the \textbf{average} (also called the \textbf{mean}) together with the \textbf{spread}.
+
+\begin{tryit}{Time ten falls}
+\textbf{You need:} a clock or timer that shows seconds, a sheet of scrap paper, and a pencil. A helper makes it easier.
+\begin{enumerate}[leftmargin=1.6em]
+\item Stand on the floor and hold the sheet flat, as high as you can reach safely. Do not stand on a chair.
+\item Let go and time the fall, to the nearest tenth of a second.
+\item Write each time in the table. Do this ten times, keeping the sheet and your starting height the same.
+\item Find the \textbf{total} of the ten times. Divide by 10. That is the \textbf{average}.
+\item Find the \textbf{spread}: the biggest time minus the smallest time.
+\end{enumerate}
+\medskip
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{1}&\textbf{2}&\textbf{3}&\textbf{4}&\textbf{5}&\textbf{6}&\textbf{7}&\textbf{8}&\textbf{9}&\textbf{10}\\ \hline
+\rule{0pt}{0.9cm}&&&&&&&&&\\ \hline
+\end{tabular}
+\medskip
+
+Average: \wline[1.8cm]~s \qquad Spread: \wline[1.8cm]~s
+\end{tryit}
+\adult{Stand on the floor, not on furniture. Do this where no one can trip over a falling sheet.}
+
+\subhead{Practice numbers}
+Here are ten fall times from a made-up practice run. Each is in seconds.
+
+\begin{worked}{Practice numbers, not from a real experiment}
+\begin{center}\sans\small
+1.8 \quad 2.1 \quad 1.9 \quad 2.0 \quad 2.4 \quad 1.9 \quad 2.0 \quad 2.1 \quad 1.8 \quad 2.0
+\end{center}
+\textbf{Total:} $1.8+2.1+1.9+2.0+2.4+1.9+2.0+2.1+1.8+2.0=20.0$.\\
+\textbf{Average:} $20.0\div10=2.0$ seconds.\\
+\textbf{Spread:} biggest minus smallest $=2.4-1.8=0.6$ seconds.
+\end{worked}
+
+A \textbf{dot plot} shows the readings at a glance. Each dot is one reading. Tall stacks are common times.
+
+\begin{center}
+\begin{tikzpicture}[x=12cm,y=1cm]
+  \draw[line width=1.1pt] (1.72,0) -- (2.48,0);
+  \foreach \v in {1.8,1.9,2.0,2.1,2.2,2.3,2.4}{
+    \draw[line width=0.9pt] (\v,-0.1) -- (\v,0.1);
+    \node[font=\sffamily\scriptsize,below=2pt] at (\v,-0.1) {\v};
+  }
+  \node[font=\sffamily\scriptsize,anchor=north] at (2.1,-0.7) {seconds};
+  \foreach \v/\n in {1.8/2,1.9/2,2.0/3,2.1/2,2.4/1}{
+    \foreach \k in {1,...,\n}{ \fill[tangerine,draw=ink,line width=0.7pt] (\v,\k*0.58-0.1) circle (2.6mm); }
+  }
+  \draw[<->,line width=1pt,color=sky] (1.8,2.15) -- (2.4,2.15) node[midway,above,font=\sffamily\scriptsize] {spread 0.6};
+\end{tikzpicture}
+\end{center}
+
+\subhead{Ten circles become one}
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=3.2cm] (a) at (0,0) {};
+  \foreach \i/\t in {0/1.8,1/2.1,2/1.9,3/2.0,4/2.4,5/1.9,6/2.0,7/2.1,8/1.8,9/2.0}{
+    \node[cir,inner sep=0.8pt,font=\sffamily\bfseries\scriptsize] at ({1.05*cos(36*\i)},{1.05*sin(36*\i)}) {\t};
+  }
+  \node[valcir] (b) at (5.2,0) {2.0 s};
+  \node[note] at (5.2,-0.75) {readings from 1.8 s to 2.4 s};
+  \draw[popA] (a) -- node[above,note] {pop: the average} (b);
+\end{tikzpicture}
+\end{center}
+
+\begin{keepbox}
+The average and the spread tell us a lot. \textbf{We kept} \wline[3.5cm] \textbf{and we set aside} \wline[3.5cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{The odd one out}
+In the practice run, one reading, 2.4, stands apart from the others. Do not delete it just because it is awkward! Ask why it happened. Maybe you started the clock late. If there is a good reason, write the reason down.
+
+Here is what happens if you leave 2.4 out. The other nine readings total $20.0-2.4=17.6$, and $17.6\div9=1.96$, which rounds to 2.0. Leaving it out hardly changed the answer. Whenever you set a reading aside, say so in your notes.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+I have a plan. I will delete every reading that I do not like, and then my results will be very tidy. A scientist would not do that, would they?
+\end{multix}
+
+\subhead{Same average, different spread}
+Two teams each timed a rolling ball three times. Both teams found the same average. Do their results look equally good?
+
+\begin{center}
+\begin{tikzpicture}[x=7cm,y=1cm]
+  \draw[line width=1.1pt] (2.3,0) -- (3.9,0);
+  \foreach \v in {2.5,3.0,3.5}{ \draw (\v,-0.1) -- (\v,0.1); \node[font=\sffamily\scriptsize,below=2pt] at (\v,-0.1) {\v}; }
+  \foreach \v in {3.0,3.1,3.2}{ \fill[sky,draw=ink] (\v,0.6) circle (2.4mm); }
+  \foreach \v in {2.5,3.1,3.7}{ \fill[tomato,draw=ink] (\v,1.4) circle (2.4mm); }
+  \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (2.3,0.6) {Team A};
+  \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (2.3,1.4) {Team B};
+\end{tikzpicture}
+\end{center}
+
+Team A: 3.1, 3.0, 3.2 (average 3.1, spread 0.2). Team B: 2.5, 3.1, 3.7 (average 3.1, spread 1.2). Same average, but Team B's readings are all over the place. The spread tells you how \emph{steady} the readings are. A small spread means the readings agree, and a big spread means they do not.
+
+\trust{We measured ten times and took the average. The result was 2.0 seconds with readings from 1.8 to 2.4.}
+{Random slips, such as pressing the button a little early or a little late, tend to cancel when you take many readings, so the average is steadier than any single one. If someone else repeats the experiment and gets a similar average, the result can be repeated.}
+{Whether the timer itself is right, or whether something pushes every reading the same way. A clock that runs fast makes every time too long, and averaging cannot fix that. Agreement between repeats shows that a result is \emph{repeatable}, not that it is \emph{true}.}
+
+\subhead{Another way to take the middle}
+You can also find the \textbf{middle value}. Put the readings in order and pick the one in the middle. For our ten readings sorted, 1.8, 1.8, 1.9, 1.9, 2.0, 2.0, 2.0, 2.1, 2.1, 2.4, the middle two are both 2.0, so the middle value is 2.0. Here the average and the middle agree. They do not always.
+
+\clearpage
+
+\subhead{Does the average settle down?}
+Watch the average as the readings come in. After each new reading, work out the average of all the readings so far.
+
+\begin{center}
+\begin{tikzpicture}[x=1.05cm,y=7cm]
+  \draw[line width=1pt] (0.5,1.7) -- (0.5,2.5) (0.5,1.7) -- (10.6,1.7);
+  \foreach \y in {1.8,2.0,2.2,2.4}{\draw (0.4,\y) -- (0.6,\y); \node[font=\sffamily\scriptsize,anchor=east] at (0.35,\y) {\y};}
+  \foreach \x in {1,...,10}{\node[font=\sffamily\scriptsize,anchor=north] at (\x,1.69) {\x};}
+  \node[font=\sffamily\scriptsize,anchor=north] at (5.5,1.6) {number of readings so far};
+  \node[font=\sffamily\scriptsize,rotate=90] at (-0.5,2.1) {average (s)};
+  \draw[line width=0.9pt,color=sky,dashed] (0.5,2.0) -- (10.6,2.0);
+  \draw[line width=1.3pt,color=tangerine] (1,1.8) -- (2,1.95) -- (3,1.933) -- (4,1.95) -- (5,2.04) -- (6,2.017) -- (7,2.014) -- (8,2.025) -- (9,2.0) -- (10,2.0);
+  \foreach \x/\y in {1/1.8,2/1.95,3/1.933,4/1.95,5/2.04,6/2.017,7/2.014,8/2.025,9/2.0,10/2.0}{\fill[tomato,draw=ink] (\x,\y) circle (1.7mm);}
+\end{tikzpicture}
+\end{center}
+The first average is just the first reading, 1.8. The wiggles get smaller as more readings are added. After about six readings the average stays within 0.03~s of 2.0. One reading can be far from the truth. An average of many is steadier.
+
+\begin{tryit}{Catch the ruler}
+How fast do you react? One person holds a 30~cm ruler at the top, with zero at the bottom. Another holds a thumb and finger open at the zero mark, ready to pinch. The holder lets go without warning. The catcher pinches as fast as they can. Read the mark where the ruler was caught, to the nearest centimetre. That is how far it fell.
+\begin{enumerate}[leftmargin=1.6em]
+\item Do ten catches. Write each distance in centimetres.
+\item Find the total, the average and the spread.
+\end{enumerate}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}
+\hline
+\textbf{1}&\textbf{2}&\textbf{3}&\textbf{4}&\textbf{5}&\textbf{6}&\textbf{7}&\textbf{8}&\textbf{9}&\textbf{10}\\ \hline
+\rule{0pt}{0.8cm}&&&&&&&&&\\ \hline
+\end{tabular}
+\par\medskip
+Total: \wline[1.6cm]~cm \quad Average: \wline[1.6cm]~cm \quad Spread: \wline[1.6cm]~cm
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from real catches}
+12, 15, 11, 14, 13, 16, 12, 13, 14, 10 (cm).\\
+Total $=130$. Average $=130\div10=13.0$~cm. Spread $=16-10=6$~cm.\\
+A ruler that falls 13~cm takes about one sixth of a second. So this catcher reacts in about \textbf{one sixth of a second}. Notice that single catches range from 10 to 16~cm, so one catch alone would be a poor guide.
+\end{worked}
+
+\subhead{Make your own dot plot}
+Put your ten catches on this axis. Write the numbers under the marks that suit your readings, then draw one dot for each reading. Stack dots that land on the same mark.
+\begin{center}
+\begin{tikzpicture}[x=0.9cm]
+  \draw[line width=1.1pt] (0,0) -- (12,0);
+  \foreach \x in {0,...,12}{\draw (\x,-0.1) -- (\x,0.1); \draw[gray!50] (\x,0.1) -- (\x,2.6);}
+  \foreach \x in {0,...,12}{\node[draw=ink!60,minimum width=0.7cm,minimum height=0.5cm,anchor=north] at (\x,-0.2) {};}
+  \node[font=\sffamily\scriptsize,anchor=north] at (6,-0.9) {write the numbers in the boxes};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+
+\begin{puzzle}{Find the average}
+Five students timed a toy car. Their times in seconds were 12, 14, 13, 15 and 11.\\
+Total: \wline[1.8cm] \quad Average: \wline[1.8cm] \quad Spread: \wline[1.8cm]
+\end{puzzle}
+
+\begin{puzzle}{Slip or real?}
+Five readings of a length in centimetres: 4.1, 4.0, 4.2, 4.1, 41.\\
+(a) Which reading looks like a slip? \wline[2cm]\\
+(b) What do you think went wrong?\\\rule{\linewidth}{0.5pt}\\[2pt]
+(c) If the slip is corrected, what is the average of the five readings? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Who is steadier?}
+Two classes each timed a pendulum swing three times. Class P: 2.9, 3.0, 3.1. Class Q: 2.2, 3.0, 3.8.\\
+(a) Average of P: \wline[1.5cm] \quad Average of Q: \wline[1.5cm]\\
+(b) Spread of P: \wline[1.5cm] \quad Spread of Q: \wline[1.5cm]\\
+(c) Which class's readings agree better? \wline[2.5cm]
+\end{puzzle}
+
+\begin{puzzle}{The runaway clock}
+Mina's kitchen clock gains 3 seconds every 100 seconds. She times a 100-second event ten times with it and gets a very steady average.\\
+Does her steady average prove her clock is right? Explain in one sentence.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Rounded average}
+A student read a length eight times, in centimetres: 3.1, 3.2, 3.1, 3.3, 3.1, 3.0, 3.2, 3.1.\\
+(a) Total: \wline[1.6cm] \quad (b) Average: \wline[1.6cm] \quad (c) Average rounded to the nearest tenth: \wline[1.6cm]\\
+(d) Spread: \wline[1.6cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book1-source/science/book1/sections/05-instrument.tex
+\chapterhead{5}{Reading the Instrument}{Rulers, scales and the places where mistakes like to hide}\label{ch5}
+
+A ruler, a scale and a stopwatch are called \textbf{instruments}. Instruments help your eyes and hands, but they bring their own ways of going wrong. This chapter is about three common ones.
+
+\subhead{1. Look straight on}
+Hold a ruler a little above a pencil and look at the end of the pencil from different places. The mark that seems to line up with the end changes, because the ruler is a little way above the pencil. This is called \textbf{parallax}.
+
+\begin{center}
+\begin{tikzpicture}[x=0.8cm,y=0.8cm]
+  % paper and pencil tip
+  \draw[line width=1pt] (-4,0) -- (4,0);
+  \fill[tangerine!70,draw=ink] (-3.5,0) rectangle (0,0.45);
+  \node[note,anchor=north] at (0,-0.1) {pencil end};
+  % ruler
+  \fill[sun!50,draw=ink,line width=0.9pt] (-3.7,1.2) rectangle (3.7,1.65);
+  \foreach \x in {-3,-2,-1,0,1,2,3}{\draw (\x,1.65) -- (\x,1.4);}
+  \node[note,anchor=south] at (0,1.7) {mark};
+  % eyes
+  \foreach \ex/\c in {-2.8/tomato,0/leaf,2.8/tomato}{
+     \node[draw=ink,fill=white,circle,inner sep=1.5pt] at (\ex,4.2) {\scriptsize\sffamily o};
+  }
+  \draw[leaf,line width=1pt] (0,3.95) -- (0,0);
+  \draw[tomato,line width=1pt] (-2.8,3.95) -- (0,1.45);
+  \draw[tomato,dashed,line width=1pt] (0,1.45) -- ({0+(2.8*1.45/2.5)},0);
+  \draw[tomato,line width=1pt] (2.8,3.95) -- (0,1.45);
+  \draw[tomato,dashed,line width=1pt] (0,1.45) -- ({0-(2.8*1.45/2.5)},0);
+  \node[note,text width=2.6cm] at (-3.2,-0.9) {from the right it seems to line up here};
+  \node[note,text width=2.6cm] at (3.2,-0.9) {from the left it seems to line up here};
+  \node[note,text=leaf!70!black] at (0,4.8) {straight above: reads true};
+\end{tikzpicture}
+\end{center}
+
+The fix is easy: put your eye straight above the mark you are reading, and keep the ruler as close to the object as you can.
+
+\begin{tryit}{Try three viewpoints}
+Lay a pencil flat. Hold a ruler a little above it so the zero mark lines up with the pencil's left end. Read the right end three times: from straight above, from a little to the left, and from a little to the right. Write down the three readings. Do they match?\\[4pt]
+Straight above \wline[1.8cm]~cm \quad Left \wline[1.8cm]~cm \quad Right \wline[1.8cm]~cm
+\end{tryit}
+
+\subhead{2. Where does zero start?}
+Many rulers start at zero right at the edge. But some have a gap before the zero, and old rulers get worn at the end. If the zero is missing, you can start from a different mark, say the 2~cm mark, and \textbf{subtract} what you skipped.
+
+\begin{center}
+\begin{tikzpicture}[x=0.95cm]
+  \fill[tangerine!60,draw=ink,line width=0.9pt] (2,0.2) rectangle (14.5,0.65);
+  \node[font=\sffamily\scriptsize,anchor=south] at (2,0.7) {starts at 2.0};
+  \node[font=\sffamily\scriptsize,anchor=south] at (14.5,0.7) {ends at 14.5};
+  \ruler{2}{15}
+\end{tikzpicture}
+\end{center}
+
+The pencil starts at 2.0 and ends at 14.5. Its length is $14.5-2.0=12.5$~cm. The reading 14.5 on its own would be wrong, and we wrap it in a correction.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[wrapcir,minimum size=2.8cm] (w) at (0,0) {};
+  \node[valcir] at (0,0.45) {14.5};
+  \node[note] at (0,-0.35) {$-\,2.0$};
+  \node[valcir] (r) at (5,0) {12.5 cm};
+  \draw[popA] (w) -- node[above,note] {correct} (r);
+  \node[note,anchor=west,align=left,text width=3.5cm] at (6.5,0) {The old reading, 14.5, stays visible inside the wrap.};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Find your ruler's zero}
+Look closely at the left end of your ruler. Is there a gap before the zero mark? How wide is it? Now measure a pencil twice: once with its end at zero, and once with its end at the 2~cm mark. Subtract 2. Do you get the same length?\\[4pt]
+Gap before zero: \wline[1.8cm]~mm \qquad From zero: \wline[1.6cm]~cm \qquad From 2 cm (after subtracting): \wline[1.6cm]~cm
+\end{tryit}
+
+\subhead{3. A scale that is not at zero}
+Some instruments are off from the start. A kitchen scale might show 3~g when nothing is on it. That is called a \textbf{zero error}. If an apple makes it read 152~g, the apple is not 152~g. It is $152-3=149$~g.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My scale showed 3~g with nothing on it. That is fine. Zero is just a feeling. I will ignore it and write 152~g for the apple. Is the apple 152~g?
+\end{multix}
+
+\adult{A kitchen scale is a good place to try this. An adult should help with the scale and with any food items.}
+
+\subhead{4. Reading a jug and a thermometer}
+Not every instrument is a ruler. A measuring jug and a thermometer have marks too, and the same rule applies: read the nearest mark, and say which unit you are using. For a jug, put it on a flat table and read the level at eye height. The liquid curves up at the edges, so read the flat middle.
+
+\begin{center}
+\begin{tikzpicture}[y=0.012cm]
+  % jug
+  \draw[line width=1.2pt] (0,0) -- (0,450) (1.6,0) -- (1.6,450);
+  \draw[line width=1.2pt] (0,0) -- (1.6,0);
+  \fill[sky!50] (0.03,2) rectangle (1.57,275);
+  \draw[line width=1pt,color=sky!80!black] (0.03,275) -- (1.57,275);
+  \foreach \m in {0,50,...,450}{\draw (1.6,\m) -- (1.95,\m);}
+  \foreach \m in {100,200,300,400}{\node[font=\sffamily\scriptsize,anchor=west] at (2.0,\m) {\m};}
+  \node[font=\sffamily\scriptsize,anchor=north] at (0.8,-15) {mL};
+  % thermometer
+  \draw[line width=1.2pt,fill=white,rounded corners=2pt] (6,0) rectangle (6.4,450);
+  \fill[tomato] (6.05,5) rectangle (6.35,270);
+  \foreach \t/\y in {0/0,10/90,20/180,30/270,40/360}{\draw (6.4,\y) -- (6.8,\y); \node[font=\sffamily\scriptsize,anchor=west] at (6.85,\y) {\t};}
+  \foreach \y in {45,135,225,315,405}{\draw (6.4,\y) -- (6.6,\y);}
+  \node[font=\sffamily\scriptsize,anchor=north] at (6.2,-15) {$^\circ$C};
+  \node[note,anchor=west] at (8.1,275) {What do you read?};
+\end{tikzpicture}
+\end{center}
+The jug has a mark every 50~mL, with the numbers on the 100s. The water sits halfway between the 250 and 300 marks, so it is 275~mL. When a level is between marks, say ``about halfway between 250 and 300'' or pick the nearer mark. On the thermometer, each small step is 5 degrees, and the red line is at 30. The thermometer says 30~$^\circ$C.
+
+\begin{tryit}{Read the jug}
+Pour water into a measuring jug on a flat table. Put your eyes level with the water. Read the number. Pour a little more and read again. Write each reading with its unit.\\[4pt]
+First reading \wline[2cm]~mL \quad Second reading \wline[2cm]~mL \quad Added \wline[2cm]~mL
+\end{tryit}
+
+\subhead{Steady is not the same as right}
+Three archers each shot three arrows at a target. The middle is the true value.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \foreach \cx/\title/\pts in {0/{steady and right}/{0.1/0.15,-0.2/-0.1,0.15/-0.2},
+                              5/{steady but wrong}/{1.4/1.2,1.2/0.9,1.55/0.95},
+                              10/{scattered but near}/{-1.2/0.8,0.9/-1.1,0.2/1.4}}{
+    \foreach \r/\c in {1.8/white,1.3/sky!20,0.8/sun!35,0.3/tomato!55}{\filldraw[fill=\c,draw=ink!70] (\cx,0) circle (\r);}
+    \foreach \x/\y in \pts {\fill[ink] (\cx+\x,\y) circle (1.6mm);}
+    \node[font=\sffamily\bfseries\scriptsize,anchor=north] at (\cx,-1.95) {\title};
+  }
+\end{tikzpicture}
+\end{center}
+Steady readings that are near each other do not have to be near the truth. A scale with a zero error gives steady but wrong answers, and the readings can look perfect while all being too big. Repeating tells you about steadiness. Only checking against a better tool, or correcting a known fault, tells you about being right.
+
+\subhead{5. Two rulers are better than one}
+If you have two different rulers, measure the same pencil with each. If both rulers agree, that is good news. If they disagree, one of them is off, or you misread one.
+
+\begin{worked}{Practice numbers, not from a real pencil}
+Ruler A: 12.5~cm. Ruler B: 12.4~cm. The difference is 0.1~cm, which is 1~mm. That is about the size of the smallest mark, so the rulers agree well.
+\end{worked}
+
+\trust{We measured the same pencil with two different rulers and compared. They differed by 1~mm.}
+{Two different rulers, read separately, agreeing to within a millimetre makes it unlikely that either one has a big fault or that we misread both in the same way.}
+{Whether both rulers share the same fault, for example if they came from the same maker, or whether the pencil is the length we think it is. Agreement between two tools is a good sign, not a guarantee.}
+
+\begin{keepbox}
+When we corrected a reading by subtracting a zero error, \textbf{we kept} \wline[3.5cm] \textbf{and we set aside} \wline[3.5cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Read the shifted pencils}
+Each pencil starts at a mark that is \emph{not} zero. Read the start and the end, then subtract to find the length.
+\begin{center}
+\begin{tikzpicture}[x=0.97cm]
+  \fill[tangerine!60,draw=ink] (2,0.25) rectangle (9.4,0.65);
+  \fill[leaf!50,draw=ink] (1,0.75) rectangle (12.3,1.15);
+  \fill[sky!50,draw=ink] (5.5,1.25) rectangle (11.5,1.65);
+  \node[note,anchor=east] at (-0.3,0.45) {A};\node[note,anchor=east] at (-0.3,0.95) {B};\node[note,anchor=east] at (-0.3,1.45) {C};
+  \ruler{0}{13}
+\end{tikzpicture}
+\end{center}
+A: start \wline[1.1cm] end \wline[1.1cm] length \wline[1.1cm] \quad B: start \wline[1.1cm] end \wline[1.1cm] length \wline[1.1cm]\\[4pt]
+C: start \wline[1.1cm] end \wline[1.1cm] length \wline[1.1cm]
+\end{puzzle}
+
+\begin{puzzle}{Zero error hunt}
+(a) A scale shows 5~g when it is empty. A potato makes it show 205~g. How heavy is the potato? \wline[2cm]\\[3pt]
+(b) A ruler's end is snapped off, so it starts at the 1.5~cm mark. One edge of a book lines up with 1.5 and the other edge with 22.0. How long is the book? \wline[2cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Spot the bad habit}
+Four students gave advice about reading a ruler. Only one tip is bad. Which one?
+\begin{description}[leftmargin=1.6em,itemsep=0.2em,style=sameline]
+\item[A] Put your eye straight above the mark.
+\item[B] Line up the object with a clear mark, not with the ruler's edge.
+\item[C] Read the mark from the side, at an angle, so you can see it better.
+\item[D] Write down the unit.
+\end{description}
+The bad tip is \wline[1.5cm] because \wline[5cm].
+\end{puzzle}
+
+\begin{puzzle}{Jugs and thermometers}
+(a) Three jug levels are marked at 150, 275 and 400~mL. How much water must you add to go from the first to the last? \wline[2cm]~mL\\[3pt]
+(b) Three thermometers read 18, 27 and 35~$^\circ$C. How many degrees warmer is the warmest than the coolest? \wline[2cm]~$^\circ$C\\[3pt]
+(c) A jug reads 275~mL, but a better jug says 250~mL. Is the first jug steady, right, or neither? Say what you know and do not know.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book1-source/science/book1/sections/06-report.tex
+\chapterhead{6}{Reporting What You Found}{Saying what you know, and how well you know it}\label{ch6}
+
+A measurement that stays in your head helps no one. A good report lets a stranger see what you did, so they can check your work or repeat it.
+
+\subhead{The five-line report}
+Every report in this series can use the same five lines.
+
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!60,boxrule=1pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=7pt,after skip=7pt]
+\sffamily\small
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.3em]
+\item \textbf{What I measured.} The thing, and the quantity (length, time, mass).
+\item \textbf{How I measured it.} The instrument, the unit, how it was read, how many times.
+\item \textbf{My readings.} All of them, not just the one I liked best.
+\item \textbf{My answer.} The average or best value, rounded sensibly, with the spread.
+\item \textbf{What I kept and what it hides.} What the answer keeps, and what it leaves out.
+\end{enumerate}
+\end{tcolorbox}
+
+Here is a report built from the practice numbers in Chapter 4.
+
+\begin{worked}{A sample report (practice numbers)}
+\textbf{1. What I measured.} The time a sheet of scrap paper took to fall to the floor, released flat from the height of my raised hand.\\
+\textbf{2. How I measured it.} A stopwatch read to the nearest 0.1~s. One person timed ten falls with the same sheet.\\
+\textbf{3. My readings (s).} 1.8, 2.1, 1.9, 2.0, 2.4, 1.9, 2.0, 2.1, 1.8, 2.0.\\
+\textbf{4. My answer.} About 2.0~s. The readings ranged from 1.8~s to 2.4~s, a spread of 0.6~s.\\
+\textbf{5. What I kept and what it hides.} The average and the spread are kept. The order of the readings, and which drop was which, are set aside. A different person, sheet or height may give a different answer.
+\end{worked}
+
+\subhead{Which rung of the ladder?}
+Remember the ladder from Chapter 3: observed, counted, estimated, concluded. A good report keeps them apart. Look at these four sentences from the sample report. Each one sits on a different rung.
+
+\clearpage
+\begin{puzzle}{Climb the ladder}
+Write O (observed), C (counted), E (estimated) or K (concluded) next to each sentence.
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[(a)] ``The sheet wobbled as it fell.'' \wline[1cm]
+\item[(b)] ``I timed ten drops.'' \wline[1cm]
+\item[(c)] ``A sheet like this takes about 2.0~s to fall from my reach.'' \wline[1cm]
+\item[(d)] ``Paper falls slowly because air pushes up on it.'' \wline[1cm]
+\end{description}
+Which of these sentences did the ten readings \emph{not} test? \wline[3cm]
+\end{puzzle}
+
+\subhead{Five ways to check, five things they show}
+The trust box in this book used \emph{repeat and compare}. The other series use other kinds of check. Each one can show something, and none of them shows everything.
+
+\renewcommand{\arraystretch}{1.35}
+\begin{center}
+\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{>{\bfseries}p{2.4cm}XX}
+\toprule
+\textbf{Kind of check} & \textbf{What it can show} & \textbf{What it cannot show}\\
+\midrule
+Prove (math) & A result must hold for every case the argument covers. & That the rule fits the real world.\\
+Compare with measurement (science) & A prediction matched what was measured this time. & That it will match every time and everywhere.\\
+Repeat and compare (science, ecology) & A result can be repeated. & That it is true, or that the test was fair.\\
+Check against how words are used (spelling and grammar) & A choice fits dictionaries and good usage. & That it is the only choice, or that a word's whole history is known.\\
+Check against sources (Problem Solving) & What surviving evidence says. & That the evidence is complete.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\clearpage
+
+\thispagestyle{fancy}\label{slop}
+\subhead{Slop check}
+Slop is hasty, gaudy work that forgot to take care. It can be made by a person or a machine, quickly or slowly. What matters is not who made it but whether it shows care for three things:
+\begin{itemize}[leftmargin=1.6em]
+\item \textbf{Salient:} Is the main point easy to see?
+\item \textbf{Simple:} Is there anything that does nothing but get in the way?
+\item \textbf{Relevant:} Does everything on the page help answer the question?
+\end{itemize}
+
+Here is a hasty science poster. Study it, then decide what is wrong.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.97]
+  \fill[magenta!35,draw=green!50!black,line width=3pt] (0,0) rectangle (11.4,7.6);
+  \node[star,star points=12,fill=yellow,draw=red,line width=2pt,minimum size=2.2cm,font=\bfseries\scriptsize,rotate=15,text=blue] at (1.4,6.2) {SUPER!!!};
+  \node[font=\itshape\bfseries\Large,text=cyan!60!blue,rotate=-3] at (6.4,6.8) {MeAsUrInG   is   AwEsOmE};
+  \node[font=\ttfamily\tiny,text=orange] at (6.4,6.15) {(results may vary lol)};
+  \foreach \x/\h/\c in {2.0/3.3/red,3.0/1.1/green,4.0/4.4/blue,5.0/2.2/orange,6.0/3.9/violet,7.0/0.8/teal,8.0/2.9/pink,9.0/4.0/brown}{
+    \fill[\c,draw=black,line width=0.8pt] (\x,0.9) rectangle (\x+0.7,0.9+\h);
+  }
+  \node[font=\tiny,text=white,rotate=90] at (10.7,3) {data data data data data};
+  \foreach \x/\y in {1.2/1.5,1.6/4.2,10.2/5.6,0.8/3}{\node[star,star points=5,fill=yellow,draw=red,minimum size=0.6cm] at (\x,\y) {};}
+  \node[font=\tiny,text=lime!50!black] at (5.4,0.45) {look at it!!!  best ever!!!  wow  wow  more wow};
+\end{tikzpicture}
+\end{center}
+
+\begin{slopbox}
+\textbf{(a)} What is the poster's main point? Can you tell?\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(b)} Name two things that are not simple, because they only distract.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(c)} Name two things that are missing, so that the bars cannot be read.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(d)} Which part is not relevant to measuring at all?\\[3pt]\rule{\linewidth}{0.5pt}
+\end{slopbox}
+
+\subhead{Now you try}
+On a separate sheet, redraw the poster with the same eight bars. Give it a title that says what was measured, label the axes with units, pick one or two calm colours, and delete everything that does not help. Check your poster against the three words: salient, simple, relevant.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,1.0);
+  \node[font=\sffamily\small,anchor=west] at (0.2,0.5) {Title:};
+  \draw[line width=1.3pt] (1,1.6) -- (1,9.6);\draw[line width=1.3pt] (1,1.6) -- (11,1.6);
+  \foreach \y in {2.6,3.6,...,8.6}{\draw[gray!40] (1,\y) -- (11,\y);}
+  \node[font=\sffamily\scriptsize,rotate=90] at (0.3,5.6) {label and unit here};
+  \node[font=\sffamily\scriptsize] at (6,1.3) {label what the bars stand for};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Mixed review}
+Each puzzle uses something from an earlier chapter.
+
+\begin{puzzle}{Too many digits}
+A student writes: ``My pencil is 17.43928~cm long.'' The ruler is marked in millimetres.\\
+What is wrong, and what should the student write? \wline[3cm]\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Round, average, report}
+A string was measured five times, in centimetres: 24.6, 24.8, 24.7, 24.6, 24.9.\\
+(a) Total: \wline[1.6cm] \quad (b) Average: \wline[1.6cm] \quad (c) Average to the nearest tenth: \wline[1.6cm]\\
+(d) Spread: \wline[1.6cm]\\
+(e) Write the answer as one honest sentence.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Match the problem to the fix}
+Draw a line from each problem to the best fix.
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\small]
+  \foreach \y/\t in {0/{(a) Each reading is a little different},-1.1/{(b) A scale shows 4 g with nothing on it},-2.2/{(c) The mark seems to move as you lean},-3.3/{(d) The calculator shows nine digits}}{
+    \node[draw=ink,rounded corners=2pt,text width=5.4cm,inner sep=4pt] at (0,\y) {\t};
+  }
+  \foreach \y/\t in {0/{look straight on},-1.1/{measure many times, average},-2.2/{round to what the tool can show},-3.3/{subtract the zero error}}{
+    \node[draw=ink,rounded corners=2pt,text width=5.0cm,inner sep=4pt] at (7,\y) {\t};
+  }
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{My measurement log}
+Write down things you measure. Always include the unit and the tool.
+\renewcommand{\arraystretch}{2.1}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|p{1.5cm}|X|p{2.2cm}|p{1.8cm}|X|}
+\hline
+\textbf{Day} & \textbf{What I measured} & \textbf{Tool} & \textbf{Reading and unit} & \textbf{Anything odd?}\\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+\end{tabularx}
+\end{center}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Your turn: write a five-line report}
+Choose any measurement from this book: the desk, the beans, the falling paper, the catch, the pencil. Fill in the five lines so a stranger could repeat what you did.
+\begin{tcolorbox}[enhanced,colback=white,colframe=sky,boxrule=1.2pt,arc=2mm,left=8pt,right=8pt,top=6pt,bottom=6pt,before skip=7pt,after skip=7pt]
+\sffamily\small
+\textbf{1. What I measured.}\\[14pt]\rule{\linewidth}{0.5pt}\\[10pt]
+\textbf{2. How I measured it.}\\[14pt]\rule{\linewidth}{0.5pt}\\[14pt]\rule{\linewidth}{0.5pt}\\[10pt]
+\textbf{3. My readings (with units).}\\[14pt]\rule{\linewidth}{0.5pt}\\[10pt]
+\textbf{4. My answer, rounded sensibly, with the spread.}\\[14pt]\rule{\linewidth}{0.5pt}\\[10pt]
+\textbf{5. What I kept and what it hides.}\\[14pt]\rule{\linewidth}{0.5pt}\\[14pt]\rule{\linewidth}{0.5pt}\\[4pt]
+\end{tcolorbox}
+Check your report against the trust box questions. What did you check? What does that give you reason to trust? What does it not show?
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{What did we keep, across the whole book?}
+For each chapter, say one thing that was simplified, what was kept, and what was set aside. A sample is done for you.
+
+\renewcommand{\arraystretch}{2.3}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|>{\bfseries}p{2.1cm}|X|X|X|}
+\hline
+\textbf{Chapter} & \textbf{What we simplified} & \textbf{What we kept} & \textbf{What we set aside}\\ \hline
+1 Two answers & a desk length written as one number & the number, unit and how it was taken & small gaps, overlaps, judgements \\ \hline
+2 Round on purpose & & & \\ \hline
+3 Guess first & & & \\ \hline
+4 Ten readings & & & \\ \hline
+5 The instrument & & & \\ \hline
+6 Reporting & & & \\ \hline
+\end{tabularx}
+\end{center}
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Everything you have measured in this book was a simplification of something. Now you know how to say what was kept. Next time somebody gives you a number, you will want to ask: how was it taken?
+\end{multix}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Questions I still have}
+Write a question about measuring that this book made you wonder about. Then write how you might find out.
+\par\vspace{1em}
+\foreach \i in {1,...,12}{\noindent\rule{\linewidth}{0.4pt}\par\vspace{20pt}}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book1-source/science/book1/sections/07-back.tex
+\clearpage\label{answers}
+{\sans\bfseries\LARGE\color{ink} Answers}\par
+\small
+Try every puzzle first. Where an answer shows a calculation, check the steps, not just the result.
+
+\subhead{Chapter 1}
+\textbf{Multix on hand spans.} Spans are different sizes for different people. Six of \emph{Multix's} spans is not six of \emph{yours}, so the desk is not ``66~cm'' unless the span is agreed. \textbf{Keep box.} Kept: the number and unit. Set aside: small gaps, overlaps and judgements.
+
+\textbf{1.1} (a) A hides how the book was measured. (b) B tells the most: unit, instrument, edge to edge, nearest mm. (c) A has no unit. 21 what?\\
+\textbf{1.2} A 5.3~cm, B 8.8~cm, C 11.6~cm.\\
+\textbf{1.3} Dev probably started the pencil at the 1~cm mark and read the other end at 18.4. Subtracting the 1~cm gives 17.4~cm, which fits the others. To check, measure again starting at zero, or use a second ruler.\\
+\textbf{1.4} (a) mm ruler. (b) long tape measure. (c) long tape measure.\\
+\textbf{1.5} Route 1: $3.5+2.0+4.5+1.5=11.5$~cm. Route 2: $2.5+3.5+2.0+3.0=11.0$~cm. Route 2 is shorter, by 0.5~cm, which is 5~mm.\\
+\textbf{1.6} (a) 25~mm, because 25~mm is 2.5~cm. (b) 0.8~m, because it is 80~cm. (c) 3~cm, because it is 30~mm.
+
+\subhead{Chapter 2}
+\textbf{Multix on newspapers.} No. ``12\,000'' is a rounded figure, so the real number could be anywhere from about 11\,500 to 12\,499. \textbf{Multix on digits.} More digits is not more exact. The ruler can only show millimetres, so any digit beyond that is made up. \textbf{Keep box.} Kept: about how long each thing is, and the total to the nearest whole. Set aside: the tenths of a centimetre, which add up.
+
+\textbf{2.1} (a) 23 (b) 24 (c) 7 (d) 100 (e) 13 (f) 50 (g) 80 (h) 140.\\
+\textbf{2.2} (a) 5.7~cm (b) 4.7~cm (c) 6.3~cm (halves round up).\\
+\textbf{2.3} 8.5 $\to$ 8 is wrong. It should be 9 (halves round up).\\
+\textbf{2.4} (a) $1.4\times3=4.2$~cm. (b) $1+1+1=3$~cm. (c) 4.2 is closer. Each rounding loses 0.4~cm, three times over, so the pieces lose 1.2~cm together. Round at the end.\\
+\textbf{2.5} 8.7 $\to$ 9 (kept: about how long; lost: the 0.3). 46 $\to$ 50 (kept: about how big; lost: the 4). 2.35 $\to$ 2.4 (kept: about how long; lost: the 0.05). Other wordings are fine if they name what was kept and what was lost.\\
+\textbf{2.6} The path is 47, 52, 54, 49, 45, because each of these rounds to 50.
+
+\subhead{Chapter 3}
+\textbf{Multix on the jar.} 75 is the total of the three scoops, not the jar. First find the average scoop, $75\div3=25$, then multiply by 9 cups: $25\times9=225$. \textbf{Keep boxes.} Beans: kept the typical scoop (the average), set aside which scoop was which and how much they differed. Pacing: kept the typical pace length, set aside the small differences between paces.
+
+\textbf{3.1} Priya 41 off, Sam 29 off, Tomas 6 off. Tomas was closest.\\
+\textbf{3.2} (a) $18+20+19+19=76$. (b) $76\div4=19$. (c) $19\times12=228$.\\
+\textbf{3.3} 52. It is about double the others. Perhaps two scoops were counted together, or the cup was heaped. Recount that scoop, and write down what you find.\\
+\textbf{3.4} (a) A pencil is about 17.5~cm, so 175 has a decimal slip. (b) A door is about 2~m, not 2~mm: a unit slip. (c) A shoe is about 25~cm, not 25~m: a unit slip.\\
+\textbf{3.5} The practice field has B $=24$, C $=25$, F $=19$. Total 68, average $68\div3\approx22.67$, times 8 is about 181. The true count is 184, so the estimate is 3 short. Your counts of a square may differ by one or two, and that is fine.
+
+\subhead{Chapter 4}
+\textbf{Multix on deleting.} A scientist does not delete readings just because they are awkward. Doing so hides evidence. If a reading is set aside, the reason is written down. \textbf{Keep box.} Kept: the typical time and how much the readings varied. Set aside: the order of the readings and which was which.
+
+\textbf{4.1} Total 65, average 13, spread $15-11=4$.\\
+\textbf{4.2} (a) 41. (b) The decimal point was missed; it should be 4.1. (c) $4.1+4.0+4.2+4.1+4.1=20.5$, and $20.5\div5=4.1$.\\
+\textbf{4.3} (a) Both averages are 3.0. (b) P: 0.2, Q: $3.8-2.2=1.6$. (c) Class P's readings agree better.\\
+\textbf{4.4} No. Her clock reads about 103 seconds every time, so the average is steady but too long. A steady average shows the result can be repeated, not that the clock is right.\\
+\textbf{4.5} (a) 25.1 (b) $25.1\div8=3.1375$ (c) 3.1 (d) $3.3-3.0=0.3$.\\
+\textbf{Catch the ruler (practice numbers).} Total 130, average 13.0~cm, spread 6~cm, about one sixth of a second.
+
+\subhead{Chapter 5}
+\textbf{Multix on the scale.} No. The apple is $152-3=149$~g. Zero is not just a feeling. \textbf{Keep box.} Kept: the corrected length, with the old reading still visible in the wrap. Set aside: the misleading raw reading as an answer.
+
+\textbf{5.1} A: start 2.0, end 9.4, length 7.4~cm. B: start 1.0, end 12.3, length 11.3~cm. C: start 5.5, end 11.5, length 6.0~cm.\\
+\textbf{5.2} (a) $205-5=200$~g. (b) $22.0-1.5=20.5$~cm.\\
+\textbf{5.3} C. Reading from the side makes the marks seem to move.\\
+\textbf{5.4} (a) $400-150=250$~mL. (b) $35-18=17$~$^\circ$C. (c) One reading cannot show whether the jug is steady. It shows only that this jug reads 25~mL above the better jug this once. Read both again and compare before deciding which one is off.\\
+\textbf{The jug and thermometer figure.} 275~mL and 30~$^\circ$C.
+
+\subhead{Chapter 6}
+\textbf{6.1} (a) O. (b) C. (c) E. (d) K. The ten readings did not test sentence (d). It is a claim about why, and it needs its own test.\\
+\textbf{6.2} Far too many digits for a ruler marked in millimetres. Write 17.4~cm.\\
+\textbf{6.3} (a) 123.6 (b) 24.72 (c) 24.7 (d) $24.9-24.6=0.3$. (e) For example: ``The string is about 24.7~cm long; five readings with a mm ruler ranged from 24.6 to 24.9~cm.''\\
+\textbf{6.4} (a) measure many times, average. (b) subtract the zero error. (c) look straight on. (d) round to what the tool can show.\\
+\textbf{Slop check.} (a) You cannot tell: there is no title and no axis labels. (b) Many fonts and colours, stars, rotated filler text and ``lol''. (c) Axis labels, units, and a title saying what each bar means. (d) The stars, the filler text and the jokes.\\
+\textbf{Redraw.} A good version has one title, labelled axes with units, one or two calm colours, and nothing else.
+
+\textbf{Whole-book table.} Chapter 2: simplified a length by rounding; kept ``about how long''; set aside tenths. Chapter 3: simplified a jar by scooping; kept the typical scoop; set aside differences between scoops. Chapter 4: simplified ten readings to an average; kept average and spread; set aside order. Chapter 5: corrected for a start that is not at zero; kept the true length; set aside the misleading raw reading as the answer. Chapter 6: simplified an experiment into five lines; kept the answer with its note; set aside the detail of every step.
+
+\clearpage\label{notes}
+{\sans\bfseries\LARGE\color{ink} Words}\par
+\small
+\begin{multicols}{2}
+\word{average}{the total of the readings divided by how many there are. Also called the mean.}
+\word{count}{a number from counting, such as beans in a scoop.}
+\word{dot plot}{a picture with one dot for each reading.}
+\word{estimate}{a number about more than was counted, worked out by reasoning.}
+\word{instrument}{a tool for measuring, such as a ruler, scale or stopwatch.}
+\word{middle value}{the reading in the middle when the readings are put in order. Also called the median.}
+\word{parallax}{an apparent change in a reading when you look from the side.}
+\word{round}{to replace a number with a nearby, simpler one.}
+\word{spread}{the biggest reading minus the smallest.}
+\word{unit}{an agreed size to measure with, such as the centimetre.}
+\word{zero error}{when an instrument does not start exactly at zero.}
+\end{multicols}
+
+\vspace{0.4em}
+{\sans\bfseries\large\color{sky!70!black} Notes for grown-ups}\par
+This book teaches that a measurement is a careful judgement, not a perfect fact. Each chapter has one activity at a desk or table, one worked example with made-up practice numbers (labelled as such), one trust box, one ``what did we keep?'' prompt, and a page of puzzles.
+
+\textbf{Materials and safety.} A ruler marked in millimetres, a second ruler, string, a timer showing seconds, a small cup, a jar, a cup of dried beans or rice, scrap paper. Dried beans are a choking risk for little children and pets. Falling-paper drops are done on the floor, never on furniture. A kitchen scale is optional and needs an adult.
+
+\textbf{Check boxes.} The trust boxes say what a check shows and what it does not show. Repeating a measurement shows that it can be repeated, not that it is right. Two rulers agreeing makes a shared fault unlikely, but does not rule it out.
+
+\textbf{The practice numbers} in the worked examples (beans, falls, pencils) were made up so that the arithmetic is easy to check. They are not results of real experiments, and your own results will differ. That is the point of the book.
+
+\subhead{Sources}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.2em]
+\item Bureau International des Poids et Mesures. \emph{The International System of Units (SI)}, 9th edition, 2019. For the definition of the metre in terms of the speed of light.
+\item J. R. Taylor. \emph{An Introduction to Error Analysis}, 2nd edition. University Science Books, 1997. For repeated measurement, spread, and the difference between random and systematic error.
+\item B. N. Taylor and C. E. Kuyatt. \emph{Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results}, NIST Technical Note 1297, 1994. For how to report a result with a stated uncertainty.
+\end{itemize}
+
+\clearpage
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.4in] at ($(current page.north)+(0,-1.4in)$) {\Large Next in Science\\[6pt]\fontsize{28}{30}\selectfont A Fair Test};
+  \node[align=center,font=\sffamily,text width=4.6in,text=ink] at (current page.center) {Paper planes fly different distances, and the reason is easy to get wrong. Book 2 shows how to change one thing at a time, keep everything else the same, and write it down so a stranger could repeat your test.};
+  \node at ($(current page.south)+(0,2.6in)$) {\scalebox{3}{\multixbot[ok]}};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.south)+(0,0.9in)$) {Ages 9 to 11 \quad$\star$\quad Science Book 1};
+\end{tikzpicture}
+
+% END RECOVERED SOURCE
+
+\end{document}

@@ -1,0 +1,1378 @@
+\documentclass[11pt]{book}
+\usepackage{../../shared/junior-template}
+\renewcommand{\booktitlehead}{Where the Water Goes}
+\title{Where the Water Goes}
+\begin{document}
+\pagestyle{fancy}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book5-source/science/book5/sections/00-front.tex
+% ------------------------------------------------------------------ cover (page 1)
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  % rays
+  \begin{scope}
+  \clip ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \foreach \a in {0,15,...,345}{
+    \fill[sun!70,opacity=0.5] ($(current page.center)+(0,0.8in)$) -- ++(\a:9in) -- ++(\a+7.5:9in) -- cycle;
+  }
+  \end{scope}
+  \fill[sun!35,opacity=0.9] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.south east)+(-0.4in,2.4in)$);
+  \node[star,star points=18,star point ratio=0.88,fill=tangerine,draw=ink,line width=1.6pt,minimum size=2.7cm,
+        font=\sffamily\bfseries,text=white,align=center,inner sep=0]
+     at ($(current page.north west)+(1.55in,-1.7in)$) {\Large SCIENCE\\[-1pt]\large Book 5};
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.7in]
+     at ($(current page.north)+(0.4in,-1.45in)$) {\fontsize{34}{44}\selectfont Where\\[8pt] the Water\\[8pt] Goes};
+  % cup, vapour and cloud
+  \fill[sky!35,draw=ink,line width=1.4pt] ($(current page.center)+(-1.3in,-1.4in)$) -- ($(current page.center)+(-0.3in,-1.4in)$) -- ($(current page.center)+(-0.2in,-0.1in)$) -- ($(current page.center)+(-1.4in,-0.1in)$) -- cycle;
+  \fill[sky!80!black,opacity=0.55] ($(current page.center)+(-1.27in,-1.38in)$) -- ($(current page.center)+(-0.33in,-1.38in)$) -- ($(current page.center)+(-0.29in,-0.75in)$) -- ($(current page.center)+(-1.31in,-0.75in)$) -- cycle;
+  \foreach \x in {-1.1,-0.8,-0.5}{
+    \draw[-{Stealth},line width=2.6pt,color=tangerine,decorate,decoration={snake,amplitude=1.5pt,segment length=7pt}] ($(current page.center)+(\x in,-0.05in)$) -- ($(current page.center)+(\x in,0.9in)$);
+  }
+  \foreach \x/\y/\r in {0.5/0.9/0.42,0.95/1.1/0.5,1.5/0.9/0.42,1.0/0.7/0.45}{
+    \fill[white,draw=ink,line width=1.2pt] ($(current page.center)+(\x in,\y in)$) circle (\r in);
+  }
+  \foreach \x/\y in {0.7/0.1,1.0/-0.2,1.3/0.05,1.55/-0.3,0.85/-0.55}{
+    \draw[-{Stealth},line width=2.4pt,color=sky!80!black] ($(current page.center)+(\x in,\y in)$) -- ++(-0.08in,-0.3in);
+  }
+  \node at ($(current page.center)+(1.6in,-2.35in)$) {\scalebox{3.1}{\multixbot[wow]}};
+  \node[anchor=center,fill=white,draw=ink,line width=1.2pt,rounded corners=6pt,font=\sffamily\bfseries\small,
+        text width=2.2in,align=center,inner sep=6pt]
+    at ($(current page.center)+(-1.15in,-2.55in)$) {Mark it. Cover it. Cool it. Follow the water.\\[2pt]
+    \footnotesize Puzzles, projects and Multix the guide robot};
+  \node[font=\sffamily\bfseries\large,text=ink] at ($(current page.south)+(0,0.8in)$) {Ages 9 to 11};
+\end{tikzpicture}
+\clearpage
+
+% ------------------------------------------------------------------ inside front (page 2)
+\thispagestyle{plain}
+\begin{center}
+{\sans\bfseries\large This book belongs to}\quad\wline[6cm]
+\end{center}
+\vspace{0.1cm}
+
+{\sans\bfseries\LARGE\color{ink} Hello. I am Multix.}\par
+\begin{multix}[wow]\multixbot[wow]\tcblower
+I am a guide robot. I read every instruction very carefully, which is why I sometimes get things wrong.
+When I make a mistake, see whether you can catch it. I never give away a puzzle answer.
+\end{multix}
+
+\subhead{How this book works}
+Every book in this series asks the same few questions, so once you have read this page you will know your way around.
+
+\begin{itemize}[leftmargin=1.6em,itemsep=0.45em]
+\item[\textcolor{leaf}{\ding{108}}] \textbf{Try it} boxes tell you what to do with a ruler, a cup, some string or a clock. You need nothing from a shop. Everything is at home or at school.
+\item[\textcolor{sun!80!black}{\ding{108}}] \textbf{What did we keep?} After you simplify something, such as keeping the same conditions in a test or averaging several throws, you say what stayed and what was set aside. Simplifying is fine. Forgetting what you set aside is not.
+\item[\textcolor{tangerine}{\ding{108}}] \textbf{What makes this correction trustworthy?} When you fix or improve an answer, a box says what you checked, what the check gives you reason to trust, and what it does \emph{not} show.
+\item[\textcolor{sky}{\ding{108}}] \textbf{Circles} show how a number was made. Page~\pageref{circlecard} explains how to read them, and Book~1 introduced them.
+\item[\textcolor{grape}{\ding{108}}] \textbf{Puzzles} come at the end of each chapter. Try them before you look at the answers on page~\pageref{answers}.
+\item[\textcolor{tomato}{\ding{108}}] \textbf{Slop check} is a page near the end. Slop is hasty, gaudy work that forgot to take care. You will learn to spot it and to fix it.
+\end{itemize}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Here is a fact about me. I left a cup of water on a shelf and the next day there was less. I decided the water had vanished. Chapter~1 will explain why I should be embarrassed.
+\end{multix}
+\clearpage
+
+% ------------------------------------------------------------------ contents and kit (page 3)
+\thispagestyle{plain}
+{\sans\bfseries\LARGE\color{ink} In this book}\par\vspace{0.2cm}
+{\sans\large
+\begin{tabular}{@{}p{0.9cm}p{7.6cm}r@{}}
+\textcolor{tangerine}{\bfseries 1} & A Cup That Seems to Lose Water & \pageref{ch1}\\[3pt]
+\textcolor{tangerine}{\bfseries 2} & Drying Up & \pageref{ch2}\\[3pt]
+\textcolor{tangerine}{\bfseries 3} & Drops on a Cold Glass & \pageref{ch3}\\[3pt]
+\textcolor{tangerine}{\bfseries 4} & A Cup With a Lid & \pageref{ch4}\\[3pt]
+\textcolor{tangerine}{\bfseries 5} & The Long Loop & \pageref{ch5}\\[3pt]
+\textcolor{tangerine}{\bfseries 6} & What the Diagram Leaves Out & \pageref{ch6}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Slop check & \pageref{slop}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Answers & \pageref{answers}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Words, and notes for grown-ups & \pageref{notes}\\
+\end{tabular}}
+
+\begin{tryit}{Gather your kit}
+You will use these things across the six chapters. Everything is found at home or at school. Measuring comes from Book~1 and fair testing from Book~2, and both come back here.
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+\item two clear cups, alike
+\item a clear jar with a lid
+\item a ruler marked in mm
+\item a spoon
+\item a marker pen
+\item a few ice cubes
+\item food colouring or ink
+\item cling film and tape
+\item a zip bag
+\item paper towel
+\item a small plant or moss
+\end{itemize}
+\end{multicols}
+\end{tryit}
+\adult{Use cold tap water and ice, never hot water from a kettle or stove. Wipe up spills so nobody slips. Do not drink water that has been in an experiment. Nothing here needs a flame or mains electricity.}
+
+{\sans\bfseries\large\color{sky!70!black} Units in this book}\par
+We use the metric system: centimetres (cm), metres (m) and seconds (s). For water we use millimetres of height in a cup and spoonfuls, so one spoonful is a small, countable amount. A spoonful is about 5 millilitres (5~mL).
+There are 10~mm in 1~cm and 100~cm in 1~m. If you are used to inches, one inch is about 2.5~cm. We will use that only in side notes.
+\clearpage
+
+% ------------------------------------------------------------------ circle card (page 4)
+\thispagestyle{plain}\label{circlecard}
+{\sans\bfseries\LARGE\color{ink} Reading the circles}\par\vspace{0.1cm}
+A circle holds a group of things together. There are three things you can do with circles in this series.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  % POP
+  \node[font=\sffamily\bfseries,text=tomato] at (0,2.6) {1. POP};
+  \node[bigcir,minimum size=2.2cm] (p) at (0,0.8) {};
+  \foreach \x/\y/\t in {-0.35/1.15/2.1,0.4/1.2/1.9,-0.45/0.5/2.0,0.4/0.45/2.2}{\node[cir,inner sep=1pt,font=\sffamily\bfseries\scriptsize] at (\x,\y) {\t};}
+  \node[valcir] (pv) at (0,-1.5) {2.05};
+  \draw[popA] (p) -- node[right,note] {pop} (pv);
+  % MOVE
+  \node[font=\sffamily\bfseries,text=sky!70!black] at (4.0,2.6) {2. MOVE};
+  \node[cir] (m1) at (3.0,0.8) {12}; \node[cir] (m2) at (5.0,0.8) {7};
+  \draw[moveA] (m1) -- node[above,note] {5 beans} (m2);
+  \node[note,anchor=east] at (2.35,0.8) {before};
+  \node[cir] at (3.0,-1.5) {7}; \node[cir] at (5.0,-1.5) {12};
+  \node[note,anchor=east] at (2.35,-1.5) {after};
+  % WRAP
+  \node[font=\sffamily\bfseries,text=tangerine!80!black] at (8.0,2.6) {3. WRAP};
+  \node[wrapcir,minimum size=2.5cm] (w) at (8.0,0.5) {};
+  \node[valcir,font=\sffamily\bfseries\scriptsize] at (8.0,0.9) {14.5};
+  \node[note] at (8.0,0.05) {$-\,2.0$};
+  \node[valcir] at (8.0,-1.5) {12.5};
+\end{tikzpicture}
+\end{center}
+
+\begin{description}[leftmargin=0pt,itemsep=0.4em,style=unboxed]
+\item[\textcolor{tomato}{\sans\bfseries Pop}] Squash a group down to one value that sums it up, such as an average. A pop is a \emph{summary}, so it always loses something. Every time we pop, we say what the summary keeps and what it loses.
+\item[\textcolor{sky!70!black}{\sans\bfseries Move}] An arrow that carries something from one circle to another, such as beans or water. Nothing is summarized. You will see more of moves in later books.
+\item[\textcolor{tangerine!80!black}{\sans\bfseries Wrap}] When you correct something, draw a new dashed circle around the old one and show what changed. The old work stays visible, so anyone can check it.
+\end{description}
+
+\subhead{Water moves between circles}
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.0cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {cup\\40};
+  \node[bigcir,minimum size=2.0cm] (b) at (5.2,0) {}; \node[font=\sffamily\scriptsize,align=center] at (5.2,0) {air\\0};
+  \draw[moveA] (a) -- node[above,note] {8 spoonfuls} (b);
+  \node[cir] at (0,-1.7) {32}; \node[cir] at (5.2,-1.7) {8};
+  \node[note,anchor=west,text width=3.6cm,align=left] at (7.0,-0.8) {The cup lost 8. The air gained 8. The total is still 40.};
+\end{tikzpicture}
+\end{center}
+\begin{multix}[ok]\multixbot[ok]\tcblower
+A pop is not a lie, but it is a shortcut. Any time I tell you a pop, I will tell you what it threw away.
+\end{multix}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book5-source/science/book5/sections/01-level.tex
+\chapterhead{1}{A Cup That Seems to Lose Water}{Marking a level and finding out where the water went}\label{ch1}
+
+A puddle on a sunny path is gone by afternoon. A cup of water on a shelf has a little less water each day. Where did the water go?
+
+There are three ideas. The water might have \textbf{soaked away} into something. It might have \textbf{stopped existing}. Or it might have \textbf{moved} somewhere we cannot easily see. A good test does not just pick the idea we like. It sets one idea against another and sees what happens.
+
+\begin{center}
+\begin{tikzpicture}
+  \foreach \x/\lab in {0/open cup,5/covered cup}{
+    \draw[line width=1.4pt,color=ink] (\x,0) -- (\x,2.2) (\x+1.5,0) -- (\x+1.5,2.2) (\x,0) -- (\x+1.5,0);
+    \fill[sky!50] (\x+0.03,0.03) rectangle (\x+1.47,1.4);
+    \draw[color=tomato,line width=1.2pt] (\x-0.2,1.4) -- (\x+1.7,1.4);
+    \node[font=\sffamily\scriptsize] at (\x+0.75,-0.35) {\lab};
+  }
+  \draw[line width=1.6pt,color=ink!70] (4.9,2.28) -- (6.6,2.28);
+  \node[font=\sffamily\scriptsize,anchor=west] at (7.0,1.4) {the red line marks the starting level};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Mark the level}
+\textbf{You need:} two clear cups that are the same, water, a marker pen, a ruler, cling film, tape.
+\begin{enumerate}[leftmargin=1.6em]
+\item Pour the same amount of water into both cups, about 6~cm deep. Use the ruler and pour until each is exactly the same.
+\item Draw a line on the outside at the water level of each cup.
+\item Cover \textbf{one} cup tightly with cling film and tape. Leave the other open.
+\item Stand both on the same shelf, side by side, out of direct sun. Measure the water depth in millimetres at the same time each day for five days.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+\textbf{Day} & 0 & 1 & 2 & 3 & 4 & 5\\ \hline
+\textbf{Open cup (mm)} & & & & & & \\ \hline
+\textbf{Covered cup (mm)} & & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Use cold tap water. Put the cups where they will not be knocked over. Do not drink the water afterwards.}
+
+\subhead{Reading a level honestly}
+Water curves a little where it touches the glass. Read the flat middle of the surface, with your eye level with it, and round to the nearest millimetre. A one-millimetre wobble in a reading is not a change in the water. We saw why in Book~1.
+
+\begin{worked}{Practice numbers, not from a real test}
+Open cup, in mm: 60, 58, 56, 53, 51, 49. Covered cup: 60, 60, 60, 59, 60, 60.\\
+The open cup dropped $60-49=11$~mm in 5 days. That is $11\div5=2.2$~mm a day, or about 2~mm.\\
+The covered cup read 59 once and 60 at the next reading, so the 59 is a wobble, not a loss.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.2cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {open cup\\60 mm};
+  \node[valcir] (b) at (4.6,0) {49 mm};
+  \draw[popA] (a) -- node[above,note] {5 days} (b);
+  \node[wrapcir,minimum size=2.6cm] (w) at (8.2,0) {}; \node[valcir] at (8.2,0.35) {$-\,11$}; \node[note] at (8.2,-0.4) {mm left the cup};
+  \node[note,anchor=west,text width=3cm] at (9.7,0) {\textbf{kept:} the drop\\\textbf{set aside:} the path the water took};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The open cup dropped 11 mm and the covered cup did not, so the extra water just stopped existing. I will write that in my notebook. Should I?
+\end{multix}
+
+\trust{We changed one thing, the cling film, and kept the cups, the water, the shelf and the start level the same, then measured both cups every day.}
+{The covered cup held its level and the open one dropped steadily, so the lid made the difference.}
+{Where the missing water went, or whether the same drop would happen in a cold room or in the sun. We tested one shelf.}
+
+\begin{keepbox}
+We turned a cup of water into a number of millimetres. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Which cup lost water?}
+Open cup: 40, 38, 37, 35~mm. Covered cup: 40, 40, 40, 40~mm.\\
+How much did the open cup drop? \wline[1.6cm]~mm \quad The covered cup? \wline[1.6cm]~mm
+\end{puzzle}
+
+\begin{puzzle}{Water a day}
+An open cup read 50, 47, 45, 42, 40~mm over four days after the first reading.\\
+Total drop: \wline[1.6cm]~mm \quad Average per day: \wline[1.6cm]~mm
+\end{puzzle}
+
+\begin{puzzle}{Predict the level}
+At 2~mm a day, a cup that starts at 50~mm will read what after 10 days? \wline[1.8cm]~mm\\
+Why is that only a guess? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Wobble or loss?}
+A covered cup read 60, 60, 59, 60, 60~mm. Did it lose water? \wline[2cm]\\
+What makes you think so? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Spot the unfair test}
+Ana put her open cup on a sunny window sill and her covered cup in a dark cupboard. The open cup lost water. She says the lid saved it. What is wrong? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Three ideas}
+The water might have \emph{soaked away}, \emph{stopped existing} or \emph{moved}. The covered cup kept all its water. Which idea does that make less likely for the open cup, and why? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the move}
+The open cup started at 60~mm and ended at 49~mm. Fill in the empty circles.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0) {60}; \node[cir,dashed] (b) at (5,0) {}; 
+  \draw[moveA] (a) -- node[above,note] {11 mm} (b);
+  \node[note] at (0,-0.8) {cup before}; \node[note] at (5,-0.8) {air gained?};
+  \node[cir,dashed] (c) at (9,0) {}; \node[note] at (9,-0.8) {cup after};
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{A puddle}
+One puddle in the sun is gone by noon. A puddle in the shade of a wall is still there at night. What is different about the two puddles? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Around you}
+Name two places at home where water seems to go away by itself.\\
+\wline[5cm]\\[8pt]\wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Missing water}
+A student says ``the water in the open cup went through the glass''. If that were true, what would happen to the covered cup? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Cup diary}
+Keep your own record. Fill in what you see each day, and draw the level on the cups.\par\medskip
+\renewcommand{\arraystretch}{3.0}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{1.4cm}|X|X|X|}
+\hline
+Day & Open cup (mm) & Covered cup (mm) & What I saw on the cling film \\ \hline
+0 & & & \\ \hline
+1 & & & \\ \hline
+2 & & & \\ \hline
+3 & & & \\ \hline
+4 & & & \\ \hline
+5 & & & \\ \hline
+\end{tabularx}
+
+\vspace{6pt}
+Do you see anything on the inside of the cling film? Draw it and write about it. You will see why it matters in Chapter~3.\par\medskip
+\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,5);\end{tikzpicture}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book5-source/science/book5/sections/02-dry.tex
+\chapterhead{2}{Drying Up}{Water leaving as a gas you cannot see}\label{ch2}
+
+Wet washing dries on a line. A wet towel dries on a hook. Nobody sees the water go. It leaves as \textbf{water vapour}, which is water as an invisible gas mixed into the air. Water turning into vapour is called \textbf{evaporation}.
+
+The covered cup in Chapter~1 kept its water because the cling film kept the vapour in. The open cup let the vapour drift away.
+
+\begin{tcolorbox}[colback=sun!14,colframe=sun!85!black,boxrule=1.2pt,arc=2mm,left=6pt,right=6pt,top=4pt,bottom=4pt,before skip=8pt,after skip=8pt]
+\sans\bfseries\color{ink} Vapour is invisible. Steam and mist are not vapour.\par
+\normalfont\sffamily\small The white cloud above a kettle, and a mist over a pond, are made of tiny drops of liquid water. Real vapour has no colour and cannot be seen. You will meet the tiny drops again in Chapter~3.
+\end{tcolorbox}
+
+\begin{tryit}{A drying race}
+\textbf{You need:} two paper towel squares the same size, two plates, a spoon, a clock.
+\begin{enumerate}[leftmargin=1.6em]
+\item Put 4 spoonfuls of water on each square, so they are equally wet.
+\item Lay one square \textbf{flat} on a plate. Fold the other into four and put it on a plate.
+\item Put both plates side by side in the same spot. Check every 10 minutes. A square is dry when it feels dry and no dark patch is left.
+\item Write the number of minutes each took. Do the race three times.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Race 1} & \textbf{Race 2} & \textbf{Race 3} & \textbf{Average}\\ \hline
+\textbf{Flat (min)} & & & & \\ \hline
+\textbf{Folded (min)} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real test}
+Flat: 40, 44, 42 minutes. Total 126, average $126\div3=42$, spread 4.\\
+Folded: 130, 140, 135 minutes. Total 405, average $405\div3=135$, spread 10.\\
+The folded square took $135\div42\approx3.2$, so about three times as long. The gap between the averages is much bigger than either spread.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.2pt] (0,0) -- (0,3.6); \draw[line width=1.2pt] (0,0) -- (6.2,0);
+  \foreach \y/\l in {0/0,0.9/40,1.8/80,2.7/120}{\draw (0,\y) -- (-0.1,\y) node[left,font=\sffamily\scriptsize] {\l};}
+  \fill[sky!70,draw=ink] (1.0,0) rectangle (2.4,0.945); \node[font=\sffamily\scriptsize] at (1.7,1.25) {42};
+  \fill[tangerine!80,draw=ink] (3.6,0) rectangle (5.0,3.04); \node[font=\sffamily\scriptsize] at (4.3,3.35) {135};
+  \node[font=\sffamily\scriptsize] at (1.7,-0.35) {flat}; \node[font=\sffamily\scriptsize] at (4.3,-0.35) {folded};
+  \node[font=\sffamily\scriptsize,rotate=90] at (-0.9,1.8) {minutes to dry};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Water only evaporates when it is hot. On a cold day my towel will never dry. I am very sure about this. Should I be?
+\end{multix}
+
+\trust{We wet each square with the same amount, used the same paper, the same spot and the same clock, and repeated the race three times.}
+{The three flat times were all near 42 and the three folded times all near 135, so the difference is far larger than the wobble between repeats.}
+{Whether it holds for cloth, for other rooms, or for water that is not spread over paper. We changed only how the paper lay.}
+
+\begin{keepbox}
+We reduced drying to a number of minutes. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Warm and cool}
+Is evaporation faster in the warm? Test it with the \emph{same} kind of towel square, the same amount of water and the same way of lying. Change only the place.
+
+\begin{tryit}{Sun or shade?}
+Put one flat wet square on a plate on a sunny window sill and one on a plate on a shady shelf. Check every 10 minutes. Do it three times.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Try 1} & \textbf{Try 2} & \textbf{Try 3} & \textbf{Average}\\ \hline
+\textbf{Sunny (min)} & & & & \\ \hline
+\textbf{Shady (min)} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+Sunny: 54, 60, 57 minutes. Total 171, average 57, spread 6.\\
+Shady: 96, 102, 99 minutes. Total 297, average 99, spread 6.\\
+The shady square took $99-57=42$ minutes longer.
+\end{worked}
+
+\subhead{What makes it quicker?}
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{6.6cm}@{}}
+\toprule
+\textbf{Change} & \textbf{Evaporation is usually quicker when}\\
+\midrule
+Warmth & the water and air are warmer\\
+Spread & the water is spread thin over a bigger area\\
+Moving air & a breeze carries the vapour away\\
+Dry air & the air already holds little vapour\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Notice that one fair test changes one of these at a time. Folding the square changed the spread. Sun against shade changed the warmth.
+
+\trust{We repeated each placement three times and compared the averages.}
+{The sunny times were all below the shady ones, by far more than the spread of six minutes.}
+{That warmth was the only cause. A sunny sill may also be breezier or drier than a shelf.}
+
+\begin{keepbox}
+We said the sun makes things dry faster. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\subhead{Add a breeze}
+\begin{tryit}{Still air or fanned?}
+Dry two flat wet squares the same way as before, one in still air and one with a book or card waved gently over it from a short way off. Keep the plates and place the same. Do it three times.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Try 1} & \textbf{Try 2} & \textbf{Try 3} & \textbf{Average}\\ \hline
+\textbf{Still air (min)} & & & & \\ \hline
+\textbf{Fanned (min)} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers}
+Still air: 42, 40, 44 minutes. Total 126, average 42, spread 4.\\
+Fanned: 24, 28, 26 minutes. Total 78, average 26, spread 4.\\
+The fanned square dried $42-26=16$ minutes sooner. A breeze carries vapour away, so more can leave.
+\end{worked}
+
+\begin{multix}[ok]\multixbot[ok]\tcblower
+That means washing dries well on a windy day, even a cool one. Now my wet towel and I have something to talk about.
+\end{multix}
+
+\clearpage
+
+\begin{puzzle}{Average the races}
+Flat squares dried in 36, 40 and 38 minutes. Folded squares dried in 120, 126 and 132 minutes.\\
+Flat average: \wline[1.6cm] \quad Folded average: \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Which dries first?}
+Which of these dries first? Write 1 for first and 3 for last.\\
+A towel on a line in a breeze \wline[1cm] \quad the same towel in a heap on the floor \wline[1cm] \quad the same towel folded in a closed drawer \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Spot the unfair test}
+Sam dried a small square in the sun and a big square in the shade. The small one dried first. He says sun makes drying faster. List two things that changed. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{How many times as long?}
+The folded square took 135 minutes and the flat one 42 minutes. About how many times as long did the folded square take? Round to a whole number. \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Vapour or drops?}
+Write V if it is vapour and D if it is tiny drops.\\
+(a) The cloud above a kettle \wline[1cm] \quad (b) The water in dry air that you cannot see \wline[1cm] \quad (c) Mist on a pond \wline[1cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Wash day}
+Washing dries on a cold, windy day more slowly than on a warm, windy one. It still dries. What does that tell you about Multix's claim? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Move the water}
+A towel holds 4 spoonfuls of water. After it is dry, where is the 4 spoonfuls? Fill in the circles.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0) {4}; \node[cir,dashed] (b) at (5,0) {};
+  \draw[moveA] (a) -- node[above,note] {evaporation} (b);
+  \node[note] at (0,-0.8) {towel before}; \node[note] at (5,-0.8) {air gained};
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Why folded is slower}
+Say in one sentence why a folded towel dries more slowly than a flat one. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Spread out}
+Which dries faster: a cup of water, or the same water in a wide tray? \wline[3cm]\\
+Why? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Make a test}
+Plan a fair test of one thing that might change how fast a towel dries. Change: \wline[3cm] Keep the same: \wline[4cm] Measure: \wline[3cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book5-source/science/book5/sections/03-cold.tex
+\chapterhead{3}{Drops on a Cold Glass}{Finding where the water came from}\label{ch3}
+
+Fill a glass with ice water on a warm day and wait. Little drops appear on the \emph{outside} of the glass. They grow, join, and run down. Where did that water come from?
+
+There are two easy ideas. The water might have \textbf{leaked through the glass} from the inside. Or it might have come \textbf{out of the air} around the glass. Both could be true. A test can tell them apart.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.4pt,color=ink] (0,0) -- (0,2.6) (1.6,0) -- (1.6,2.6) (0,0) -- (1.6,0);
+  \fill[sky!45] (0.03,0.03) rectangle (1.57,1.9);
+  \foreach \x/\y in {-0.18/0.8,-0.2/1.4,1.78/0.6,1.8/1.3,1.78/1.9,-0.17/2.0}{\fill[sky!80!black] (\x,\y) circle (0.07);}
+  \draw[-{Stealth},line width=1.4pt,color=sky!80!black] (2.9,1.5) -- (1.9,1.2);
+  \draw[-{Stealth},line width=1.4pt,color=sky!80!black] (-1.3,1.5) -- (-0.3,1.2);
+  \node[font=\sffamily\scriptsize,anchor=west] at (3.0,1.5) {vapour from the air?};
+  \node[font=\sffamily\scriptsize,anchor=east] at (-1.4,1.5) {leak from inside?};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Cold glass and colour}
+\textbf{You need:} two glasses that are the same, cold water, ice, food colouring or a drop of ink, a clock, paper towel.
+\begin{enumerate}[leftmargin=1.6em]
+\item Dry the outside of both glasses. Fill one with ice water and add a few drops of food colouring. Fill the other with room-temperature water and the same colouring.
+\item Set them side by side. Count the seconds until you first see drops on the outside. Stop after 10 minutes if there are none.
+\item Dab a drop with a white paper towel. Is it coloured or clear?
+\item Do it three times.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Try 1} & \textbf{Try 2} & \textbf{Try 3} & \textbf{Average}\\ \hline
+\textbf{Cold glass: seconds to first drops} & & & & \\ \hline
+\textbf{Room glass: seconds to first drops} & & & & \\ \hline
+\textbf{Colour of drops (clear/coloured)} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Food colouring stains clothes and hands. Use cold water and ice only.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Cold glass: 90, 80, 100 seconds. Total 270, average $270\div3=90$ seconds, spread 20.\\
+Room glass: no drops in 10 minutes, all three tries.\\
+The drops from the cold glass were clear every time.
+\end{worked}
+
+\subhead{What the test says}
+If the glass leaked, the drops would be coloured like the water inside. They were clear. So the drops did not come from the inside. The air was the likely source. The room glass fits that too, since without a cold surface no drops formed.
+
+Air always holds some invisible water vapour. When air touches something cold, the air next to it cools. Cool air can hold less vapour, so some vapour turns back into tiny drops of liquid water. That change, vapour to liquid, is \textbf{condensation}. It is evaporation in reverse.
+
+\clearpage
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.4cm] (a) at (0,0) {}; \node[font=\sffamily\scriptsize,align=center] at (0,0) {air near\\the glass};
+  \node[bigcir,minimum size=2.4cm] (b) at (5.4,0) {}; \node[font=\sffamily\scriptsize,align=center] at (5.4,0) {drops on\\the glass};
+  \draw[moveA] (a) -- node[above,note] {condensation} (b);
+  \node[note,anchor=west,text width=3.1cm,align=left] at (7.1,0) {\textbf{kept:} the water moves from air to glass\\\textbf{set aside:} how many drops, and their sizes};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The drops are on the outside of the glass and the water is on the inside, so the glass must be leaking a tiny bit. I am a careful robot. Did I miss a test?
+\end{multix}
+
+\trust{We repeated the cold glass three times and added colour to the water inside to see whether the drops carried it.}
+{The drops were clear every time, which is hard to explain if they came through the glass.}
+{How much water came from the air, or whether a tiny, invisible leak also happened. The colour test only rules out a leak big enough to carry visible colour.}
+
+\begin{keepbox}
+We said the drops came from the air. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\subhead{Fog on a spoon}
+\begin{tryit}{Breath on a cold spoon}
+Put one metal spoon in the fridge for 10 minutes and leave another at room temperature. Breathe gently on each. Which one fogs? \wline[5cm]\\[4pt]
+Does the fog stay? What happens as the spoon warms? \wline[5cm]
+\end{tryit}
+
+\begin{worked}{Practice result}
+The cold spoon fogged at once and cleared in about 10 seconds as it warmed. The room spoon barely fogged. Your breath carries extra vapour, and the cold spoon cools it enough for drops to form.
+\end{worked}
+
+\subhead{The cling film again}
+Look back at the covered cup in Chapter~1. Drops on the inside of the film are condensation too. In a covered cup the vapour has nowhere to go, so it meets the film and turns back to drops. Some run back into the water.
+
+\clearpage
+
+\begin{puzzle}{Average the times}
+Cold glass: 90, 80 and 100 seconds. Total \wline[1.6cm] Average \wline[1.6cm]~s
+\end{puzzle}
+
+\begin{puzzle}{Colour clue}
+Blue water inside a cold glass gave clear drops outside. Which idea does that support? Circle one. \\
+\textbf{leaked through} \quad \textbf{came from the air} \quad \textbf{cannot tell}
+\end{puzzle}
+
+\begin{puzzle}{No drops}
+Why did the room-temperature glass stay dry outside? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Unfair test}
+Mia put a cold glass in the kitchen and a warm glass outside in the sun. Only the cold glass had drops. Name two things that were different. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Cold things}
+Name two cold things that collect drops. \wline[5cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Move the water}
+Suppose a cold glass collected 2 spoonfuls of water from a room. Fill in the circles.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0) {50}; \node[cir] (b) at (5,0) {0};
+  \draw[moveA] (a) -- node[above,note] {2 spoonfuls} (b);
+  \node[note] at (0,-0.8) {air vapour before}; \node[note] at (5,-0.8) {glass drops before};
+  \node[cir,dashed] at (0,-2.2) {}; \node[cir,dashed] at (5,-2.2) {};
+  \node[note] at (0,-3.0) {air after}; \node[note] at (5,-3.0) {glass after};
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{A sentence for the data}
+Mark S if the data supports it, G if it is a guess about why, and B if it is too big for the data.\\
+(a) ``The drops from the cold glass were clear.'' \wline[1cm]\\
+(b) ``The drops came out of the air.'' \wline[1cm]\\
+(c) ``All drops everywhere come from air.'' \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Morning window}
+On a cold morning the inside of a window has drops. Is the glass cold or warm? \wline[3cm] Where could the water come from? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Why the film?}
+In the covered cup, why might drops form on the cling film? \wline[6cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book5-source/science/book5/sections/04-closed.tex
+\chapterhead{4}{A Cup With a Lid}{Keeping count of the water}\label{ch4}
+
+In Chapter~1 an open cup lost water and a covered cup did not. That suggests the water went into the air, not into nothing. Here is a way to check, by keeping a \textbf{ledger}. A ledger is a list of where the amounts are, written so the total can be added up.
+
+\begin{tryit}{A water ledger}
+\textbf{You need:} two jars that are the same, one with a lid, a spoon, water, a marker pen.
+\begin{enumerate}[leftmargin=1.6em]
+\item Put exactly 40 spoonfuls of water in each jar. Count each spoonful. Mark the level on the outside.
+\item Close one jar tightly with its lid. Leave the other open. Put them side by side for 5 days.
+\item At the end, use the same spoon to take the water out of each jar and count the spoonfuls.
+\item Look at the inside of the lid and the glass above the water. Note any drops. Write down the numbers.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & \textbf{Start} & \textbf{End: in the jar} & \textbf{Drops on lid and sides}\\ \hline
+\textbf{Open jar} & 40 & & \\ \hline
+\textbf{Closed jar} & 40 & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Keep the jars on a steady shelf. Wipe up spills. The water is not for drinking afterwards.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Open jar: 32 spoonfuls left. $40-32=8$ spoonfuls went into the air.\\
+Closed jar: 39 spoonfuls left, plus about 1 spoonful worth of drops on the lid and sides. $39+1=40$.\\
+The open jar's total only adds up if we count the air. The closed jar's total adds up without it.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[font=\sffamily\bfseries\small] at (1.5,2.0) {Open jar};
+  \node[cir] (o1) at (0,0.6) {40}; \node[cir] (o2) at (3,0.6) {32}; \node[cir] (o3) at (3,-0.9) {8};
+  \draw[moveA] (o1) -- node[above,note] {5 days} (o2);
+  \draw[moveA] (o1) -- (o3);
+  \node[note,anchor=west] at (3.6,-0.9) {to the air};
+  \node[font=\sffamily\bfseries\small] at (9.5,2.0) {Closed jar};
+  \node[cir] (c1) at (8,0.6) {40}; \node[cir] (c2) at (11,0.6) {39}; \node[cir] (c3) at (11,-0.9) {1};
+  \draw[moveA] (c1) -- node[above,note] {5 days} (c2);
+  \draw[moveA] (c1) -- (c3);
+  \node[note,anchor=west] at (11.6,-0.9) {lid and sides};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My closed jar had 39 spoonfuls in it at the end, and I started with 40. So one spoonful was destroyed. I always trust my arithmetic. Should I trust this answer?
+\end{multix}
+
+\trust{We counted every spoonful at the start and the end, in an open jar and a closed one, and looked for water outside the main pool.}
+{The closed jar's amounts added up to the start total, and the open jar's loss matched what the air could have gained.}
+{That nothing is ever lost. A spoon counts in whole steps, so a gap of one spoonful is about the size of the measuring error.}
+
+\begin{keepbox}
+We counted water in spoonfuls. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{A tiny garden in a jar}
+A sealed jar with damp soil and a small plant, or some moss, is called a \textbf{terrarium}. The water cannot escape, so it goes round inside. It evaporates from the soil, condenses on the cool lid, and runs back down. The plant also lets water out of its leaves as vapour.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.6pt,color=ink,rounded corners=6pt] (0,0) -- (0,3.4) -- (3.6,3.4) -- (3.6,0) -- cycle;
+  \fill[brown!60!black!50] (0.05,0.05) rectangle (3.55,0.9);
+  \fill[leaf!70] (1.6,0.9) -- (1.7,1.8) -- (1.4,1.5) -- cycle; \fill[leaf!70] (1.7,0.9) -- (2.0,2.0) -- (1.85,1.4) -- cycle;
+  \draw[-{Stealth},line width=1.6pt,color=tangerine,decorate,decoration={snake,amplitude=1pt,segment length=6pt}] (0.8,1.0) -- (0.8,2.9);
+  \draw[-{Stealth},line width=1.6pt,color=tangerine,decorate,decoration={snake,amplitude=1pt,segment length=6pt}] (2.8,1.0) -- (2.8,2.9);
+  \foreach \x in {0.7,1.4,2.1,2.8}{\fill[sky!80!black] (\x,3.2) circle (0.07);}
+  \draw[-{Stealth},line width=1.4pt,color=sky!80!black] (3.35,3.1) -- (3.35,1.2);
+  \node[font=\sffamily\scriptsize,anchor=west] at (3.9,2.7) {vapour rises};
+  \node[font=\sffamily\scriptsize,anchor=west] at (3.9,3.2) {drops form on the lid};
+  \node[font=\sffamily\scriptsize,anchor=west] at (3.9,1.8) {drops run down the side};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Make a terrarium}
+\textbf{You need:} a clear jar with a lid, a handful of soil, a small plant or some moss, a spoon, water.\\
+Put soil in the jar, add the plant, sprinkle in 4 spoonfuls of water and close the lid. Mark the soil level. Leave it in a bright place, but not in hot sun. Look each day and draw what you see.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Day} & 1 & 2 & 3 & 4 & 5\\ \hline
+\textbf{Drops on the lid?} & & & & & \\ \hline
+\textbf{Soil looks (dry/damp)} & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\subhead{Steps in order}
+Here are the steps in a closed jar, in order.
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item Water evaporates from the soil.
+\item The vapour touches the cooler lid.
+\item It condenses into drops.
+\item The drops run down and soak back into the soil.
+\end{enumerate}
+In a jar the loop is small. Chapter~5 follows the same steps on a much larger scale.
+
+\clearpage
+
+\begin{puzzle}{Do the ledger}
+An open jar started with 40 spoonfuls and ended with 31. How many went into the air? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Closed jar}
+A closed jar started with 40 spoonfuls. At the end it held 38, and about 2 spoonfuls' worth of drops were on the lid. Add it up. \wline[1.6cm] Does it match the start? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Find the gap}
+A closed jar started with 40. It ended with 36 in the pool and 3 on the lid. Total: \wline[1.6cm] What is the gap? \wline[1.6cm]\\
+Could a gap this size be a counting error? \wline[2cm] What would you do? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Order the steps}
+Number these from 1 to 4. \\
+\wline[1cm] Drops run down and soak in. \quad \wline[1cm] Water evaporates from soil.\\
+\wline[1cm] Drops form on the lid. \quad \wline[1cm] Vapour reaches the cooler lid.
+\end{puzzle}
+
+\begin{puzzle}{Plant in a jar}
+A plant in a closed jar stayed alive for weeks without watering. Why could that happen? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Open or closed?}
+Jar A kept 40 spoonfuls for 5 days. Jar B dropped to 32. One was closed and one was open. Which was which? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Missing from the ledger}
+An open jar started with 40 and ended with 32. A student says 8 spoonfuls disappeared forever. Write a better sentence. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Draw the ledger}
+A cup holds 24 spoonfuls. After a week it holds 18. Fill in the ledger circles.
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0) {24}; \node[cir,dashed] (b) at (4,0) {}; \node[cir,dashed] (c) at (8,0) {};
+  \draw[moveA] (a) -- node[above,note] {stays} (b);
+  \draw[moveA] (b) -- node[above,note] {leaves} (c);
+  \node[note] at (4,-0.8) {cup after}; \node[note] at (8,-0.8) {air gained};
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Sealed or open}
+Give one good reason a scientist would use a sealed jar to study where water goes. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Your terrarium}
+After five days, did drops form on the lid? Draw what you saw. \wline[6cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book5-source/science/book5/sections/05-loop.tex
+\chapterhead{5}{The Long Loop}{Following water from sea to sky and back}\label{ch5}
+
+Evaporation, condensation and a place to flow back make a loop. On a huge scale, water evaporates from the sea and from wet land, rises as vapour, cools and condenses into tiny drops that make clouds, falls as rain or snow, and runs back toward the sea. That is the \textbf{water cycle}.
+
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\scriptsize]
+  \node[bigcir,minimum size=1.9cm] (sea) at (0,0) {sea};
+  \node[bigcir,minimum size=1.9cm] (air) at (3.4,2.0) {air};
+  \node[bigcir,minimum size=1.9cm] (cloud) at (7.0,2.0) {cloud};
+  \node[bigcir,minimum size=1.9cm] (rain) at (9.6,0) {rain};
+  \node[bigcir,minimum size=1.9cm] (river) at (5.0,-1.8) {river};
+  \draw[moveA] (sea) -- node[above left,note] {evaporation} (air);
+  \draw[moveA] (air) -- node[above,note] {condensation} (cloud);
+  \draw[moveA] (cloud) -- node[above right,note] {falls} (rain);
+  \draw[moveA] (rain) -- node[below right,note] {flows} (river);
+  \draw[moveA] (river) -- node[below left,note] {flows} (sea);
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{A solar still}
+\textbf{You need:} a large bowl, a small cup, cling film, tape, a small stone, water, food colouring, a spoon, a sunny window sill.
+\begin{enumerate}[leftmargin=1.6em]
+\item Put 20 spoonfuls of coloured water in the bowl. Stand the small cup in the middle. Do not let water get in the cup.
+\item Cover the bowl with cling film, taped tight. Put the small stone on the film right over the cup so the film dips toward it.
+\item Put the bowl in the sun for a day. Look for drops on the film. Where do they run to?
+\item At the end, count spoonfuls in the cup, in the bowl, and note any drops left on the film. Is the cup's water coloured?
+\end{enumerate}
+\end{tryit}
+\adult{Cold tap water only. Do not drink any water from this activity. Put the bowl where it will not be knocked.}
+
+\begin{worked}{Practice numbers, not from a real test}
+Start: 20 spoonfuls of coloured water.\\
+End: 16 in the bowl, 3 in the cup, and about 1 spoonful worth still as drops on the film.\\
+$16+3+1=20$. The water in the cup was clear. The colour stayed behind in the bowl.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[cir] (a) at (0,0) {20};
+  \node[cir] (b) at (3.6,1.2) {16}; \node[cir] (c) at (3.6,0) {3}; \node[cir] (d) at (3.6,-1.2) {1};
+  \draw[moveA] (a) -- (b); \draw[moveA] (a) -- (c); \draw[moveA] (a) -- (d);
+  \node[note,anchor=west] at (4.3,1.2) {left in the bowl};
+  \node[note,anchor=west] at (4.3,0) {collected in the cup};
+  \node[note,anchor=west] at (4.3,-1.2) {still on the film};
+\end{tikzpicture}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The clear water in my cup is new. Clouds must make new water out of nothing. How else would rain appear? I like my idea. Do you?
+\end{multix}
+
+\trust{We counted every spoonful at the start and the end, including the drops on the film, and we checked the cup's water for colour.}
+{The amounts added up to the start total, and the clear water in the cup shows the water travelled as vapour and left the colour behind.}
+{Whether the real sea and sky work exactly the same way. A bowl in a window is a small stand-in for something enormously bigger.}
+
+\begin{keepbox}
+We turned the bowl into a small water cycle. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Rain in a bag}
+\begin{tryit}{A cloud in a bag}
+Put a spoonful of water in a zip bag, seal it, tape it to a sunny window and watch for a morning. Where do drops form? \wline[4cm]\\
+What happens when drops get big? \wline[4cm]
+\end{tryit}
+
+\begin{worked}{Practice result}
+After two hours small drops lined the top of the bag, where it was cooler. By the afternoon bigger drops ran down to the bottom. The water went round a tiny loop, much like the water cycle.
+\end{worked}
+
+\subhead{What a diagram of the cycle leaves out}
+Every diagram of the water cycle is a model, a simple stand-in. Here is what the arrows above keep and what they set aside.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Part of the diagram} & \textbf{What it keeps} & \textbf{What it sets aside}\\
+\midrule
+Boxes for the stages & the order of the stages & how many different places each is\\
+Arrows between boxes & the direction water moves & how long each step takes\\
+One loop & the same water going round & plants, ice, underground water\\
+Labelled steps & the names of the changes & the amounts of water in each\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Water stays in the air for roughly a week or so on average. It can stay in the deep ocean or in ice for far longer. The diagram's arrows are all the same size, but the real steps are not.
+
+\trust{We checked the model against the jar, the bowl and the bag, each of which keeps the total.}
+{Each small test had the same order: liquid, vapour, drops, liquid again.}
+{That a model with five boxes can predict rainfall, or how long water stays anywhere. It is a map of the order, not of the amounts or the times.}
+
+\clearpage
+
+\begin{puzzle}{Do the ledger}
+A solar still started with 20 spoonfuls. At the end the bowl held 15 and the cup held 4. How many spoonfuls are unaccounted for? \wline[1.6cm]\\
+Where might they be? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Put them in order}
+Number the steps from 1 to 5.\\
+\wline[1cm] Rain falls. \quad \wline[1cm] Water evaporates from the sea. \quad \wline[1cm] Rivers flow to the sea.\\
+\wline[1cm] Vapour condenses into cloud drops. \quad \wline[1cm] Vapour rises into the air.
+\end{puzzle}
+
+\begin{puzzle}{Which step?}
+Write E for evaporation, C for condensation or R for rain.\\
+(a) A puddle shrinks \wline[1cm] \quad (b) Dew on grass \wline[1cm] \quad (c) A cloud forms \wline[1cm]\\
+(d) A wet street dries \wline[1cm] \quad (e) A steamy mirror \wline[1cm] \quad (f) A storm \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Clear water}
+The water in the cup of the solar still was clear, but the water in the bowl was coloured. What does this tell you about what travelled? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Follow a drop}
+Start at the sea. Which of these routes is possible? Circle it.\\
+\textbf{sea $\to$ air $\to$ cloud $\to$ rain $\to$ river $\to$ sea} \qquad \textbf{sea $\to$ cloud $\to$ river $\to$ air}
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Rain or snow?}
+In cold weather the cloud drops may freeze. What might fall instead of rain? \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Missing from the diagram}
+Name two things the five-box diagram of the water cycle leaves out. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Same size arrows}
+The diagram draws every arrow the same size. Why might that be misleading? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Closed loop}
+In the bag and the jar the water went round and round. Where in the real world is the water cycle \emph{not} closed in a small way? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Your loop}
+Draw your own loop for a puddle in the sun. Use circles and arrows. \wline[5cm]
+\begin{center}\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11,3);\end{tikzpicture}\end{center}
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Draw your own water cycle}
+Draw a loop for a place you know, such as a lake, a garden or a rooftop. Use circles for the stages and arrows for the moves. Then fill in the three sentences.\par\medskip
+\begin{center}\begin{tikzpicture}\draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,8.5);\end{tikzpicture}\end{center}
+My diagram keeps: \wline[8cm]\\[10pt]
+It sets aside: \wline[8cm]\\[10pt]
+A question it cannot answer: \wline[6.5cm]
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book5-source/science/book5/sections/06-leaves.tex
+\chapterhead{6}{What the Diagram Leaves Out}{Asking what a picture of the cycle can and cannot tell us}\label{ch6}
+
+A diagram of the water cycle is a model. It keeps the order of the stages and drops almost everything else: the places, the times, the amounts, the plants, the ice. Whether a model is good depends on the question you ask of it.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+A level in a cup & how much water is there & where the missing water went\\
+A ledger & the total across places & the path between them\\
+A colour test & whether drops came from inside & tiny leaks that carry no colour\\
+A solar still & the order of the changes & real sea, real sky, real time\\
+A cycle diagram & the order of the stages & times, places, amounts\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subhead{A question for every model}
+Ask of any diagram: what question is it for? Then ask: what would it get wrong if I used it for a different question?
+
+\begin{tryit}{A rain gauge}
+\textbf{You need:} a straight-sided clear cup or jar, a ruler marked in mm, a spot outdoors away from trees.
+\begin{enumerate}[leftmargin=1.6em]
+\item Stand the cup outside before rain is due, level on the ground or a flat shelf.
+\item Each day at the same time, measure the depth of water in mm. Then empty the cup.
+\item Write the readings for a week.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|c|c|}
+\hline
+\textbf{Day} & Mon & Tue & Wed & Thu & Fri & Sat & Sun\\ \hline
+\textbf{Rain (mm)} & & & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Practice numbers, not from a real week}
+Mon 4, Tue 0, Wed 7, Thu 2, Fri 0: total $4+0+7+2+0=13$~mm in five days.\\
+The average is $13\div5=2.6$, about 3~mm a day.\\
+Each 1~mm of rain is 1 litre of water on every square metre of ground. So 13~mm is 13 litres on each square metre.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The diagram has five boxes and five arrows, so it must be a perfect picture of the real sky. I trust it for everything. Am I being careful?
+\end{multix}
+
+\trust{We asked what question the diagram is meant to answer, then checked it against real measurements, a jar, a bowl and a rain gauge.}
+{The diagram gets the order of the stages right, and the small tests kept their totals.}
+{Anything about how long water stays, how much falls in a place, or how much goes where. For those questions we need other models, such as a ledger with numbers.}
+
+\begin{keepbox}
+We turned a week of rain into one number. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Rain total}
+Rain gauge readings: 5, 0, 3, 6, 1~mm. Total \wline[1.6cm]~mm \quad Average per day \wline[1.6cm]~mm
+\end{puzzle}
+
+\begin{puzzle}{Which question?}
+Mark Y if the five-box diagram can answer the question and N if it cannot.\\
+(a) What stage comes after the cloud? \wline[1cm]\\
+(b) How long does a drop stay in the air? \wline[1cm]\\
+(c) How much rain falls on my town? \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Improve the diagram}
+Name one thing you would add to the diagram to make it answer a new question, and the question. \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Weather clue}
+Match each clue to a stage. E (evaporation), C (condensation) or R (rain falling).\\
+(a) Washing dries on a line \wline[1cm] \quad (b) A cold can gets wet outside \wline[1cm]\\
+(c) A puddle appears under grey clouds \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Wrap the claim}
+A student writes ``the water in the open cup vanished''. Use what you know to wrap that claim with a better one. \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Ledger check}
+A cup started with 30 spoonfuls and ended with 22. How many moved into the air? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Unfair rain test}
+Ben put one rain gauge under a tree and another in an open field. They read 2~mm and 9~mm. He says the field gets more rain. What is wrong with the test? \wline[6cm]
+\end{puzzle}
+
+\begin{puzzle}{Model or real thing?}
+Write M for model and R for real thing.\\
+(a) A drawing of the cycle \wline[1cm] \quad (b) A cloud \wline[1cm] \quad (c) A closed jar with a plant \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{One question}
+Write a question that a ledger can answer but a five-box diagram cannot. \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Rain again}
+8, 0, 0, 4, 3~mm. Total \wline[1.6cm]~mm
+\end{puzzle}
+
+\begin{puzzle}{Missing step}
+Water went from the sea to a cloud. Name the step in between. \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{A cold morning}
+The outside of a cold bottle gets wet in a warm kitchen. Name the change. \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Trust}
+A student says her jar kept all its water, so water is never lost anywhere. What should she check? \wline[6cm]
+\end{puzzle}
+
+\clearpage
+
+\begin{puzzle}{Draw the move: the lake}
+A lake loses 6 units to the air on a sunny day. Draw a move from the lake to the air and write the amount. Then write what the lake and the air hold now if they held 100 and 20 at the start.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the loop: the bag}
+Draw the cloud-in-a-bag loop with circles: water, vapour, drops. Label the steps.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the wrap}
+Draw a circle around ``water vanished'' and write the corrected claim outside it.
+\begin{center}\begin{tikzpicture}\draw[line width=1pt,rounded corners=3pt] (0,0) rectangle (5,3); \end{tikzpicture}\end{center}
+\end{puzzle}
+
+\clearpage
+\thispagestyle{fancy}\label{slop}
+\subhead{Slop check}
+Slop is hasty, gaudy work that forgot to take care. It can be made by a person or a machine, quickly or slowly. What matters is whether the work shows care for three things:
+\begin{itemize}[leftmargin=1.6em]
+\item \textbf{Salient:} Is the main point easy to see?
+\item \textbf{Simple:} Is there anything that does nothing but get in the way?
+\item \textbf{Relevant:} Does everything on the page help answer the question?
+\end{itemize}
+
+Here is a hasty poster about rain. Study it, then decide what is wrong.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.97]
+  \fill[yellow!40,draw=purple!80!black,line width=3pt] (0,0) rectangle (11.4,7.6);
+  \node[star,star points=12,fill=red!60,draw=blue,line width=2pt,minimum size=2.2cm,font=\bfseries\scriptsize,rotate=10,text=yellow] at (1.4,6.2) {WOW!!!};
+  \node[font=\itshape\bfseries\Large,text=teal,rotate=-4] at (6.4,6.8) {RaIn Is MaGiC};
+  \node[font=\ttfamily\tiny,text=orange] at (6.4,6.15) {(water maybe? who knows)};
+  \foreach \x/\h/\c in {3/1.2/red,5.3/3.2/blue,7.6/5.0/green}{
+    \fill[\c,draw=black] (\x,0.9) rectangle (\x+1.3,0.9+\h);
+  }
+  \node[font=\tiny,text=black,rotate=60] at (9.8,3) {number number number};
+  \foreach \x/\y in {1.2/1.5,1.6/4.2,10.2/5.6,0.8/3}{\node[star,star points=5,fill=yellow,draw=red,minimum size=0.6cm] at (\x,\y) {};}
+  \node[font=\tiny,text=lime!50!black] at (5.4,0.45) {look at it!!!  best rain ever!!!  wow  wow};
+\end{tikzpicture}
+\end{center}
+
+\begin{slopbox}
+\textbf{(a)} What is the poster's main point? Can you tell?\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(b)} Name two things that are not simple, because they only distract.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(c)} Name two things that are missing, so the bars cannot be read.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(d)} Which part is not relevant to rain at all?\\[3pt]\rule{\linewidth}{0.5pt}
+\end{slopbox}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Now you try}
+On a separate sheet, redraw a clear bar chart of rain each day: Mon 4~mm, Tue 0~mm, Wed 7~mm, Thu 2~mm, Fri 0~mm. Give it a title, label the axes with units, use one or two calm colours, and delete everything that does not help. Check it against the three words: salient, simple, relevant.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,1.0);
+  \node[font=\sffamily\small,anchor=west] at (0.2,0.5) {Title:};
+  \draw[line width=1.3pt] (1,1.6) -- (1,9.6);\draw[line width=1.3pt] (1,1.6) -- (11,1.6);
+  \foreach \y in {2.6,3.6,...,8.6}{\draw[gray!40] (1,\y) -- (11,\y);}
+  \node[font=\sffamily\scriptsize,rotate=90] at (0.3,5.6) {label and unit here};
+  \node[font=\sffamily\scriptsize] at (6,1.3) {label what the axis stands for};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{What did we keep, across the whole book?}
+For each chapter, say one thing that was simplified, what was kept, and what was set aside. A sample is done for you.
+
+\renewcommand{\arraystretch}{2.3}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|>{\bfseries}p{2.1cm}|X|X|X|}
+\hline
+\textbf{Chapter} & \textbf{What we simplified} & \textbf{What we kept} & \textbf{What we set aside} \\ \hline
+1 Level in a cup & the water as a height in mm & how much is left & where it went \\ \hline
+2 Drying up & drying as minutes & which dries sooner & the path of the vapour \\ \hline
+3 Cold glass & drops as one number & whether they were clear & the size of each drop \\ \hline
+4 A cup with a lid & water as spoonfuls & the total & the exact path \\ \hline
+5 The long loop & the cycle as boxes & the order & times and amounts \\ \hline
+6 The diagram & & & \\ \hline
+\end{tabularx}
+\end{center}
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Everything you drew in this book was a simplification of something. A model is allowed to drop things, as long as you say which. Next time a puddle shrinks, you will know where it went.
+\end{multix}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Write a water report}
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!60,boxrule=1pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt]
+\sffamily\small
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item \textbf{What I looked at.}
+\item \textbf{What I changed, measured and kept the same.}
+\item \textbf{My readings.} All of them.
+\item \textbf{My answer.} With averages and spread.
+\item \textbf{What I kept and what it hides.}
+\end{enumerate}
+\end{tcolorbox}
+\vspace{4pt}
+Pick one test from this book and write a report on it. Use the lines below.\par\medskip
+\foreach \i in {1,...,12}{\rule{\linewidth}{0.4pt}\\[18pt]}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Tests to try}
+Pick one and design it with the habits from this book: change one thing, keep the rest the same, repeat, and average.
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.5em]
+\item Does the wind make a wet towel dry faster? Try a fan or a breezy window.
+\item Does the shape of a dish change how fast water evaporates?
+\item Does salty water evaporate faster or slower than fresh water?
+\item How long does it take a cold can to form drops in different rooms?
+\item Does a plant in a closed jar keep the jar's water for longer than an open one?
+\item How much rain falls on different spots around your home?
+\end{enumerate}
+\medskip
+Write the test you pick:\par\medskip
+\foreach \i in {1,...,6}{\rule{\linewidth}{0.4pt}\\[16pt]}
+Change: \wline[3cm] Measure: \wline[3cm] Keep the same: \wline[3cm]
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{A week of water}
+Each day, notice one place water goes in or out of the air and say which stage it is.\par\medskip
+\renewcommand{\arraystretch}{3.2}
+\begin{tabularx}{\linewidth}{|>{\sffamily\small\bfseries}p{1.8cm}|X|X|}
+\hline
+Day & What I saw & Which stage \\ \hline
+Mon & & \\ \hline
+Tue & & \\ \hline
+Wed & & \\ \hline
+Thu & & \\ \hline
+Fri & & \\ \hline
+Sat & & \\ \hline
+Sun & & \\ \hline
+\end{tabularx}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{Questions I still have}
+Write what you still wonder about water. Then pick one and think how to test it.\par\medskip
+\foreach \i in {1,...,16}{\rule{\linewidth}{0.4pt}\\[16pt]}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book5-source/science/book5/sections/07-back.tex
+\clearpage\label{answers}
+{\sans\bfseries\LARGE\color{ink} Answers}\par
+\footnotesize\linespread{0.94}\selectfont
+Try every puzzle first. Where an answer shows a calculation, check the steps, not just the result.
+
+\subhead{Chapter 1}
+\textbf{Multix on vanishing.} No. The covered cup kept its water, so the water in the open cup most likely moved into the air. \textbf{Keep box.} Kept: how much water was left. Set aside: the path the water took.
+
+\textbf{1.1} $40-35=5$~mm. 0~mm.\\
+\textbf{1.2} Drops of 3, 2, 3 and 2~mm, a total of 10~mm in four days, so $10\div4=2.5$~mm a day.\\
+\textbf{1.3} $10\times2=20$, so $50-20=30$~mm. It is a guess because the rate may change with weather.\\
+\textbf{1.4} No. The reading went to 59 and back to 60, so it is a wobble.\\
+\textbf{1.5} Two things changed, the lid and the place (sun against dark).\\
+\textbf{1.6} It makes ``stopped existing'' and ``soaked away'' less likely, since the covered cup in the same glass kept all its water. The water moved into the air.\\
+\textbf{1.7} Air gained 11 and the cup now holds 49.\\
+\textbf{1.8} The sun, which warms the water, and perhaps a breeze. The shade is cooler.\\
+\textbf{1.9} Answers vary, such as wet washing, a wet towel or a puddle.\\
+\textbf{1.10} The covered cup would lose water too. It did not.
+
+\subhead{Chapter 2}
+\textbf{Multix on cold days.} No. Evaporation is faster in the warm, but it also happens in the cold. Washing dries slowly on a cold windy day. \textbf{Keep box.} Kept: which dried sooner. Set aside: the path of the vapour.
+
+\textbf{2.1} Flat: $36+40+38=114$, average 38. Folded: $120+126+132=378$, average 126.\\
+\textbf{2.2} Line in a breeze 1, heap 2, folded in a closed drawer 3.\\
+\textbf{2.3} The size of the square and the place (sun against shade).\\
+\textbf{2.4} $135\div42\approx3.2$, so about 3 times.\\
+\textbf{2.5} (a) D (b) V (c) D.\\
+\textbf{2.6} Washing still dries on a cold day, so evaporation is not only for hot weather.\\
+\textbf{2.7} The air gained 4 spoonfuls.\\
+\textbf{2.8} In a fold less of the wet paper touches open air, so the vapour escapes more slowly.\\
+\textbf{2.9} The wide tray. The water is spread over more area.\\
+\textbf{2.10} Answers vary. Check that only one thing is changed.
+
+\subhead{Chapter 3}
+\textbf{Multix on the leak.} It missed the colour test. Coloured water inside gave clear drops outside, which points to the air. \textbf{Keep box.} Kept: water moved from the air to the glass. Set aside: the number and size of the drops.
+
+\textbf{3.1} $90+80+100=270$, and $270\div3=90$ seconds.\\
+\textbf{3.2} Came from the air.\\
+\textbf{3.3} It was not cold enough to cool the air next to it, so no vapour turned into drops.\\
+\textbf{3.4} The temperature of the glass and the place (kitchen against outside in the sun).\\
+\textbf{3.5} Examples: a cold can, a window on a cold morning, a cold spoon.\\
+\textbf{3.6} Air after 48, glass after 2.\\
+\textbf{3.7} (a) S (b) G (c) B.\\
+\textbf{3.8} The window is cold. The vapour comes from the warm air in the room.\\
+\textbf{3.9} The film is cooler than the vapour, so the vapour turns into drops on it.
+
+\subhead{Chapter 4}
+\textbf{Multix on the missing spoonful.} Not yet. A gap of one spoonful is about the size of the counting error, and some water is on the lid and sides. \textbf{Keep box.} Kept: the total. Set aside: the exact path.
+
+\textbf{4.1} $40-31=9$.\\
+\textbf{4.2} $38+2=40$. Yes.\\
+\textbf{4.3} $36+3=39$, so the gap is 1. It could be a counting error. Recount or repeat.\\
+\textbf{4.4} Drops run down 4, water evaporates 1, drops form on the lid 3, vapour reaches the lid 2.\\
+\textbf{4.5} The water goes round inside the jar, so the soil is watered again.\\
+\textbf{4.6} Jar A was closed and Jar B was open.\\
+\textbf{4.7} ``8 spoonfuls moved into the air as vapour.''\\
+\textbf{4.8} 18 stays, and the air gained 6.\\
+\textbf{4.9} A sealed jar keeps the vapour in, so the total can be counted.\\
+\textbf{4.10} Answers vary.
+
+\subhead{Chapter 5}
+\textbf{Multix on new water.} No. The clear water in the cup came from the bowl by evaporation and condensation. \textbf{Keep box.} Kept: the order of the stages. Set aside: sizes, places and times.
+
+\textbf{5.1} $20-15-4=1$. It is probably drops on the film or the sides.\\
+\textbf{5.2} Evaporates 1, vapour rises 2, condenses into cloud drops 3, rain falls 4, rivers flow to the sea 5.\\
+\textbf{5.3} (a) E (b) C (c) R (d) E (e) C (f) R.\\
+\textbf{5.4} The water travelled as vapour. The colour stayed behind.\\
+\textbf{5.5} The first route.\\
+\textbf{5.6} Snow or hail.\\
+\textbf{5.7} Examples: plants, ice, underground water, the amounts, the times.\\
+\textbf{5.8} The real steps are not the same size or speed.\\
+\textbf{5.9} Answers vary. Water can stay in the deep ocean or in ice for a very long time.\\
+\textbf{5.10} Puddle to air to cloud to rain and back to the puddle.
+
+\subhead{Chapter 6}
+\textbf{Multix on the diagram.} No. A five-box diagram keeps the order but not amounts or times. \textbf{Keep box.} Kept: the total rain. Set aside: which day it fell.
+
+\textbf{6.1} $5+0+3+6+1=15$~mm, average 3~mm.\\
+\textbf{6.2} (a) Y (b) N (c) N.\\
+\textbf{6.3} Answers vary, for example numbers on the arrows to say how much.\\
+\textbf{6.4} (a) E (b) C (c) R.\\
+\textbf{6.5} ``The water in the open cup moved into the air.''\\
+\textbf{6.6} $30-22=8$.\\
+\textbf{6.7} Trees catch the rain, so two things changed.\\
+\textbf{6.8} (a) M (b) R (c) M.\\
+\textbf{6.9} Example: how much water is left in a cup after five days?\\
+\textbf{6.10} $8+0+0+4+3=15$~mm.\\
+\textbf{6.11} Evaporation, then condensation.\\
+\textbf{6.12} Condensation.\\
+\textbf{6.13} One jar does not show water is never lost anywhere. Check other jars and conditions.\\
+\textbf{6.14} The lake holds 94 and the air 26.\\
+\textbf{6.15, 6.16} Answers vary. Check that water moves and nothing vanishes.\\
+\textbf{Slop check.} (a) You cannot tell: no title, no labels. (b) Many colours, stars, joke text. (c) A title, the days and the rain amounts with units. (d) The stars and jokes.
+
+\clearpage\label{notes}
+{\sans\bfseries\LARGE\color{ink} Words}\par
+\small
+\begin{multicols}{2}
+\word{condensation}{vapour turning back into drops of liquid.}
+\word{evaporation}{liquid turning into vapour.}
+\word{ledger}{a list of where the amounts are, so a total can be added up.}
+\word{model}{a simple stand-in that keeps some things and drops others.}
+\word{terrarium}{a sealed jar with soil and a plant.}
+\word{vapour}{water as an invisible gas in the air.}
+\word{water cycle}{the loop of water from sea to air to rain and back.}
+\word{spread}{how far apart repeated readings are.}
+\end{multicols}
+
+\vspace{0.4em}
+{\sans\bfseries\large\color{sky!70!black} Notes for grown-ups}\par
+This book teaches that a diagram of the water cycle is a model: it keeps the order of the stages and drops the times, places and amounts. Each chapter has one activity, one worked example with made-up practice numbers, one trust box, one ``what did we keep?'' prompt and a page of puzzles.
+
+\textbf{Materials and safety.} Clear cups and jars, a ruler, cling film, ice, food colouring, a zip bag. Use cold tap water only. Do not drink water from an experiment. Clean up spills.
+
+\textbf{Vapour and steam.} Water vapour is invisible. Mist, steam clouds and clouds in the sky are tiny drops of liquid water.
+
+\textbf{The practice numbers} were made up so the arithmetic is easy to check. Real results will vary with the room, the day and the equipment.
+
+\subhead{Sources}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.2em]
+\item U.S. Geological Survey, Water Science School. \emph{The Water Cycle}. For the stages and how long water stays in the air.
+\item C. D. Ahrens. \emph{Meteorology Today}. Cengage. For condensation, dew and clouds.
+\item J. R. Taylor. \emph{An Introduction to Error Analysis}, 2nd edition. University Science Books, 1997. For repeats and spread.
+\end{itemize}
+
+\clearpage
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.4in] at ($(current page.north)+(0,-1.4in)$) {\Large Next in Science\\[6pt]\fontsize{28}{30}\selectfont Mixed Up and Sorted Out};
+  \node[align=center,font=\sffamily,text width=4.6in,text=ink] at (current page.center) {A spoonful of salt goes into water and seems to vanish. Book 6 shows how to separate mixtures, and how to check that nothing was lost.};
+  \node at ($(current page.south)+(0,2.6in)$) {\scalebox{3}{\multixbot[ok]}};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.south)+(0,0.9in)$) {Ages 9 to 11 \quad$\star$\quad Science Book 5};
+\end{tikzpicture}
+
+% END RECOVERED SOURCE
+
+\end{document}

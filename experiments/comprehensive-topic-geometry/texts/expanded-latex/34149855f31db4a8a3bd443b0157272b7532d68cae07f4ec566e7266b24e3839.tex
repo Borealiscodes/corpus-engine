@@ -1,0 +1,1507 @@
+\documentclass[11pt]{book}
+\usepackage{../../shared/junior-template}
+\renewcommand{\booktitlehead}{A Fair Test}
+\title{A Fair Test}
+% paper planes, drawn from above
+\newcommand{\plane}{\begin{tikzpicture}[baseline=-0.5ex,scale=0.55]
+  \fill[sky!30,draw=ink,line width=0.9pt] (2.4,0.5) -- (0,0) -- (0.6,0.5) -- (0,1) -- cycle;
+  \draw[ink,line width=0.7pt] (2.4,0.5) -- (0.6,0.5);
+\end{tikzpicture}}
+\newcommand{\planeclip}{\begin{tikzpicture}[baseline=-0.5ex,scale=0.55]
+  \fill[sky!30,draw=ink,line width=0.9pt] (2.4,0.5) -- (0,0) -- (0.6,0.5) -- (0,1) -- cycle;
+  \draw[ink,line width=0.7pt] (2.4,0.5) -- (0.6,0.5);
+  \draw[tomato,line width=1.6pt,rounded corners=1pt] (1.7,0.42) rectangle (2.0,0.62);
+\end{tikzpicture}}
+\begin{document}
+\pagestyle{fancy}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book2-source/science/book2/sections/00-front.tex
+% ------------------------------------------------------------------ cover (page 1)
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  % rays
+  \begin{scope}
+  \clip ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \foreach \a in {0,15,...,345}{
+    \fill[sun!70,opacity=0.5] ($(current page.center)+(0,0.8in)$) -- ++(\a:9in) -- ++(\a+7.5:9in) -- cycle;
+  }
+  \end{scope}
+  \fill[sun!35,opacity=0.9] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.south east)+(-0.4in,2.4in)$);
+  \node[star,star points=18,star point ratio=0.88,fill=tangerine,draw=ink,line width=1.6pt,minimum size=2.7cm,
+        font=\sffamily\bfseries,text=white,align=center,inner sep=0]
+     at ($(current page.north west)+(1.55in,-1.7in)$) {\Large SCIENCE\\[-1pt]\large Book 2};
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.7in]
+     at ($(current page.north)+(0.4in,-1.45in)$) {\fontsize{44}{54}\selectfont A\hspace{0.3em}Fair\\[8pt] Test};
+  % big ruler across the middle
+  \node at ($(current page.center)+(-1.0in,-0.35in)$) {\scalebox{2.6}{\planeclip}};
+  \node at ($(current page.center)+(-1.0in,-1.35in)$) {\scalebox{2.6}{\plane}};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.center)+(1.5in,-0.35in)$) {5.3 m};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.center)+(1.5in,-1.35in)$) {4.1 m};
+  \node at ($(current page.center)+(1.6in,-2.35in)$) {\scalebox{3.1}{\multixbot[wow]}};
+  \node[anchor=center,fill=white,draw=ink,line width=1.2pt,rounded corners=6pt,font=\sffamily\bfseries\small,
+        text width=2.2in,align=center,inner sep=6pt]
+    at ($(current page.center)+(-1.15in,-2.55in)$) {Change one thing. Keep the rest. Write it down. Repeat it.\\[2pt]
+    \footnotesize Puzzles, projects and Multix the guide robot};
+  \node[font=\sffamily\bfseries\large,text=ink] at ($(current page.south)+(0,0.8in)$) {Ages 9 to 11};
+\end{tikzpicture}
+\clearpage
+
+% ------------------------------------------------------------------ inside front (page 2)
+\thispagestyle{plain}
+\begin{center}
+{\sans\bfseries\large This book belongs to}\quad\wline[6cm]
+\end{center}
+\vspace{0.1cm}
+
+{\sans\bfseries\LARGE\color{ink} Hello. I am Multix.}\par
+\begin{multix}[wow]\multixbot[wow]\tcblower
+I am a guide robot. I read every instruction very carefully, which is why I sometimes get things wrong.
+When I make a mistake, see whether you can catch it. I never give away a puzzle answer.
+\end{multix}
+
+\subhead{How this book works}
+Every book in this series asks the same few questions, so once you have read this page you will know your way around.
+
+\begin{itemize}[leftmargin=1.6em,itemsep=0.45em]
+\item[\textcolor{leaf}{\ding{108}}] \textbf{Try it} boxes tell you what to do with a ruler, a cup, some string or a clock. You need nothing from a shop. Everything is at home or at school.
+\item[\textcolor{sun!80!black}{\ding{108}}] \textbf{What did we keep?} After you simplify something, such as keeping the same conditions in a test or averaging several throws, you say what stayed and what was set aside. Simplifying is fine. Forgetting what you set aside is not.
+\item[\textcolor{tangerine}{\ding{108}}] \textbf{What makes this correction trustworthy?} When you fix or improve an answer, a box says what you checked, what the check gives you reason to trust, and what it does \emph{not} show.
+\item[\textcolor{sky}{\ding{108}}] \textbf{Circles} show how a number was made. Page~\pageref{circlecard} explains how to read them, and Book~1 introduced them.
+\item[\textcolor{grape}{\ding{108}}] \textbf{Puzzles} come at the end of each chapter. Try them before you look at the answers on page~\pageref{answers}.
+\item[\textcolor{tomato}{\ding{108}}] \textbf{Slop check} is a page near the end. Slop is hasty, gaudy work that forgot to take care. You will learn to spot it and to fix it.
+\end{itemize}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Here is a fact about me. I tested two paper planes. One had a clip and one did not, but I also launched them from different spots. I decided clips are magic. Chapter~1 will explain why I should be embarrassed.
+\end{multix}
+\clearpage
+
+% ------------------------------------------------------------------ contents and kit (page 3)
+\thispagestyle{plain}
+{\sans\bfseries\LARGE\color{ink} In this book}\par\vspace{0.2cm}
+{\sans\large
+\begin{tabular}{@{}p{0.9cm}p{7.6cm}r@{}}
+\textcolor{tangerine}{\bfseries 1} & Two Planes, Two Stories & \pageref{ch1}\\[3pt]
+\textcolor{tangerine}{\bfseries 2} & One Change at a Time & \pageref{ch2}\\[3pt]
+\textcolor{tangerine}{\bfseries 3} & Write It So a Stranger Can Repeat It & \pageref{ch3}\\[3pt]
+\textcolor{tangerine}{\bfseries 4} & Again and Again & \pageref{ch4}\\[3pt]
+\textcolor{tangerine}{\bfseries 5} & Ice in Wrappings & \pageref{ch5}\\[3pt]
+\textcolor{tangerine}{\bfseries 6} & What the Evidence Supports & \pageref{ch6}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Slop check & \pageref{slop}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Answers & \pageref{answers}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Words, and notes for grown-ups & \pageref{notes}\\
+\end{tabular}}
+
+\begin{tryit}{Gather your kit}
+You will use these things across the six chapters. Everything is found at home or at school. The measuring skills come from Book~1.
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+\item scrap paper, 20 sheets or more
+\item a tape measure or long ruler
+\item some paper clips
+\item a pencil and a notebook
+\item a clock or timer showing seconds
+\item a freezer for ice cubes
+\item a saucer or small plate, 4 of them
+\item aluminium foil, a paper towel, a sock
+\item a kitchen scale (optional)
+\item a calculator (optional)
+\end{itemize}
+\end{multicols}
+\end{tryit}
+\adult{Plane throwing is for open indoor space or outdoors, gently, and never toward faces or pets. Ice cubes melt, so use trays and saucers to keep floors dry. Nothing in this book needs a flame or mains electricity, and no test material should be eaten.}
+
+{\sans\bfseries\large\color{sky!70!black} Units in this book}\par
+We use the metric system: centimetres (cm), metres (m), grams (g), minutes (min) and seconds (s).
+There are 10~mm in 1~cm and 100~cm in 1~m. If you are used to inches, one inch is about 2.5~cm. We will use that only in side notes.
+\clearpage
+
+% ------------------------------------------------------------------ circle card (page 4)
+\thispagestyle{plain}\label{circlecard}
+{\sans\bfseries\LARGE\color{ink} Reading the circles}\par\vspace{0.1cm}
+A circle holds a group of things together. There are three things you can do with circles in this series.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.22]
+  % POP
+  \node[font=\sffamily\bfseries,text=tomato] at (0,2.6) {1. POP};
+  \node[bigcir,minimum size=2.2cm] (p) at (0,0.8) {};
+  \foreach \x/\y/\t in {-0.35/1.15/2.1,0.4/1.2/1.9,-0.45/0.5/2.0,0.4/0.45/2.2}{\node[cir,inner sep=1pt,font=\sffamily\bfseries\scriptsize] at (\x,\y) {\t};}
+  \node[valcir] (pv) at (0,-1.5) {2.05};
+  \draw[popA] (p) -- node[right,note] {pop} (pv);
+  % MOVE
+  \node[font=\sffamily\bfseries,text=sky!70!black] at (4.0,2.6) {2. MOVE};
+  \node[cir] (m1) at (3.0,0.8) {12}; \node[cir] (m2) at (5.0,0.8) {7};
+  \draw[moveA] (m1) -- node[above,note] {5 beans} (m2);
+  \node[note,anchor=east] at (2.35,0.8) {before};
+  \node[cir] at (3.0,-1.5) {7}; \node[cir] at (5.0,-1.5) {12};
+  \node[note,anchor=east] at (2.35,-1.5) {after};
+  % WRAP
+  \node[font=\sffamily\bfseries,text=tangerine!80!black] at (8.0,2.6) {3. WRAP};
+  \node[wrapcir,minimum size=2.5cm] (w) at (8.0,0.5) {};
+  \node[valcir,font=\sffamily\bfseries\scriptsize] at (8.0,0.9) {14.5};
+  \node[note] at (8.0,0.05) {$-\,2.0$};
+  \node[valcir] at (8.0,-1.5) {12.5};
+\end{tikzpicture}
+\end{center}
+
+\begin{description}[leftmargin=0pt,itemsep=0.4em,style=unboxed]
+\item[\textcolor{tomato}{\sans\bfseries Pop}] Squash a group down to one value that sums it up, such as an average. A pop is a \emph{summary}, so it always loses something. Every time we pop, we say what the summary keeps and what it loses.
+\item[\textcolor{sky!70!black}{\sans\bfseries Move}] An arrow that carries something from one circle to another, such as beans or water. Nothing is summarized. You will see more of moves in later books.
+\item[\textcolor{tangerine!80!black}{\sans\bfseries Wrap}] When you correct something, draw a new dashed circle around the old one and show what changed. The old work stays visible, so anyone can check it.
+\end{description}
+
+\subhead{A test is two circles with the same insides}
+\begin{center}
+\begin{tikzpicture}
+  \tikzset{fx/.style={draw=ink,rounded corners=2pt,fill=white,font=\sffamily\scriptsize,minimum width=2.4cm,inner sep=2pt}}
+  \node[bigcir,minimum size=3.6cm] at (0,0) {};
+  \node[fx] at (0,0.95) {same paper};\node[fx] at (0,0.35) {same launch spot};\node[fx,fill=tomato!25] at (0,-0.65) {no clip};
+  \node[bigcir,minimum size=3.6cm] at (4.1,0) {};
+  \node[fx] at (4.1,0.95) {same paper};\node[fx] at (4.1,0.35) {same launch spot};\node[fx,fill=tomato!25] at (4.1,-0.65) {clip};
+  \node[note,anchor=west,text width=4.8cm,align=left] at (6.3,0) {A fair test is two circles that hold the same things, except for \textbf{one} thing you chose to change. If a second thing is different, the result cannot tell the two apart.};
+\end{tikzpicture}
+\end{center}
+\vfill
+\begin{multix}[ok]\multixbot[ok]\tcblower
+A pop is not a lie, but it is a shortcut. Any time I tell you a pop, I will tell you what it threw away.
+\end{multix}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book2-source/science/book2/sections/01-two-planes.tex
+\chapterhead{1}{Two Planes, Two Stories}{Why a result is only as good as the test behind it}\label{ch1}
+
+Mia and Omar each folded a paper plane. Mia is sure that \textbf{big wings} fly farther. Omar is not so sure. They decide to test it.
+
+Mia folds a plane from a large sheet and throws it from the top of the stairs. It flies 6.0~m. Omar folds a plane from a small sheet and throws it from the floor of the hall. It flies 3.5~m.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[line width=1.2pt] (0,0) -- (11,0);
+  \fill[sun!40,draw=ink] (0,0) -- (0,2) -- (1.2,2) -- (1.2,1.4) -- (1.8,1.4) -- (1.8,0.8) -- (2.4,0.8) -- (2.4,0.4) -- (3,0.4) -- (3,0) -- cycle;
+  \node[font=\sffamily\scriptsize] at (0.6,2.35) {Mia};
+  \node[scale=1.1] at (1.6,2.15) {\plane};
+  \draw[dashed,color=sky!80!black,line width=1pt] (1.4,2.0) to[out=-20,in=160] (6.8,0.2);
+  \draw[<->,line width=1pt] (3.0,-0.45) -- (6.8,-0.45) node[midway,below,font=\sffamily\scriptsize] {6.0 m};
+  \node[font=\sffamily\scriptsize] at (7.8,0.75) {Omar};
+  \node[scale=0.8] at (8.4,0.4) {\plane};
+  \draw[dashed,color=tomato,line width=1pt] (8.3,0.5) to[out=-5,in=170] (10.9,0.05);
+  \draw[<->,line width=1pt] (7.8,-0.45) -- (10.9,-0.45) node[midway,below,font=\sffamily\scriptsize] {3.5 m};
+\end{tikzpicture}
+\end{center}
+
+Mia says: ``See? Big wings win.'' Do you believe her?
+
+\subhead{Count what was different}
+Look closely at the two throws. Wing size was one difference. What else was different?
+
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.15em]
+\item The \textbf{paper} was a different size, so the plane was also heavier or lighter.
+\item The planes were thrown from \textbf{different heights}: the stairs and the floor.
+\item The planes were \textbf{thrown by different people}, and one may throw harder.
+\item Each plane was \textbf{folded differently}, because two people folded them.
+\end{enumerate}
+
+That makes at least five things that changed (counting wing size). If five things changed, the 2.5~m gap could have been caused by any of them. The test cannot say which. We call a test like this an \textbf{unfair test}. It is not wrong to run one, but it is wrong to trust it.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+I have a plan. I will test whether a clip makes a plane fly farther. I will give a clip to my plane and throw it hard. I will throw the other plane softly, to be kind to it. That sounds like a proper test to me.
+\end{multix}
+
+\subhead{Three kinds of things in every test}
+A test is a question you ask with your hands. To ask it well, sort everything into three groups.
+
+\begin{center}
+\begin{tikzpicture}[font=\sffamily\small]
+  \node[draw=tomato,line width=1.4pt,rounded corners=4pt,fill=tomato!10,text width=3.4cm,align=center,inner sep=6pt] (a) at (0,0) {\textbf{What I change}\\[2pt] one thing only};
+  \node[draw=sky,line width=1.4pt,rounded corners=4pt,fill=sky!12,text width=3.4cm,align=center,inner sep=6pt] (b) at (4.4,0) {\textbf{What I measure}\\[2pt] the result I watch};
+  \node[draw=leaf,line width=1.4pt,rounded corners=4pt,fill=leaf!12,text width=3.4cm,align=center,inner sep=6pt] (c) at (8.8,0) {\textbf{What I keep the same}\\[2pt] everything else};
+  \node[note,text width=3.2cm,align=center] at (0,-1.4) {example: clip or no clip};
+  \node[note,text width=3.2cm,align=center] at (4.4,-1.4) {example: how far it flies};
+  \node[note,text width=3.2cm,align=center] at (8.8,-1.4) {example: paper, spot, thrower};
+\end{tikzpicture}
+\end{center}
+
+A test is \textbf{fair} when you change one thing, measure one result, and keep everything else the same. Scientists call each thing that can change in a test a \textbf{variable}, but the three plain names above will do for now.
+
+\begin{tryit}{Spot the changes}
+Think of a plant test. Dev wants to find out whether plant food helps beans grow. He gives Plant A plant food and puts it on a sunny windowsill. Plant B gets no plant food and sits in a dark cupboard. After two weeks Plant A is taller.\par\medskip
+(a) What did Dev mean to change? \wline[5cm]\\[6pt]
+(b) What else is different between the two plants? \wline[4.5cm]\\[6pt]
+(c) Is Dev's test fair? Why or why not?\\
+\rule{\linewidth}{0.5pt}
+\end{tryit}
+
+\subhead{Make the unfair test fair}
+A repair is easy to describe. Pick the \textbf{one} thing you want to learn about. Make it the only difference. Everything else gets copied exactly.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=3.4cm] (a) at (0,0) {};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (0,0.8) {big paper};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (0,0.1) {stairs};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (0,-0.6) {Mia};
+  \node[bigcir,minimum size=3.4cm] (b) at (5.2,0) {};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (5.2,0.8) {small paper};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (5.2,0.1) {floor};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (5.2,-0.6) {Omar};
+  \node[note] at (2.6,0) {3 differences};
+  \node[note] at (2.6,-0.45) {unfair};
+  \node[bigcir,minimum size=3.4cm] (c) at (0,-4) {};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (0,-3.2) {same paper size};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize,fill=tomato!25] at (0,-3.9) {big wings};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (0,-4.6) {same spot, same person};
+  \node[bigcir,minimum size=3.4cm] (d) at (5.2,-4) {};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (5.2,-3.2) {same paper size};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize,fill=tomato!25] at (5.2,-3.9) {small wings};
+  \node[cir,minimum width=2.2cm,font=\sffamily\scriptsize] at (5.2,-4.6) {same spot, same person};
+  \node[note] at (2.6,-4) {1 difference};
+  \node[note] at (2.6,-4.45) {fair};
+\end{tikzpicture}
+\end{center}
+
+In the fair version both planes use the same size of paper. The wings are different because of how the paper is folded, and that is the one thing being tested. The same person throws both from the same spot at the same height.
+
+\begin{keepbox}
+A fair test keeps lots of things the same. \textbf{We kept} \wline[3.4cm] \textbf{the same, and we changed only} \wline[3cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Count the changes}
+Three tests are described. For each one, say what is being tested and list any \emph{other} difference.
+\begin{description}[leftmargin=1.6em,itemsep=0.35em,style=sameline]
+\item[A] ``Do heavy balls roll farther? I rolled a tennis ball down a smooth board and a marble down a bumpy board.''
+\item[B] ``Does warm water dissolve sugar faster? I put a spoonful of sugar in a cup of warm water and the same spoonful in a cup of cold water, then stirred both for the same time.''
+\item[C] ``Does music help plants grow? One plant listened to music in the kitchen. The other had no music and sat in the hall.''
+\end{description}
+Which test is fair? \wline[2cm] \quad Which has the most hidden differences? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Sort the sentence}
+Write C (what I change), M (what I measure) or K (what I keep the same) next to each part of this test: ``Ana drops a ball from the same height onto sand, grass and a rug. She measures how deep it dents each one with the same ruler.''
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{@{}lc@{\qquad}lc@{}}
+(a) the surface it lands on & \wline[1cm] & (c) the ball and the drop height & \wline[1cm]\\
+(b) the depth of the dent & \wline[1cm] & (d) the ruler & \wline[1cm]
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Who is more careful?}
+Eli and Nia plan the warm-water sugar test from puzzle~1.1. Eli says: ``Both cups must hold the same amount of water, or we will not know whether the temperature or the amount of water made the difference.'' Nia says: ``The cups can hold different amounts of water. We only care about temperature.''\\
+Who is more careful? \wline[2cm]\\
+Write one reason, in your own words.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+
+\begin{puzzle}{Fair or unfair?}
+Mark each test F (fair) or U (unfair). If it is unfair, name one difference.
+\begin{description}[leftmargin=1.6em,itemsep=0.35em,style=sameline]
+\item[(a)] Two cups of lemon water, one with a spoon of sugar, same lemons, same cups, same stirring. \wline[1cm]
+\item[(b)] Fast shoes against slow shoes: run one pair early in the morning and the other late at night. \wline[1cm]
+\item[(c)] Seeds in sand against seeds in soil, same number of seeds, same windowsill, same water. \wline[1cm]
+\item[(d)] Which battery lasts longer? Brand A runs a small torch. Brand B runs a bigger toy. \wline[1cm]
+\item[(e)] The same ball dropped from the same height onto sand, grass and a rug, measured with the same ruler. \wline[1cm]
+\end{description}
+\end{puzzle}
+
+\begin{puzzle}{Multix and the paper towels}
+Multix wants to know which brand of paper towel soaks up more water. Brand A: a quarter of a sheet in a big bowl. Brand B: a whole sheet in a small cup.\\
+(a) What does Multix mean to change? \wline[4cm]\\
+(b) Name two other differences. \wline[5cm]\\
+(c) How would you fix the test? \wline[5cm]\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Pick the one change}
+For each question, write the \emph{one} thing you would change.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{@{}p{6.4cm}p{4.2cm}@{}}
+(a) Do bigger paper planes fly farther? & \wline[4cm]\\
+(b) Do ice cubes melt faster in warm water? & \wline[4cm]\\
+(c) Does a taller tower of blocks fall over sooner? & \wline[4cm]
+\end{tabular}
+\end{center}
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book2-source/science/book2/sections/02-one-change.tex
+\chapterhead{2}{One Change at a Time}{Running a real fair test with paper planes}\label{ch2}
+
+Now it is your turn to run the test properly. The question: \textbf{does a paper clip on the nose make a paper plane fly farther?}
+
+First write the three kinds of things down. Writing them is half the work.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{7.6cm}@{}}
+\toprule
+\textbf{I change} & a paper clip on the nose: none, or one clip\\
+\textbf{I measure} & how far the plane flies, from the launch line to where it first lands, to the nearest 0.1~m\\
+\textbf{I keep the same} & the paper, the folding, the launch line, the height and the push, the person throwing, the room\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{The paper clip test}
+\textbf{You need:} six sheets of the same scrap paper, one paper clip, a tape measure, a sticky note or tape for the launch line.
+\begin{enumerate}[leftmargin=1.6em]
+\item Fold two planes from two sheets of the same paper. Use exactly the same folds. Hold them side by side to check they match.
+\item Put a paper clip on the nose of one plane. Leave the other plain.
+\item Stand behind the launch line. Throw each plane \textbf{gently, from shoulder height, with the same push}, three times each. Do the throws in a mixed order: plain, clip, plain, clip, plain, clip.
+\item After each throw, measure from the launch line to where the plane first touched the floor. Write the distance down at once.
+\item Find the average distance for each plane.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Throw 1 (m)} & \textbf{Throw 2 (m)} & \textbf{Throw 3 (m)} & \textbf{Average (m)}\\ \hline
+\textbf{No clip} & & & & \\ \hline
+\textbf{Clip} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Throw gently and never toward a person or pet. Pick a clear stretch of floor or a calm day outdoors, and put the clips away afterwards. Small clips are not for mouths.}
+
+\subhead{Why mixed order?}
+If you throw all the plain planes first and the clipped ones after, your arm may get warmer, tired or better at throwing as you go. That is another difference hiding in the test. Mixing the order spreads that difference across both planes.
+
+\subhead{Practice numbers}
+Here are results from a made-up run, so you can see how the numbers work. They are practice numbers, not from a real experiment.
+
+\begin{worked}{Practice numbers for the paper clip test}
+\textbf{No clip:} 4.1~m, 3.8~m, 4.4~m. Total $4.1+3.8+4.4=12.3$. Average $12.3\div3=4.1$~m. Spread $4.4-3.8=0.6$~m.\\
+\textbf{Clip:} 5.2~m, 5.6~m, 5.1~m. Total $5.2+5.6+5.1=15.9$. Average $15.9\div3=5.3$~m. Spread $5.6-5.1=0.5$~m.\\
+\textbf{Difference of the averages:} $5.3-4.1=1.2$~m.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}[x=1.15cm,y=1cm]
+  \draw[line width=1.1pt] (3.3,0) -- (6.1,0);
+  \foreach \v in {3.5,4.0,4.5,5.0,5.5,6.0}{\draw (\v,-0.1) -- (\v,0.1); \node[font=\sffamily\scriptsize,below=2pt] at (\v,-0.1) {\v};}
+  \foreach \v in {3.8,4.1,4.4}{\fill[sky,draw=ink,line width=0.7pt] (\v,0.5) circle (2.4mm);}
+  \foreach \v in {5.1,5.2,5.6}{\fill[tomato,draw=ink,line width=0.7pt] (\v,1.1) circle (2.4mm);}
+  \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (3.3,0.5) {no clip};
+  \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (3.3,1.1) {clip};
+  \node[font=\sffamily\scriptsize,anchor=north] at (4.75,-0.7) {distance flown (m)};
+\end{tikzpicture}
+\end{center}
+
+All three clipped throws went farther than all three plain throws. The two groups do not overlap. That is a clue that the clip really did something.
+
+\subhead{Three throws become one circle}
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.7cm] (a) at (0,0) {};
+  \foreach \x/\y/\t in {-0.4/0.55/4.1,0.45/0.4/3.8,0/-0.45/4.4}{\node[cir,inner sep=0.8pt,font=\sffamily\bfseries\scriptsize] at (\x,\y) {\t};}
+  \node[valcir] (b) at (4.8,0) {4.1 m};
+  \draw[popA] (a) -- node[above,note,text width=2.4cm,align=center] {pop: the average} (b);
+  \node[note,align=left,anchor=west,text width=4.6cm] at (6.1,0) {\textbf{kept:} the typical distance, and the spread 0.6~m beside it\\\textbf{lost:} which throw was which};
+\end{tikzpicture}
+\end{center}
+
+\trust{We changed one thing, a clip on the nose, kept everything else the same, and threw each plane three times in a mixed order. The groups of throws did not overlap.}
+{If only the clip differed, then a difference in distance is unlikely to come from the paper, the thrower or the spot, so the clip is the likely reason for the gap. Mixing the order also spreads out any tiredness or warming up.}
+{That a clip helps every plane, on every day, or why it helps. It also does not show that three throws are enough. We tested one design of plane and one kind of clip.}
+
+\begin{keepbox}
+We wrote down what stayed the same. \textbf{We kept} \wline[3.6cm] \textbf{the same and we set aside} \wline[3.2cm].
+\end{keepbox}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My own test took 9 seconds. I threw a clip plane hard, 7.5~m, and a plain plane softly, 3.0~m. The clip adds 4.5~m. That is science!
+\end{multix}
+
+\clearpage
+
+\subhead{A second round: wing flaps}
+Now ask a different question with the same method: does \textbf{folding the back edge of the wings up} (a small flap) change how far the plane flies? Change nothing but the flaps. Keep the clip off both planes this time, because now the clip is one more thing to keep the same.
+
+\begin{tryit}{The flap test}
+Fold two matching planes. Bend the back edge of both wings up by about 1~cm on \textbf{one} plane only. Throw each three times in a mixed order from the same line and push. Fill in the table.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Throw 1 (m)} & \textbf{Throw 2 (m)} & \textbf{Throw 3 (m)} & \textbf{Average (m)}\\ \hline
+\textbf{Flat wings} & & & & \\ \hline
+\textbf{Flaps up} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\subhead{What stays the same, and what changes}
+Use the table to plan every new test. Fill in the blanks for the flap test.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{|p{3.0cm}|p{7.8cm}|}
+\hline
+\textbf{I change} & \wline[7cm]\\ \hline
+\textbf{I measure} & \wline[7cm]\\ \hline
+\textbf{I keep the same} & \wline[7cm]\\ \hline
+\end{tabular}
+\end{center}
+
+\clearpage
+
+\begin{puzzle}{Averages}
+In a clip test, the plain plane flew 3.9~m, 4.2~m and 4.5~m. The clipped plane flew 5.1~m, 5.4~m and 5.7~m.\\
+(a) Plain: total \wline[1.3cm] average \wline[1.3cm] spread \wline[1.3cm]\\
+(b) Clip: total \wline[1.3cm] average \wline[1.3cm] spread \wline[1.3cm]\\
+(c) Difference of the averages: \wline[1.6cm]~m
+\end{puzzle}
+
+\begin{puzzle}{Plan the test}
+For each question, say what you would change, what you would measure, and one thing you would keep the same.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{@{}p{4.2cm}p{2.4cm}p{2.4cm}p{2.4cm}@{}}
+& \textbf{Change} & \textbf{Measure} & \textbf{Keep same}\\
+(a) Does a longer ramp make a toy car go farther? & \wline[2.2cm] & \wline[2.2cm] & \wline[2.2cm]\\
+(b) Does warm water melt an ice cube faster? & \wline[2.2cm] & \wline[2.2cm] & \wline[2.2cm]
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Draw the fair circles}
+You want to test whether the \emph{colour of paper} changes how far a plane flies. Fill in the two circles so the test is fair.
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=3.3cm] at (0,0) {};
+  \node[cir,minimum width=2.3cm,font=\sffamily\scriptsize] at (0,0.7) {red paper};
+  \node[cir,minimum width=2.3cm,font=\sffamily\scriptsize,dashed] at (0,0) {};
+  \node[cir,minimum width=2.3cm,font=\sffamily\scriptsize,dashed] at (0,-0.7) {};
+  \node[bigcir,minimum size=3.3cm] at (5,0) {};
+  \node[cir,minimum width=2.3cm,font=\sffamily\scriptsize] at (5,0.7) {blue paper};
+  \node[cir,minimum width=2.3cm,font=\sffamily\scriptsize,dashed] at (5,0) {};
+  \node[cir,minimum width=2.3cm,font=\sffamily\scriptsize,dashed] at (5,-0.7) {};
+\end{tikzpicture}
+\end{center}
+Write in each dashed circle one thing that must be the same.
+\end{puzzle}
+
+\begin{puzzle}{Which result should you trust more?}
+Priya threw each plane once: the clip plane flew 5.0~m and the plain plane flew 4.2~m. Sam threw each plane three times: clip 5.2, 5.6, 5.1~m and plain 4.1, 3.8, 4.4~m.\\
+Whose result should you trust more? \wline[2cm]\\
+Write one reason.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+
+\subhead{A third test: a ramp}
+Try the method on a toy car. The question: \textbf{does a higher ramp send a toy car farther along the floor?} Make a ramp from a board or a thick piece of card. Raise one end with one book for the first version and two books for the second.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{7.6cm}@{}}
+\toprule
+\textbf{I change} & the height of the top end: one book or two books\\
+\textbf{I measure} & how far the car rolls from the bottom of the ramp to its front wheel when it stops, nearest cm\\
+\textbf{I keep the same} & the board, the car, the floor, where the car starts on the ramp, letting go with no push\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.2pt] (-1,0) -- (9,0);
+  \fill[sun!50,draw=ink] (0,0) -- (3.4,0.9) -- (3.4,1.0) -- (0,0.1) -- cycle;
+  \fill[sky!40,draw=ink] (3.4,0) rectangle (4.1,0.9);
+  \node[font=\sffamily\scriptsize] at (3.75,0.45) {1 book};
+  \node[draw=ink,fill=tomato!40,rounded corners=2pt,minimum width=0.8cm,minimum height=0.35cm] at (0.9,0.55) {};
+  \draw[dashed,color=ink!60] (0,-0.5) -- (0,0.1);
+  \draw[<->,line width=0.9pt] (0.2,-0.4) -- (7.0,-0.4) node[midway,below,font=\sffamily\scriptsize] {distance rolled};
+\end{tikzpicture}
+\end{center}
+
+\begin{worked}{Ramp test (practice numbers, not from a real test)}
+\textbf{One book:} 85, 92, 88~cm. Total $=265$. Average $265\div3\approx88$~cm. Spread $92-85=7$~cm.\\
+\textbf{Two books:} 130, 138, 127~cm. Total $=395$. Average $395\div3\approx132$~cm. Spread $138-127=11$~cm.\\
+\textbf{Gap:} $132-88=44$~cm, much bigger than either spread.
+\end{worked}
+
+\begin{tryit}{The ramp test}
+Run the test yourself with three rolls of each version in a mixed order.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|}
+\hline
+ & \textbf{Roll 1 (cm)} & \textbf{Roll 2 (cm)} & \textbf{Roll 3 (cm)} & \textbf{Average (cm)}\\ \hline
+\textbf{One book} & & & & \\ \hline
+\textbf{Two books} & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book2-source/science/book2/sections/03-stranger.tex
+\chapterhead{3}{Write It So a Stranger Can Repeat It}{A test that cannot be repeated cannot be checked}\label{ch3}
+
+Suppose you ran the paper clip test and found that the clip helped. A friend in another town reads your result. They want to know: is it true? The best answer you can give is not ``trust me''. It is a card with everything on it, so your friend can run the same test and see for themselves.
+
+That is what scientists do. A result that nobody else can repeat is hard to build on. So the second half of a fair test is \textbf{writing down what you kept the same}.
+
+\subhead{The test card}
+Here is a card for the paper clip test. Notice that every line tells the reader something they would otherwise have to guess.
+
+\begin{tcolorbox}[enhanced,colback=white,colframe=sky,boxrule=1.3pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=7pt,after skip=7pt]
+\sffamily\small
+\textbf{Question.} Does a paper clip on the nose make a plane fly farther?\\[3pt]
+\textbf{I change.} A paper clip: none, or one small clip on the nose.\\[3pt]
+\textbf{I measure.} Distance from the launch line to where the plane first lands, nearest 0.1~m, using a tape measure.\\[3pt]
+\textbf{I keep the same.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0pt,topsep=1pt]
+\item Paper: A4 or letter sheets from the same pack.
+\item Fold: the same dart fold, checked by laying the planes on top of each other.
+\item Launch: from a marked line, standing still, arm at shoulder height, plane level.
+\item Push: gentle, as if passing a cup of water. Same thrower for every throw.
+\item Place: the same hall or yard, no wind, no obstacles.
+\end{itemize}
+\textbf{How many times.} Three throws each, in the mixed order plain, clip, plain, clip, plain, clip.\\[3pt]
+\textbf{What I will report.} All six distances, the average of each group, and the spread.
+\end{tcolorbox}
+
+\subhead{Exact words beat vague words}
+``Throw it hard'' means one thing to you and another to your friend. ``Same push'' is a start, but ``gentle, as if passing a cup of water'' is a picture the reader can copy. Whenever a line of the card says something vague, replace it with something someone else could repeat.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{4.8cm}p{6.1cm}@{}}
+\toprule
+\textbf{Vague} & \textbf{Better}\\
+\midrule
+a normal piece of paper & A4 or letter paper from the same pack\\
+throw it from a good spot & from behind a taped line, standing still\\
+throw it the same & arm at shoulder height, gentle, plane level\\
+measure how far it went & nearest 0.1~m from the line to where it first lands\\
+do it a few times & three throws each, in a mixed order\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+I have written a test card that says ``Throw the plane a good way.'' I think it is excellent. Anyone can follow it. Can they?
+\end{multix}
+
+\begin{tryit}{Write your own card, then trade}
+Choose a question you can test with things at home. For example: ``Does a ramp that is higher make a toy car roll farther?'' Fill in the card below. Then give it to a friend or grown-up \emph{without talking}. Can they do your test using only the card?\par\medskip
+\sffamily\small\renewcommand{\arraystretch}{2}
+\begin{tabular}{@{}p{2.6cm}p{8.6cm}@{}}
+\textbf{Question} & \wline[8.4cm]\\
+\textbf{I change} & \wline[8.4cm]\\
+\textbf{I measure} & \wline[8.4cm]\\
+\textbf{I keep the same} & \wline[8.4cm]\\
+ & \wline[8.4cm]\\
+\textbf{How many times} & \wline[8.4cm]\\
+\end{tabular}
+\end{tryit}
+
+\clearpage
+
+\subhead{Did the stranger agree?}
+Omar follows Mia's card exactly. He does not know what she found. Here are his practice numbers, a made-up run.
+
+\begin{worked}{Omar repeats the test with Mia's card (practice numbers)}
+\textbf{No clip:} 3.9, 4.3, 4.0~m. Total $3.9+4.3+4.0=12.2$. Average $12.2\div3\approx4.1$~m.\\
+\textbf{Clip:} 5.0, 5.4, 5.5~m. Total $5.0+5.4+5.5=15.9$. Average $15.9\div3=5.3$~m.\\
+Mia's averages were 4.1~m and 5.3~m. Omar's are also about 4.1~m and 5.3~m. The result was \textbf{repeated}.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.5cm,fill=sky!8] (m) at (0,0) {};
+  \node[cir,font=\sffamily\scriptsize] at (0,0.5) {4.1};\node[cir,font=\sffamily\scriptsize] at (0,-0.4) {5.3};
+  \node[note] at (0,-1.55) {Mia: plain, clip};
+  \node[bigcir,minimum size=2.5cm,fill=sky!8] (o) at (4.4,0) {};
+  \node[cir,font=\sffamily\scriptsize] at (4.4,0.5) {4.1};\node[cir,font=\sffamily\scriptsize] at (4.4,-0.4) {5.3};
+  \node[note] at (4.4,-1.55) {Omar: plain, clip};
+  \draw[popA] (m) -- node[above,note] {same card} (o);
+  \node[note,anchor=west,text width=4cm,align=left] at (6.1,0) {Two people, two sets of throws, one card. The averages match.};
+\end{tikzpicture}
+\end{center}
+
+\trust{Another person followed the card and threw the planes themselves. Their averages, 4.1~m and 5.3~m, matched the first person's.}
+{When a stranger gets about the same answer from the same written conditions, the result is not just one person's luck or habit. Every line of the card was clear enough to follow.}
+{Whether the clip helps other planes, in other rooms, or with other paper. It also does not show \emph{why}. Matching averages show that the test can be repeated, not that the explanation is right.}
+
+\begin{keepbox}
+A good card lets someone else repeat your test. \textbf{We kept} \wline[3.4cm] \textbf{on the card, and we left off} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{The missing line}
+Read this test card and find what is missing.
+\begin{center}\sans\small
+\begin{tabular}{|p{9cm}|}
+\hline
+\textbf{Question:} Does the length of a ramp change how far a toy car rolls?\\
+\textbf{I change:} the length of the ramp, 30~cm or 60~cm.\\
+\textbf{I measure:} how far the car rolls after the ramp, nearest cm.\\
+\textbf{I keep the same:} the car, the floor, the person who lets go.\\
+\hline
+\end{tabular}
+\end{center}
+What one important thing is missing from ``I keep the same''? \wline[4.5cm]\\
+Why would it matter? \wline[5.5cm]
+\end{puzzle}
+
+\begin{puzzle}{Put the steps in order}
+These steps for the paper clip test are in a jumbled order. Write 1 to 6 beside them.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}lc@{}}
+Throw the plain plane, then the clip plane, in a mixed order & \wline[1cm]\\
+Fold two matching planes & \wline[1cm]\\
+Find the average for each group & \wline[1cm]\\
+Write down the distance after each throw & \wline[1cm]\\
+Put a clip on one plane & \wline[1cm]\\
+Tape a launch line on the floor & \wline[1cm]
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Make it exact}
+Rewrite each vague line so that a stranger could follow it.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{@{}p{4.3cm}p{6.2cm}@{}}
+(a) ``Use a big cup.'' & \wline[6cm]\\
+(b) ``Wait a while.'' & \wline[6cm]\\
+(c) ``Stir it well.'' & \wline[6cm]
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Two people, two answers}
+Two classes followed the same card for the clip test. Class A found that the clip plane flew 1.2~m farther. Class B found it flew only 0.1~m farther.\\
+Write two things that could have been \emph{missing} from the card, so the classes did slightly different tests.\\
+\rule{\linewidth}{0.5pt}\\[4pt]\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Turn a story into a card}
+Maya wrote: ``I rolled my car down a ramp, then I stacked more books under the ramp and rolled it again. It went farther.'' Fill in the card so a stranger could repeat her test.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{@{}p{3cm}p{7.6cm}@{}}
+Question & \wline[7.4cm]\\
+I change & \wline[7.4cm]\\
+I measure & \wline[7.4cm]\\
+I keep the same & \wline[7.4cm]\\
+How many times & \wline[7.4cm]
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Same card, different people}
+Three people followed the same paper clip card. Their averages for the plain plane were 4.1, 4.0 and 6.9~m.\\
+(a) Which person's result is different from the others? \wline[2.4cm]\\
+(b) Write two questions you would ask that person about how they did the test.\\
+\rule{\linewidth}{0.5pt}\\[4pt]\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{tryit}{Swap cards and compare}
+Give your card from the earlier activity to a friend or grown-up. Ask them to run your test. Write your two averages and theirs below. Do the results agree?\par\medskip
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{|l|c|c|}
+\hline
+ & \textbf{Version 1 average} & \textbf{Version 2 average}\\ \hline
+\textbf{My results} & & \\ \hline
+\textbf{Their results} & & \\ \hline
+\end{tabular}\par\medskip
+What did the card leave out? \wline[6.5cm]
+\end{tryit}
+\clearpage
+
+\subhead{A second card: the ice test}
+Here is the card for the ice test from Chapter~5. Read it, then check that every line could be followed by a stranger.
+
+\begin{tcolorbox}[enhanced,colback=white,colframe=sky,boxrule=1.3pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=7pt,after skip=7pt]
+\sffamily\small
+\textbf{Question.} Which wrapping keeps an ice cube from melting longest?\\[3pt]
+\textbf{I change.} The wrapping: none, one layer of foil, one paper towel, or one wool sock.\\[3pt]
+\textbf{I measure.} Minutes until the cube has fully melted, checked every 5 minutes with a timer.\\[3pt]
+\textbf{I keep the same.}
+\begin{itemize}[leftmargin=1.4em,itemsep=0pt,topsep=1pt]
+\item Ice: four cubes from the same tray, taken out together.
+\item Saucer: four identical saucers, side by side on one table.
+\item Place: away from sunlight and drafts, in the same room.
+\item Start: all four wrapped before the timer starts.
+\end{itemize}
+\textbf{How many times.} Two runs, with new ice each time.\\[3pt]
+\textbf{What I will report.} Both times, the average for each wrapping, and the spread.
+\end{tcolorbox}
+
+\begin{puzzle}{Two things the card still leaves out}
+This card says nothing about how \emph{thick} each wrapping is, or how many layers of the sock or towel to use. Write one more line for ``I keep the same'' that would fix it.\\
+\rule{\linewidth}{0.5pt}\\[4pt]
+Write one more thing a stranger might wonder about. \wline[5cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book2-source/science/book2/sections/04-again.tex
+\chapterhead{4}{Again and Again}{How many throws before you can tell two things apart?}\label{ch4}
+
+Fair is not the same as finished. Even a fair test can fool you if you throw each plane only once. Every throw is a little different. A gust of air, a different wrist angle or a bad landing can add or take away half a metre.
+
+In Book~1 you learned that repeating a measurement and taking the average makes the answer steadier. A fair test needs the same idea. Throw each plane several times. Then compare the \textbf{averages}, and compare the \textbf{spread}.
+
+\subhead{Five throws each}
+Earlier you saw the first three throws of the clip test. Here are all five throws from the same practice run.
+
+\begin{worked}{Paper clip test, five throws each (practice numbers)}
+\textbf{No clip:} 4.1, 3.8, 4.4, 4.0, 4.2~m. Total $=20.5$. Average $20.5\div5=4.1$~m. Spread $4.4-3.8=0.6$~m.\\
+\textbf{Clip:} 5.2, 5.6, 5.1, 5.4, 5.2~m. Total $=26.5$. Average $26.5\div5=5.3$~m. Spread $5.6-5.1=0.5$~m.\\
+\textbf{Gap between the averages:} $5.3-4.1=1.2$~m, which is \emph{bigger} than either spread (0.6 and 0.5).
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}[x=1.15cm,y=1cm]
+  \draw[line width=1.1pt] (3.3,0) -- (6.1,0);
+  \foreach \v in {3.5,4.0,4.5,5.0,5.5,6.0}{\draw (\v,-0.1) -- (\v,0.1); \node[font=\sffamily\scriptsize,below=2pt] at (\v,-0.1) {\v};}
+  \foreach \v/\y in {3.8/0.5,4.0/0.5,4.1/0.5,4.2/0.5,4.4/0.5}{\fill[sky,draw=ink,line width=0.7pt] (\v,\y) circle (2.2mm);}
+  \foreach \v/\y in {5.1/1.1,5.2/1.1,5.2/1.5,5.4/1.1,5.6/1.1}{\fill[tomato,draw=ink,line width=0.7pt] (\v,\y) circle (2.2mm);}
+  \draw[<->,line width=1pt,color=ink!70] (4.1,2.1) -- (5.3,2.1) node[midway,above,font=\sffamily\scriptsize] {gap 1.2};
+  \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (3.3,0.5) {no clip};
+  \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (3.3,1.2) {clip};
+\end{tikzpicture}
+\end{center}
+
+\subhead{A rule of thumb}
+When two groups of repeated results are compared, ask: is the gap between their averages bigger than the spread in each group?
+
+\begin{itemize}[leftmargin=1.6em,itemsep=0.2em]
+\item If the gap is \textbf{much bigger} than both spreads, the difference is probably real.
+\item If the gap is \textbf{smaller} than the spread, you cannot tell yet. Throw more.
+\end{itemize}
+
+This is only a rule of thumb. It is not a proof, and real scientists use more careful methods. But it stops you from calling a lucky throw a discovery.
+
+\subhead{When you cannot tell}
+Now compare the flap test. Practice numbers again, five throws each:
+
+\begin{worked}{Flap test, five throws each (practice numbers)}
+\textbf{Flat wings:} 4.0, 4.8, 3.9, 4.4, 4.1~m. Total $=21.2$. Average $21.2\div5=4.24$, about 4.2~m. Spread $4.8-3.9=0.9$~m.\\
+\textbf{Flaps up:} 4.5, 3.8, 4.9, 4.2, 4.3~m. Total $=21.7$. Average $21.7\div5=4.34$, about 4.3~m. Spread $4.9-3.8=1.1$~m.\\
+\textbf{Gap between the averages:} $4.3-4.2=0.1$~m. The spreads are 0.9 and 1.1.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}[x=1.4cm,y=1cm]
+  \draw[line width=1.1pt] (3.6,0) -- (5.1,0);
+  \foreach \v in {3.8,4.0,4.2,4.4,4.6,4.8}{\draw (\v,-0.1) -- (\v,0.1); \node[font=\sffamily\scriptsize,below=2pt] at (\v,-0.1) {\v};}
+  \foreach \v in {3.9,4.0,4.1,4.4,4.8}{\fill[sky,draw=ink,line width=0.7pt] (\v,0.5) circle (2.2mm);}
+  \foreach \v in {3.8,4.2,4.3,4.5,4.9}{\fill[tomato,draw=ink,line width=0.7pt] (\v,1.1) circle (2.2mm);}
+  \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (3.6,0.5) {flat};
+  \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (3.6,1.1) {flaps};
+\end{tikzpicture}
+\end{center}
+
+The dots for the two groups lie all over each other. The gap, 0.1~m, is much smaller than the spread. The test does not show that flaps change the distance. It does not show that they \emph{do not} change it either. It only says that these ten throws are too few and too wobbly to tell. A fair test can end in ``we cannot tell yet'', and that is an honest result.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The flaps averaged 4.3 and the flat wings 4.2. So flaps win! I will announce it at lunch.
+\end{multix}
+
+\trust{We threw each plane five times in a mixed order, found each average and spread, and compared the gap between the averages with the spreads.}
+{Comparing a gap to the spread stops one lucky or unlucky throw from deciding the answer. A gap much bigger than both spreads is hard to blame on chance alone.}
+{That a bigger gap is always real, or that a gap smaller than the spread means there is no effect. A tiny effect needs many more throws to find. The rule of thumb is a guide, not a proof.}
+
+\begin{keepbox}
+We pop five throws into one average and a spread. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{More throws, steadier answers}
+In the clip test, how does the average change as you add throws? Watch the running average of the \emph{gap}. It starts rough and settles down.
+
+\begin{center}
+\begin{tikzpicture}[x=1.4cm,y=3.2cm]
+  \draw[line width=1pt] (0.5,0.6) -- (0.5,1.5) (0.5,0.6) -- (5.6,0.6);
+  \foreach \y in {0.8,1.0,1.2,1.4}{\draw (0.4,\y) -- (0.6,\y); \node[font=\sffamily\scriptsize,anchor=east] at (0.35,\y) {\y};}
+  \foreach \x in {1,...,5}{\node[font=\sffamily\scriptsize,anchor=north] at (\x,0.59) {\x};}
+  \node[font=\sffamily\scriptsize,anchor=north] at (3,0.5) {throws of each plane so far};
+  \node[font=\sffamily\scriptsize,rotate=90] at (-0.4,1.05) {gap between averages (m)};
+  \draw[dashed,color=sky!80!black] (0.5,1.2) -- (5.6,1.2);
+  \draw[line width=1.3pt,color=tangerine] (1,1.1) -- (2,1.45) -- (3,1.2) -- (4,1.25) -- (5,1.2);
+  \foreach \x/\y in {1/1.1,2/1.45,3/1.2,4/1.25,5/1.2}{\fill[tomato,draw=ink] (\x,\y) circle (1.6mm);}
+\end{tikzpicture}
+\end{center}
+
+After one throw each, the gap was $5.2-4.1=1.1$~m. After two throws each, it was $5.4-3.95=1.45$~m. After three, it was 1.2~m. After four, it was $5.325-4.075=1.25$~m, and after five it was back to 1.2~m. The wiggles get smaller as throws are added, so one strange throw matters less and less.
+
+\begin{tryit}{Throw until it settles}
+Repeat the paper clip test, or the flap test, for \textbf{five} throws each. After every pair of throws, write the running gap in the table. Does the gap settle down?\par\medskip
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Throws so far} & 1 & 2 & 3 & 4 & 5\\ \hline
+\textbf{Average, plain or flat} & & & & & \\ \hline
+\textbf{Average, clip or flaps} & & & & & \\ \hline
+\textbf{Gap} & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\subhead{The lucky throw}
+What if one throw is far from the rest? Suppose the plain plane flew 4.0, 4.2, 4.1, 4.3 and, once, 7.2~m, because a gust of wind caught it. The average of all five is $23.8\div5\approx4.8$~m, but four of five throws were close to 4.2. Do not delete the 7.2. Write it down, say why you think it happened, and then also report the average of the other four (4.15, about 4.2). Both numbers tell the reader something.
+
+\clearpage
+
+\begin{puzzle}{Means and spreads}
+Two groups of five throws are listed. Find each total, average and spread, and the gap.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.8}
+\begin{tabular}{@{}lccc@{}}
+ & \textbf{Throws (m)} & \textbf{Total} & \textbf{Average}\\
+Group X & 3.0, 3.3, 3.1, 3.4, 3.2 & \wline[1.3cm] & \wline[1.3cm]\\
+Group Y & 3.9, 4.1, 4.0, 4.2, 3.8 & \wline[1.3cm] & \wline[1.3cm]
+\end{tabular}
+\end{center}
+Spread of X: \wline[1.3cm] \quad Spread of Y: \wline[1.3cm] \quad Gap: \wline[1.3cm]\\
+Is the gap bigger than both spreads? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Can you tell?}
+Class A: 5.0, 5.9, 4.4, 5.6, 5.1~m (average 5.2, spread 1.5). Class B: 5.3, 4.5, 5.9, 5.0, 5.4~m (average 5.2, spread 1.4).\\
+The averages are the same. Does this prove the two planes fly equally far? \wline[2cm]\\
+Write one sentence about what you would do next.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{How many more?}
+A test gave: plain 4.0, 4.5, 4.3 and clip 4.4, 4.0, 4.7 (metres).\\
+(a) Averages: plain \wline[1.3cm] clip \wline[1.3cm]\\
+(b) Spreads: plain \wline[1.3cm] clip \wline[1.3cm]\\
+(c) What should the next step be: celebrate, give up or throw more? \wline[2.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Hidden difference}
+A student threw the plain plane five times first, then the clip plane five times. The clip plane flew farther. Name a second thing that could have changed between the two groups, and how a mixed order would help.\\
+\rule{\linewidth}{0.5pt}\\[4pt]\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+
+\subhead{Plot your own throws}
+Put the results of your own clip test or ramp test on the axes below. Use blue for one version and red for the other, with one dot per throw. Write the numbers under the marks that suit your results.
+
+\begin{center}
+\begin{tikzpicture}[x=0.92cm]
+  \foreach \y/\l in {0.9/Version A,2.4/Version B}{
+    \draw[line width=1.1pt] (0,\y) -- (12,\y);
+    \foreach \x in {0,...,12}{\draw (\x,\y-0.1) -- (\x,\y+0.1); \node[draw=ink!60,minimum width=0.7cm,minimum height=0.45cm,anchor=north] at (\x,\y-0.15) {};}
+    \node[font=\sffamily\bfseries\scriptsize,anchor=south west] at (0,\y+1.0) {\l};
+    \foreach \x in {0,...,12}{\draw[gray!40] (\x,\y+0.1) -- (\x,\y+1.0);}
+  }
+\end{tikzpicture}
+\end{center}
+
+Average of A: \wline[1.6cm] \quad Spread of A: \wline[1.6cm]\\[8pt]
+Average of B: \wline[1.6cm] \quad Spread of B: \wline[1.6cm]\\[8pt]
+Gap: \wline[1.6cm] \quad Is the gap bigger than both spreads? \wline[1.6cm]
+
+\begin{puzzle}{Read the dot plot}
+Dots show how far two paper cups rolled, in cm. Cup A: 40, 42, 41, 43, 44. Cup B: 52, 55, 53, 51, 54.\\
+(a) Average of A \wline[1.3cm] average of B \wline[1.3cm]\\
+(b) Spread of A \wline[1.3cm] spread of B \wline[1.3cm]\\
+(c) Gap \wline[1.3cm]. Is it bigger than both spreads? \wline[1.6cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{My test diary}
+Use this page for any test you run for fun. Write what you changed, what you measured, and how it turned out.
+\renewcommand{\arraystretch}{2.4}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|p{1.3cm}|X|X|X|X|}
+\hline
+\textbf{Day} & \textbf{Question} & \textbf{What I changed} & \textbf{My averages} & \textbf{Could I tell?}\\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+\end{tabularx}
+\end{center}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book2-source/science/book2/sections/05-ice.tex
+\chapterhead{5}{Ice in Wrappings}{A new question, tested with the same method}\label{ch5}
+
+Everything so far was about paper planes. But the method is not about planes. It works for any question where you can change one thing and measure a result.
+
+Here is a new question. A cold drink at a picnic stays cold if you wrap it. Which wrapping keeps ice from melting longest: \textbf{nothing, aluminium foil, a paper towel or a wool sock}?
+
+\subhead{Plan before you start}
+Write the three kinds of things before touching any ice. Then think about what could secretly differ.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.4cm}p{7.6cm}@{}}
+\toprule
+\textbf{I change} & the wrapping: none, foil, paper towel or wool sock\\
+\textbf{I measure} & how many minutes until the ice cube has melted into water, checked every 5 minutes\\
+\textbf{I keep the same} & ice cube size and shape, starting temperature, saucer, spot in the room, start time, how many layers\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{tryit}{Ice in four wrappings}
+\textbf{You need:} four ice cubes from one tray, four saucers, foil, a paper towel, a wool sock, a timer, a notebook.
+\begin{enumerate}[leftmargin=1.6em]
+\item Put the four ice cubes on four saucers. Wrap three of them: one in foil, one in a paper towel, one in a sock. Leave one bare.
+\item Put all four saucers on a table, away from the sun, side by side. Start the timer when you start the last wrap.
+\item Every 5 minutes, peek. Write down when each ice cube has \textbf{fully} melted into water.
+\item Repeat the whole test a second time with new ice cubes. Compare the two runs.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Wrapping} & \textbf{Run 1 (min)} & \textbf{Run 2 (min)} & \textbf{Average (min)}\\ \hline
+Bare & & & \\ \hline
+Foil & & & \\ \hline
+Paper towel & & & \\ \hline
+Wool sock & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Ice cubes are cold and wet. Let an adult handle the freezer and clean up spills. Do not taste the water or ice.}
+
+\subhead{Practice numbers}
+\begin{worked}{Ice in four wrappings (practice numbers, not from a real test)}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}lcccc@{}}
+\textbf{Wrapping} & \textbf{Run 1} & \textbf{Run 2} & \textbf{Total} & \textbf{Average (min)}\\
+Bare & 30 & 34 & 64 & 32\\
+Foil & 40 & 44 & 84 & 42\\
+Paper towel & 55 & 59 & 114 & 57\\
+Wool sock & 90 & 86 & 176 & 88
+\end{tabular}\\[4pt]
+Spread in each pair is 4 minutes. The gaps between neighbours are 10, 15 and 31 minutes.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}[x=1.2cm,y=0.04cm]
+  \draw[line width=1.1pt] (0.4,0) -- (0.4,100) (0.4,0) -- (6,0);
+  \foreach \y in {0,20,40,60,80,100}{\draw (0.3,\y) -- (0.5,\y); \node[font=\sffamily\scriptsize,anchor=east] at (0.25,\y) {\y};}
+  \node[font=\sffamily\scriptsize,rotate=90] at (-0.4,50) {minutes until melted};
+  \foreach \x/\h/\c/\l in {1.2/32/sky/bare,2.5/42/sun/foil,3.8/57/leaf/paper towel,5.1/88/tangerine/wool sock}{
+    \fill[\c!70,draw=ink,line width=0.8pt] (\x-0.4,0) rectangle (\x+0.4,\h);
+    \node[font=\sffamily\bfseries\scriptsize,anchor=south] at (\x,\h) {\h};
+    \node[font=\sffamily\scriptsize,anchor=north] at (\x,-2) {\l};
+  }
+\end{tikzpicture}
+\end{center}
+
+\trust{We changed only the wrapping, kept the ice, the saucers, the spot and the start time the same, and ran the whole test twice. The two runs agreed to within 4 minutes for each wrapping.}
+{Repeating the test and getting the same order of wrappings makes a fluke unlikely. The gaps between wrappings (10, 15 and 31 minutes) are much bigger than the 4-minute difference between runs.}
+{Why the sock wins, or whether it would win with warmer air, bigger ice or a thinner sock. We tested one sock, one foil and one paper towel.}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The sock lasted 88 minutes and the foil 42. So wool is twice as good as metal at keeping ice cold. Is that a fair thing to say?
+\end{multix}
+
+\subhead{A second change hiding in the test}
+Look at the wrappings. The wool sock is much \textbf{thicker} than the foil. Foil is a thin sheet. So there are really two differences between the sock and the foil: the \emph{material} and the \emph{thickness}. Our test changed both at once. We cannot say whether wool is better than metal, only that this thick sock beat this thin foil.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=3.6cm] at (0,0) {};
+  \node[cir,minimum width=2.4cm,font=\sffamily\scriptsize] at (0,0.8) {foil};
+  \node[cir,minimum width=2.4cm,font=\sffamily\scriptsize,fill=tomato!25] at (0,0.1) {thin};
+  \node[cir,minimum width=2.4cm,font=\sffamily\scriptsize] at (0,-0.65) {same ice};
+  \node[bigcir,minimum size=3.6cm] at (5,0) {};
+  \node[cir,minimum width=2.4cm,font=\sffamily\scriptsize] at (5,0.8) {wool sock};
+  \node[cir,minimum width=2.4cm,font=\sffamily\scriptsize,fill=tomato!25] at (5,0.1) {thick};
+  \node[cir,minimum width=2.4cm,font=\sffamily\scriptsize] at (5,-0.65) {same ice};
+  \node[note,text width=2.2cm,align=center] at (2.5,0) {two circles differ in two places};
+\end{tikzpicture}
+\end{center}
+
+To find out about the material alone, wrap the foil in several layers until it is as thick as the sock, or compare materials that are the same thickness. That would be a new, better test.
+
+\begin{keepbox}
+Our ice test changed the wrapping. \textbf{We kept} \wline[3.4cm] \textbf{the same, but we also let} \wline[3.2cm] \textbf{change by accident}.
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Ice averages}
+Ice in a foil wrap melted in 44 and 48~min across two runs. Ice in a paper towel melted in 60 and 62~min.\\
+(a) Foil average: \wline[1.4cm]~min \quad Paper towel average: \wline[1.4cm]~min\\
+(b) Gap between the averages: \wline[1.4cm]~min\\
+(c) Spreads: foil \wline[1.2cm] paper towel \wline[1.2cm]\\
+(d) Is the gap bigger than both spreads? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Sponge test}
+Two sponges were soaked in water and weighed. Sponge A is large and held 52~g of water. Sponge B is small and held 38~g of water. A student says: ``Sponge A is a better sponge.''\\
+(a) What difference is hiding in this test? \wline[4cm]\\
+(b) How could you make the test fair? \wline[4.5cm]\\
+(c) A dry sponge weighs 10~g and wet weighs 62~g. How much water did it hold? \wline[2cm]~g
+\end{puzzle}
+
+\begin{puzzle}{Spot the second change}
+Which of these ice tests has a hidden second change? Tick every one that does.
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[A] Four ice cubes from one tray, four wrappings, same table, same start.
+\item[B] A big ice cube bare and a small ice cube in foil, same table, same start.
+\item[C] One ice cube in the sun in foil, another in the shade bare.
+\end{description}
+Tests with a hidden change: \wline[3cm]
+\end{puzzle}
+
+\begin{puzzle}{Plan your own ice test}
+Plan a fair test to find out whether \textbf{salted ice} melts faster than plain ice. (Do not taste it.) Fill in the card.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{@{}p{2.8cm}p{7.8cm}@{}}
+I change & \wline[7.6cm]\\
+I measure & \wline[7.6cm]\\
+I keep the same & \wline[7.6cm]\\
+ & \wline[7.6cm]\\
+\end{tabular}
+\end{center}
+\end{puzzle}
+\clearpage
+
+\subhead{Fixing the hidden change}
+Earlier we saw that the sock is thicker than the foil. Here is a better test: wrap the foil in \textbf{four layers} so it is about as thick as the sock. If thickness is what mattered, the foil should now do much better. Practice numbers, not from a real test:
+
+\begin{worked}{Thickness test (practice numbers)}
+\textbf{Foil, one layer:} 42~min. \textbf{Foil, four layers:} 61~min. \textbf{Wool sock:} 88~min.\\
+Thickness helped: four layers lasted 19~min longer than one layer. But the sock still lasted 27~min longer than the four-layer foil. So in this made-up result, thickness mattered, and the material may matter too.
+\end{worked}
+
+\begin{center}
+\begin{tikzpicture}[x=1.2cm,y=0.04cm]
+  \draw[line width=1.1pt] (0.4,0) -- (0.4,100) (0.4,0) -- (5,0);
+  \foreach \y in {0,20,40,60,80,100}{\draw (0.3,\y) -- (0.5,\y); \node[font=\sffamily\scriptsize,anchor=east] at (0.25,\y) {\y};}
+  \node[font=\sffamily\scriptsize,rotate=90] at (-0.4,50) {minutes until melted};
+  \foreach \x/\h/\c in {1.2/42/sun,2.6/61/leaf,4.0/88/tangerine}{
+    \fill[\c!70,draw=ink,line width=0.8pt] (\x-0.4,0) rectangle (\x+0.4,\h);
+    \node[font=\sffamily\bfseries\scriptsize,anchor=south] at (\x,\h) {\h};
+  }
+  \node[font=\sffamily\scriptsize,anchor=north,text width=1.6cm,align=center] at (1.2,-2) {foil, one layer};
+  \node[font=\sffamily\scriptsize,anchor=north,text width=1.6cm,align=center] at (2.6,-2) {foil, four layers};
+  \node[font=\sffamily\scriptsize,anchor=north,text width=1.6cm,align=center] at (4.0,-2) {wool sock};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Which sponge holds the most?}
+Cut two different sponges into pieces of the \emph{same size}, say 5~cm by 5~cm. Weigh each dry. Soak each for 10 seconds, let them drip for 10 seconds, weigh again. The water held is wet mass minus dry mass. (No scale? Squeeze each into a cup and compare the water level.)\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & \textbf{Dry (g)} & \textbf{Wet (g)} & \textbf{Water held (g)}\\ \hline
+\textbf{Sponge A} & & & \\ \hline
+\textbf{Sponge B} & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Sponge test, fair version (practice numbers)}
+Sponge A: dry 8~g, wet 46~g. Water held $46-8=38$~g.\\
+Sponge B: dry 10~g, wet 41~g. Water held $41-10=31$~g.\\
+Same size, same soak, same drip time. A held 7~g more.
+\end{worked}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Write your own trust box}
+Pick any test from this book that you have run: the paper clip test, the ramp test, the ice test or your own. Fill in the three lines about it, in your own words.
+
+\trust{\par\vspace{4pt}\rule{\linewidth}{0.4pt}\par\vspace{10pt}\rule{\linewidth}{0.4pt}\par\vspace{6pt}}
+{\par\vspace{4pt}\rule{\linewidth}{0.4pt}\par\vspace{10pt}\rule{\linewidth}{0.4pt}\par\vspace{6pt}}
+{\par\vspace{4pt}\rule{\linewidth}{0.4pt}\par\vspace{10pt}\rule{\linewidth}{0.4pt}\par\vspace{6pt}}
+
+\begin{multix}[ok]\multixbot[ok]\tcblower
+A good ``what it does not show'' line is hard to write, and it is the most useful one. Try finishing this sentence: ``This test does not show whether\ldots''
+\end{multix}
+
+\begin{puzzle}{Which trust line is honest?}
+Three students finished the same sentence for the ice test: ``The test does not show\ldots''
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[A] \ldots anything, because ice is cold.
+\item[B] \ldots whether wool beats foil, because the sock was thicker.
+\item[C] \ldots that the test was perfect.
+\end{description}
+Which one is honest and specific? \wline[1.5cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book2-source/science/book2/sections/06-evidence.tex
+\chapterhead{6}{What the Evidence Supports}{Saying what the test showed, no more and no less}\label{ch6}
+
+A fair test gives you evidence. Evidence is not the same as a conclusion. This chapter is about the gap between them.
+
+Here are four sentences someone might write after the paper clip test. They are not equally safe.
+
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.35em]
+\item[\textbf{A.}] ``In our test, the clip planes flew 5.3~m on average and the plain planes 4.1~m.''
+\item[\textbf{B.}] ``In our test, a clip on the nose made the plane fly about 1.2~m farther.''
+\item[\textbf{C.}] ``A paper clip makes every paper plane fly farther.''
+\item[\textbf{D.}] ``The clip helps because it moves the weight forward.''
+\end{enumerate}
+
+Sentence A is a plain \textbf{report} of the numbers. Sentence B is a careful \textbf{claim}: it stays inside the conditions of the test. Sentence C is too big. We only tested one kind of plane, one clip and one thrower. Sentence D gives a \emph{reason}. Our test never looked at weight, so the reason is a guess, even if it is a good guess.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[draw=leaf,line width=1.3pt,rounded corners=3pt,fill=leaf!10,text width=2.6cm,align=center,inner sep=5pt,font=\sffamily\small] (a) at (0,0) {\textbf{Report}\\[2pt] what the numbers were};
+  \node[draw=sky,line width=1.3pt,rounded corners=3pt,fill=sky!10,text width=2.6cm,align=center,inner sep=5pt,font=\sffamily\small] (b) at (3.5,0) {\textbf{Claim}\\[2pt] what this test showed};
+  \node[draw=tangerine,line width=1.3pt,rounded corners=3pt,fill=tangerine!10,text width=2.6cm,align=center,inner sep=5pt,font=\sffamily\small] (c) at (7.0,0) {\textbf{Guess}\\[2pt] why it happened};
+  \node[draw=tomato,line width=1.3pt,rounded corners=3pt,fill=tomato!10,text width=2.6cm,align=center,inner sep=5pt,font=\sffamily\small] (d) at (10.5,0) {\textbf{Too big}\\[2pt] always, for every case};
+  \draw[-{Stealth},line width=1pt] (a) -- (b); \draw[-{Stealth},line width=1pt] (b) -- (c); \draw[-{Stealth},line width=1pt] (c) -- (d);
+\end{tikzpicture}
+\end{center}
+
+Think of the ladder from Book~1: observed, counted, estimated, concluded. The further right a sentence is, the more you need to \emph{test it separately}. A report needs only the numbers. A guess about why needs a new test.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+I tried the clip test on one plane, once, and it flew 8~m. So I can now announce: all clips make all planes fly 8~m. Is that science?
+\end{multix}
+
+\begin{worked}{An old, famous fair test}
+In 1747 a ship's surgeon named James Lind took twelve sailors who all had scurvy and who all ate the same ship's food. He split them into six pairs and gave each pair a different treatment, including cider, vinegar, seawater and oranges and lemons. He reported that the pair who got the oranges and lemons recovered fastest. Lind kept the sailors' food and conditions alike, and changed only the treatment. Twelve people is a very small test by today's standards.
+\end{worked}
+
+\subhead{Seven lines for a test report}
+The five-line report from Book~1 grows by two lines when a test compares things.
+
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!60,boxrule=1pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=7pt,after skip=7pt]
+\sffamily\small
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item \textbf{Question.} What I wanted to find out.
+\item \textbf{What I changed and what I measured.}
+\item \textbf{What I kept the same.}
+\item \textbf{My readings.} All of them.
+\item \textbf{My answer.} Averages, spread and the gap.
+\item \textbf{What I claim, and what I do not.}
+\item \textbf{What I kept and what it hides.}
+\end{enumerate}
+\end{tcolorbox}
+
+\clearpage
+
+\begin{worked}{A sample report (practice numbers)}
+\textbf{1. Question.} Does a paper clip on the nose make a paper plane fly farther?\\
+\textbf{2. Change and measure.} I changed the clip (none, or one small clip). I measured the distance from the launch line to the first landing, nearest 0.1~m.\\
+\textbf{3. Kept the same.} The same paper, the same fold, the same thrower, the same launch line and push, the same hall, in a mixed order.\\
+\textbf{4. Readings (m).} No clip: 4.1, 3.8, 4.4, 4.0, 4.2. Clip: 5.2, 5.6, 5.1, 5.4, 5.2.\\
+\textbf{5. Answer.} No clip about 4.1~m (spread 0.6). Clip about 5.3~m (spread 0.5). Gap 1.2~m.\\
+\textbf{6. Claim.} In this test, the clip planes flew about 1.2~m farther. I do not claim this is true for other planes, other clips or other throwers. I do not know why it happened.\\
+\textbf{7. Kept and hidden.} I kept the averages, spreads and conditions. I set aside which throw was which, and the exact flight paths. A different thrower or paper may give different numbers.
+\end{worked}
+
+\subhead{Which sentence does the evidence support?}
+\begin{puzzle}{Safe sentences}
+In the ice test, wrapping type, average melting times were: bare 32 min, foil 42, paper towel 57, wool sock 88. Mark each sentence S (supported by the test), G (a guess about why, not tested) or B (too big for the test).
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[(a)] ``In this test, the ice in the sock lasted longest.'' \wline[1cm]
+\item[(b)] ``Wool is always the best insulator.'' \wline[1cm]
+\item[(c)] ``The sock won because it traps air.'' \wline[1cm]
+\item[(d)] ``The bare cube melted in about 32 minutes on average.'' \wline[1cm]
+\end{description}
+\end{puzzle}
+
+\begin{puzzle}{Repair the claim}
+A student writes: ``Flaps make paper planes fly farther.'' The flap test gave flat 4.2~m and flaps 4.3~m, with spreads of 0.9 and 1.1~m.\\
+Write a better, more honest sentence.\\
+\rule{\linewidth}{0.5pt}\\[4pt]\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Find what changed}
+A test says: ``We found that plants given plant food grew 3~cm taller. Both plants were beans and both had the same amount of water. One sat in the sun and the other in the shade.'' Is this fair? \wline[2cm] What is the second change? \wline[3.4cm]
+\end{puzzle}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Mixed review}
+Each puzzle uses something from an earlier chapter.
+
+\begin{puzzle}{Test detective}
+Read each story. Find the problem with the test.
+\begin{description}[leftmargin=1.6em,itemsep=0.4em,style=sameline]
+\item[(a)] ``We wanted to see whether blue paper planes fly farther than red ones. The blue one flew 5~m and the red one 4~m.'' (One throw each.) \wline[3cm]
+\item[(b)] ``We tested two kinds of tape for strength. We hung a heavy bag from one and a light bag from the other.'' \wline[3cm]
+\item[(c)] ``We threw the plain plane ten times. Then we threw the clip plane ten times. We were tired by the end.'' \wline[3cm]
+\end{description}
+\end{puzzle}
+
+\begin{puzzle}{Averages again}
+Plain plane: 3.8, 4.0, 4.2, 4.0, 4.0~m. Clip plane: 5.1, 5.3, 5.0, 5.4, 5.2~m.\\
+(a) Plain: total \wline[1.3cm] average \wline[1.3cm] \quad (b) Clip: total \wline[1.3cm] average \wline[1.3cm]\\
+(c) Gap: \wline[1.3cm] \quad (d) Spreads: plain \wline[1.2cm] clip \wline[1.2cm]
+\end{puzzle}
+
+\begin{puzzle}{Which claim?}
+Two classes ran the ramp test. Class A wrote ``A higher ramp sends cars farther.'' Class B wrote ``In our test, a ramp with two books sent the car about 44~cm farther than one book.'' Which claim is safer? \wline[2cm]\\
+Why?\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\clearpage
+\thispagestyle{fancy}\label{slop}
+\subhead{Slop check}
+Slop is hasty, gaudy work that forgot to take care. It can be made by a person or a machine, quickly or slowly. What matters is whether the work shows care for three things:
+\begin{itemize}[leftmargin=1.6em]
+\item \textbf{Salient:} Is the main point easy to see?
+\item \textbf{Simple:} Is there anything that does nothing but get in the way?
+\item \textbf{Relevant:} Does everything on the page help answer the question?
+\end{itemize}
+
+Here is a hasty poster about the ice test. Study it, then decide what is wrong.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.97]
+  \fill[cyan!30,draw=orange!80!black,line width=3pt] (0,0) rectangle (11.4,7.6);
+  \node[star,star points=10,fill=magenta!60,draw=blue,line width=2pt,minimum size=2.2cm,font=\bfseries\scriptsize,rotate=-12,text=yellow] at (1.4,6.2) {COOL!!!};
+  \node[font=\itshape\bfseries\Large,text=violet,rotate=3] at (6.4,6.8) {IcE iS sO ChIlLy};
+  \node[font=\ttfamily\tiny,text=red] at (6.4,6.15) {(no idea what the numbers mean lol)};
+  \foreach \x/\h/\c in {2.0/4.4/red,3.4/1.5/green,4.8/3.1/blue,6.2/2.2/orange}{
+    \fill[\c,draw=black,line width=0.8pt] (\x,0.9) rectangle (\x+1.0,0.9+\h);
+  }
+  \fill[yellow,draw=black] (7.8,1) circle (1cm);
+  \node[font=\tiny,text=black] at (7.8,1) {a pie?};
+  \node[font=\tiny,text=white,rotate=90] at (10.7,3) {ice ice ice ice ice ice ice};
+  \foreach \x/\y in {1.2/1.5,1.6/4.2,10.2/5.6,0.8/3}{\node[star,star points=5,fill=yellow,draw=red,minimum size=0.6cm] at (\x,\y) {};}
+  \node[font=\tiny,text=lime!50!black] at (5.4,0.45) {look at it!!!  best ever!!!  wow  wow};
+\end{tikzpicture}
+\end{center}
+
+\begin{slopbox}
+\textbf{(a)} What is the poster's main point? Can you tell?\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(b)} Name two things that are not simple, because they only distract.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(c)} Name two things that are missing, so that the bars cannot be read.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(d)} Which part is not relevant to the ice test at all?\\[3pt]\rule{\linewidth}{0.5pt}
+\end{slopbox}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Now you try}
+On a separate sheet, redraw the poster with the same four bars: 32, 42, 57 and 88~minutes. Give it a title that says what was tested, label the bars with the wrapping, label the axis with the unit, pick one or two calm colours, and delete everything that does not help. Check it against the three words: salient, simple, relevant.
+
+Or use the space below for the redraw.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,1.0);
+  \node[font=\sffamily\small,anchor=west] at (0.2,0.5) {Title:};
+  \draw[line width=1.3pt] (1,1.6) -- (1,9.6);\draw[line width=1.3pt] (1,1.6) -- (11,1.6);
+  \foreach \y in {2.6,3.6,...,8.6}{\draw[gray!40] (1,\y) -- (11,\y);}
+  \node[font=\sffamily\scriptsize,rotate=90] at (0.3,5.6) {label and unit here};
+  \node[font=\sffamily\scriptsize] at (6,1.3) {label what the bars stand for};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Design your own fair test}
+Pick one of these questions, or make up your own: Does a longer ramp send a toy car farther? Does warm water dissolve sugar faster? Does a taller paper tower fall over sooner in a breeze? Fill in the card. Run the test. Then fill in the results table.
+\begin{tcolorbox}[enhanced,colback=white,colframe=sky,boxrule=1.2pt,arc=2mm,left=8pt,right=8pt,top=6pt,bottom=6pt,before skip=7pt,after skip=7pt]
+\sffamily\small
+\textbf{Question.}\\[10pt]\rule{\linewidth}{0.5pt}\\[8pt]
+\textbf{I change.}\\[10pt]\rule{\linewidth}{0.5pt}\\[8pt]
+\textbf{I measure, with what, to what accuracy.}\\[10pt]\rule{\linewidth}{0.5pt}\\[8pt]
+\textbf{I keep the same.}\\[10pt]\rule{\linewidth}{0.5pt}\\[10pt]\rule{\linewidth}{0.5pt}\\[8pt]
+\textbf{How many times, and in what order.}\\[10pt]\rule{\linewidth}{0.5pt}\\[4pt]
+\end{tcolorbox}
+\renewcommand{\arraystretch}{2.2}
+\begin{center}\sffamily\scriptsize
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+ & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{Average}\\ \hline
+\textbf{Version A} & & & & & & \\ \hline
+\textbf{Version B} & & & & & & \\ \hline
+\end{tabular}
+\end{center}
+My claim, staying inside the test: \wline[5.5cm]\\[8pt]
+\rule{\linewidth}{0.5pt}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{What did we keep, across the whole book?}
+For each chapter, say one thing that was simplified, what was kept, and what was set aside. A sample is done for you.
+
+\renewcommand{\arraystretch}{2.3}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|>{\bfseries}p{2.1cm}|X|X|X|}
+\hline
+\textbf{Chapter} & \textbf{What we simplified} & \textbf{What we kept} & \textbf{What we set aside} \\ \hline
+1 Two planes & two planes thrown in different ways & the question and the one change we wanted to test & the extra differences that hid the answer \\ \hline
+2 One change & & & \\ \hline
+3 Write it down & & & \\ \hline
+4 Again and again & & & \\ \hline
+5 Ice in wrappings & & & \\ \hline
+6 Evidence & & & \\ \hline
+\end{tabularx}
+\end{center}
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Every test you have run in this book was a simplification of something. A fair test keeps most things the same on purpose, so that one difference can show. Next time a headline says something ``works'', you will want to ask: compared with what, and what else was different?
+\end{multix}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Tests to try at home}
+Here are ten questions you could test with things around the house. Pick three. For each one, write what you would change, what you would measure and one thing you would keep the same.
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item Does a ball bounce higher on a hard floor or on a rug?
+\item Does warm water or cold water dissolve a spoon of sugar faster?
+\item Does a paper cup or a plastic cup keep a hand-warm drink warm longer?
+\item Does a longer string make a pendulum swing more slowly?
+\item Does a bigger magnet pick up more paper clips?
+\item Does a paper towel or a cloth soak up more water?
+\item Does a heavier toy car roll farther down the same ramp?
+\item Does a plant by a window grow taller than one in a dim corner? (This takes weeks.)
+\item Does stirring dissolve salt faster?
+\item Do wide or narrow paper strips hold more coins before they sag?
+\end{enumerate}
+\renewcommand{\arraystretch}{2.4}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|p{1.2cm}|X|X|X|}
+\hline
+\textbf{Number} & \textbf{I change} & \textbf{I measure} & \textbf{I keep the same}\\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+\end{tabularx}
+\end{center}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Questions I still have}
+Write a question about testing that this book made you wonder about. Then write how you might find out.
+\par\vspace{1em}
+\foreach \i in {1,...,12}{\noindent\rule{\linewidth}{0.4pt}\par\vspace{20pt}}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/spherepop/junior-curriculum/science-book2-source/science/book2/sections/07-back.tex
+\clearpage\label{answers}
+{\sans\bfseries\LARGE\color{ink} Answers}\par
+\small
+Try every puzzle first. Where an answer shows a calculation, check the steps, not just the result.
+
+\subhead{Chapter 1}
+\textbf{Multix on the clip test.} Throwing one plane hard and the other softly is a second difference, so the test cannot say whether the clip or the push made the gap. \textbf{Spot the changes (Dev).} He meant to change plant food. Light also differs: sun against a dark cupboard. The test is not fair. \textbf{Keep box.} Kept: the paper, the spot, the thrower, the fold. Changed: only the one thing being tested.
+
+\textbf{1.1} B is fair. A changes the surface and the kind of ball as well as the weight. C changes the room as well as the music. A has the most hidden differences.\\
+\textbf{1.2} (a) C (b) M (c) K (d) K.\\
+\textbf{1.3} Eli. If the amounts of water differ, that is a second change, and then the result cannot say which change mattered.\\
+\textbf{1.4} (a) F. (b) U: time of day and tiredness differ. (c) F. (d) U: the torch and the toy differ. (e) F.\\
+\textbf{1.5} (a) The brand of towel. (b) The amount of towel and the size of the container. (c) Use the same amount of each towel in the same container.\\
+\textbf{1.6} (a) paper size. (b) water temperature. (c) the height of the tower.
+
+\subhead{Chapter 2}
+\textbf{Multix on his own test.} He threw one plane hard and the other softly, so the push differs as well as the clip. The 4.5~m gap cannot be blamed on the clip. \textbf{Keep box.} Kept: the typical distance and the conditions that stayed the same. Set aside: which throw was which.
+
+\textbf{2.1} (a) $3.9+4.2+4.5=12.6$, average 4.2~m, spread $4.5-3.9=0.6$~m. (b) $5.1+5.4+5.7=16.2$, average 5.4~m, spread 0.6~m. (c) $5.4-4.2=1.2$~m.\\
+\textbf{2.2} (a) Change the ramp length; measure how far the car rolls; keep the same car, floor and ramp tilt. (b) Change the water temperature; measure the minutes the ice takes to melt; keep the same ice cube, amount of water and starting time.\\
+\textbf{2.3} Any fair items, such as the same paper size, the same fold, the same thrower, the same launch line.\\
+\textbf{2.4} Sam. Three throws each is steadier than one. One throw can be a fluke.
+
+\subhead{Chapter 3}
+\textbf{Multix on his card.} No. ``A good way'' is vague, so two people will do different tests. \textbf{Keep box.} Kept: the question, the one change, what to measure, what to keep the same and how many times. Left off: opinions and stories about the throws.
+
+\textbf{3.1} Examples: how the car is released (let go or pushed), the ramp's steepness, or the ramp's surface. A hidden difference there changes the result.\\
+\textbf{3.2} Throw the plain plane, then the clip plane: 4. Fold two planes: 2. Find the averages: 6. Write down the distance: 5. Put a clip on one plane: 3. Tape a launch line: 1.\\
+\textbf{3.3} Examples: (a) ``Use a cup that holds 250~mL.'' (b) ``Wait 10 minutes, timed with a clock.'' (c) ``Stir 20 times, one turn a second.''\\
+\textbf{3.4} Examples: a different push, a different launch height, a different kind of paper, or measuring to the first landing in one class and to where the plane stopped in the other.\\
+\textbf{3.5} Question: does a higher ramp send the car farther? Change: the number of books under the ramp. Measure: how far the car rolls past the ramp. Keep the same: the car, the ramp, the floor and letting go without a push. Times: three rolls each, in a mixed order.\\
+\textbf{3.6} (a) The person who got 6.9. (b) Examples: How hard did you throw? From where? Was the same paper used? How did you measure?\\
+\textbf{Second card.} For example: ``Use one layer of each wrapping, about the same thickness, or record the thickness.''
+
+\subhead{Chapter 4}
+\textbf{Multix on flaps.} A gap of 0.1~m is far smaller than the spreads of 0.9 and 1.1~m, so the test cannot tell. \textbf{Keep box.} Kept: the typical distance and the spread. Set aside: which throw was which.
+
+\textbf{4.1} X: total 16.0, average 3.2, spread 0.4. Y: total 20.0, average 4.0, spread 0.4. Gap $4.0-3.2=0.8$~m. Yes, the gap is bigger than both spreads.\\
+\textbf{4.2} No. The averages match, but each spread is about 1.5~m, so the groups overlap heavily. Throw more before you decide.\\
+\textbf{4.3} (a) Plain $12.8\div3\approx4.3$, clip $13.1\div3\approx4.4$. (b) Plain spread 0.5, clip spread 0.7. (c) Throw more: the gap, 0.1~m, is much smaller than the spreads.\\
+\textbf{4.4} Examples: the thrower may have warmed up, got tired or got better, or the wind may have changed. A mixed order spreads such changes across both planes.\\
+\textbf{4.5} (a) A: $210\div5=42$ cm, B: $265\div5=53$ cm. (b) Both spreads are 4. (c) Gap 11~cm, which is bigger than both spreads.
+
+\subhead{Chapter 5}
+\textbf{Multix on wool and metal.} No. The sock is also much thicker than the foil, so material and thickness are both different. \textbf{Keep box.} Kept: the ice, the saucers, the spot and the start time. We also let the thickness change by accident.
+
+\textbf{5.1} (a) Foil $(44+48)\div2=46$~min, paper towel $(60+62)\div2=61$~min. (b) Gap 15~min. (c) Foil spread 4, paper towel spread 2. (d) Yes, 15 is bigger than 4 and 2.\\
+\textbf{5.2} (a) The sponges are different sizes. (b) Use sponges of the same size, soaked for the same time. (c) $62-10=52$~g.\\
+\textbf{5.3} B and C. In B the ice sizes differ. In C the sun and shade differ as well as the wrapping.\\
+\textbf{5.4} Change: salt or no salt, with the same amount of salt each time. Measure: minutes until the ice has melted. Keep the same: ice size, saucer, spot and starting time.\\
+\textbf{5.5} B. It names a real limit of the test. A is silly and C is vague.
+
+\subhead{Chapter 6}
+\textbf{Multix on one throw.} No. One throw of one plane cannot show anything about all clips and all planes. \textbf{Keep box.} See the recap table.
+
+\textbf{6.1} (a) S (b) B (c) G (d) S.\\
+\textbf{6.2} For example: ``In this test, planes with flaps flew about 4.3~m and flat planes about 4.2~m. The spreads were bigger than the gap, so the test cannot tell whether flaps matter.''\\
+\textbf{6.3} Not fair. Sun against shade is a second change, as well as the plant food.\\\\
+\textbf{6.4} (a) One throw each, so a fluke can decide. (b) The weights differ, so the tape is not the only change. (c) Tiredness grew during the second group, so the order was not mixed.\\
+\textbf{6.5} (a) $3.8+4.0+4.2+4.0+4.0=20.0$, average 4.0. (b) $5.1+5.3+5.0+5.4+5.2=26.0$, average 5.2. (c) Gap 1.2. (d) Spreads 0.4 and 0.4.\\
+\textbf{6.6} Class B. It stays inside the test and gives the number.
+\textbf{Slop check.} (a) You cannot tell: there is no title, no labels and no units. (b) Many fonts and colours, stars, a pie shape and rotated filler text. (c) Names for the bars and the unit, minutes. (d) The pie, the stars and the jokes.\\
+\textbf{Redraw.} One title, labelled bars and axis with minutes, one or two calm colours and nothing else.
+
+\textbf{Whole-book table.} Chapter 2: simplified a set of throws to an average and a spread, kept the typical distance and the conditions, set aside which throw was which. Chapter 3: simplified a test to a card, kept everything a stranger needs, set aside the thrower's opinions. Chapter 4: simplified five throws to an average and spread, kept the gap compared with the spread, set aside the order of the throws. Chapter 5: simplified a melting cube to a time, kept the minutes and the wrapping, set aside the exact shape. Chapter 6: simplified a test to a report, kept the claim and its limits, set aside the detail of each step.
+
+\clearpage\label{notes}
+{\sans\bfseries\LARGE\color{ink} Words}\par
+\small
+\begin{multicols}{2}
+\word{average}{the total of the readings divided by how many there are.}
+\word{claim}{a sentence that says what a test showed, within the limits of the test.}
+\word{evidence}{the numbers and observations a test gives you.}
+\word{fair test}{a test where only one thing is changed and everything else is kept the same.}
+\word{gap}{the difference between two averages.}
+\word{keep the same}{to hold a condition fixed in every trial.}
+\word{launch line}{a marked spot that every throw starts from.}
+\word{repeat}{to run the same test again, to see whether the result comes back.}
+\word{spread}{the biggest reading minus the smallest.}
+\word{test card}{a written list of the question, the change, the measurement and everything kept the same.}
+\word{unfair test}{a test where more than one thing differs between the versions being compared.}
+\word{variable}{something in a test that can change.}
+\end{multicols}
+
+\vspace{0.4em}
+{\sans\bfseries\large\color{sky!70!black} Notes for grown-ups}\par
+This book teaches that a result is only as good as the test behind it. Each chapter has one activity at a table or on the floor, one worked example with made-up practice numbers (labelled as such), one trust box, one ``what did we keep?'' prompt, and a page of puzzles.
+
+\textbf{Materials and safety.} Scrap paper, paper clips, a tape measure, a timer, ice cubes, saucers, aluminium foil, a paper towel and a sock. Throw planes gently, never toward faces or pets. Keep clips away from small children. Let an adult handle the freezer, and do not taste test materials.
+
+\textbf{Check boxes.} The trust boxes say what a check shows and what it does not show. Repeating a test shows that it can be repeated, not that the explanation is right. A gap bigger than the spread is only a rule of thumb, not a proof.
+
+\textbf{The practice numbers} in the worked examples (planes, ice, sponges) were made up so that the arithmetic is easy to check. They are not results of real experiments, and real results will differ. The ice example also hides a second change, the thickness of the wrapping, on purpose.
+
+\subhead{Sources}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.2em]
+\item R. A. Fisher. \emph{The Design of Experiments}. Oliver and Boyd, 1935. For changing one factor at a time and the logic of fair comparison.
+\item J. Lind. \emph{A Treatise of the Scurvy}. Edinburgh, 1753. For the 1747 comparison of treatments.
+\item J. R. Taylor. \emph{An Introduction to Error Analysis}, 2nd edition. University Science Books, 1997. For repeated measurement and spread.
+\end{itemize}
+
+\clearpage
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.4in] at ($(current page.north)+(0,-1.4in)$) {\Large Next in Science\\[6pt]\fontsize{28}{30}\selectfont Shadows That Tell Time};
+  \node[align=center,font=\sffamily,text width=4.6in,text=ink] at (current page.center) {A stick in the sun draws a line on the ground, and the line moves. Book 3 shows how light travels, why shadows grow and shrink, and how to build a clock out of a stick, a stone and a sunny day.};
+  \node at ($(current page.south)+(0,2.6in)$) {\scalebox{3}{\multixbot[ok]}};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.south)+(0,0.9in)$) {Ages 9 to 11 \quad$\star$\quad Science Book 2};
+\end{tikzpicture}
+
+% END RECOVERED SOURCE
+
+\end{document}

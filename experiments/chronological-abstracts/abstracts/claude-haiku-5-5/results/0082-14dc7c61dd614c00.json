@@ -1,0 +1,51 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 82,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Functorial Integration of Bennett's Mechanistic AI Model into RSVP Theory: From Non-Diverging Gr\"uneisen Parameters to Self-Aware Agents",
+  "manuscript_id": "5259ec3cacc0373258df29480a896f070a21e90112d0a4b8c202f0ffb11ed574",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/11dbc77b5bbb27554c2a94b703dc96d582b009edcc3b045e53d0cc740c817730.tex",
+  "source_sha256": "11dbc77b5bbb27554c2a94b703dc96d582b009edcc3b045e53d0cc740c817730",
+  "source_bytes": 13399,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZAjqEgDk2BATYB1rRW",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 7462,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 648,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 4.202,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0082-14dc7c61dd614c00.json",
+  "review_status": "unreviewed",
+  "abstract": null,
+  "genre": "Speculative theoretical essay in expanded LaTeX form proposing a categorical functor between a mechanistic model of AI self-awareness and the RSVP field-theoretic framework, with appendices on sheaf cohomology, q-entropy, and a Grüneisen-parameter derivation.",
+  "limitations": [
+    "Many central definitions are asserted rather than derived: the functor F, the RSVP object and morphism categories, and the self-model endofunctor are specified by lists of correspondences without verification of functoriality or the stated commutativity.",
+    "The commutative diagram is presented as commuting under learning, but its arrows (e.g., update, F(infer)') are not defined in terms of the preceding structures, so the claimed naturality is not established.",
+    "The Grüneisen parameter derivation and the two-chart q* computation are sketchy: the action functional, the quantities Xi and Gamma, and the finiteness claim at q* are stated without worked calculation or justification.",
+    "The claim that Curv(S_{q*}) finite implies Gamma_RSVP(q*) finite is unsupported by the text.",
+    "The hardware-to-type-systems table and pipeline mappings are analogies rather than proven correspondences.",
+    "Cited sources and the RSVP framework are not included or explained in the manuscript, so the RSVP architecture cannot be checked against its stated definitions.",
+    "Several passages contain rendering defects (e.g., a broken tabular row separator, a malformed Yarncrawler operator reference, and inconsistent notation such as the symbol v versus \\mathcal{v}), and the bibliography is not integrated with in-text citation numbering.",
+    "The text mixes expository claims about Bennett's work with the author's own proposals, and does not clearly separate established results from conjecture or unimplemented design.",
+    "The manuscript is short and does not contain the full substantive development that a faithful retrospective abstract of its arguments would require."
+  ],
+  "source_assessment": "prospectus"
+}

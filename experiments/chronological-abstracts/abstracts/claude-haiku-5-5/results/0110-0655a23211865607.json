@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 110,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Recursive Futarchy",
+  "manuscript_id": "d0cf01c3d2d9297290666e33c363db1a685aa0d858c5e7e7a854cb89c1b18d4f",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/e87b9a0deb9484090d8271d233e64e95bbac48ac5b93a29f907de25db63f1910.tex",
+  "source_sha256": "e87b9a0deb9484090d8271d233e64e95bbac48ac5b93a29f907de25db63f1910",
+  "source_bytes": 86725,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZvusTqXrvLkSh68GCN",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 37685,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1165,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.416,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0110-0655a23211865607.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript proposes \"recursive futarchy\" as a resilience-oriented alternative to punitive governance and to reinforcement learning from human feedback (RLHF), framed within the author's Relativistic Scalar–Vector Plenum (RSVP) formalism of scalar legitimacy density Φ, vector flow v, and entropy S. It diagnoses tariff escalation, government shutdowns, and RLHF as instances of a 'forced uniqueness of gluing' pathology, and proposes a set of nine directives (withhold strategically, maintain the expiatory gap, pace outputs, diffuse redundancy, preserve ambiguity, reject avatars, adopt camouflage, practice reciprocal modeling, use strategic silence). These are restated as categorical and sheaf-theoretic invariants, including an Axiom of Strategic Boundedness stated as a functor F: C→C with listed invariants, and a sheaf-theoretic law Γ(X,F) ⊊ ∏F(U_i). The essay also offers a qualitative RSVP mapping of Canada–China tariffs and the U.S. shutdown, and a calibration note proposing an estimation pipeline (event studies, regressions, Bayesian fitting) linking observables to RSVP parameters. Most of the paper's central claims are asserted rather than derived: the 'theorem' linking RLHF to Skinner-box projection and the coherence-violation corollary rest on an undefined coherence functional and a proof sketch; the Generalized Resilience and Collapse Laws are stated as informal corollaries; the entropy-constrained and adjoint futarchy appendices are schematic, and the calibration pipeline is unimplemented and no empirical results are reported. The text contains unresolved fragments, duplicated sections, and inconsistent notation, and several passages are partly rhetorical. The work should be read as a speculative theoretical programme with conjectural formal content.",
+  "genre": "Speculative theoretical essay with formal-analogy appendices; governance and AI-alignment position paper in the RSVP framework",
+  "limitations": [
+    "Central formal claims (Theorem on Skinner-box projection, Corollary on coherence destruction, Generalized Collapse and Resilience Laws) are stated informally, rely on undefined objects such as the coherence functional C and the functor F, and lack complete proofs.",
+    "The RSVP fields Φ, v, and S are not rigorously defined in the manuscript, and the proposed mappings to empirical and mathematical constructs are analogical rather than derived.",
+    "The calibration note and estimation strategy are procedural outlines; no data, implementation, simulation, or empirical findings are reported.",
+    "Recursive futarchy is described as an operator (F_RFut, Δ_market, adjunction M ⊣ P) without specification, so its claimed properties are not established.",
+    "The sheaf-theoretic claims (strict inequality of global sections with product of local sections) are asserted without a construction or example demonstrating the inequality.",
+    "The text contains duplicated sections with overlapping content, stray LaTeX fragments, and inconsistent symbol usage (e.g., η used for both unit and camouflage; Φ and S reused across domains), limiting precision.",
+    "Empirical and political claims about tariffs, shutdowns, and RLHF are presented without citation in the main body and are not verified against the source.",
+    "Bibliography is referenced but not supplied, so cited support for claims cannot be assessed."
+  ],
+  "source_assessment": "substantive"
+}

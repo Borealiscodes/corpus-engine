@@ -1,0 +1,1478 @@
+\documentclass[11pt]{book}
+\usepackage{../../shared/junior-template}
+\renewcommand{\booktitlehead}{Shadows That Tell Time}
+\title{Shadows That Tell Time}
+\begin{document}
+\pagestyle{fancy}
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book3-source/science/book3/sections/00-front.tex
+% ------------------------------------------------------------------ cover (page 1)
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  % rays
+  \begin{scope}
+  \clip ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \foreach \a in {0,15,...,345}{
+    \fill[sun!70,opacity=0.5] ($(current page.center)+(0,0.8in)$) -- ++(\a:9in) -- ++(\a+7.5:9in) -- cycle;
+  }
+  \end{scope}
+  \fill[sun!35,opacity=0.9] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.south east)+(-0.4in,2.4in)$);
+  \node[star,star points=18,star point ratio=0.88,fill=tangerine,draw=ink,line width=1.6pt,minimum size=2.7cm,
+        font=\sffamily\bfseries,text=white,align=center,inner sep=0]
+     at ($(current page.north west)+(1.55in,-1.7in)$) {\Large SCIENCE\\[-1pt]\large Book 3};
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.7in]
+     at ($(current page.north)+(0.4in,-1.45in)$) {\fontsize{36}{46}\selectfont Shadows\\[8pt] That\hspace{0.3em}Tell\\[8pt] Time};
+  % big ruler across the middle
+  \fill[sun!80,draw=ink,line width=1.2pt] ($(current page.center)+(2.3in,1.0in)$) circle (0.55in);
+  \draw[sun!90!black,line width=2pt] ($(current page.center)+(2.3in,1.0in)$) -- ($(current page.center)+(0.2in,-1.0in)$);
+  \draw[ink,line width=5pt,line cap=round] ($(current page.center)+(0.2in,-1.0in)$) -- ($(current page.center)+(0.2in,-0.25in)$);
+  \draw[ink!70,line width=5pt,line cap=round] ($(current page.center)+(0.2in,-1.0in)$) -- ($(current page.center)+(-1.9in,-1.0in)$);
+  \draw[ink,line width=1.2pt] ($(current page.center)+(-2.8in,-1.0in)$) -- ($(current page.center)+(2.8in,-1.0in)$);
+  \node at ($(current page.center)+(1.6in,-2.35in)$) {\scalebox{3.1}{\multixbot[wow]}};
+  \node[anchor=center,fill=white,draw=ink,line width=1.2pt,rounded corners=6pt,font=\sffamily\bfseries\small,
+        text width=2.2in,align=center,inner sep=6pt]
+    at ($(current page.center)+(-1.15in,-2.55in)$) {Trace it. Measure it. Build a clock from a stick.\\[2pt]
+    \footnotesize Puzzles, projects and Multix the guide robot};
+  \node[font=\sffamily\bfseries\large,text=ink] at ($(current page.south)+(0,0.8in)$) {Ages 9 to 11};
+\end{tikzpicture}
+\clearpage
+
+% ------------------------------------------------------------------ inside front (page 2)
+\thispagestyle{plain}
+\begin{center}
+{\sans\bfseries\large This book belongs to}\quad\wline[6cm]
+\end{center}
+\vspace{0.1cm}
+
+{\sans\bfseries\LARGE\color{ink} Hello. I am Multix.}\par
+\begin{multix}[wow]\multixbot[wow]\tcblower
+I am a guide robot. I read every instruction very carefully, which is why I sometimes get things wrong.
+When I make a mistake, see whether you can catch it. I never give away a puzzle answer.
+\end{multix}
+
+\subhead{How this book works}
+Every book in this series asks the same few questions, so once you have read this page you will know your way around.
+
+\begin{itemize}[leftmargin=1.6em,itemsep=0.45em]
+\item[\textcolor{leaf}{\ding{108}}] \textbf{Try it} boxes tell you what to do with a ruler, a cup, some string or a clock. You need nothing from a shop. Everything is at home or at school.
+\item[\textcolor{sun!80!black}{\ding{108}}] \textbf{What did we keep?} After you simplify something, such as keeping the same conditions in a test or averaging several throws, you say what stayed and what was set aside. Simplifying is fine. Forgetting what you set aside is not.
+\item[\textcolor{tangerine}{\ding{108}}] \textbf{What makes this correction trustworthy?} When you fix or improve an answer, a box says what you checked, what the check gives you reason to trust, and what it does \emph{not} show.
+\item[\textcolor{sky}{\ding{108}}] \textbf{Circles} show how a number was made. Page~\pageref{circlecard} explains how to read them, and Book~1 introduced them.
+\item[\textcolor{grape}{\ding{108}}] \textbf{Puzzles} come at the end of each chapter. Try them before you look at the answers on page~\pageref{answers}.
+\item[\textcolor{tomato}{\ding{108}}] \textbf{Slop check} is a page near the end. Slop is hasty, gaudy work that forgot to take care. You will learn to spot it and to fix it.
+\end{itemize}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+Here is a fact about me. I held my hand in front of a torch and the shadow on the wall was huge. I decided that my hand had grown. Chapter~2 will explain why I should be embarrassed.
+\end{multix}
+\clearpage
+
+% ------------------------------------------------------------------ contents and kit (page 3)
+\thispagestyle{plain}
+{\sans\bfseries\LARGE\color{ink} In this book}\par\vspace{0.2cm}
+{\sans\large
+\begin{tabular}{@{}p{0.9cm}p{7.6cm}r@{}}
+\textcolor{tangerine}{\bfseries 1} & Light Goes Straight & \pageref{ch1}\\[3pt]
+\textcolor{tangerine}{\bfseries 2} & Big Shadow, Small Shadow & \pageref{ch2}\\[3pt]
+\textcolor{tangerine}{\bfseries 3} & A Stick in the Sun & \pageref{ch3}\\[3pt]
+\textcolor{tangerine}{\bfseries 4} & Building a Shadow Clock & \pageref{ch4}\\[3pt]
+\textcolor{tangerine}{\bfseries 5} & Mirrors and Light Paths & \pageref{ch5}\\[3pt]
+\textcolor{tangerine}{\bfseries 6} & What a Shadow Keeps & \pageref{ch6}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Slop check & \pageref{slop}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Answers & \pageref{answers}\\[3pt]
+\textcolor{sky}{\bfseries $\star$} & Words, and notes for grown-ups & \pageref{notes}\\
+\end{tabular}}
+
+\begin{tryit}{Gather your kit}
+You will use these things across the six chapters. Everything is found at home or at school. Measuring comes from Book~1 and fair testing from Book~2.
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1.2em]
+\item a torch (a phone torch is fine)
+\item a stick or ruler, about 30 cm
+\item a ruler and a tape measure
+\item cardboard, scissors and tape
+\item chalk or small stones
+\item a small mirror
+\item a sunny day or three
+\item a watch or clock
+\item a pencil and a notebook
+\item a calculator (optional)
+\end{itemize}
+\end{multicols}
+\end{tryit}
+\adult{\textbf{Never look at the sun}, not even for a second, and never aim a mirror at anyone's eyes. In this book you will study the sun only through the shadows it makes. Scissors and tape need care. Nothing here needs a flame or mains electricity.}
+
+{\sans\bfseries\large\color{sky!70!black} Units in this book}\par
+We use the metric system: centimetres (cm), metres (m), minutes (min) and hours (h), and degrees for angles.
+There are 10~mm in 1~cm and 100~cm in 1~m. If you are used to inches, one inch is about 2.5~cm. We will use that only in side notes.
+\clearpage
+
+% ------------------------------------------------------------------ circle card (page 4)
+\thispagestyle{plain}\label{circlecard}
+{\sans\bfseries\LARGE\color{ink} Reading the circles}\par\vspace{0.1cm}
+A circle holds a group of things together. There are three things you can do with circles in this series.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.22]
+  % POP
+  \node[font=\sffamily\bfseries,text=tomato] at (0,2.6) {1. POP};
+  \node[bigcir,minimum size=2.2cm] (p) at (0,0.8) {};
+  \foreach \x/\y/\t in {-0.35/1.15/2.1,0.4/1.2/1.9,-0.45/0.5/2.0,0.4/0.45/2.2}{\node[cir,inner sep=1pt,font=\sffamily\bfseries\scriptsize] at (\x,\y) {\t};}
+  \node[valcir] (pv) at (0,-1.5) {2.05};
+  \draw[popA] (p) -- node[right,note] {pop} (pv);
+  % MOVE
+  \node[font=\sffamily\bfseries,text=sky!70!black] at (4.0,2.6) {2. MOVE};
+  \node[cir] (m1) at (3.0,0.8) {12}; \node[cir] (m2) at (5.0,0.8) {7};
+  \draw[moveA] (m1) -- node[above,note] {5 beans} (m2);
+  \node[note,anchor=east] at (2.35,0.8) {before};
+  \node[cir] at (3.0,-1.5) {7}; \node[cir] at (5.0,-1.5) {12};
+  \node[note,anchor=east] at (2.35,-1.5) {after};
+  % WRAP
+  \node[font=\sffamily\bfseries,text=tangerine!80!black] at (8.0,2.6) {3. WRAP};
+  \node[wrapcir,minimum size=2.5cm] (w) at (8.0,0.5) {};
+  \node[valcir,font=\sffamily\bfseries\scriptsize] at (8.0,0.9) {14.5};
+  \node[note] at (8.0,0.05) {$-\,2.0$};
+  \node[valcir] at (8.0,-1.5) {12.5};
+\end{tikzpicture}
+\end{center}
+
+\begin{description}[leftmargin=0pt,itemsep=0.4em,style=unboxed]
+\item[\textcolor{tomato}{\sans\bfseries Pop}] Squash a group down to one value that sums it up, such as an average. A pop is a \emph{summary}, so it always loses something. Every time we pop, we say what the summary keeps and what it loses.
+\item[\textcolor{sky!70!black}{\sans\bfseries Move}] An arrow that carries something from one circle to another, such as beans or water. Nothing is summarized. You will see more of moves in later books.
+\item[\textcolor{tangerine!80!black}{\sans\bfseries Wrap}] When you correct something, draw a new dashed circle around the old one and show what changed. The old work stays visible, so anyone can check it.
+\end{description}
+
+\subhead{A shadow is three circles in a line}
+\begin{center}
+\begin{tikzpicture}
+  \tikzset{fx/.style={draw=ink,rounded corners=2pt,fill=white,font=\sffamily\scriptsize,minimum width=1.9cm,inner sep=2pt}}
+  \node[bigcir,minimum size=2.4cm] (a) at (0,0) {}; \node[fx] at (0,0) {light};
+  \node[bigcir,minimum size=2.4cm] (b) at (3.4,0) {}; \node[fx] at (3.4,0) {object};
+  \node[bigcir,minimum size=2.4cm] (c) at (6.8,0) {}; \node[fx] at (6.8,0) {shadow};
+  \draw[moveA] (a) -- (b); \draw[moveA] (b) -- (c);
+  \node[note,anchor=west,text width=3cm,align=left] at (8.3,0) {Move the light, and the shadow circle changes. One change, one follow-up.};
+\end{tikzpicture}
+\end{center}
+\vfill
+\begin{multix}[ok]\multixbot[ok]\tcblower
+A pop is not a lie, but it is a shortcut. Any time I tell you a pop, I will tell you what it threw away.
+\end{multix}
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book3-source/science/book3/sections/01-straight.tex
+\chapterhead{1}{Light Goes Straight}{Why shadows have the shapes they have}\label{ch1}
+
+Stand in front of a lamp and hold up your hand. A dark patch appears on the wall behind it. That patch is a \textbf{shadow}. It is not a thing. It is a place where something blocked the light.
+
+Shadows work because of one simple fact: \textbf{light travels in straight lines}. When a straight line of light meets an object, the object stops it. Behind the object, that line never arrives, so the wall stays dark there.
+
+\begin{center}
+\begin{tikzpicture}
+  \fill[sun!80,draw=ink,line width=1pt] (0,0) circle (0.45);
+  \node[font=\sffamily\scriptsize] at (0,-0.85) {light};
+  \fill[ink!70,draw=ink] (3.2,-0.6) rectangle (3.5,0.6);
+  \node[font=\sffamily\scriptsize] at (3.35,-1.05) {object};
+  \draw[line width=1pt,color=sun!90!black] (0.45,0.2) -- (3.2,0.6) (0.45,0) -- (3.2,0.05) (0.45,-0.2) -- (3.2,-0.6);
+  \draw[line width=1pt,color=sun!90!black] (3.5,0.6) -- (8,1.9);
+  \draw[line width=1pt,color=sun!90!black] (3.5,-0.6) -- (8,-1.9);
+  \draw[line width=1pt,color=sun!90!black] (0.4,0.45) -- (8,2.6) (0.4,-0.45) -- (8,-2.6);
+  \fill[ink!80,opacity=0.55] (8,-1.9) rectangle (8.25,1.9);
+  \fill[sun!35] (8,1.9) rectangle (8.25,2.6) (8,-2.6) rectangle (8.25,-1.9);
+  \draw[line width=1.2pt] (8,-2.7) -- (8,2.7);
+  \node[font=\sffamily\scriptsize,anchor=west] at (8.4,0) {shadow};
+  \node[font=\sffamily\scriptsize,anchor=west] at (8.4,2.3) {lit};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Is light really straight? Three cards and a torch}
+\textbf{You need:} three pieces of card, a pencil to make a hole in each, a torch, and some putty or books to stand the cards up.
+\begin{enumerate}[leftmargin=1.6em]
+\item Make one small hole in the middle of each card, all at the same height from the bottom edge.
+\item Stand the cards in a row on a table, about 20~cm apart, with the holes lined up. Shine a torch through the first hole from a few centimetres away.
+\item Look at the third card. Is there a bright dot on it?
+\item Slide the middle card a few centimetres sideways. What happens to the dot?
+\end{enumerate}
+Write what you saw: \wline[6.5cm]
+\end{tryit}
+\adult{Use a torch, not the sun, and never look into a bright beam. Pencils make holes in card best with something soft underneath.}
+
+\subhead{What the cards show}
+When the three holes lined up on a straight line, light got through. When you moved one card, the dot disappeared. If light could bend around corners, it would have gone around the moved card. It did not. That is evidence that light travels in straight lines, at least through the air in a room.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+I have a plan. I will look around a corner by staring really hard. If light goes straight, then my eyes are very strong, so the corner should not matter. Is that a good plan?
+\end{multix}
+
+\subhead{Your eye needs light to arrive}
+You see an object when light from it reaches your eye. A shadow is a place where light did not reach. So when you look at your own shadow on the ground, you are looking at the ground where your body stopped the sun.
+
+\subhead{Three things in every shadow}
+Every shadow has three parts. You can draw each one as a circle, and an arrow shows what the light does next.
+
+\begin{center}
+\begin{tikzpicture}
+  \node[bigcir,minimum size=2.3cm] (a) at (0,0) {};\node[cir,minimum width=1.7cm,font=\sffamily\scriptsize] at (0,0) {light};
+  \node[bigcir,minimum size=2.3cm] (b) at (3.4,0) {};\node[cir,minimum width=1.7cm,font=\sffamily\scriptsize] at (3.4,0) {object};
+  \node[bigcir,minimum size=2.3cm] (c) at (6.8,0) {};\node[cir,minimum width=1.7cm,font=\sffamily\scriptsize] at (6.8,0) {shadow};
+  \draw[moveA] (a) -- node[above,note] {goes straight} (b);
+  \draw[moveA] (b) -- node[above,note] {blocks some} (c);
+  \node[note,text width=3.2cm,align=left,anchor=west] at (8.3,0) {\textbf{kept:} where the light is and where the object is\\\textbf{set aside:} colour and brightness};
+\end{tikzpicture}
+\end{center}
+
+When you change the light (move it, raise it, lower it), the shadow circle changes with it. Next chapters use that idea to predict shadows before you see them.
+
+\begin{keepbox}
+Drawing light as a straight line is a simplification. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Shadows have edges}
+A shadow's edge is where a straight line of light just misses the object. If the light is a tiny point, such as a small torch bulb far away, the edge is sharp. If the light is wide, such as a big window, light comes at the object from many places, and the edge looks blurry. We will draw the sharp kind in this book.
+
+\begin{tryit}{Sharp or blurry?}
+In a dim room, hold a pencil 5~cm in front of a white wall. Shine a small torch from far away, then a bigger lamp from close. Which makes the sharper shadow edge? \wline[3cm]\\
+Which light was closer to being a single point? \wline[3cm]
+\end{tryit}
+
+\begin{puzzle}{Straight lines}
+Three pencils stand in a row on a table, all the same height. A torch on the table shines along the row from the left. A shadow falls on the wall behind.\\
+(a) How many separate shadows would you see if the torch is in line with the pencils? \wline[1.2cm]\\
+(b) Why? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Is it a shadow?}
+Write S if it is a shadow (light blocked) and N if it is not.
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[(a)] The dark patch under a tree on a sunny day. \wline[1cm]
+\item[(b)] The reflection of a tree in a pond. \wline[1cm]
+\item[(c)] The dark shape of your head on a wall in front of a lamp. \wline[1cm]
+\item[(d)] A painting of a night sky. \wline[1cm]
+\end{description}
+\end{puzzle}
+
+\begin{puzzle}{Trace the line}
+A torch, a card with a small hole and a wall are in a line. The torch is 40~cm from the card and the card is 40~cm from the wall.\\
+(a) Draw the straight line of light from the torch through the hole to the wall. \\
+(b) If you move the card 5~cm up, does the dot on the wall move up, down or stay? \wline[2cm]
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1pt] (0,0) rectangle (10,3);
+  \fill[sun!70,draw=ink] (0.8,1.5) circle (0.3);
+  \draw[line width=2pt] (5,0.1) -- (5,1.3) (5,1.7) -- (5,2.9);
+  \draw[line width=2pt] (9.3,0.2) -- (9.3,2.8);
+  \node[font=\sffamily\scriptsize] at (0.8,0.9) {torch}; \node[font=\sffamily\scriptsize] at (5,-0.3) {card with hole}; \node[font=\sffamily\scriptsize] at (9.3,-0.3) {wall};
+\end{tikzpicture}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Corner}
+A ball sits behind a wall. You stand where you cannot see it. Draw (or say) why you cannot see it, using lines of light.\\
+\rule{\linewidth}{0.5pt}\\[4pt]\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+
+\subhead{A pinhole picture}
+Straight lines of light can make a picture. Poke a tiny hole in a card and hold it between a bright lamp and a white wall, in a dim room. A faint, upside-down picture of the lamp appears on the wall. Light from the top of the lamp travels in a straight line through the hole and lands on the lower part of the wall. Light from the bottom of the lamp lands on the upper part. The lines cross at the hole, so the picture is flipped.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[line width=3pt,color=ink] (4,-0.2) -- (4,0.15) (4,0.3) -- (4,2.4);
+  \draw[line width=3pt,color=ink] (4,-0.2) -- (4,-2.4);
+  \draw[line width=3pt,color=tomato] (0,-1) -- (0,1);
+  \node[font=\sffamily\scriptsize] at (0,-1.5) {object};
+  \draw[line width=1pt,color=sun!90!black] (0,1) -- (4,0.15) -- (7.2,-1.6);
+  \draw[line width=1pt,color=sun!90!black] (0,-1) -- (4,0.15) -- (7.2,1.6);
+  \draw[line width=3pt,color=tomato] (7.2,-1.6) -- (7.2,1.6);
+  \node[font=\sffamily\scriptsize] at (7.2,-2.0) {screen: picture upside down};
+  \node[font=\sffamily\scriptsize] at (4,2.8) {pinhole};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Make a pinhole picture}
+\textbf{You need:} a shoebox or a card tube, scrap of baking paper, tape, a pin, a bright lamp (not the sun).
+\begin{enumerate}[leftmargin=1.6em]
+\item Cut a small square window in one end of the box and tape baking paper over it as a screen.
+\item Poke one pin hole in the middle of the opposite end.
+\item Point the hole at a lamp in a dim room. Look at the baking paper from behind the box. Describe the picture. Is it upside down?
+\end{enumerate}
+\wline[7cm]
+\end{tryit}
+\adult{Never point a pinhole box at the sun and look through it. Use a lamp.}
+
+\begin{worked}{Predicting the picture (practice numbers)}
+A candle-sized lamp 10~cm tall is 40~cm in front of the pinhole and the screen is 10~cm behind it. The picture's height is $10\times10\div40=2.5$~cm. A practice measurement gave 2.6~cm. That is 0.1~cm from the prediction.
+\end{worked}
+
+\begin{puzzle}{Upside down}
+(a) A flame is 8~cm tall, 40~cm in front of a pinhole, and the screen is 10~cm behind. How tall is its picture? \wline[1.6cm]~cm\\
+(b) If you move the flame to 20~cm from the hole, is the picture bigger or smaller? \wline[2cm]
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book3-source/science/book3/sections/02-size.tex
+\chapterhead{2}{Big Shadow, Small Shadow}{What decides how large a shadow is}\label{ch2}
+
+Hold your hand close to a torch and the shadow on the wall is enormous. Pull your hand away and it shrinks. Your hand did not grow or shrink. The \emph{shadow} did.
+
+Light travels in straight lines, so you can predict the size of a shadow by drawing the lines. Draw a line from the light past the top of the object. Where it hits the wall is the top of the shadow.
+
+\begin{center}
+\begin{tikzpicture}[x=0.1cm,y=0.1cm]
+  % wall at x=60, torch at x=0, object height 10
+  \draw[line width=1.2pt] (60,-4) -- (60,36);
+  \fill[sun!80,draw=ink] (0,0) circle (3);
+  \node[font=\sffamily\scriptsize] at (0,-7) {light};
+  \draw[line width=1pt,dashed,color=ink!40] (0,0) -- (60,0);
+  % object at 20 (height 10)
+  \draw[line width=3pt,color=ink] (20,0) -- (20,10);
+  \draw[line width=1pt,color=tomato] (0,0) -- (60,30);
+  \draw[<->,line width=0.9pt] (63,0) -- (63,30) node[midway,right,font=\sffamily\scriptsize] {30};
+  % object at 40
+  \draw[line width=3pt,color=sky!80!black] (40,0) -- (40,10);
+  \draw[line width=1pt,color=sky!80!black] (0,0) -- (60,15);
+  \draw[<->,line width=0.9pt] (56,0) -- (56,15) node[midway,left,font=\sffamily\scriptsize] {15};
+  \node[font=\sffamily\scriptsize] at (20,-7) {object at 20};
+  \node[font=\sffamily\scriptsize] at (40,-7) {object at 40};
+  \node[font=\sffamily\scriptsize,anchor=north] at (60,-6) {wall at 60};
+\end{tikzpicture}
+\end{center}
+
+The red line passes the top of the object at 20~cm from the light. It reaches the wall at 30~cm up. The blue line passes the top of the same object at 40~cm from the light. It reaches the wall at only 15~cm. The closer the object is to the light, the bigger its shadow.
+
+\begin{tryit}{Shadow puppet test}
+Question: \textbf{does moving a puppet closer to the torch make its shadow taller?} Use the fair-test habits from Book~2.
+\begin{enumerate}[leftmargin=1.6em]
+\item Cut a card puppet 10~cm tall. Tape it to a stick so it stands up.
+\item Put a torch on a stack of books so it sits at the puppet's height. Tape a white sheet to the wall, 60~cm from the torch.
+\item Hold the puppet 20~cm from the torch, then 30, 40 and 50~cm. Keep the torch and the wall where they are.
+\item At each distance, measure the shadow's height on the wall, to the nearest cm. Do each distance twice.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{Distance from light (cm)} & \textbf{Shadow, try 1 (cm)} & \textbf{Shadow, try 2 (cm)} & \textbf{Average (cm)}\\ \hline
+20 & & & \\ \hline
+30 & & & \\ \hline
+40 & & & \\ \hline
+50 & & & \\ \hline
+\end{tabular}
+\end{tryit}
+\adult{Use a torch or phone light. Do not use a hot bulb that someone could touch.}
+
+\subhead{What stays the same, and what changes}
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{@{}p{3.4cm}p{7.6cm}@{}}
+\toprule
+\textbf{I change} & how far the puppet is from the light: 20, 30, 40 or 50~cm\\
+\textbf{I measure} & the height of the shadow on the wall, nearest cm\\
+\textbf{I keep the same} & the puppet (10~cm tall), the torch, the wall's distance (60~cm), the torch height\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+I have a plan. I will move the puppet closer to the light \emph{and} move the wall further away, to get an even bigger shadow. Then I will say the puppet position made it bigger. Is that a fair test?
+\end{multix}
+
+\subhead{Drawing predicts, measuring checks}
+Before you measure, you can predict by drawing. The drawing above says the shadow should be 30, 20, 15 and 12~cm at distances 20, 30, 40 and 50~cm. Here are practice numbers from a made-up run.
+
+\begin{worked}{Shadow puppet results (practice numbers, not from a real test)}
+\begin{center}\sffamily\small\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}cccc@{}}
+\textbf{Distance (cm)} & \textbf{Drawing says (cm)} & \textbf{Measured (cm)} & \textbf{Off by (cm)}\\
+20 & 30 & 29 & 1\\
+30 & 20 & 20 & 0\\
+40 & 15 & 16 & 1\\
+50 & 12 & 12 & 0
+\end{tabular}
+\end{center}
+\end{worked}
+
+The drawing was within 1~cm each time. That is a good sign for the drawing.
+
+\clearpage
+
+\begin{center}
+\begin{tikzpicture}[x=0.065cm,y=0.1cm]
+  \draw[line width=1pt] (0,0) -- (0,36) (0,0) -- (62,0);
+  \foreach \x in {20,30,40,50}{\draw (\x,-1) -- (\x,1); \node[font=\sffamily\scriptsize,below=2pt] at (\x,-1) {\x};}
+  \foreach \y in {10,20,30}{\draw (-1,\y) -- (1,\y); \node[font=\sffamily\scriptsize,left=2pt] at (-1,\y) {\y};}
+  \node[font=\sffamily\scriptsize] at (36,-8) {distance from light (cm)};
+  \node[font=\sffamily\scriptsize,rotate=90] at (-10,18) {shadow height (cm)};
+  \draw[line width=1.2pt,color=sky,dashed] (20,30) -- (30,20) -- (40,15) -- (50,12);
+  \foreach \x/\y in {20/29,30/20,40/16,50/12}{\fill[tomato,draw=ink] (\x,\y) circle (1.2);}
+\end{tikzpicture}
+\end{center}
+The dashed line is the drawing's prediction and the dots are the measurements. They sit almost on top of each other.
+
+\trust{We drew a prediction first, then measured the shadow heights, changing only the puppet's distance from the light and doing each distance twice.}
+{When a drawing made from straight lines predicts the measured heights to within 1~cm at four distances, the straight-line idea is working. Changing only the distance means the distance, not the torch or wall, is the likely reason for the change.}
+{That the drawing works for fuzzy lights, curved objects or very big shadows. It also does not show \emph{why} light goes straight. Four distances and one puppet are a small test.}
+
+\subhead{A pattern in the numbers}
+Look at the last column of the table in the worked box: the shadow gets smaller as the puppet moves away, but not by the same amount each time. From 20 to 30~cm it drops by 10~cm, from 30 to 40 it drops by 5, and from 40 to 50 it drops by 3. Equal steps in distance do not give equal steps in shadow height.
+
+\begin{keepbox}
+We predicted shadows with straight-line drawings. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\begin{puzzle}{Predict the shadow}
+Use the drawing method: the object is 10~cm tall and the wall is 60~cm from the light.\\
+(a) The object is 15~cm from the light. How tall is the shadow? \wline[2cm]~cm\\
+(b) The object is 60~cm from the light, right against the wall. How tall is the shadow? \wline[2cm]~cm\\
+Hint: shadow height $=10\times60\div$ distance.
+\end{puzzle}
+
+\begin{puzzle}{Spot the unfair test}
+Mara tests how the distance from the light changes a shadow. She moves the puppet closer to the torch, and she also moves the torch to a lower shelf. The shadow gets taller.\\
+(a) What did Mara mean to change? \wline[4cm]\\
+(b) What else changed? \wline[4cm]\\
+(c) How would you fix the test? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Check the numbers}
+A student measured these shadows for a 10~cm puppet at 20, 30, 40, 50~cm: 30, 20, 15, 11~cm.\\
+(a) What does the drawing predict for 50~cm? \wline[1.5cm]\\
+(b) How far off was the 11~cm reading? \wline[1.5cm]\\
+(c) Does this change your trust in the drawing? Why or why not?\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Bigger or smaller?}
+Write B (bigger) or S (smaller) for the shadow:
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[(a)] You move your hand toward the torch. \wline[1cm]
+\item[(b)] You move the wall closer to the torch and the hand stays still. \wline[1cm]
+\item[(c)] You use a taller puppet at the same distance. \wline[1cm]
+\end{description}
+\end{puzzle}
+\clearpage
+
+\subhead{More shadow sums}
+Use the same rule: shadow height $=$ object height $\times$ wall distance $\div$ object distance.
+
+\begin{puzzle}{Your hand}
+Your hand is 18~cm tall. The wall is 60~cm from the torch.\\
+(a) The hand is 20~cm from the torch. Shadow: \wline[1.6cm]~cm\\
+(b) The hand is 40~cm from the torch. Shadow: \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Two puppets}
+A 10~cm puppet and a 20~cm puppet are both 30~cm from the torch, wall at 60~cm.\\
+Shadows: \wline[1.6cm]~cm and \wline[1.6cm]~cm. How many times taller is the second shadow? \wline[1.6cm]
+\end{puzzle}
+
+\begin{puzzle}{Move the wall}
+A 10~cm puppet is 20~cm from the torch. The wall is moved from 60~cm away to 80~cm away.\\
+New shadow height: \wline[1.6cm]~cm. Did it grow or shrink? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Read the graph}
+From the graph earlier in this chapter, about how tall was the shadow at 30~cm? \wline[1.6cm]~cm\\
+At what distance was it about 15~cm? \wline[1.6cm]~cm
+\end{puzzle}
+
+\begin{puzzle}{Explain to a friend}
+In one or two sentences, explain why the shadow of your hand grows when you bring it closer to the torch.\\
+\rule{\linewidth}{0.5pt}\\[4pt]\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book3-source/science/book3/sections/03-stick.tex
+\chapterhead{3}{A Stick in the Sun}{Following the sun by what it leaves on the ground}\label{ch3}
+
+The sun is a light, a very big one that is very far away. Because it is so far away, its light arrives almost in parallel lines, and everything on the ground gets the same direction of light. A shadow from the sun is long or short, and points one way or another, depending on where the sun is in the sky.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[line width=1.2pt] (-1,0) -- (11,0);
+  \draw[line width=3pt,color=ink] (5,0) -- (5,1.6);
+  % morning
+  \fill[sun!80,draw=ink] (0.4,1.3) circle (0.3);
+  \draw[sun!90!black,line width=1pt] (0.7,1.28) -- (5,1.6) (0.6,1.15) -- (8.5,0);
+  \draw[line width=3pt,color=ink!50] (5,0) -- (8.5,0);
+  \node[font=\sffamily\scriptsize] at (7.2,-0.45) {morning: long shadow};
+  \node[font=\sffamily\scriptsize] at (2,0.7) {low sun};
+\end{tikzpicture}
+\hspace{0.5cm}
+\begin{tikzpicture}
+  \draw[line width=1.2pt] (-1,0) -- (11,0);
+  \draw[line width=3pt,color=ink] (5,0) -- (5,1.6);
+  \fill[sun!80,draw=ink] (5.9,4.0) circle (0.3);
+  \draw[sun!90!black,line width=1pt] (5.8,3.7) -- (5,1.6) (5.85,3.7) -- (6.0,0);
+  \draw[line width=3pt,color=ink!50] (5,0) -- (5.6,0);
+  \node[font=\sffamily\scriptsize] at (7.2,-0.45) {midday: short shadow};
+  \node[font=\sffamily\scriptsize] at (3.8,3) {high sun};
+\end{tikzpicture}
+\end{center}
+
+When the sun is low, light comes in at a shallow angle and the shadow stretches out. When the sun is high, the light comes steeply down and the shadow is short. A shadow also always points \textbf{away} from the sun. If the sun is in the east, the shadow points west.
+
+\adult{\textbf{Never look at the sun.} You will study the sun only by looking at the shadows on the ground. Do the tracing outdoors on a flat, safe spot, and take a hat and water.}
+
+\begin{tryit}{Trace a stick's shadow all day}
+\textbf{You need:} a stick or ruler about 30~cm tall, modelling clay to hold it up, a large sheet of paper taped to a flat spot in the sun, a pencil and a clock.
+\begin{enumerate}[leftmargin=1.6em]
+\item Tape the paper down so it cannot move. Stand the stick upright in clay on the paper and trace round the base. Do not move the stick or the paper again.
+\item On the hour, mark the tip of the shadow with a dot and write the time next to it.
+\item Do this at least five times through the day, for example 9, 11, 1, 3 and 5.
+\item Afterwards, draw a line from the base to each dot and measure each line.
+\end{enumerate}
+\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+\textbf{Time} & & & & & & \\ \hline
+\textbf{Shadow length (cm)} & & & & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\subhead{Fair test, again}
+Your paper and stick stay in one place. The only thing that changes is the \textbf{time}. Everything else, such as the stick's height and where the shadow falls, is kept the same, so any change in the shadow comes from the sun's movement.
+
+\clearpage
+
+\subhead{Practice numbers}
+Here is a made-up day for a stick 30~cm tall, in a place in the northern half of the world. The numbers are practice numbers, not from a real day.
+
+\begin{worked}{One practice day, a 30~cm stick}
+\begin{center}\sffamily\small\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}l*{9}{c}@{}}
+\textbf{Time} & 8:00 & 9:00 & 10:00 & 11:00 & 12:00 & 13:00 & 14:00 & 15:00 & 16:00\\
+\textbf{Length (cm)} & 62 & 45 & 34 & 28 & 26 & 28 & 35 & 46 & 64
+\end{tabular}
+\end{center}
+The shortest shadow is 26~cm at 12:00. The shadow is longest early and late: 62~cm at 8:00 and 64~cm at 16:00.
+\end{worked}
+
+Plot the shadow tips, looking down from above. The stick stands at the dot at the bottom, north is up.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!30,line width=0.5pt] (-3.2,0) -- (3.2,0) (0,-0.1) -- (0,2.2);
+  \fill[ink] (0,0) circle (1.3mm);
+  \node[font=\sffamily\scriptsize,anchor=north] at (0,-0.15) {stick};
+  \node[font=\sffamily\scriptsize,anchor=south] at (0,2.2) {north};
+  \node[font=\sffamily\scriptsize,anchor=east] at (-3.2,0.15) {west};
+  \node[font=\sffamily\scriptsize,anchor=west] at (3.2,0.15) {east};
+  \draw[ink!40,line width=1pt] (0,0) -- (-2.53,1.18); \fill[tomato,draw=ink] (-2.53,1.18) circle (1.3mm);
+  \node[font=\sffamily\scriptsize,anchor=south] at (-2.53,1.3599999999999999) {8:00};
+  \draw[ink!40,line width=1pt] (0,0) -- (-1.3,1.55); \fill[tomato,draw=ink] (-1.3,1.55) circle (1.3mm);
+  \draw[ink!40,line width=1pt] (0,0) -- (-0.52,1.44); \fill[tomato,draw=ink] (-0.52,1.44) circle (1.3mm);
+  \node[font=\sffamily\scriptsize,anchor=south] at (-0.52,1.6199999999999999) {10:00};
+  \draw[ink!40,line width=1pt] (0,0) -- (-0.15,1.25); \fill[tomato,draw=ink] (-0.15,1.25) circle (1.3mm);
+  \draw[ink!40,line width=1pt] (0,0) -- (0.0,1.17); \fill[tomato,draw=ink] (0.0,1.17) circle (1.3mm);
+  \node[font=\sffamily\scriptsize,anchor=south] at (0.0,1.3499999999999999) {12:00};
+  \draw[ink!40,line width=1pt] (0,0) -- (0.18,1.25); \fill[tomato,draw=ink] (0.18,1.25) circle (1.3mm);
+  \draw[ink!40,line width=1pt] (0,0) -- (0.54,1.48); \fill[tomato,draw=ink] (0.54,1.48) circle (1.3mm);
+  \node[font=\sffamily\scriptsize,anchor=south] at (0.54,1.66) {14:00};
+  \draw[ink!40,line width=1pt] (0,0) -- (1.33,1.59); \fill[tomato,draw=ink] (1.33,1.59) circle (1.3mm);
+  \draw[ink!40,line width=1pt] (0,0) -- (2.61,1.22); \fill[tomato,draw=ink] (2.61,1.22) circle (1.3mm);
+  \node[font=\sffamily\scriptsize,anchor=south] at (2.61,1.4) {16:00};
+\end{tikzpicture}
+\end{center}
+
+In the morning the shadow points west. At midday it points north, because in the northern half of the world the midday sun is in the south. By afternoon it points east. (South of the equator the midday shadow points south instead.) The tips draw a gentle curve.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+The shadow is shortest at 12:00. So the sun must be highest at exactly 12:00 for everybody in the world. Is that right?
+\end{multix}
+
+\subhead{Shortest shadow is not always at 12:00}
+The sun is highest in the sky at a time called \textbf{solar noon}. Solar noon depends on where you live, and on whether your clocks have been moved for summer. In many places in summer it is closer to 1:00 on the clock. The practice day above happens to have its shortest shadow at 12:00. Your day may be different. The shortest shadow is the best sign of solar noon, not the clock.
+
+\begin{tryit}{Two sticks, one ratio}
+At the same time, measure the shadows of two sticks of different heights, standing on the same flat ground.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & \textbf{Stick height (cm)} & \textbf{Shadow (cm)} & \textbf{Shadow $\div$ height}\\ \hline
+\textbf{Short stick} & & & \\ \hline
+\textbf{Tall stick} & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Two sticks (practice numbers)}
+At 10:00, a 15~cm stick had a 17~cm shadow, a 30~cm stick had 34~cm and a 45~cm stick had 51~cm. $17\div15=1.13$, $34\div30=1.13$, $51\div45=1.13$. The ratio is the same for all three, about 1.1.
+\end{worked}
+
+At a given time, every upright thing makes a shadow that is the same number of times as long as the thing is tall. Taller things make longer shadows, in the same proportion.
+
+\trust{We traced the shadow tips of one stick through a day on paper that did not move, and we checked with two more sticks at one time.}
+{Keeping the stick and paper fixed means any change in the shadow comes from the sun's changing position. Three sticks giving the same ratio shows the idea of straight, parallel sunlight is working.}
+{Why the sun moves, or what the shadows would look like on another day of the year. One day, one place and a few sticks are a small test.}
+
+\begin{keepbox}
+The sun is reduced to a direction and a height. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\begin{puzzle}{Read the table}
+Use the practice day: 8:00 62, 9:00 45, 10:00 34, 11:00 28, 12:00 26, 13:00 28, 14:00 35, 15:00 46, 16:00 64 (cm).\\
+(a) When is the shadow shortest? \wline[1.8cm]\\
+(b) How much longer is the 9:00 shadow than the 12:00 shadow? \wline[1.8cm]~cm\\
+(c) Which is longer, the 10:00 or the 14:00 shadow? \wline[1.8cm]
+\end{puzzle}
+
+\begin{puzzle}{Which way?}
+The sun is in the east. Which way does a shadow point? \wline[2cm]\\
+At 3:00 in the afternoon in Canada, does the shadow point west, north or east? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Match the shadow}
+Write M (morning), N (midday) or A (afternoon) for each stick.
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \foreach \x/\sx/\l in {0/-2.0/a,4/0.2/b,8/2.0/c}{
+    \draw[line width=1pt] (\x-1.7,0) -- (\x+1.7,0);
+    \draw[line width=3pt,color=ink] (\x,0) -- (\x,1.2);
+    \draw[line width=3pt,color=ink!50] (\x,0) -- (\x+\sx,0);
+    \node[font=\sffamily\bfseries\small] at (\x,-0.7) {(\l)};
+  }
+  \node[font=\sffamily\scriptsize] at (0,1.7) {shadow points west, long};
+  \node[font=\sffamily\scriptsize] at (4,1.7) {shortest};
+  \node[font=\sffamily\scriptsize] at (8,1.7) {shadow points east, long};
+\end{tikzpicture}
+\end{center}
+(a) \wline[1cm] \quad (b) \wline[1cm] \quad (c) \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Where is the sun?}
+A shadow points toward the top of the page (north). Where is the sun, north, south, east or west? \wline[2cm]\\
+Is the shadow long or short if the sun is high? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Check the ratio}
+At noon a 20~cm stick has a 22~cm shadow. How long should the shadow of a 40~cm stick be at the same time? \wline[2cm]~cm\\
+How long should a 10~cm stick's shadow be? \wline[2cm]~cm
+\end{puzzle}
+\clearpage
+
+\subhead{Finding north with a stick}
+Your traced tips give you a way to find north. In the morning and afternoon, there is a time when the shadow has the \emph{same length} as it did earlier. The line that splits the two shadows in half points north (in the northern half of the world).
+
+\begin{tryit}{Find north}
+Use your traced page. Pick a morning tip and an afternoon tip with the same shadow length. Draw the two lines from the stick to those tips. Draw a line that splits the angle between them in half. That line points north. Check it with a map or a phone compass.\\[4pt]
+Morning tip length \wline[1.6cm]~cm \quad Afternoon tip length \wline[1.6cm]~cm
+\end{tryit}
+
+\begin{center}
+\begin{tikzpicture}
+  \fill[ink] (0,0) circle (1.3mm);
+  \draw[ink!50,line width=1pt] (0,0) -- (-1.15,1.2) (0,0) -- (1.15,1.2);
+  \fill[tomato,draw=ink] (-1.15,1.2) circle (1.3mm);\fill[tomato,draw=ink] (1.15,1.2) circle (1.3mm);
+  \draw[dashed,line width=1.1pt,color=leaf!70!black] (0,0) -- (0,2.4);
+  \node[font=\sffamily\scriptsize,anchor=south] at (0,2.4) {north};
+  \node[font=\sffamily\scriptsize,anchor=east] at (-1.25,1.2) {morning tip};
+  \node[font=\sffamily\scriptsize,anchor=west] at (1.25,1.2) {afternoon tip};
+\end{tikzpicture}
+\end{center}
+
+\begin{worked}{Practice numbers}
+On the practice day the 10:00 shadow is 34~cm and the 14:00 shadow is 35~cm. They are almost the same, so the line halfway between them points north. A difference of 1~cm is within what you would expect from measuring.
+\end{worked}
+
+\begin{puzzle}{Almost the same}
+The 9:00 shadow is 45~cm and the 15:00 shadow is 46~cm. Can you use these two to find north? \wline[1.6cm] Why? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{A lopsided day}
+A stick has a 50~cm shadow at 9:00 and a 30~cm shadow at 3:00. Can you use these two to find north? \wline[1.6cm] Why or why not?\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+\subhead{Noon shadows through the year}
+Your stick makes a different shortest shadow in different seasons. In summer the sun climbs high, so the noon shadow is short. In winter the sun stays low, so the noon shadow is long. The numbers below are calculated, not measured, for a 30~cm stick at a place 45~degrees north of the equator, such as the Ottawa area, on three days.
+
+\begin{center}
+\begin{tikzpicture}[x=1.4cm,y=0.05cm]
+  \draw[line width=1.1pt] (0.3,0) -- (0.3,85) (0.3,0) -- (5,0);
+  \foreach \y in {0,20,40,60,80}{\draw (0.2,\y) -- (0.4,\y); \node[font=\sffamily\scriptsize,anchor=east] at (0.15,\y) {\y};}
+  \node[font=\sffamily\scriptsize,rotate=90] at (-0.5,42) {noon shadow (cm)};
+  \foreach \x/\h/\c/\l in {1.2/12/sun/June,2.6/30/leaf/March or September,4.0/76/sky/December}{
+    \fill[\c!70,draw=ink,line width=0.8pt] (\x-0.4,0) rectangle (\x+0.4,\h);
+    \node[font=\sffamily\bfseries\scriptsize,anchor=south] at (\x,\h) {\h};
+  }
+  \node[font=\sffamily\scriptsize,anchor=north] at (1.2,-2) {June};
+  \node[font=\sffamily\scriptsize,anchor=north,text width=2cm,align=center] at (2.6,-2) {March or September};
+  \node[font=\sffamily\scriptsize,anchor=north] at (4.0,-2) {December};
+\end{tikzpicture}
+\end{center}
+
+The Earth's axis is tilted, so in June our half of the world leans toward the sun and in December away from it. That is why a shadow clock marked in one season drifts in another. The practice day, with a noon shadow of 26~cm, was between March and June.
+
+\begin{puzzle}{Which season?}
+A 30~cm stick has a 70~cm shadow at noon. Is it more likely June, September or December? \wline[2cm]\\
+Why? \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Shadow ratios}
+In December the noon shadow is 76~cm and the stick is 30~cm. How many times as long as the stick is the shadow? \wline[1.6cm] Round to the nearest whole number.
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book3-source/science/book3/sections/04-clock.tex
+\chapterhead{4}{Building a Shadow Clock}{Turning a stick and a sunny day into a way to tell the time}\label{ch4}
+
+People used shadows to tell the time long before there were watches. Archaeologists have found shadow clocks from ancient Egypt that are thousands of years old, and sundials were used across the ancient world. The idea is simple. If the shadow of a fixed stick moves in the same way every day, then \emph{where the shadow is} tells you \emph{what time it is}.
+
+In the last chapter you traced one day of shadow tips. That tracing is already most of a clock. You only need to keep it still and use it again.
+
+\begin{tryit}{Mark your clock}
+\textbf{You need:} the stick and the paper from Chapter~3, tape, and a pencil. A cardboard base makes it easier to keep everything in place.
+\begin{enumerate}[leftmargin=1.6em]
+\item On a sunny day, tape your paper to a flat board and put the board on a flat spot. Mark the board's position on the ground with chalk or tape.
+\item Stand the stick upright in clay in the same spot on the paper. Trace round the base.
+\item Each hour, mark the tip of the shadow with a dot and write the time. Write the \emph{hour on the clock}, such as ``10:00''.
+\item Later, join your dots with a gentle curve. That curve is your clock face.
+\end{enumerate}
+\end{tryit}
+\adult{The paper and board should be held flat with tape and the stick must be steady. Put the clay stick where no one will trip over it.}
+
+\subhead{Reading the clock}
+On a later day, put the board back in exactly the same place, with the stick at the traced base. Wait for the shadow tip to reach the curve. The nearest dot tells the time. A tip between two dots means between those two hours.
+
+\begin{center}
+\begin{tikzpicture}
+  \fill[ink] (0,0) circle (1.3mm); \node[font=\sffamily\scriptsize,anchor=north] at (0,-0.1) {stick};
+  \foreach \x/\y/\t in {-2.0/1.4/9:00,-0.9/1.6/10:00,0.4/1.55/11:00,1.7/1.3/12:00}{
+    \fill[tomato,draw=ink] (\x,\y) circle (1.3mm);
+    \node[font=\sffamily\scriptsize,anchor=south] at (\x,\y+0.15) {\t};
+  }
+  \draw[line width=1pt,color=sky!80!black,dashed] (-2.0,1.4) to[out=25,in=170] (-0.9,1.6) to[out=-10,in=175] (0.4,1.55) to[out=-5,in=150] (1.7,1.3);
+  \fill[sky,draw=ink] (-0.3,1.62) circle (1.5mm);
+  \draw[ink!40,line width=1pt] (0,0) -- (-0.3,1.62);
+  \node[font=\sffamily\scriptsize,anchor=north,text width=4cm,align=center] at (-0.3,0.8) {shadow tip now};
+\end{tikzpicture}
+\end{center}
+The sky-blue dot is the tip today. It is about two thirds of the way from 10:00 to 11:00, so you would say \textbf{about 10:40}.
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+I have a plan. I will draw my clock face in the evening, in the dark, using my torch. The hours will be exactly where I want them. Does that make my clock accurate?
+\end{multix}
+
+\subhead{Checking against a real clock}
+A clock is only worth anything if it agrees with a real one. Check yours. On a later day, look at the shadow and a watch together. Write what the shadow clock says, what the watch says, and how far apart they are.
+
+\begin{tryit}{Check your clock on more than one day}
+Pick three times when the shadow is on or near a dot. Compare with a watch. Repeat a few days later.\par\medskip
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Shadow clock says} & \textbf{Watch says} & \textbf{Off by (min)} & \textbf{Day}\\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+\end{tabular}
+\end{tryit}
+
+\begin{worked}{Checking a shadow clock (practice numbers)}
+\textbf{Day 3 after marking.} The shadow said 10:00 when the watch said 10:04, 12:00 when it said 12:05, 14:00 when it said 14:03. Off by 4, 5 and 3~min. Average error $(4+5+3)\div3=4$~min, spread 2~min.\\
+\textbf{Day 14.} The shadow said 10:00 when the watch said 10:12, 12:00 when it said 12:14, 14:00 when it said 14:11. Off by 12, 14 and 11~min. Average error $(12+14+11)\div3\approx12$~min, spread 3~min.
+\end{worked}
+
+The clock is within about 4 minutes just after it was made, and about 12 minutes after two weeks. The gap between the two errors, 8~minutes, is bigger than either spread (2 and 3). That fits what we expect: the sun's path through the sky changes slowly through the year, so a clock marked on one day slowly drifts. Real sundials are built to avoid this by tilting the stick, which is called the \textbf{gnomon}, to point at the pole star.
+
+\trust{We marked the clock on one day and compared it with a real watch on a later day and again two weeks later.}
+{Each comparison is against something independent, a watch, so errors cannot hide. The errors were small just after marking and larger later, which fits what we know about the sun's changing path.}
+{Whether the clock works in another season, on a cloudy day, or at another place. Two checking days and three times each are a small test.}
+
+\begin{keepbox}
+A shadow clock reduces the day to marked dots. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{Why a clock marked once drifts}
+In summer the sun climbs higher than in winter, so the tip of the shadow for a given hour lands in a different place on a different week. A clock marked on one day matches that day best. A real sundial gets around this with a tilted stick, the gnomon, which points at the pole star so that the shadow's direction depends only on the hour.
+
+\begin{tryit}{Mark it twice}
+Mark your clock's hour dots in pencil on one day. A week or two later, mark the tips again for the same hours in a different colour. Do the two sets of dots match? How far apart are they for 10:00, 12:00 and 2:00?\\[4pt]
+10:00 \wline[1.6cm]~cm \quad 12:00 \wline[1.6cm]~cm \quad 2:00 \wline[1.6cm]~cm
+\end{tryit}
+
+\begin{puzzle}{Read the clock}
+The dots are 9:00, 10:00, 11:00 and 12:00. The shadow tip is halfway between 11:00 and 12:00. What time is it? \wline[2cm]\\
+A friend says it is 10:00 because the shadow is long. Is the friend right? Explain.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{How far off?}
+A shadow clock said 11:00, 1:00 and 3:00 when the watch said 11:06, 1:09 and 3:03.\\
+(a) Errors: \wline[1.4cm]~\wline[1.4cm]~\wline[1.4cm]~min\\
+(b) Average error: \wline[1.6cm]~min \quad (c) Spread: \wline[1.4cm]~min
+\end{puzzle}
+
+\begin{puzzle}{Drift}
+Day 3 errors: 4, 5, 3 min. Day 14 errors: 12, 14, 11 min.\\
+(a) Gap between averages: \wline[1.6cm] min.\\
+(b) Is the gap bigger than both spreads? \wline[1.6cm]\\
+(c) What does this suggest about the clock? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Plan a check}
+Fill in a card for checking a shadow clock fairly.
+\begin{center}\sans\small\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{@{}p{2.8cm}p{7.8cm}@{}}
+Question & \wline[7.6cm]\\
+I change & \wline[7.6cm]\\
+I measure & \wline[7.6cm]\\
+I keep the same & \wline[7.6cm]
+\end{tabular}
+\end{center}
+\end{puzzle}
+
+\begin{puzzle}{Cloudy day}
+On a cloudy day the shadow clock stops working. Why? \wline[5cm]\\
+Name one way people could still tell the time then. \wline[5cm]
+\end{puzzle}
+\clearpage
+
+\thispagestyle{fancy}
+\subhead{My shadow clock record}
+Use this page to draw your own clock face from a real sunny day. Put a dot at the stick's base, then at each hour mark the tip of the shadow. Write the hour next to the dot.
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!70,line width=1pt,rounded corners=4pt] (0,0) rectangle (11,8);
+  \fill[ink] (5.5,1.2) circle (1.5mm); \node[font=\sffamily\scriptsize,anchor=north] at (5.5,1.1) {stick};
+  \draw[gray!40] (5.5,1.2) -- (5.5,7.5) (0.2,1.2) -- (10.8,1.2);
+  \node[font=\sffamily\scriptsize,anchor=south] at (5.5,7.5) {north};
+  \node[font=\sffamily\scriptsize,anchor=north west] at (0.2,1.1) {west};
+  \node[font=\sffamily\scriptsize,anchor=north east] at (10.8,1.1) {east};
+\end{tikzpicture}
+\end{center}
+Date: \wline[3cm] \quad Place: \wline[4cm] \quad Stick height: \wline[2cm]~cm\\[6pt]
+Shortest shadow at: \wline[2cm]~o'clock \quad Length: \wline[2cm]~cm
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book3-source/science/book3/sections/05-mirrors.tex
+\chapterhead{5}{Mirrors and Light Paths}{Where a beam goes when it hits something shiny}\label{ch5}
+
+So far light has gone straight. A mirror changes that. When light hits a mirror it bounces off, and it bounces in a predictable way. Once you know the rule, you can trace a beam through a whole maze of mirrors, and you can predict where it will land.
+
+\subhead{The rule of the bounce}
+Draw a line that sticks straight out from the mirror at the spot where the light hits. This line is called the \textbf{normal}. The angle between the incoming light and the normal equals the angle between the outgoing light and the normal. Same angle in, same angle out.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.2]
+  \draw[line width=3pt,color=sky!80!black] (-3,0) -- (3,0);
+  \draw[dashed,line width=1pt,color=ink!60] (0,0) -- (0,3);
+  \node[font=\sffamily\scriptsize,anchor=south] at (0,3) {normal};
+  \draw[-{Stealth},line width=1.5pt,color=tomato] (-2.1,2.1) -- (0,0);
+  \draw[-{Stealth},line width=1.5pt,color=leaf!70!black] (0,0) -- (2.1,2.1);
+  \node[font=\sffamily\scriptsize] at (-1.3,2.4) {light in};
+  \node[font=\sffamily\scriptsize] at (1.3,2.4) {light out};
+  \draw (0,0.75) arc (90:135:0.75); \draw (0,0.75) arc (90:45:0.75);
+  \node[font=\sffamily\scriptsize] at (-0.55,1.15) {45$^\circ$}; \node[font=\sffamily\scriptsize] at (0.55,1.15) {45$^\circ$};
+\end{tikzpicture}
+\end{center}
+
+\begin{tryit}{Bounce a torch beam}
+\textbf{You need:} a small flat mirror, a torch, a sheet of paper, a ruler, a pencil, a protractor if you have one.
+\begin{enumerate}[leftmargin=1.6em]
+\item Tape the paper on a table. Draw a straight line near the middle and stand the mirror along it. Draw the normal at one point.
+\item Shine the torch along the table from one side so the beam hits that point. Mark two dots on the beam going in, and two dots on the beam coming out.
+\item Remove the mirror, join the dots, and measure the angle in and the angle out.
+\end{enumerate}
+Angle in: \wline[1.6cm]$^\circ$ \quad Angle out: \wline[1.6cm]$^\circ$
+\end{tryit}
+\adult{Keep the torch low and along the table. Never shine a mirror toward anyone's eyes, and never use sunlight on a mirror. A mirror can send bright light a long way.}
+
+\begin{worked}{Bounce results (practice numbers)}
+Three tries, angle in against angle out: 30 and 29, 45 and 46, 60 and 58 degrees. The differences are 1, 1 and 2 degrees. Each is small enough to put down to ruler and protractor error.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My angle in was 30 degrees. My angle out was 60. The rule says they should match. Obviously the rule is wrong and my protractor is perfect. Do you agree?
+\end{multix}
+
+\trust{We measured the angle in and the angle out for three bounces and compared them.}
+{Three different angles agreeing to within 2 degrees supports the rule that the angle in equals the angle out. The differences are about the size of the errors a ruler and protractor make.}
+{That the rule holds for bumpy surfaces, curved mirrors or very steep beams. Three bounces with one mirror are a small test.}
+
+\begin{keepbox}
+We drew light as a thin line with angles. \textbf{We kept} \wline[3.4cm] \textbf{and we set aside} \wline[3.4cm].
+\end{keepbox}
+
+\clearpage
+
+\subhead{A maze of mirrors}
+In the mazes below, each mirror sits on a diagonal of a square. A beam that travels along a row, column or any line of squares turns 90 degrees at a mirror. A beam going east that hits a slanting mirror that rises to the right (/) turns north. One that hits a mirror that falls to the right (\textbackslash) turns south.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.66,font=\sffamily\scriptsize]
+\draw[line width=1pt] (0,0) rectangle (6,6);
+\draw[gray!50] (1,0) -- (1,6); \draw[gray!50] (0,1) -- (6,1);
+\draw[gray!50] (2,0) -- (2,6); \draw[gray!50] (0,2) -- (6,2);
+\draw[gray!50] (3,0) -- (3,6); \draw[gray!50] (0,3) -- (6,3);
+\draw[gray!50] (4,0) -- (4,6); \draw[gray!50] (0,4) -- (6,4);
+\draw[gray!50] (5,0) -- (5,6); \draw[gray!50] (0,5) -- (6,5);
+\draw[line width=2.4pt,color=sky!80!black] (4.15,2.15) -- (4.85,2.85);
+\draw[line width=2.4pt,color=sky!80!black] (4.15,0.15) -- (4.85,0.85);
+\draw[line width=2.4pt,color=sky!80!black] (5.15,2.15) -- (5.85,2.85);
+\draw[line width=2.4pt,color=sky!80!black] (3.15,5.85) -- (3.85,5.15);
+\draw[line width=2.4pt,color=sky!80!black] (2.15,1.15) -- (2.85,1.85);
+\draw[-{Stealth},line width=1.6pt,color=tomato] (-1.3,0.5) -- (-0.05,0.5); \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (-1.35,0.5) {light};
+\node at (0.5,6.3) {A}; \node at (0.5,-0.3) {M}; \node at (6.3,5.5) {G};
+\node at (-0.3,5.5) {S};
+\node at (1.5,6.3) {B}; \node at (1.5,-0.3) {N}; \node at (6.3,4.5) {H};
+\node at (-0.3,4.5) {T};
+\node at (2.5,6.3) {C}; \node at (2.5,-0.3) {O}; \node at (6.3,3.5) {I};
+\node at (-0.3,3.5) {U};
+\node at (3.5,6.3) {D}; \node at (3.5,-0.3) {P}; \node at (6.3,2.5) {J};
+\node at (-0.3,2.5) {V};
+\node at (4.5,6.3) {E}; \node at (4.5,-0.3) {Q}; \node at (6.3,1.5) {K};
+\node at (-0.3,1.5) {W};
+\node at (5.5,6.3) {F}; \node at (5.5,-0.3) {R}; \node at (6.3,0.5) {L};
+\end{tikzpicture}\hfill
+\begin{tikzpicture}[scale=0.66,font=\sffamily\scriptsize]
+\draw[line width=1pt] (0,0) rectangle (6,6);
+\draw[gray!50] (1,0) -- (1,6); \draw[gray!50] (0,1) -- (6,1);
+\draw[gray!50] (2,0) -- (2,6); \draw[gray!50] (0,2) -- (6,2);
+\draw[gray!50] (3,0) -- (3,6); \draw[gray!50] (0,3) -- (6,3);
+\draw[gray!50] (4,0) -- (4,6); \draw[gray!50] (0,4) -- (6,4);
+\draw[gray!50] (5,0) -- (5,6); \draw[gray!50] (0,5) -- (6,5);
+\draw[line width=2.4pt,color=sky!80!black] (1.15,1.15) -- (1.85,1.85);
+\draw[line width=2.4pt,color=sky!80!black] (3.15,4.85) -- (3.85,4.15);
+\draw[line width=2.4pt,color=sky!80!black] (3.15,1.15) -- (3.85,1.85);
+\draw[line width=2.4pt,color=sky!80!black] (3.15,2.85) -- (3.85,2.15);
+\draw[line width=2.4pt,color=sky!80!black] (5.15,0.85) -- (5.85,0.15);
+\draw[line width=2.4pt,color=sky!80!black] (1.15,2.15) -- (1.85,2.85);
+\draw[-{Stealth},line width=1.6pt,color=tomato] (-1.3,1.5) -- (-0.05,1.5); \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (-1.35,1.5) {light};
+\node at (0.5,6.3) {A}; \node at (0.5,-0.3) {M}; \node at (6.3,5.5) {G};
+\node at (-0.3,5.5) {S};
+\node at (1.5,6.3) {B}; \node at (1.5,-0.3) {N}; \node at (6.3,4.5) {H};
+\node at (-0.3,4.5) {T};
+\node at (2.5,6.3) {C}; \node at (2.5,-0.3) {O}; \node at (6.3,3.5) {I};
+\node at (-0.3,3.5) {U};
+\node at (3.5,6.3) {D}; \node at (3.5,-0.3) {P}; \node at (6.3,2.5) {J};
+\node at (-0.3,2.5) {V};
+\node at (4.5,6.3) {E}; \node at (4.5,-0.3) {Q}; \node at (6.3,1.5) {K};
+\node at (5.5,6.3) {F}; \node at (5.5,-0.3) {R}; \node at (6.3,0.5) {L};
+\node at (-0.3,0.5) {X};
+\end{tikzpicture}\\[8pt]
+\begin{tikzpicture}[scale=0.66,font=\sffamily\scriptsize]
+\draw[line width=1pt] (0,0) rectangle (6,6);
+\draw[gray!50] (1,0) -- (1,6); \draw[gray!50] (0,1) -- (6,1);
+\draw[gray!50] (2,0) -- (2,6); \draw[gray!50] (0,2) -- (6,2);
+\draw[gray!50] (3,0) -- (3,6); \draw[gray!50] (0,3) -- (6,3);
+\draw[gray!50] (4,0) -- (4,6); \draw[gray!50] (0,4) -- (6,4);
+\draw[gray!50] (5,0) -- (5,6); \draw[gray!50] (0,5) -- (6,5);
+\draw[line width=2.4pt,color=sky!80!black] (1.15,1.85) -- (1.85,1.15);
+\draw[line width=2.4pt,color=sky!80!black] (2.15,0.15) -- (2.85,0.85);
+\draw[line width=2.4pt,color=sky!80!black] (2.15,1.85) -- (2.85,1.15);
+\draw[line width=2.4pt,color=sky!80!black] (4.15,2.15) -- (4.85,2.85);
+\draw[line width=2.4pt,color=sky!80!black] (2.15,2.85) -- (2.85,2.15);
+\draw[line width=2.4pt,color=sky!80!black] (1.15,2.15) -- (1.85,2.85);
+\draw[line width=2.4pt,color=sky!80!black] (4.15,5.85) -- (4.85,5.15);
+\draw[line width=2.4pt,color=sky!80!black] (0.15,2.85) -- (0.85,2.15);
+\draw[-{Stealth},line width=1.6pt,color=tomato] (-1.3,0.5) -- (-0.05,0.5); \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (-1.35,0.5) {light};
+\node at (0.5,6.3) {A}; \node at (0.5,-0.3) {M}; \node at (6.3,5.5) {G};
+\node at (-0.3,5.5) {S};
+\node at (1.5,6.3) {B}; \node at (1.5,-0.3) {N}; \node at (6.3,4.5) {H};
+\node at (-0.3,4.5) {T};
+\node at (2.5,6.3) {C}; \node at (2.5,-0.3) {O}; \node at (6.3,3.5) {I};
+\node at (-0.3,3.5) {U};
+\node at (3.5,6.3) {D}; \node at (3.5,-0.3) {P}; \node at (6.3,2.5) {J};
+\node at (-0.3,2.5) {V};
+\node at (4.5,6.3) {E}; \node at (4.5,-0.3) {Q}; \node at (6.3,1.5) {K};
+\node at (-0.3,1.5) {W};
+\node at (5.5,6.3) {F}; \node at (5.5,-0.3) {R}; \node at (6.3,0.5) {L};
+\end{tikzpicture}
+\end{center}
+
+\begin{puzzle}{Trace the beam}
+Light enters from the left at each arrow and travels east. Trace it with a coloured pencil. Which letter does it leave at?\\
+Maze 1: \wline[1cm] \quad Maze 2: \wline[1cm] \quad Maze 3: \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{The bend}
+Light going \emph{north} hits a (/) mirror. Which way does it go? \wline[2cm]\\
+Light going \emph{west} hits a (\textbackslash) mirror. Which way does it go? \wline[2cm]
+\end{puzzle}
+
+\begin{puzzle}{Periscope}
+A periscope uses two mirrors to let you see over a wall. Light from a tree travels west, hits a mirror, turns up, hits a second mirror and turns west again. Draw the two mirrors and the beam.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{Check the rule}
+A beam hits a mirror at 40$^\circ$ to the normal. At what angle does it leave? \wline[1.4cm]$^\circ$\\
+A student measures 36$^\circ$ going out. How far off is this? \wline[1.4cm]$^\circ$ Is that likely just measuring error? \wline[2cm]
+\end{puzzle}
+\clearpage
+
+\subhead{Mirror writing}
+Hold a mirror beside a word. The mirror swaps left and right but not up and down. Letters such as A, H, I, M, O, T, U, V, W, X and Y look the same in a mirror held to the side. Letters like B, D, F, G, R and S do not.
+
+\begin{tryit}{Mirror name}
+Write your name on paper. Hold a mirror upright at the right edge of the word. Does it still read the same? Which letters changed?\\
+Name: \wline[3cm] \quad Letters that changed: \wline[4cm]
+\end{tryit}
+
+\begin{puzzle}{Same in the mirror?}
+Which of these words look the same in a mirror held beside them? MOM \quad DAD \quad WOW \quad TOOT \quad HAT\\
+Answer: \wline[5cm]
+\end{puzzle}
+
+\begin{puzzle}{Mirror tricks}
+A mirror shows a clock reading 3:00 with the hour hand on the left. What does the real clock show? \wline[2cm]\\
+Write one sentence about what else looks different in a mirror, such as your right hand. \\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\begin{puzzle}{A better maze}
+Design a small mirror maze of your own on the grid. Put three mirrors in and trace the beam.
+\begin{center}
+\begin{tikzpicture}[scale=0.7]
+  \draw[line width=1pt] (0,0) rectangle (6,6);
+  \foreach \i in {1,...,5}{\draw[gray!50] (\i,0) -- (\i,6); \draw[gray!50] (0,\i) -- (6,\i);}
+  \draw[-{Stealth},line width=1.6pt,color=tomato] (-1.2,2.5) -- (-0.05,2.5);
+\end{tikzpicture}
+\end{center}
+Where does your beam leave? \wline[2cm]
+\end{puzzle}
+\clearpage
+
+\subhead{Mirror maze challenge}
+These mazes have more mirrors. Trace each beam with a coloured pencil, turning at every mirror.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.66,font=\sffamily\scriptsize]
+\draw[line width=1pt] (0,0) rectangle (6,6);
+\draw[gray!50] (1,0) -- (1,6); \draw[gray!50] (0,1) -- (6,1);
+\draw[gray!50] (2,0) -- (2,6); \draw[gray!50] (0,2) -- (6,2);
+\draw[gray!50] (3,0) -- (3,6); \draw[gray!50] (0,3) -- (6,3);
+\draw[gray!50] (4,0) -- (4,6); \draw[gray!50] (0,4) -- (6,4);
+\draw[gray!50] (5,0) -- (5,6); \draw[gray!50] (0,5) -- (6,5);
+\draw[line width=2.4pt,color=sky!80!black] (2.15,4.15) -- (2.85,4.85);
+\draw[line width=2.4pt,color=sky!80!black] (2.15,1.15) -- (2.85,1.85);
+\draw[line width=2.4pt,color=sky!80!black] (2.15,0.15) -- (2.85,0.85);
+\draw[line width=2.4pt,color=sky!80!black] (0.15,5.15) -- (0.85,5.85);
+\draw[line width=2.4pt,color=sky!80!black] (3.15,2.15) -- (3.85,2.85);
+\draw[line width=2.4pt,color=sky!80!black] (3.15,1.15) -- (3.85,1.85);
+\draw[line width=2.4pt,color=sky!80!black] (5.15,2.85) -- (5.85,2.15);
+\draw[line width=2.4pt,color=sky!80!black] (5.15,4.15) -- (5.85,4.85);
+\draw[line width=2.4pt,color=sky!80!black] (0.15,1.85) -- (0.85,1.15);
+\draw[line width=2.4pt,color=sky!80!black] (0.15,2.85) -- (0.85,2.15);
+\draw[-{Stealth},line width=1.6pt,color=tomato] (-1.3,0.5) -- (-0.05,0.5); \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (-1.35,0.5) {light};
+\node at (0.5,6.3) {A}; \node at (0.5,-0.3) {M}; \node at (6.3,5.5) {G};
+\node at (-0.3,5.5) {S};
+\node at (1.5,6.3) {B}; \node at (1.5,-0.3) {N}; \node at (6.3,4.5) {H};
+\node at (-0.3,4.5) {T};
+\node at (2.5,6.3) {C}; \node at (2.5,-0.3) {O}; \node at (6.3,3.5) {I};
+\node at (-0.3,3.5) {U};
+\node at (3.5,6.3) {D}; \node at (3.5,-0.3) {P}; \node at (6.3,2.5) {J};
+\node at (-0.3,2.5) {V};
+\node at (4.5,6.3) {E}; \node at (4.5,-0.3) {Q}; \node at (6.3,1.5) {K};
+\node at (-0.3,1.5) {W};
+\node at (5.5,6.3) {F}; \node at (5.5,-0.3) {R}; \node at (6.3,0.5) {L};
+\end{tikzpicture}\hfill
+\begin{tikzpicture}[scale=0.66,font=\sffamily\scriptsize]
+\draw[line width=1pt] (0,0) rectangle (6,6);
+\draw[gray!50] (1,0) -- (1,6); \draw[gray!50] (0,1) -- (6,1);
+\draw[gray!50] (2,0) -- (2,6); \draw[gray!50] (0,2) -- (6,2);
+\draw[gray!50] (3,0) -- (3,6); \draw[gray!50] (0,3) -- (6,3);
+\draw[gray!50] (4,0) -- (4,6); \draw[gray!50] (0,4) -- (6,4);
+\draw[gray!50] (5,0) -- (5,6); \draw[gray!50] (0,5) -- (6,5);
+\draw[line width=2.4pt,color=sky!80!black] (0.15,5.15) -- (0.85,5.85);
+\draw[line width=2.4pt,color=sky!80!black] (3.15,1.85) -- (3.85,1.15);
+\draw[line width=2.4pt,color=sky!80!black] (3.15,5.15) -- (3.85,5.85);
+\draw[line width=2.4pt,color=sky!80!black] (2.15,0.85) -- (2.85,0.15);
+\draw[line width=2.4pt,color=sky!80!black] (4.15,1.15) -- (4.85,1.85);
+\draw[line width=2.4pt,color=sky!80!black] (0.15,3.85) -- (0.85,3.15);
+\draw[line width=2.4pt,color=sky!80!black] (1.15,1.15) -- (1.85,1.85);
+\draw[line width=2.4pt,color=sky!80!black] (1.15,3.85) -- (1.85,3.15);
+\draw[-{Stealth},line width=1.6pt,color=tomato] (-1.3,1.5) -- (-0.05,1.5); \node[font=\sffamily\bfseries\scriptsize,anchor=east] at (-1.35,1.5) {light};
+\node at (0.5,6.3) {A}; \node at (0.5,-0.3) {M}; \node at (6.3,5.5) {G};
+\node at (-0.3,5.5) {S};
+\node at (1.5,6.3) {B}; \node at (1.5,-0.3) {N}; \node at (6.3,4.5) {H};
+\node at (-0.3,4.5) {T};
+\node at (2.5,6.3) {C}; \node at (2.5,-0.3) {O}; \node at (6.3,3.5) {I};
+\node at (-0.3,3.5) {U};
+\node at (3.5,6.3) {D}; \node at (3.5,-0.3) {P}; \node at (6.3,2.5) {J};
+\node at (-0.3,2.5) {V};
+\node at (4.5,6.3) {E}; \node at (4.5,-0.3) {Q}; \node at (6.3,1.5) {K};
+\node at (5.5,6.3) {F}; \node at (5.5,-0.3) {R}; \node at (6.3,0.5) {L};
+\node at (-0.3,0.5) {X};
+\end{tikzpicture}
+\end{center}
+
+\begin{puzzle}{Harder mazes}
+Maze A (left): the beam leaves at \wline[1cm]. Maze B (right): the beam leaves at \wline[1cm].\\
+How many mirrors did each beam bounce off? A: \wline[1cm] \quad B: \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Reverse the beam}
+If light is sent back in at the exit of a maze, will it follow the same path in reverse? \wline[2cm] Test it on Maze 1 of this chapter.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book3-source/science/book3/sections/06-keep.tex
+\chapterhead{6}{What a Shadow Keeps}{Saying what the model keeps and drops}\label{ch6}
+
+A shadow is a simple stand-in for a complicated thing. The shadow of a tree on the ground keeps the tree's outline and drops its colour, its texture and its leaves one by one. If you only had the shadow, you could still say a lot about the tree's height and the sun's position, but you could not say what colour the leaves were.
+
+That is what a \textbf{model} does. A model keeps some things and drops others, on purpose. Every drawing in this book was a model of light.
+
+\begin{center}
+\sffamily\small\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{3.6cm}p{3.7cm}p{3.7cm}@{}}
+\toprule
+\textbf{Model} & \textbf{What it keeps} & \textbf{What it drops}\\
+\midrule
+A straight line for light & the direction light goes & the colour, the brightness, the wave\\
+A shadow & the object's outline and where the light is & colour, texture, inside\\
+A dot for the sun & its direction and height & its size and brightness\\
+A shadow clock & the hour from the tip's place & minutes, the season\\
+A mirror rule & angle in equals angle out & bumpy surfaces\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{worked}{Old measurements, reported}
+Over two thousand years ago a Greek scholar named Eratosthenes is reported to have compared shadows at two places in Egypt on the same day to estimate how big the Earth is. The account comes from a later writer, Cleomedes, so historians treat the details with care. The idea is that a shadow's angle is a measurement that holds information about where on the globe you are standing.
+\end{worked}
+
+\begin{multix}[hmm]\multixbot[hmm]\tcblower
+My shadow clock is a perfect model of the sun. It keeps everything about the sun. Is that right?
+\end{multix}
+
+\subhead{Five lines for a shadow report}
+The report from the earlier books fits shadows, too.
+
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink!60,boxrule=1pt,arc=2mm,left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=7pt,after skip=7pt]
+\sffamily\small
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.2em]
+\item \textbf{What I looked at.} The stick, the light, the place and the day.
+\item \textbf{What I changed, measured and kept the same.}
+\item \textbf{My readings.} Times and lengths or angles, all of them.
+\item \textbf{My answer.} The pattern, with averages or errors where they apply.
+\item \textbf{What I kept and what it hides.}
+\end{enumerate}
+\end{tcolorbox}
+
+\clearpage
+
+\begin{worked}{A sample report (practice numbers)}
+\textbf{1. Looked at.} A 30~cm stick standing in clay on a taped sheet of paper, on a sunny day in the northern half of the world.\\
+\textbf{2. Changed, measured, kept.} The time changed. I measured the shadow's length and direction. The stick, paper and place stayed the same.\\
+\textbf{3. Readings.} Lengths at 8, 9, 10, 11, 12, 13, 14, 15 and 16:00: 62, 45, 34, 28, 26, 28, 35, 46 and 64~cm.\\
+\textbf{4. Answer.} The shadow was shortest at 12:00, about 26~cm, and longest at the ends of the day. The shadow pointed west in the morning, north at midday and east in the afternoon.\\
+\textbf{5. Kept and hidden.} I kept the shadow's length and direction. I set aside the sun's brightness, the day's weather and the season. A different day of the year may give different lengths.
+\end{worked}
+
+\begin{puzzle}{Safe sentences}
+Mark each sentence S (supported by the shadow data), G (a guess about why) or B (too big for the data).
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[(a)] ``The shadow was 26~cm at 12:00.'' \wline[1cm]
+\item[(b)] ``Shadows are shortest at noon everywhere on Earth.'' \wline[1cm]
+\item[(c)] ``The shadow is short because the sun is high.'' \wline[1cm]
+\end{description}
+\end{puzzle}
+
+\begin{puzzle}{Model or real thing?}
+Write M if the sentence describes a model and R if it describes the real thing.
+\begin{description}[leftmargin=1.6em,itemsep=0.3em,style=sameline]
+\item[(a)] A drawing of a beam as a straight line. \wline[1cm]
+\item[(b)] The sun in the sky. \wline[1cm]
+\item[(c)] A paper clock with hour dots. \wline[1cm]
+\end{description}
+\end{puzzle}
+
+\begin{puzzle}{What does it keep?}
+A shadow clock keeps the direction of the sun's shadow. Write one thing it drops.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+
+\clearpage
+\thispagestyle{fancy}\label{slop}
+\subhead{Slop check}
+Slop is hasty, gaudy work that forgot to take care. It can be made by a person or a machine, quickly or slowly. What matters is whether the work shows care for three things:
+\begin{itemize}[leftmargin=1.6em]
+\item \textbf{Salient:} Is the main point easy to see?
+\item \textbf{Simple:} Is there anything that does nothing but get in the way?
+\item \textbf{Relevant:} Does everything on the page help answer the question?
+\end{itemize}
+
+Here is a hasty poster about the shadow clock. Study it, then decide what is wrong.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.97]
+  \fill[yellow!40,draw=purple!80!black,line width=3pt] (0,0) rectangle (11.4,7.6);
+  \node[star,star points=12,fill=red!60,draw=blue,line width=2pt,minimum size=2.2cm,font=\bfseries\scriptsize,rotate=10,text=yellow] at (1.4,6.2) {WOW!!!};
+  \node[font=\itshape\bfseries\Large,text=teal,rotate=-4] at (6.4,6.8) {ShAdOwS aRe MaGiC};
+  \node[font=\ttfamily\tiny,text=orange] at (6.4,6.15) {(sun maybe? who knows)};
+  \foreach \x/\y/\c in {2.2/1.8/red,3.8/3.6/blue,5.4/2.4/green,7.0/4.2/orange,8.6/1.6/violet}{
+    \fill[\c,draw=black] (\x,\y) circle (0.5);
+  }
+  \draw[thick,dashed,magenta] (2.2,1.8) -- (3.8,3.6) -- (5.4,2.4) -- (7.0,4.2) -- (8.6,1.6);
+  \node[font=\tiny,text=black,rotate=60] at (9.8,3) {number number number};
+  \foreach \x/\y in {1.2/1.5,1.6/4.2,10.2/5.6,0.8/3}{\node[star,star points=5,fill=yellow,draw=red,minimum size=0.6cm] at (\x,\y) {};}
+  \node[font=\tiny,text=lime!50!black] at (5.4,0.45) {look at it!!!  best clock ever!!!  wow  wow};
+\end{tikzpicture}
+\end{center}
+
+\begin{slopbox}
+\textbf{(a)} What is the poster's main point? Can you tell?\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(b)} Name two things that are not simple, because they only distract.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(c)} Name two things that are missing, so the dots cannot be read.\\[3pt]\rule{\linewidth}{0.5pt}\\[6pt]
+\textbf{(d)} Which part is not relevant to the shadow clock at all?\\[3pt]\rule{\linewidth}{0.5pt}
+\end{slopbox}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{Now you try}
+On a separate sheet, redraw a clear picture of the practice day: shadow length against time, from 8:00 to 16:00, with the numbers 62, 45, 34, 28, 26, 28, 35, 46 and 64 cm. Give it a title, label the axes with units, use one or two calm colours, and delete everything that does not help. Check it against the three words: salient, simple, relevant.
+
+\begin{center}
+\begin{tikzpicture}
+  \draw[ink!70,line width=1pt,rounded corners=3pt] (0,0) rectangle (11.4,1.0);
+  \node[font=\sffamily\small,anchor=west] at (0.2,0.5) {Title:};
+  \draw[line width=1.3pt] (1,1.6) -- (1,9.6);\draw[line width=1.3pt] (1,1.6) -- (11,1.6);
+  \foreach \y in {2.6,3.6,...,8.6}{\draw[gray!40] (1,\y) -- (11,\y);}
+  \node[font=\sffamily\scriptsize,rotate=90] at (0.3,5.6) {label and unit here};
+  \node[font=\sffamily\scriptsize] at (6,1.3) {label what the axis stands for};
+\end{tikzpicture}
+\end{center}
+
+\clearpage
+\thispagestyle{fancy}
+\subhead{What did we keep, across the whole book?}
+For each chapter, say one thing that was simplified, what was kept, and what was set aside. A sample is done for you.
+
+\renewcommand{\arraystretch}{2.3}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|>{\bfseries}p{2.1cm}|X|X|X|}
+\hline
+\textbf{Chapter} & \textbf{What we simplified} & \textbf{What we kept} & \textbf{What we set aside} \\ \hline
+1 Light goes straight & light drawn as a line & the direction light goes & colour and brightness \\ \hline
+2 Shadow size & & & \\ \hline
+3 A stick in the sun & & & \\ \hline
+4 A shadow clock & & & \\ \hline
+5 Mirrors & & & \\ \hline
+6 Shadow keeps & & & \\ \hline
+\end{tabularx}
+\end{center}
+
+\begin{multix}[wow]\multixbot[wow]\tcblower
+Everything you traced in this book was a simplification of something. A model is allowed to drop things, as long as you say which. Next time you see a long evening shadow, you will know what it is telling you.
+\end{multix}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Mixed review}
+\begin{puzzle}{Which is which?}
+Write L (longest shadow), S (shortest shadow) or M (in between) for each time in the practice day: 8:00 \wline[1cm] 10:00 \wline[1cm] 12:00 \wline[1cm] 14:00 \wline[1cm] 16:00 \wline[1cm]
+\end{puzzle}
+
+\begin{puzzle}{Test detective}
+(a) ``I measured the shadow of a stick on a hill at 9:00 and the shadow of a stick on a flat road at 3:00 and found the second was longer.'' What changed besides the time? \wline[4cm]\\
+(b) ``I moved the lamp closer and the puppet away at once.'' What is wrong? \wline[4cm]
+\end{puzzle}
+
+\begin{puzzle}{Putting it together}
+A 30~cm stick has a 34~cm shadow at 10:00. A building has a 340~cm shadow at the same time. How tall is the building? \wline[1.6cm]~cm \quad Hint: use the ratio.
+\end{puzzle}
+
+\begin{puzzle}{Short answer}
+Name one thing a shadow clock keeps and one it drops.\\
+\rule{\linewidth}{0.5pt}
+\end{puzzle}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Shadow projects to try}
+\begin{enumerate}[leftmargin=1.6em,itemsep=0.25em]
+\item Measure the shadow of a tree or lamp post at three times. Use the ratio to work out its height.
+\item Make a shadow puppet theatre and measure how big the puppets look from different distances.
+\item Build a pinhole box and compare the picture size with the object size.
+\item Draw the shadow of your house at 8:00, 12:00 and 16:00 on a sketch map.
+\item Make a periscope from two small mirrors and a box.
+\end{enumerate}
+\renewcommand{\arraystretch}{2.4}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|p{1.2cm}|X|X|X|}
+\hline
+\textbf{Project} & \textbf{What I changed} & \textbf{What I measured} & \textbf{What I kept the same} \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+ & & & \\ \hline
+\end{tabularx}
+\end{center}
+\clearpage
+\thispagestyle{fancy}
+\subhead{My shadow diary}
+Write down shadows you notice. Always include the time, where the sun was and how long or short the shadow was.
+\renewcommand{\arraystretch}{2.4}
+\begin{center}\sffamily\scriptsize
+\begin{tabularx}{\textwidth}{|p{1.3cm}|p{1.3cm}|X|X|X|}
+\hline
+\textbf{Day} & \textbf{Time} & \textbf{What made the shadow} & \textbf{Which way it pointed} & \textbf{Length or size} \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+ & & & & \\ \hline
+\end{tabularx}
+\end{center}
+\clearpage
+\thispagestyle{fancy}
+\subhead{Questions I still have}
+Write a question about light or shadows that this book made you wonder about. Then write how you might find out.
+\par\vspace{1em}
+\foreach \i in {1,...,12}{\noindent\rule{\linewidth}{0.4pt}\par\vspace{20pt}}
+\clearpage
+
+% END RECOVERED SOURCE
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/spherepop/junior-curriculum/science-book3-source/science/book3/sections/07-back.tex
+\clearpage\label{answers}
+{\sans\bfseries\LARGE\color{ink} Answers}\par
+\small
+Try every puzzle first. Where an answer shows a calculation, check the steps, not just the result.
+
+\subhead{Chapter 1}
+\textbf{Multix on the corner.} Staring cannot bend light. Light from behind the corner travels in straight lines and is blocked by the wall. \textbf{Three cards.} A dot shows when the holes line up. It disappears when one card moves. \textbf{Keep box.} Kept: the direction light goes. Set aside: its colour and brightness.
+
+\textbf{1.1} (a) One shadow, if the torch is exactly in line. (b) Each pencil blocks the same line of light, so the shadows fall on top of each other.\\
+\textbf{1.2} (a) S (b) N, a reflection is light bouncing, not blocked. (c) S (d) N.\\
+\textbf{1.3} (a) A straight line from the torch through the hole to the wall. (b) Up. The dot moves 10~cm up, twice the card's move, because the wall is twice as far as the card.\\
+\textbf{1.5} (a) $8\times10\div40=2$~cm. (b) Bigger: the nearer the object, the bigger the picture.\\
+\textbf{1.4} Lines of light from the ball to your eye run through the wall and are blocked.
+
+\subhead{Chapter 2}
+\textbf{Multix on bigger shadows.} No. Moving the wall as well as the puppet changes two things, so the test cannot say which made the shadow bigger. \textbf{Keep box.} Kept: the lines of light and the heights. Set aside: the fuzzy edges of the shadow.
+
+\textbf{2.1} (a) $10\times60\div15=40$~cm. (b) $10\times60\div60=10$~cm.\\
+\textbf{2.2} (a) The distance from the puppet to the torch. (b) The height of the torch. (c) Keep the torch in place and change only the puppet's distance.\\
+\textbf{2.3} (a) 12~cm. (b) 1~cm. (c) A 1~cm miss is about the size of the other misses. Measure again before changing your trust.\\
+\textbf{2.4} (a) B. (b) S. (c) B.\\
+\textbf{2.5} (a) $18\times60\div20=54$~cm. (b) $18\times60\div40=27$~cm.\\
+\textbf{2.6} 20~cm and 40~cm. The second is twice as tall.\\
+\textbf{2.7} $10\times80\div20=40$~cm. It grew, from 30~cm.\\
+\textbf{2.8} About 20~cm. About 40~cm.\\
+\textbf{2.9} Light travels in straight lines from the torch past the hand to the wall. A hand nearer the torch blocks a wider spread of lines, so the lines are steeper and land higher and wider on the wall.
+
+\subhead{Chapter 3}
+\textbf{Multix on noon.} No. The sun is highest at solar noon, which is not always 12:00 on the clock. \textbf{Keep box.} Kept: the direction and height of the sun, shown as a shadow. Set aside: its brightness and colour.
+
+\textbf{3.1} (a) 12:00. (b) $45-26=19$~cm. (c) The 14:00 shadow, 35~cm against 34~cm.\\
+\textbf{3.2} West. At 3:00 in the afternoon in Canada the shadow points east.\\
+\textbf{3.3} (a) M (b) N (c) A.\\
+\textbf{3.4} The sun is south. A high sun makes a short shadow.\\
+\textbf{3.6} Yes. The shadows are almost equal in length (45 and 46~cm), so the halfway line points north.\\
+\textbf{3.7} No. The lengths are very different, so the two tips are not at matching times either side of noon.\\
+\textbf{3.8} December. A long noon shadow means the sun is low, which happens in winter.\\
+\textbf{3.9} $76\div30\approx2.5$, so about 3 when rounded to the nearest whole number.\\
+\textbf{3.5} $22\div20=1.1$, so 40~cm gives 44~cm and 10~cm gives 11~cm.
+
+\subhead{Chapter 4}
+\textbf{Multix on the dark.} No. A clock only works if the dots mark where the sun's shadow really falls at each hour. \textbf{Keep box.} Kept: the shadow's place at marked hours. Set aside: minutes between marks and the season.
+
+\textbf{4.1} 11:30. The friend is wrong: a long shadow could be morning or afternoon. The place of the tip is what tells the time.\\
+\textbf{4.2} (a) 6, 9 and 3~min. (b) $18\div3=6$~min. (c) $9-3=6$~min.\\
+\textbf{4.3} (a) $12-4=8$~min. (b) Yes, 8 is bigger than 2 and 3. (c) The clock drifts as the weeks pass.\\
+\textbf{4.4} Question: does the shadow clock still agree with a watch? Change: the day. Measure: minutes between shadow clock and watch. Keep the same: the stick, the board, the place, the hours checked.\\
+\textbf{4.5} Clouds block the sun, so there is no shadow. People used other tools, such as a water clock or a marked candle.
+
+\subhead{Chapter 5}
+\textbf{Multix on angles.} No. Measure again and check the protractor. A 30 degree beam leaves at 30, not 60. \textbf{Keep box.} Kept: the angle in and angle out. Set aside: the width of the beam and the surface's bumps.
+
+\textbf{5.1} Maze 1: F (3 mirror bounces). Maze 2: N (5 bounces). Maze 3: K (6 bounces).\\
+\textbf{5.2} North hitting (/) goes east. West hitting (\textbackslash) goes north.\\
+\textbf{5.3} Two parallel mirrors, each at 45 degrees, one at the top of the periscope and one at the bottom.\\
+\textbf{5.5} MOM, WOW and TOOT.\\
+\textbf{5.6} 9:00. The mirror swaps left and right, so the hour hand moves to the other side. Reasons for the second part vary; any careful reason that mentions the mirror flipping the picture left to right is fine.\\
+\textbf{5.7} Any maze with three mirrors, checked by tracing.\\
+\textbf{5.8} Maze A leaves at R, with 5 bounces. Maze B leaves at D, with 5 bounces.\\
+\textbf{5.9} Yes. Light paths can be run in reverse. Sent in at F, the beam of Maze 1 comes out where the first beam entered.\\
+\textbf{5.4} 40~degrees. Off by 4 degrees. That is a bit more than the 1 to 2 degrees in the practice runs, so measure again.
+
+\subhead{Chapter 6}
+\textbf{Multix on the model.} No. A model keeps some things and drops others. A shadow clock drops the minutes, the season and the weather.
+
+\textbf{6.1} (a) S (b) B (c) G.\\
+\textbf{6.2} (a) M (b) R (c) M.\\
+\textbf{6.4} 8:00 L, 10:00 M, 12:00 S, 14:00 M, 16:00 L.\\
+\textbf{6.5} (a) The slope of the ground and the sticks' place. (b) Two things changed, so a bigger shadow cannot be traced to one.\\
+\textbf{6.6} The building's shadow is 10 times the stick's shadow, so the building is 10 times as tall: 300~cm.\\
+\textbf{6.7} Keeps the direction of the shadow, drops the minutes or the season.\\
+\textbf{6.3} Examples: the colour of the sun, the minutes, the season, the weather.\\
+\textbf{Slop check.} (a) You cannot tell: no title, no axes, no labels. (b) Many colours, stars, joke text, tilted filler. (c) A title, the hours, the shadow lengths and units. (d) The stars and jokes.\\
+\textbf{Redraw.} One title, labelled axes with hours and centimetres, calm colours.
+
+\textbf{Whole-book table.} Chapter 2: simplified a shadow to a line drawing, kept the straight lines and the heights, set aside fuzziness. Chapter 3: simplified the sun to a direction and a height, kept the shadow length and direction, set aside brightness. Chapter 4: simplified the day to marked dots, kept the hour dots, set aside the minutes and the season. Chapter 5: simplified a mirror to a rule, kept the angles, set aside bumps. Chapter 6: simplified a project to a report, kept the pattern, set aside the detail of each step.
+
+\clearpage\label{notes}
+{\sans\bfseries\LARGE\color{ink} Words}\par
+\small
+\begin{multicols}{2}
+\word{gnomon}{the stick or edge on a sundial whose shadow tells the time.}
+\word{model}{a simple stand-in that keeps some things and drops others.}
+\word{normal}{a line at a right angle to a mirror at the point where light hits.}
+\word{parallel}{lines that run side by side and never meet.}
+\word{ratio}{how many times one number holds another, such as shadow divided by height.}
+\word{reflect}{to bounce off a surface.}
+\word{shadow}{the place where light is blocked.}
+\word{solar noon}{the time when the sun is highest, and the shadow shortest.}
+\word{sundial}{a clock that uses a shadow.}
+\end{multicols}
+
+\vspace{0.4em}
+{\sans\bfseries\large\color{sky!70!black} Notes for grown-ups}\par
+This book teaches that a shadow, a drawing and a clock are models: simple stand-ins for light and the sun. Each chapter has one activity, one worked example with made-up practice numbers, one trust box, one ``what did we keep?'' prompt and a page of puzzles.
+
+\textbf{Materials and safety.} A torch, a stick, card, a mirror and a sunny day. Never look at the sun, and never aim a mirror at eyes or use sunlight on one. Keep the torch low. The shadow tracing is done on a flat, safe spot outdoors.
+
+\textbf{Directions.} The shadow directions in Chapter~3 are for the northern half of the world. South of the equator, the midday shadow points south.
+
+\textbf{The practice numbers} were made up so the arithmetic is easy to check. Real shadows depend on the place, the day of the year and the clock, so real results will differ.
+
+\subhead{Sources}
+\begin{itemize}[leftmargin=1.3em,itemsep=0.2em]
+\item E. Hecht. \emph{Optics}, 5th edition. Pearson, 2016. For the law of reflection and straight-line light.
+\item A. E. Waugh. \emph{Sundials: Their Theory and Construction}. Dover, 1973. For the gnomon and how sundials work.
+\item Cleomedes. \emph{On the Circular Motions of the Celestial Bodies}. For the later report of Eratosthenes' shadow measurement.
+\end{itemize}
+
+\clearpage
+\thispagestyle{blank}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[sun!35] ($(current page.south west)+(0.4in,0.4in)$) rectangle ($(current page.north east)-(0.4in,0.4in)$);
+  \node[anchor=north,align=center,font=\sffamily\bfseries,text=ink,text width=5.4in] at ($(current page.north)+(0,-1.4in)$) {\Large Next in Science\\[6pt]\fontsize{28}{30}\selectfont Things That Push Back};
+  \node[align=center,font=\sffamily,text width=4.6in,text=ink] at (current page.center) {A box slides across carpet and stops sooner than it does on paper. Book 4 shows how to find the pushes and pulls on a thing, draw each as an arrow, and balance a seesaw from a ruler.};
+  \node at ($(current page.south)+(0,2.6in)$) {\scalebox{3}{\multixbot[ok]}};
+  \node[font=\sffamily\bfseries,text=ink] at ($(current page.south)+(0,0.9in)$) {Ages 9 to 11 \quad$\star$\quad Science Book 3};
+\end{tikzpicture}
+
+% END RECOVERED SOURCE
+
+\end{document}

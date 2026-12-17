@@ -1,0 +1,47 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 617,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Constraint-First Topology: Foam Cobordisms, Nilpotent Transport, and Immersed Singularities as Admissibility Geometry",
+  "manuscript_id": "7934be06ec0e4ed3ecd7120492d5ec378c0d1c48b2aff59576de25c87d514c39",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/0cfc31e77e8bfdea86a06ea612cb0a1bb63b9aa9275e3c4cea3f7254aec21fe2.tex",
+  "source_sha256": "0cfc31e77e8bfdea86a06ea612cb0a1bb63b9aa9275e3c4cea3f7254aec21fe2",
+  "source_bytes": 64704,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "01c0497e2b2d1e1e328f674aa81c36bdcfdb3137daad089d1c6dc39600b00967",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6YKBRDuRvTU5rA9om4v",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 27425,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 893,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.323,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0617-732f5992879f12c8.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript argues that three recent results in low-dimensional topology and homological algebra exhibit a common \"constraint-first process geometry\": structure resides in equivalence classes of admissible local transformations rather than in static objects. It treats (i) the Im--Khovanov weighted one-foam cobordism group, identified with R wedge_Q R, H_1 of the interval exchange automorphism group, and K_1 of a Zakharevich assembler, with the Sah--Arnoux--Fathi invariant as the obstruction; (ii) the Chen--Im--Khovanov--Lillja--Rugo classification of nilpotent pairs of maps via balanced and unbalanced vectors, with a counting formula over finite fields, the set-theoretic spanning-tree correspondence, and Boolean nilpotency as DAG-ness; and (iii) the Carter--Cooper--Khovanov--Krushkal extension of Khovanov functoriality to immersed surface cobordisms with double-point chain maps A and B and extended movie moves. The essay reads these through the RSVP and CLIO frameworks, with entropy descent, accessibility volume, and tree-like skeletons offered as analogies. The formal content is largely the restatement of cited theorems. CLIO is introduced as a definition requiring constancy on equivalence classes, fiber-faithfulness, and singular extension. The paper's own interpretive propositions and structural principles, including the RSVP correspondences, are presented as interpretation rather than as established results of the cited sources, and the synthesis is asserted rather than demonstrated, since no derivation links the three domains beyond analogy.",
+  "genre": "Philosophical-mathematical expository essay with interpretive synthesis of cited topology and algebra results, including formal definition of a proposed operator (CLIO), presented in LaTeX with theorem environments and an extensive bibliography.",
+  "limitations": [
+    "The manuscript restates theorems from cited external papers without reproducing their proofs; the cited results are not verified within the source.",
+    "Interpretive claims tied to RSVP, CLIO, and TARTAN are not supported by formal development in the supplied text; these frameworks are referenced but not defined in the manuscript.",
+    "The CLIO definition is abstract, and its claimed instantiations are asserted by brief verbal checks rather than worked out.",
+    "Several cited results (e.g., the counting formulas, the DAG recurrence, the balanced-vector bijection) are given without proof details, so their accuracy as reported cannot be checked from the source alone.",
+    "Some bibliography entries lack complete publication details, and the bibliography includes many references not cited in the text."
+  ],
+  "source_assessment": "substantive"
+}

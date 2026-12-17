@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 75,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "User Friendliness as an Ecological Danger: The Predatory Enshittification of Digital Interfaces",
+  "manuscript_id": "6ef6243a9653710d1877c28767715af4f7735fdb7be00c17d8e657ea6bfd35d3",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/0a6e1328a714b119e4cace89163e91acdb0dd1bd9e842244bd9a670eb119c8b5.tex",
+  "source_sha256": "0a6e1328a714b119e4cace89163e91acdb0dd1bd9e842244bd9a670eb119c8b5",
+  "source_bytes": 64006,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Z7WaBhy1cH6nJDVGWy",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 29787,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1088,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.367,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0075-a30aa118043d32b1.json",
+  "review_status": "unreviewed",
+  "abstract": "This monograph argues that user-friendliness in digital interface design, though celebrated for accessibility, carries unacknowledged ecological and autonomy costs. It contends that seamless, low-friction interactions relocate effort to back-end infrastructure, raising energy per interaction and carbon footprint, and that platform migration from open web interfaces to restrictive app silos reduces users' navigational freedom, drawing on Doctorow's notion of enshittification. The work traces a historical arc from metaphor-based GUIs through Web 2.0 and touch-based platforms to contemporary dark patterns, and examines cognitive and aesthetic mechanisms (default bias, friction aversion, the conjunction fallacy, cue stacking, color, sound and tactile saliency) said to sustain an illusion of simplicity. It proposes a set of sustainable UX principles and composite metrics (E_int, C_foot, an autonomy functional, a semiotic entropy measure and a composite score S_UX), together with governance and routing applications. The formal core is the RSVP framework, whose scalar baseline, attention vector field and semiotic entropy are coupled through PDEs and a salience-habituation model, with a sparsity regularizer and a stated proposition presented as a proof sketch. Most quantitative claims (percentage deltas per pattern, autonomy scores, behavioral effects) are presented as derived from representative or typical data and are not accompanied by documented methodology or sources; the appendix on conjunction and believability uses illustrative base rates. The manuscript therefore offers a normative and conceptual critique with an explicit but largely unvalidated metric framework, and its empirical and RSVP-based claims should be read as proposals rather than established findings.",
+  "genre": "Interdisciplinary scholarly monograph in critical design theory and sustainable HCI, combining normative critique, a proposed metrics framework and a mathematical appendix on the RSVP model",
+  "limitations": [
+    "Quantitative figures (percentage deltas, autonomy scores, energy and carbon values) are asserted as derived from representative data but the data, measurement procedures and sources are not supplied, so they cannot be verified from the source.",
+    "Many cited sources (e.g., colak2024, extentia2024, designlab2024, adobe2021) are invoked for specific numerical claims that the manuscript does not substantiate with reference content; the bibliography file is not included.",
+    "The RSVP PDE system and entropy and salience definitions are introduced without derivation, parameter values, or empirical calibration, and the proposition is supported only by a proof sketch.",
+    "The autonomy functional and weight parameters alpha, beta, gamma, delta are not calibrated, and the example scores are illustrative rather than computed from a stated model.",
+    "Some passages are internally inconsistent in figures (e.g., differing Auton and energy deltas for the same patterns across chapters) and unacknowledged contradictions remain unresolved.",
+    "The Linda-style worked example uses illustrative probabilities, and the conjunction-believability functional is asserted rather than derived from the cited psychological literature.",
+    "The manuscript contains several passages that are repetitive across chapters and contains a few typographic fragments, and it does not include a complete reference list in the supplied text."
+  ],
+  "source_assessment": "substantive"
+}

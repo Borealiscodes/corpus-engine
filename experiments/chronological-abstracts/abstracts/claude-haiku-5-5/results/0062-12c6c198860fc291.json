@@ -1,0 +1,51 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 62,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Entropy as Infrastructure: A Categorical and Bioeconomic Framework for Useful Computation as Heat, Semantic Merging, and Polycomputational Agency",
+  "manuscript_id": "289f445026e3f3e0c9ea7da973f7f53ce6c9242a610cbe7a709e7c1afe9c3754",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/70278b7247e5f6276f0f655364ff067b585c05a1d9369accb8c1147c1d5163b3.tex",
+  "source_sha256": "70278b7247e5f6276f0f655364ff067b585c05a1d9369accb8c1147c1d5163b3",
+  "source_bytes": 22360,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Z1XNtMUtoVStuqmAuT",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 10927,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1272,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 7.164,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0062-12c6c198860fc291.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay proposes a framework that treats computation as infrastructure and its thermal byproducts as productive inputs for environmental thermoregulation. It combines three elements: a categorical account of semantic infrastructure built on fibered symmetric monoidal categories over a base of theoretical domains, with semantic modules defined as quadruples of function hashes, type annotations, dependency graphs and entropy mappings; a CLIO-based recursive inference functor and polycomputational agency, in which heterogeneous modules are coordinated through homotopy-colimit merges; and a bioeconomic and normative account in which proof-of-useful-work-and-heat protocols (Proof-of-Heat and Proof-of-Meaning) would replace speculative proof-of-work mining. Terrestrial examples include GPU-based heating and cymatic yogurt computers; post-terrestrial examples concern GPU heater-computers in lunar habitats. The appendices give definitions, a merge entropy bound, a thermodynamic lower bound Q ≥ k_B T ln 2 · N_ops, a RSVP-style coupling equation, and a monoidal functor for PoUWH, alongside string-diagram figures. Most formal statements are asserted or sketched rather than derived: the entropy non-increase bound is given with a one-sentence justification, and the 80% capture efficiency, 40% flux reduction and claimed validation through case studies and simulations are reported without supporting data, methods or results in the supplied text. The argument is primarily programmatic and normative, and its technical claims should be treated as proposals.",
+  "genre": "Academic essay with mathematical appendix; interdisciplinary position paper combining categorical formalism, thermodynamic and bioeconomic policy argument, and speculative post-terrestrial scenarios",
+  "limitations": [
+    "Several formal claims (entropy non-increase under homotopy colimits, the No Wasted Computation Theorem, the Aggregation Theorem, and the Lagrangian solvability claim) are asserted or sketched without complete proofs, and the supplied text does not establish them.",
+    "Reported quantitative results (entropy capture efficiencies exceeding 80%, 40% reduction in entropy flux) and the claimed simulations and case-study validation have no data, methods, or experimental description in the source.",
+    "Key notions such as the entropy mapping S, the semantic entropy of modules, Value(T_j), the kernel kappa, and the utility functional are not operationally defined, so the formal framework cannot be fully checked.",
+    "The CLIO description attributes claims to Cheng, Broadbent and Chappell (2025) that are reinterpreted here as a recursive inference functor and 2-categorical enrichment; the source does not indicate which of these extensions are the author's own.",
+    "The RSVP field-theoretic coupling is presented without derivation or stated physical assumptions, and the relation of the RSVP triple (Phi, v, S) to the module entropy is not specified.",
+    "The Haskell pseudocode is illustrative only; undefined functions (heatUtility, semanticUtility, minEfficiency) and the absence of a formal semantics mean it does not constitute a verified protocol.",
+    "The lunar habitat parameters are incomplete: the thermal equilibrium relation is stated without the number of GPUs or a solved requirement, and no derivation of the required heat is given.",
+    "Several sections are fragmentary or malformed in the source (e.g., the Case Studies heading markup, the Integration with RSVP section with unrendered equation delimiters, and the Appendix 'Expansion' paragraphs), and the bibliography file is not supplied.",
+    "Policy prescriptions and claims about Public Research Objects, bans on proof-of-work, and funding structures are normative proposals without empirical or legal analysis in the supplied text."
+  ],
+  "source_assessment": "substantive"
+}

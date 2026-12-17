@@ -1,0 +1,204 @@
+\documentclass[11pt,a4paper]{book}
+\usepackage{fontspec}
+\setmainfont{FreeSerif}
+\setmonofont{FreeMono}[Scale=0.9]
+\newfontfamily\arabicfont[Script=Arabic,Scale=1.12]{DejaVu Sans}
+\TeXXeTstate=1
+\newcommand{\ar}[1]{{\arabicfont\beginR #1\endR}}
+\newcommand{\arq}[1]{\ar{#1}}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{booktabs,longtable,enumitem,xcolor}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\newcommand{\code}[1]{\texttt{#1}}
+
+% RECOVERY WARNING: unresolved dependency
+\input{generated/numbers.tex}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/linguistics/arabic-english/monograph/generated/approved_numbers.tex
+\newcommand{\NApprovedWords}{25}\newcommand{\NApprovedSame}{21}
+% END RECOVERED SOURCE
+
+
+\title{English in Arabic Script\\[4pt]\large Notation, Evidence and Tools}
+\author{Flyxion\\Independent Researcher}
+\date{October 2026}
+
+\begin{document}
+\frontmatter
+\maketitle
+\chapter*{Abstract}
+This monograph specifies a writing system in which ordinary English is written, word for word and without translation, in standard Arabic letters with optional short vowel marks. It reconstructs the system from the surviving evidence: a handwritten page, the typed passage it copies, and several generated test texts. It records which conventions the evidence settles, which it leaves open, and exposes each open point as a named option in a Python toolkit. The toolkit contains a forward transliterator driven by the CMU Pronouncing Dictionary, a reverse reader that returns ranked candidates, an inventory linter, a corpus statistics tool, and a glossary generator. Every table and figure of agreement in the text is produced by the code and the specimens, so the numbers cannot drift from the implementation.
+
+\tableofcontents
+\mainmatter
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/01-introduction}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/02-specimens}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/03-evidence}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/04-sound-key}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/05-spelling-vowels}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/06-architecture}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/07-forward}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/08-reader}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/09-linter}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/linguistics/arabic-english/monograph/chapters/10-evaluation.tex
+\chapter{Evaluation}\label{ch:eval}
+
+\section{What can be measured}
+The only ground truth available is the set of \NAttested{} word forms written by the author in the typed passage and the handwritten page. The computed form of each word is compared with the attested form at two levels: exact agreement of letters and marks, and agreement of letters once marks are removed.
+
+\section{Results}
+Of \NAttested{} attested words, \NExact{} (\PctExact\%) are reproduced exactly and \NLetters{} (\PctLetters\%) agree at the level of letters. Ten words differ. Table~\ref{tab:differs} lists them.
+
+The differences fall into five groups. A lexical alef appears in forms such as \emph{capitalism}, where the author writes a long vowel the dictionary reading does not require. The choice for $v$ differs in \emph{individual} and \emph{universal}, where the typed passage uses \ar{ب} and the default is \ar{ف}. Some alignments of spelling to sound fail on longer words such as \emph{individual} and \emph{ideology}. The seat letter for an initial vowel differs in \emph{a}. Finally, the digraph \emph{ch} in \emph{nature} is written \ar{تْش} on the page and \ar{ش} in the typed passage, so one of the two attested forms must disagree with any single rule.
+
+\section{Interpretation}
+The rules of Chapter~\ref{ch:vowels} were fitted to these same specimens. The agreement is therefore a description of how well the rules summarise the evidence and is not a validation on unseen text. Held-out specimens are the main need; Chapter~\ref{ch:open} returns to this.
+
+\section{Regression ratchet}
+The test suite fixes lower bounds on the two agreement figures (0.77 for letters and 0.72 for exact forms). A change to the rules that lowers either figure fails the tests. A change that raises them is accepted and the bound can be moved up. This keeps later work from silently undoing earlier fits.
+
+\section{Evaluating the reader}
+The reader is evaluated separately in Chapter~\ref{ch:reader}. It is measured with the attested tier switched off, so that specimen words do not recognise themselves, and on frequent words only.
+
+\section{Sensitivity to the open switches}
+The two main open switches change few attested words, so the agreement figures barely move with them. Table~\ref{tab:sens} shows all four combinations of the settings for $v$ and hard $g$.
+
+\begin{table}[ht]\centering\small
+
+% RECOVERY WARNING: unresolved dependency
+\input{generated/sensitivity.tex}
+
+\caption{Agreement with the \NAttested{} attested forms under each setting of $v$ and hard $g$.}\label{tab:sens}
+\end{table}
+
+The equal numbers do not mean the settings are equivalent. The attested set contains only two $v$ words with disagreeing letters, and no word with a hard $g$, so the specimens cannot rank the options. This is the reason both stay as switches.
+
+\section{Agreement on newly composed examples}
+After the main rules were fixed, three further sentences were composed in the notation and reviewed by the author, who accepted them with one correction (\emph{book}). They were then compared with the toolkit word by word. Of \NApprovedWords{} words, \NApprovedSame{} are reproduced exactly. Table~\ref{tab:appdiff} lists the others.
+
+\begin{table}[ht]\centering\small
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/linguistics/arabic-english/monograph/generated/approved_diffs.tex
+\begin{tabular}{@{}lll@{}}
+\toprule
+English & Approved & Computed\\
+\midrule
+written & \ar{رِتَنْ} & \ar{رِتِنْ}\\
+words & \ar{وَرْدْزْ} & \ar{وُرْدْزْ}\\
+recognise & \ar{رِكِغْنَايْزْ} & \ar{رِيكُغْنَايْزْ}\\
+familiar & \ar{فَمِلْيَرْ} & \ar{فَمِيلْيَرْ}\\
+\bottomrule
+\end{tabular}
+% END RECOVERED SOURCE
+
+\caption{Words in the approved sentences that the toolkit writes differently.}\label{tab:appdiff}
+\end{table}
+
+These sentences were composed after the rules and not before, but they were composed by the same system of reasoning and are not independent evidence. Their value is as a check that the rules produce forms the author finds acceptable on unseen words. Two of the differences, \emph{words} and \emph{written}, concern the colour of an unstressed vowel, and the other two concern the open-syllable yeh in \emph{recognise} and \emph{familiar}. Each is a candidate for a rule change once the author has decided which form is wanted.
+
+\section{Error analysis}
+The remaining disagreements with the attested forms are of three kinds. Some are lexical, such as the alef in \emph{capitalism}, and no rule predicts them. Some come from alignment, where the number of vowel letter groups in the spelling does not match the number of vowel sounds. And some are choices that the specimens contradict among themselves, such as \emph{nature}. Only the second kind can be reduced by better software, and the first and third require decisions or more data.
+
+\section{A proper held-out test}
+A real test needs words the rules have not seen. The simplest design is to give the author a list of unseen words, have each written by hand in the notation without the tool, and compare. Fifty words chosen across frequency bands, with a few names and a few long technical words, would be enough to show which rules generalise and which were overfitted. The scripts already accept such a file and print the same tables as for the present specimens.
+
+% END RECOVERED SOURCE
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/11-glossary}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/12-typesetting}
+
+
+% BEGIN RECOVERED SOURCE: /home/bonobo/flyxion-corpus/imports/local/linguistics/arabic-english/monograph/chapters/13-open-work.tex
+\chapter{Open Work}\label{ch:open}
+
+\section{Pronunciation source}
+The forward transliterator reads pronunciations from the CMU Pronouncing Dictionary, a General American dictionary with about 126\,000 entries, and falls back to a small spelling-based guesser for words it lacks. An earlier version of the system used a different pronunciation source, described as a kind of radio English, and the dictionary behind that version has not been identified. Which accent the notation should encode is an author decision. Candidates include another machine-readable dictionary (for example a British one with received pronunciation), or a table of per-word overrides for words where the author's own reading differs. The toolkit isolates the pronunciation source in one function, so changing it does not touch the sound key.
+
+\section{The decisions still open}
+Table~\ref{tab:decisions} lists the switches. The most consequential is the hard $g$ (\ar{غ} or \ar{ج}); $v$ is now \ar{ف} by the author's decision, with \ar{ب} available. The hard $g$ can be settled by a statement from the author or by a larger sample of attested forms.
+
+\section{More specimens}
+All fitted rules come from one typed passage and one handwritten page. Held-out hand-written pages, written without reference to the tool, would allow a real test of the rules in Chapter~\ref{ch:vowels}.
+
+\section{Disambiguation}
+Chapter~\ref{ch:reader} showed that the notation merges some words. Optional disambiguation marks, or a language model that ranks reader candidates in context, would reduce this. Whether the notation should carry such marks at all is a design choice that the author has not yet made.
+
+\section{Further questions}
+Whether English doubling should ever be marked with shadda, how to write stress, how to treat names from other languages, and whether the system should have dialect profiles are all left open. None is needed for the present tools.
+
+\section{Priorities}
+The open questions differ in cost and in value. The list below is in a suggested order.
+\begin{enumerate}
+\item A held-out specimen: fifty unseen words written by hand without the tool. This tests every rule and costs an hour.
+\item A decision on the colour of unstressed vowels, with \emph{written} and \emph{words} as test cases (\ar{رِتَنْ} against \ar{رِتِنْ}, \ar{وَرْدْزْ} against \ar{وُرْدْزْ}). The present rules follow a few attested forms and disagree with these approved ones.
+\item A decision on the open-syllable yeh in words such as \emph{familiar} and \emph{recognise}, where the stressed syllable is closed in speech but open in spelling.
+\item A decision on whether to write the stress of English words.
+\item A choice of pronunciation source, including regional dictionaries.
+\item A context model for the reverse reader.
+\item A keyboard layout generated from the tables.
+\end{enumerate}
+
+\section{Homographs}
+Words such as \emph{read}, \emph{lead} and \emph{live} have more than one pronunciation. The forward transliterator takes the first dictionary entry. A part-of-speech tagger or a word-sense list could choose among them, and the author could instead mark the intended reading by hand. For now, a per-word override handles the cases the author cares about.
+
+\section{Proper names and coinages}
+Names the dictionary does not contain are handled by the fallback, whose weak spots appear whenever it logs a word. The override file is the place to record the author's reading of a name. A list of the first hundred such words from the author's own writing would improve the notation on the texts the author actually produces.
+
+\section{Dialects and accents}
+The dictionary reflects General American speech. The notation could carry an accent profile, as it already carries profiles for $v$ and hard $g$, and a profile for a British, Canadian or other accent would change the phoneme source and perhaps a few rules. Nothing in the present design prevents this, but no specimen distinguishes them.
+
+\section{Concluding reflection}
+The project has a theoretical side that this book has kept apart from its tools. The author connects it to Deacon's account of symbolic reference and to the reading of film in the \emph{Psychocinema} discussion, and neither is needed to use or evaluate the notation. The strongest version of the connection rests on the reader's experience. Reading English in an unfamiliar script makes the normally automatic work of recognition temporarily conspicuous. The reader sees that a word is being identified from a pattern of marks, that the pattern is a convention, and that the convention can be learned and then forgotten again as it becomes fluent. That observation stands on its own and gives the project a philosophical interest. Nothing in the readability of the notation depends on accepting a larger theory of language or of cinema.
+
+% END RECOVERED SOURCE
+
+\appendix
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/a-cli}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/b-attested}
+
+
+% RECOVERY WARNING: unresolved dependency
+\input{chapters/c-legacy}
+
+\end{document}

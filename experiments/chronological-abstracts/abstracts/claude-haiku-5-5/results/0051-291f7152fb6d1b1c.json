@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 51,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "RSVP Theory as a Meta-Framework: Deriving UFTC-SF and SIT via Category-Theoretic Equivalence Mappings",
+  "manuscript_id": "f9191891853fa5091e448b1c19bd1eca5c3b884a89bbfff1f5dfef66a36c6138",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/740b1da3a487f56b20c5517676c0663ab384b26b3fc995d676b892c111f9918e.txt",
+  "source_sha256": "e696510d741677a4c6251e27c2eadd0e16b9623e20b96244ada9d333a7201a43",
+  "source_bytes": 15521,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6YvauaPnXFaZ8j44jaW",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 8578,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1050,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.427,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0051-291f7152fb6d1b1c.json",
+  "review_status": "unreviewed",
+  "abstract": "This paper proposes the Relativistic Scalar-Vector Plenum (RSVP) as a meta-framework in which Judge Logan's Unified Field Theory of Coherence – Super-Field Formulation (UFTC-SF) and Micah Blumberg's Super Information Theory (SIT) are presented as constrained subtheories, and in which Friston's Free Energy Principle, Tononi's Integrated Information Theory, and Relevance Activation Theory are said to be embeddable. The core formalism couples a scalar density field Φ, a vector flow field v, and an entropy field S through three PDEs (Equations 1–3). SIT is obtained by setting Φ = ρt, v ≈ 0, and S = θ, with a modified Ricci scalar term. UFTC-SF is obtained by substituting v = ∇θ, S = D, and Φ = Sent, with a projection tensor P_μν introduced for observer-coupled decoherence. The Equivalence Mapping Schema is formalized as a functor Y from a category C_RSVP to a theory category, with subcategories for each embedded theory. Persona vectors are modeled as perturbations of the vector field. The derivations are largely asserted by substitution rather than worked through, the projection tensor and the ϕ_RSVP and salience σ definitions are not specified in operational detail, and the functorial preservation claim (Theorem 1) is stated with a brief proof sketch. The manuscript's claims about FEP, IIT, and RAT correspondences are interpretive and are not supported by quantitative results. No empirical findings or simulations are reported, and the figures referenced as aligned with HYDRA simulations are schematic.",
+  "genre": "Theoretical physics and cognitive-science meta-framework paper; mathematical proposal with field-equation derivations, category-theoretic functor construction, and interpretive correspondences to cognitive theories; includes appendices with derivation sketches.",
+  "limitations": [
+    "Derivations of UFTC-SF and SIT are substitution-based and do not show full reduction steps; several constraints (e.g., v ≈ 0, Φ = ρt) are assumed rather than derived.",
+    "The projection tensor P_μν, the observer-coupling mechanism, and the coupling constants are undefined or only named.",
+    "The functor Y and Theorem 1 are asserted with a one-line proof sketch; the category Theory_Δ is not defined.",
+    "Claims of embedding FEP, IIT, and RAT are interpretive; no formal correspondence proofs or quantitative tests are provided.",
+    "Figures are schematic and their claimed alignment with HYDRA simulations is not documented in the supplied text; HYDRA is not described.",
+    "Several cited works (Flyxion 2025 preprints, Yarncrawler notes, SIT and QGTCD GitHub releases) are unpublished or not peer-reviewed and were not available for verification.",
+    "The source contains internal inconsistencies in notation, such as Φ being identified with Sent in one section and with ρt in another, which are not reconciled.",
+    "No empirical findings, simulations, or numerical results are presented."
+  ],
+  "source_assessment": "substantive"
+}

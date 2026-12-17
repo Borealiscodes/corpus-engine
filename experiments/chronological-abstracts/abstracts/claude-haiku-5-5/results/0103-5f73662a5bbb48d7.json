@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 103,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Chokepoint Capitalism in Knowledge Infrastructures: An RSVP-Theoretic Analysis",
+  "manuscript_id": "4873a8bb51b57843819ba50dcae496590079ea0a9a135bbfe43c44d5770184f1",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/254cd78c3820ac7373e9fbaf7a05a4de33b9e656e4c24314033739518e97782e.tex",
+  "source_sha256": "254cd78c3820ac7373e9fbaf7a05a4de33b9e656e4c24314033739518e97782e",
+  "source_bytes": 25711,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZsXWU72GgJgYLNcV3k",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 12993,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1029,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.256,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0103-5f73662a5bbb48d7.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay applies an RSVP-theoretic framework, enriched with category and sheaf theory, to analyse chokepoint capitalism as a restriction of knowledge diversity across digital, physical, state, and cultural infrastructures. Its informal sections cite examples including mobile operating system defaults, festival vendor fees, a 2025 U.S. H-1B fee policy, AI platform access charges, and the historical evolution of alphabetic scripts. The central claim is that chokepoints misprice epistemic diversity by enforcing premature evaluation, and that a deferred-automation strategy, modelled as a monadic lazy-evaluation regime, is a counter-strategy. The Arabic script's root-and-pattern morphology is presented as a computational exemplar. The main formal material appears in appendices: a 'Chokepoint Mispricing' lemma, proposition and theorem built on presheaf and tear constructions; an entropic futarchy valuation; a lazy-dominance theorem for a deferral monad; a finite-difference upwind advection simulation of a null front, with stated parameters but no reported output; tables of Arabic verb forms and nominal derivations; a typing diagram; and a vocabulary-choice action functional with a proposed estimation method. The essay itself states that its mathematical translations are offered partly to critique formal authority. Most theorems are asserted with one-line proofs that depend on undefined terms such as the valuation V and the tear condition. The conceptual claims are therefore largely programmatic and unvalidated, and none of the empirical or simulation material is shown to yield results.",
+  "genre": "Philosophical and interdisciplinary essay with appendices of formal, speculative, and tabular material; a retrospective catalogue entry for a theoretical essay.",
+  "limitations": [
+    "The appendix theorems rely on undefined or unspecified objects (the valuation V, axioms V1–V3, the tear condition, the functor T) and their proofs are one-line assertions, so the formal claims cannot be checked from the source.",
+    "The advection simulation is specified only by parameters and code fragments; no output, error analysis, or result is reported.",
+    "The vocabulary-choice field theory and the Methods for Estimation section give no data, fitted values, or ablation results.",
+    "Several passages contain unresolved or inconsistent notation, including a 'Futarchy' heading that does not match the lazy-evaluation content and a 'Hebrew Abjad' appendix whose claims are not argued.",
+    "Factual examples (H-1B fee, vendor fees, platform charges, '\\$15 trillion' estimate) are presented with little or no supporting detail and are not verified against external sources.",
+    "The text contains a self-description ('My own pipeline...') and a disclaimer that its formalism parodies rigor, which complicates classification of its claims as argument versus metaphor.",
+    "The LaTeX source is partly malformed (a repeated 'valuation valuation' phrase, a stray 'selective ly' break in a table, and undefined macros such as \\Verb, \\Noun), indicating an unfinished draft."
+  ],
+  "source_assessment": "substantive"
+}

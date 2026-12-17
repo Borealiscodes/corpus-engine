@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 66,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Incompleteness, Null Signals, and the Cosmological Plenum",
+  "manuscript_id": "38d836e4724078ed9dd77ab53ba9dc19940d40d2fcb604bf4812ffe09b0bef37",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/ed9fe0a25a42eae91815451439306d762a040892172cf43d7df18dcf3089bf12.tex",
+  "source_sha256": "ed9fe0a25a42eae91815451439306d762a040892172cf43d7df18dcf3089bf12",
+  "source_bytes": 33786,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Z3aHp9HfRXMH2FZjQe",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 14686,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 982,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.486,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0066-d9b25d185a848ebe.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay-length manuscript proposes incompleteness as a unifying principle across logic, computation, cognition, thermodynamics, and cosmology. It begins with Gödel's incompleteness theorems and the claim that formal systems are limited relative to their embedding supersets. It then treats Karl Fant's null convention logic (NCL) as a hardware realisation of this idea, in which a Null state signals incompletion and makes circuits delay-insensitive; the account covers three-value and four-value logic, dual-rail encoding, and the null-data cycle. The author relates NCL to Monica Anderson's critiques of GOFAI, to the monadic deferral of side-effects in functional programming, and to Prigogine's dissipative structures and entropy export. From these parallels the manuscript states a 'Law of Superset Entropy': an ordered system maintains coherence either by exporting incompleteness or entropy to a superset or by internalising it through structural reorganisation. The main cosmological section presents the Relativistic Scalar-Vector-Potential (RSVP) model, with scalar, vector and entropy fields, an entropic redshift potential, and a 'falling outward' account of expansion following Whittle. Appendices A and B give a dipole-based bound, ||∇Υ*||R* ≲ 3ε_dip, which the author uses to argue against multiverse variability in FRW parameters. Many of the analogies (Matthew 26:29, everyday signs, predictive processing, institutions) are presented as interpretive or speculative rather than as derived results, and the cosmological derivations are sketched without full development.",
+  "genre": "Interdisciplinary philosophical-scientific essay with technical appendices on cosmological constraints",
+  "limitations": [
+    "The manuscript is an essay that relies heavily on analogy; claimed parallels between Gödel, NCL, monads, dissipative structures and cosmology are not formally demonstrated.",
+    "The Law of Superset Entropy is stated informally and is not given a formal definition or proof.",
+    "RSVP's fields, entropic redshift potential, and coupling functions β(η) and γ(η) are introduced without full specification of their dynamics or of their relation to standard General Relativity or ΛCDM equations.",
+    "The dipole bound and the rejection of multiverse variability depend on the author's normalisation conventions and on unstated assumptions; the derivation is sketched rather than complete.",
+    "Several claims (e.g., the inflationary 'lamphron-lamphrodyne flash' and the horizon and flatness resolution) are asserted without derivation.",
+    "Some citations are inconsistent or incomplete, including a mismatched bracket in a \\citep call and references whose content is not reproduced in the source, so claims attributed to cited works cannot be verified from the manuscript.",
+    "The Matthew 26:29 analogy and other theological or philosophical reflections are interpretive and not argumentative results."
+  ],
+  "source_assessment": "substantive"
+}

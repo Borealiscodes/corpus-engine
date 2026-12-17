@@ -1,0 +1,33 @@
+{
+  "model": "claude-haiku-5-5",
+  "id": "msg_011Ci6YbZ3gUmqVeooUqzZRg",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"abstract\":null,\"genre\":\"Compiled transcript of a chatbot dialogue series spanning flashcard design, excerpts from published philosophy and cognitive science texts, and discussion of active and enactive inference, under the working title 'Proactive Inference Examples'.\",\"limitations\":[\"The source is a compilation of conversational exchanges with an AI assistant rather than an authored scholarly manuscript with a unified argument.\",\"Substantial portions are reproduced excerpts from other authors (Barry Smith's essay on speech act theory, Ramstead, Kirchhoff and Friston's article, a Parr, Pezzulo and Friston book chapter, and a Martin et al. abstract), which are not the author's own work.\",\"The assistant responses contain paraphrases and unverified claims, including attributions and characterizations that are not reliably grounded in the supplied excerpts.\",\"The material is fragmentary and topically heterogeneous, with no coherent central problem or principal argument developed by the author.\",\"Several excerpts are truncated or lack complete context, such as the Searle definition and the Parr et al. chapter, which breaks off mid-discussion.\",\"Dialogue artifacts, including duplicated prompts, numbering errors, and unfinished fragments, impede faithful identification of a single substantive contribution.\"],\"source_assessment\":\"compilation\"}"
+    }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+    "input_tokens": 36658,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 442,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "diagnostics": null
+}

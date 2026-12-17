@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 99,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Spherepop Calculus",
+  "manuscript_id": "8698f4c8d50a766754e7228668e8c90ca2a784c22cf05e23ae82ae6b073b649c",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/894f7c5675b5e41d9996f38c99f31c13f62457b2b92a17f221afa88f78ce466d.tex",
+  "source_sha256": "894f7c5675b5e41d9996f38c99f31c13f62457b2b92a17f221afa88f78ce466d",
+  "source_bytes": 76708,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6ZqdZYg66VEVBBnf9Zf",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 38001,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 953,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 5.599,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0099-08535ea67a72b878.json",
+  "review_status": "unreviewed",
+  "abstract": "The manuscript proposes the Spherepop Calculus (SPC), a higher-order functional language and type-theoretic framework that reinterprets abstraction and application as Sphere and Pop, treats scope as nested spheres, and adds Merge (a parallel or disjunctive operator, modeled as a tensor in a symmetric monoidal category) and Choice (probabilistic branching, given both an internal reading returning a value of type A and a distribution-monad reading returning Dist(A)). The type discipline proposes Pi- and Sigma-types over a Calculus-of-Constructions core, and the denotational proposal interprets SPC in the presheaf topos [Sphere^op, Set] enriched with the Giry distribution monad. Operational rules, typing rules, and proof sketches for preservation, progress, and adequacy are given, along with worked examples of dependent probabilistic pairs, and translations from simply-typed lambda calculus, a probabilistic lambda calculus, and a communication-free pi-calculus fragment. The Independent Channels Lemma states that disjunctive failure over independent channels equals 1 minus the product of (1 - p_i). The manuscript's proofs are labelled as sketches, several results are stated without full derivation, and the consistency and almost-sure normalization claims are explicitly conjectural. Several internal inconsistencies are present, including duplicated sections on Merge equations, divergent statements of Merge idempotence, and an unresolved tension between Merge as tensor and as idempotent disjunction.",
+  "genre": "Theoretical computer science manuscript: programming language and type-theory proposal with categorical semantics, including proof sketches, worked examples, and translation sketches.",
+  "limitations": [
+    "Proofs of preservation, progress, adequacy, and the Independent Channels Lemma are given only as sketches or informal arguments, without full derivations.",
+    "The consistency and probabilistic normalization claims are explicitly conjectural and are not established in the manuscript.",
+    "Merge is described both as an idempotent nondeterministic disjunction and as a non-idempotent tensor, and the manuscript does not resolve this tension.",
+    "The Merge equational laws and the distribution-over-Choice law are stated in duplicated and partly inconsistent sections.",
+    "The denotational semantics of Choice and Dist is given informally, and the construction of the Giry monad on the presheaf topos is not developed.",
+    "The expressivity and strictness claims relative to lambda, probabilistic lambda, and pi-calculus are asserted in sketch form, and the pi-calculus translation erases name passing.",
+    "The bibliography is referenced but not included in the supplied source, and the adequacy theorem is stated for closed terms with limited detail.",
+    "The source contains several typographical and structural defects, including a broken section command and incomplete text fragments."
+  ],
+  "source_assessment": "partial"
+}

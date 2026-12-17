@@ -1,0 +1,50 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 123,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "From Tropism to Inference: Mimetic Proxies in Entropic Field Dynamics",
+  "manuscript_id": "6b0402086a522fca444218595af9f5e9bf0ca86137fea4205c56f09268b6c7ae",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/pdf-cache/d6df6e2ddeba2e826f1417b799f3e3fee14c31e6e41f73fd9c0ec3b4da6e66a6.txt",
+  "source_sha256": "b9d0f5f48c3a4ed81061a389681e029d2221b3983306808598e9b456a3a3693f",
+  "source_bytes": 28610,
+  "source_representation": "pdf_fulltext",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6a2nLwmDvJJok4XBabj",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 12021,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1075,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.258,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0123-a6e20f1d8a495d7a.json",
+  "review_status": "unreviewed",
+  "abstract": "This paper proposes a formal synthesis linking phenomenological tropism (movement-toward as the primary act of sense) with central pattern generator (CPG) dynamics and an entropic field framework termed Entropic Field Dynamics, situated within the author's Relativistic Scalar–Vector Plenum (RSVP) setting. The central claim is that perception, inference, embodied motion and intentional movement share a common vector structure, formalized as a differential operator T = −κ∇S, where S is an entropy field and κ a coupling constant. To operationalize this, the author introduces 'mimetic proxies', rhythmic oscillatory units whose phases φi and amplitudes Ai evolve under coupled equations (3)–(4) with entropy-gradient terms. The manuscript presents a Lagrangian L[Φ, v, S] (equation 6) and derives field equations (7)–(9), which are offered as a variational basis for the framework; a coherence integral (13) is proposed as a macro-scale measure of conscious coherence. Stability of proxy chains is discussed via linearization and Jacobian eigenvalue conditions, without a worked stability proof. Empirical links to cortical sampling and EEG coherence (14) are presented as predictions rather than tested results, and the computational appendix provides only pseudocode for a toy simulation without reported outputs. Consciousness is interpreted as a standing wave of stable phase coherence. Most claims, including the identification of inference with embodied tropism and the philosophical interpretations, are conceptual or speculative and are not established by derivation or data within the text.",
+  "genre": "Theoretical philosophy of mind and mathematical physics essay with proposed formal models; interdisciplinary synthesis drawing on phenomenology, computational neuroscience and entropic dynamics, including appendices and a toy simulation sketch.",
+  "limitations": [
+    "Several equations are asserted without derivation or are internally inconsistent in notation (e.g., equation 11 uses SO(3) rotations on scalar gradients without defined manifold structure; equation 13 is cited as Equation (24) in the appendix).",
+    "The Lagrangian variation results (7)–(9) and appendix equations (16)–(18) differ in form and sign, and the claimed derivation of the coherence equation from Hamilton's principle and Noether symmetry is not carried out.",
+    "Stability claims (dominant negative eigenvalues, negentropy Lyapunov functional) are stated without proof or specified matrices.",
+    "Empirical predictions (equation 14, cross-frequency EEG coherence) are not tested or supported by data in the manuscript.",
+    "The simulation appendix gives only partial pseudocode with undefined variables (K, eta, grad_S) and reports no results.",
+    "Philosophical and metaphysical claims (consciousness as standing wave, tropic realism, 'the world's own computation') are interpretive and not argued in a way that establishes them.",
+    "The text relies on external works (McNab, Caticha, Cox, Tversky) whose content is not reproduced, so their use cannot be verified from the source alone.",
+    "The manuscript includes stray or garbled text and inconsistent citations, and the reference list includes entries not cited in the body."
+  ],
+  "source_assessment": "substantive"
+}

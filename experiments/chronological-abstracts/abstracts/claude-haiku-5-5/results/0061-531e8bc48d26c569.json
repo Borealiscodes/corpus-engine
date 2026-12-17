@@ -1,0 +1,49 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 61,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "A Categorical and Bioeconomic Framework for Useful Computation as Heat, Semantic Merging, and Polycomputational Agency",
+  "manuscript_id": "3922690a7ce31e69bf517543ad0f91cd7a334fb4a455255e4f5e01987b8157c7",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/69639d1035e8adda4d8e6ffbd991b4e812a6f4cde4f2384360531c43cf67fcc3.tex",
+  "source_sha256": "69639d1035e8adda4d8e6ffbd991b4e812a6f4cde4f2384360531c43cf67fcc3",
+  "source_bytes": 22462,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6Yzzz35NSWY57kUaScv",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 10996,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1228,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 6.88,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0061-531e8bc48d26c569.json",
+  "review_status": "unreviewed",
+  "abstract": "This essay presents a speculative framework in which computation is treated as an entropic, infrastructural process whose thermal byproducts are repurposed for environmental and habitat thermoregulation. Its semantic component proposes semantic modules as quadruples (function hashes, type annotations, dependency DAG, entropy mapping to RSVP field observables), with morphisms required to be entropy-non-increasing and type-preserving, a fibered symmetric monoidal category Sem over a domain base, and semantic merging via homotopy colimits with a claimed entropy bound S(Merge) <= sup S(M_i). The CLIO module (attributed to Cheng, Broadbent and Chappell 2025) is recast as a recursive inference functor over Sem, and polycomputational agency is described as coordination of specialized modules through merges. The bioeconomic component advocates GPU and cymatic yogurt computer heaters for terrestrial buildings and GPU heater-computers for lunar habitats, and proposes a Proof-of-Useful-Work-and-Heat protocol combining proof-of-heat and proof-of-meaning conditions with a transaction validity inequality and pseudocode verifier. Policy recommendations include bans on non-useful proof-of-work and mandates for Public Research Objects. The appendices give a thermodynamic bound Q >= k_B T ln 2 N_ops, a utility functional, a monoidal functor from devices to infrastructure states, and a no-wasted-computation claim. The stated bound and theorems are asserted, with the proof of the merge bound given only as a sketch and the functorial and aggregation claims unproven. Numerical case studies (80% capture efficiency, 40% entropy-flux reduction, lunar parameters) are reported without methods, data, or derivations, and the lunar equilibrium relation is only stated. The manuscript's status as a proposal rather than validated results should be kept in view.",
+  "genre": "Academic essay with speculative categorical formalism, policy proposal, and appendix of mathematical and thermodynamic statements",
+  "limitations": [
+    "Mathematical claims such as the entropy non-increase bound for homotopy colimits, the No Wasted Computation Theorem, and the Aggregation Theorem are asserted; the only proof is a one-paragraph sketch that does not establish the stated inequality, and the functor and fibration definitions are not developed.",
+    "The entropy functional S, the kernel kappa, the measure mu, and the mapping from functions to RSVP observables are never defined, so the quantities in the stated inequalities cannot be evaluated.",
+    "Case studies and simulations (80% capture efficiency, 40% reduction in entropy flux, lunar habitat parameters) are reported without methodology, data, code, or derivation; the abstract's claim that simulations validate feasibility is not supported by the supplied text.",
+    "Attributions to external works (CLIO by Cheng, Broadbent and Chappell 2025; RSVP field theory; PRO and PoUWH concepts) are not checked and the manuscript does not explain how its proposals extend those sources.",
+    "The Proof-of-Useful-Work-and-Heat protocol and its verifier are described informally; thresholds, measurement of thermal output, and the semantic utility function are unspecified.",
+    "Several sections contain repeated or near-identical content, and the bibliography references do not all correspond to claims in the text, so the reference support for specific statements is uncertain.",
+    "The source contains a stray line break within a word in the case-study section and a number of non-standard or unexplained notations (for example, the reuse of Sigma for both type annotations and a set in the tensor product definition)."
+  ],
+  "source_assessment": "substantive"
+}

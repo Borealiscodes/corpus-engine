@@ -1,0 +1,48 @@
+{
+  "version": "retrospective-abstract-v1",
+  "chronology_index": 130,
+  "chronology_sha256": "b33e27871c686692fab19fca9b25d5ad9e1dfe40c6317868549e88b4024773ba",
+  "title": "Spherepop: A Language for Geometric Computation Unified Rigorous Specification",
+  "manuscript_id": "e2b4f70052db9570254bd76d97c4951cfd3f927a6121fb40f0d0a6859862ae60",
+  "processing_disposition": "fulltext_candidate",
+  "source_path": "experiments/comprehensive-topic-geometry/texts/expanded-latex/e8265a5cb0e6819e4af4fe1d98212b5b31e47ba2de78e6f4ae213d152987a098.tex",
+  "source_sha256": "e8265a5cb0e6819e4af4fe1d98212b5b31e47ba2de78e6f4ae213d152987a098",
+  "source_bytes": 39301,
+  "source_representation": "expanded_latex",
+  "prompt_sha256": "90a1967854b6e31a53b1b97a872bb69c8733fac85770a606b7b1672d4e05b638",
+  "manifest_sha256": "c084fc2719342e0d96c13b55e2301dca56dbf514bcd3363df86ef019a2c51d4e",
+  "requested_model": "claude-haiku-5-5",
+  "response_model": "claude-haiku-5-5",
+  "response_id": "msg_011Ci6a5YoSindxMKKnebyqW",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 21226,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 617,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "elapsed_seconds": 4.209,
+  "raw_response_path": "experiments/chronological-abstracts/abstracts/claude-haiku-5-5/raw/0130-23350ea7776c6cdf.json",
+  "review_status": "unreviewed",
+  "abstract": null,
+  "genre": "Formal specification and calculus: a unified rigorous specification of a geometric programming language (Spherepop), combining a typed core calculus (SPC), probabilistic operational semantics, metatheoretic claims, a geometric RSVP interpretation, DSL translation, and categorical remarks, with implementation roadmap and examples.",
+  "limitations": [
+    "Many theorems are stated with proof sketches or deferred proofs (e.g., confluence, strong normalization, topos embedding deferred to an unsupplied appendix), so claimed metatheoretic results are not fully established within the source.",
+    "Several proofs are internally inconsistent or incomplete: the Merge-GLB case and Adequacy theorems are stated with mismatched or undefined objects (e.g., undefined u in the stochastic adequacy clause, two conflicting Adequacy theorems), and the Choice distribution semantics is informal.",
+    "The geometric semantics, compression theorem, and symplectic/derived-geometry extension (Spherepop II) are largely asserted or metaphorical; the compression theorem's proof is explicitly deferred to a companion paper and the symplectic structure is defined without verification.",
+    "The Merge operator's definition relies on normal-form equivalence and a partial glb that is not shown to exist or be unique, and the claimed symmetric monoidal and idempotence properties rest on unproven assertions.",
+    "The DSL translation theorems are stated without specifying the surface typing rules, and the EBNF and worked examples are incomplete (e.g., elided bodies, the 'analogously for other constructs' clause).",
+    "The source contains a non-terminating or ill-formed element (e.g., the Omega example, universe and Pi-type rules with inconsistent indices) and no empirical content, so the abstract cannot be grounded in verified results."
+  ],
+  "source_assessment": "partial"
+}
