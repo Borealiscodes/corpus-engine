@@ -1,0 +1,106 @@
+{
+  "version": "inference-ready-v1",
+  "chronology_records": 1482,
+  "materialized_manuscripts": 1413,
+  "dispositions": {
+    "materialized_candidate": 1413,
+    "preserved_not_materialized": 69
+  },
+  "representations": {
+    "pdf_fulltext": 171,
+    "expanded_latex": 1233,
+    "markdown_fulltext_candidate": 1,
+    "original_latex": 8
+  },
+  "manuscripts_with_supplements": 57,
+  "supplement_observations": 1172,
+  "supplement_types": {
+    "missing_cited_bibliography_entry": 1169,
+    "boundary_corrected_compiled_bibliography": 3
+  },
+  "primary_bytes": 116931066,
+  "materialized_bytes": 117212431,
+  "supplement_bytes": 281365,
+  "estimated_source_tokens": 39071289,
+  "estimated_prompt_tokens_per_request": 1091,
+  "estimated_input_tokens_all_requests": 40612872,
+  "token_estimation_method": "ceil_utf8_bytes_divided_by_3",
+  "token_bands": {
+    "10k_to_50k": 785,
+    "50k_to_100k": 113,
+    "up_to_10k": 453,
+    "100k_to_500k": 60,
+    "over_500k": 2
+  },
+  "review_flags": {
+    "pdf_notation_extraction_limitations": 171,
+    "unresolved_citation_keys": 50,
+    "replacement_characters_detected": 13,
+    "nonstandard_document_boundaries": 13,
+    "alternative_revision_review_pending": 10,
+    "recovered_markdown_representation": 1,
+    "unapplied_compiled_bibliography_candidates": 25,
+    "unresolved_source_dependencies": 1,
+    "long_context_cost_review": 62,
+    "very_short_representation": 3,
+    "very_long_manuscript": 2
+  },
+  "largest_manuscripts": [
+    {
+      "chronology_index": 865,
+      "title": "The Smoothness Paradox From Primordial Regularity to Heat Death",
+      "estimated_tokens": 815542
+    },
+    {
+      "chronology_index": 1156,
+      "title": "Open Threads Ledger Where the Essays Need References, Proofs, and Detail",
+      "estimated_tokens": 677015
+    },
+    {
+      "chronology_index": 748,
+      "title": "The Ecology of Distinctions From Information and Entropy to Repair, Regeneration, and Admissibility",
+      "estimated_tokens": 307693
+    },
+    {
+      "chronology_index": 861,
+      "title": "The Sociology of Unreachable Futures Aniara, Repair, and the Problem of Continuation",
+      "estimated_tokens": 288882
+    },
+    {
+      "chronology_index": 734,
+      "title": "Constraint, Projection, and Reachability: A Geometric Theory of Cognition, Meaning, and Complex Systems",
+      "estimated_tokens": 276637
+    },
+    {
+      "chronology_index": 277,
+      "title": "Delta–Sigma Modulators and Data Converters: A Field-Theoretic Approach to Quantization, Noise Shaping, and Information Flow",
+      "estimated_tokens": 257610
+    },
+    {
+      "chronology_index": 840,
+      "title": "The Geometry of Distinction Information, Representation, and Structure Across Mathematics",
+      "estimated_tokens": 237701
+    },
+    {
+      "chronology_index": 733,
+      "title": "Constraint, Projection, and Reachability A Geometric Theory of Cognition, Meaning, and Complex Systems",
+      "estimated_tokens": 223809
+    },
+    {
+      "chronology_index": 318,
+      "title": "Abstraction as Reduction: A Unified Account of Evaluation, Structure, and Proof",
+      "estimated_tokens": 197699
+    },
+    {
+      "chronology_index": 1429,
+      "title": "The Geometry of Computational Obstruction Tensor Networks, Algebraic Complexity, Mathematical Verification, and the Continuity of Intellectual Agency",
+      "estimated_tokens": 190919
+    }
+  ],
+  "annotation_observations_preserved": 144,
+  "historical_records_removed": 0,
+  "paid_inference_requests": 0,
+  "package_registry_sha256": "c5285753ce1ed3f1ca2e4e3be8a6066ae9d17fad9bb465c729e34a7f32ef3308",
+  "prompt_sha256": "a86698b423cdf5cd92a7a4ab17c31a16c2e6bfd971522ea3f25d71fb4c1d3dce",
+  "output_registry_sha256": "cc70f256cd949d4ed02c9d1d0d2c8c9b5f67dc202f23729965ddd0a176a64031"
+}
