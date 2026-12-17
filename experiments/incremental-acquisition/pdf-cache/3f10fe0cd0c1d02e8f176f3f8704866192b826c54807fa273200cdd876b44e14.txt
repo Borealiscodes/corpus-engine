@@ -1,0 +1,2317 @@
+Partial Evaluation Without Semantic Guarantees
+Flyxion
+Independent Researcher
+December 2026
+
+Abstract
+The declining cost of computational generation has renewed interest in hyper-specialized
+software, dependency elimination and recursive model transformation. Recent proposals
+identify language models with partial evaluators and invoke the Futamura projections as a
+mathematical foundation for recursive self-improvement. This identification conflates the
+production of candidate computational structures with the establishment of their semantic
+properties. Classical partial evaluation is defined by a preservation condition that generative
+transformation does not inherit by virtue of resembling it. Moreover, semantic preservation,
+computational efficiency, operational coverage and recursive improvement are logically
+independent properties whose conjunction requires separate justification, and the Futamura
+equations hold for specializers that improve nothing at all.
+A constraint-first account of generative specialization is developed in which candidate
+transformations are accepted only through independently governed verification, explicit
+domain restrictions, obligation accounting and multidimensional improvement criteria. The
+account treats dependency elimination as the discharge or documented transfer of obligations
+rather than the deletion of imported code, analyses the specialization of neural classifiers
+as a change of equivalence relation as well as of weights, and proves conditional results
+on sound acceptance, invariant preservation and the finiteness of verified improvement.
+An experimental protocol contrasts exhaustively verifiable finite circuits with empirically
+evaluated neural specialization and distinguishes apparent improvement from improvement
+established under explicit acceptance conditions. Recursive self-improvement appears as a
+conditional property of an entire transformation-and-acceptance architecture rather than of
+the model that proposes transformations.
+
+Keywords: partial evaluation, Futamura projections, translation validation, recursive selfimprovement, program specialization, neural network compression, dependency elimination,
+certificates
+
+1
+
+Contents
+I
+
+The Economics of Computational Abundance
+
+4
+
+1 From Generic Abundance to Particularized Abundance
+
+4
+
+2 The Accumulated Structure of Software
+
+6
+
+II
+
+8
+
+The Mathematics of Specialization
+
+3 Classical Partial Evaluation
+
+8
+
+4 The Three Futamura Projections
+
+9
+
+5 Representation Is Not Execution
+
+11
+
+III
+
+12
+
+Generative Specialization and Its Failure Modes
+
+6 Language Models as Candidate Specializers
+
+12
+
+7 The Geometry of Operational Restriction
+
+14
+
+8 Neural Specialization and Weight-Space Transformation
+
+15
+
+IV
+
+17
+
+Recursive Self-Improvement and the Burden of Proof
+
+9 Self-Reference Is Not Self-Improvement
+
+17
+
+10 Scalar Inadequacy in Computational Improvement
+
+19
+
+11 Recursive Error Accumulation
+
+20
+
+V
+
+22
+
+Certificate-Bearing Specialization
+
+12 An Architecture of Generative Proposal and Verified Acceptance
+
+2
+
+22
+
+13 Obligation-Preserving Dependency Elimination
+
+24
+
+14 The Specialization of Verification
+
+25
+
+15 Verified Self-Application
+
+26
+
+VI
+
+28
+
+Experimental Investigation
+
+16 A Finite Computational Testbed
+
+28
+
+17 Recursive Specialization Experiments
+
+31
+
+18 Neural Specialization Experiments
+
+33
+
+VII
+
+34
+
+Institutional and Philosophical Consequences
+
+19 Open Source as Corrective Infrastructure
+
+35
+
+20 Authorship, Attribution and Intellectual Abundance
+
+36
+
+21 The Reconstitution of Human Computational Agency
+
+37
+
+VIII
+
+37
+
+Synthesis
+
+22 A Constraint-First Theory of Computational Transformation
+
+38
+
+23 Abundance Without Epistemic Collapse
+
+40
+
+A Terminological Distinctions
+
+41
+
+3
+
+Part I
+
+The Economics of Computational
+Abundance
+1
+
+From Generic Abundance to Particularized Abundance
+
+Economic accounts of production distinguish artisanal, industrial and, more recently, generatively assisted regimes. In the artisanal regime every artefact is fitted to a particular purchaser
+at the price of proportional labour. In the industrial regime the fixed cost of design and tooling
+is amortized over many identical units, so that cost falls with volume and particularization
+becomes expensive by comparison. Software inherited the industrial structure although its
+marginal reproduction cost is nearly zero, because the expense of a program lies in constructing,
+understanding and maintaining it and not in copying it. A single widely distributed implementation therefore spreads its construction and maintenance cost over every user, and each user
+adapts to the implementation rather than the reverse.
+The decline in the marginal cost of producing source text changes one term of this arrangement.
+Two quantities must be kept apart. The cost of reproducing an existing implementation
+was already negligible. The cost of constructing a novel implementation that satisfies a
+particular specification is what generative systems reduce. The resulting condition may be
+called implementation abundance: candidate programs for a given purpose become plentiful.
+Implementation abundance is not solution abundance, which would require that a candidate be
+known to satisfy the purpose for which it was requested, to continue satisfying it under change,
+and to fail in tolerable ways when it does not.
+One influential statement of the optimistic case holds that cheap generation permits a transition
+from generic and inexpensive products to particularized and inexpensive products, a second
+industrial revolution in which fitted artefacts cost what mass-produced artefacts once cost,
+with applications to software, education, healthcare and robotics (Meijer, 2026). The claim is
+best read as an economic hypothesis. It depends on how the costs of specification, verification
+and maintenance behave when generation becomes cheap, and these costs are not reduced by
+cheaper generation in any obvious way. Treating the thesis as a historical inevitability would
+assume the very conclusion that the cost structure leaves open.
+The distinction between orchestration and specialization sharpens the hypothesis. A system that
+operates an existing application on behalf of a user, for instance by manipulating a spreadsheet
+through its interface, is an orchestrator: it automates interaction with an intermediating structure while leaving that structure in place. A system that constructs a dedicated computational
+instrument for the underlying business problem, so that the spreadsheet is no longer needed, is
+a specializer. The two have different economic effects. Orchestration preserves the dependence
+of the user on the application vendor and adds a dependence on the orchestrating service.
+Specialization may remove the intermediary, but whether it does depends on who holds the
+resulting artefact, who can inspect it and who can repair it, a distinction developed in earlier
+work on transactional optimization and infrastructural transformation (Flyxion, 2026e).
+
+4
+
+If specialization succeeds, intermediating structures such as subscriptions, graphical interfaces
+and application frameworks may become unnecessary for particular users. The conditions under
+which this restores autonomy are demanding. When the specialized artefact is local, legible and
+maintainable by its user, a dependency has genuinely been removed. When it is produced and
+revised by an inaccessible generative service, the dependency on the application vendor has
+been exchanged for a dependency on the service, and the user may be worse placed than before
+because the artefact lacks the documentation, community and accumulated repair history that
+surrounded the application it replaced.
+The central economic point is that abundance of one input intensifies the scarcity of its
+complements. Writing the total cost of a computational solution as
+Ctotal = Cspecification + Cgeneration + Cverification + Cmaintenance + E[Cfailure ],
+
+(1)
+
+a reduction in Cgeneration establishes a reduction in Ctotal only if the other terms do not rise
+to compensate. There are reasons to expect that they may. A larger number of candidate
+implementations requires a larger number of acceptance decisions. Each bespoke artefact has a
+smaller population of users who might discover its defects. The expected failure cost depends
+on the probability that an incorrect artefact is accepted, which grows when verification effort
+per candidate is held fixed while the number of candidates grows. Cheap generation thus
+moves the binding scarcity from the production of implementations to specification, verification,
+maintenance and informed judgement.
+Three quantities refine the decomposition. The candidate cost Ccandidate is the cost of producing one candidate implementation. The accepted cost Caccepted is the cost of obtaining an
+implementation whose admissibility has been established, and the operational cost Coperational
+is the cost of maintaining that admissibility throughout deployment. A simple repeated-search
+model shows how they differ. Suppose that each candidate costs cg to generate and cv to verify,
+and that it passes verification independently with probability s > 0. The number of candidates
+examined up to and including the first acceptance is geometrically distributed with mean 1/s,
+so
+cg + cv
+cv
+E[Caccepted ] =
+,
+lim E[Caccepted ] = .
+(2)
+cg →0
+s
+s
+Cheap generation therefore leaves a verification floor of cv /s. Whether the acceptance probability
+s falls as more ambitious transformations are attempted is an empirical hypothesis and not a
+consequence of the model, although if it does the expected cost of an accepted implementation
+can rise even as cg declines. The model also holds the distribution of candidates fixed, and
+cheaper generation may change it. A more general treatment indexes cost by a generation
+policy g,
+cg (g) + cv (g)
+Caccepted (g) =
+,
+(3)
+s(g)
+which allows additional generation expenditure to reduce the total cost of an accepted implementation by producing candidates that are cheaper to verify or more likely to be accepted.
+A generator that emits a certificate with each candidate is the clearest case. The formulation thus separates proof-producing generators from generators that merely produce plausible
+implementations: the verification floor binds the second, and may be lowered by the first.
+Verification also governs aggregate risk. If each candidate admitted to use is incorrectly accepted
+with probability α, independently of the others, the probability that at least one of N admitted
+5
+
+candidates is incorrect is 1 − (1 − α)N . Without independence the union bound gives an
+P
+upper bound of N
+i=1 αi , so aggregate risk of at most δ is guaranteed when each αi ≤ δ/N .
+Per-candidate acceptance criteria must therefore tighten as the number of deployed candidates
+grows if aggregate exposure is to be held fixed. Candidates that are generated and never
+deployed create no operational failure, so the relevant N is the number admitted to use and
+not the number generated.
+Specialization is sometimes straightforwardly worthwhile, and the account should say when. Let
+a general implementation cost cp per execution and a specialized implementation cost cq < cp ,
+and let Cs and Cv be the one-time costs of specialization and verification. Ignoring differences
+in maintenance, specialization repays its cost after approximately
+N∗ =
+
+Cs + Cv
+cp − cq
+
+(4)
+
+executions. The break-even point treats verification as a component of the price of specialization
+and not as an obstacle to it, and it shows that workloads with very many executions justify
+verification effort that rare workloads cannot.
+
+2
+
+The Accumulated Structure of Software
+
+A program is more than its executable text. Around the text there is a computational institution
+composed of documentation, test suites, operational knowledge, compatibility conventions,
+security advisories and the history of defects found and repaired. When a program is replaced
+by a freshly generated one that has the same visible behaviour on examples, the text may be
+reproduced while the institution is not. The distinction matters because much of what makes
+mature software reliable resides in the institution.
+A dependency supplies more than callable functions. A library may discharge obligations
+concerning synchronization, numerical stability, persistence, interoperability, standards conformance and recovery from failure, and the program that imports it relies on those obligations
+being met without restating them. Let O be a universe of obligations, each a predicate on
+programs and their environments. For a library L, a program P and an operational domain D,
+write
+O(L, P, D) ⊆ O
+(5)
+for the set of obligations that L discharges for P over D. The set depends on all three arguments,
+since an obligation that is vital over one domain may be vacuous over a narrower one.
+This formulation separates two things that discussions of dependency elimination often merge.
+Eliminating a dependency removes imported code from a program. Eliminating an obligation
+shows that the obligation no longer applies or is discharged by other means. A general-purpose
+database offers an instructive case. Its query parser may be unnecessary for an application
+that issues a fixed collection of queries, so that parsing obligations genuinely disappear. Its
+transactional isolation and durability guarantees do not disappear because the queries are
+fixed, since the application still must survive power loss and concurrent access. A bespoke
+replacement that omits the parser is an elimination of an obligation. A bespoke replacement
+
+6
+
+that omits write-ahead logging has only deleted code, and the obligation it served is now unmet
+or silently assumed away.
+A related distinction separates functionality that is irrelevant from functionality that is latent.
+Latent functionality is rarely exercised but becomes necessary under exceptional circumstances.
+A recovery path that is never taken in ordinary execution may nonetheless be the reason the
+system is acceptable, and a specialization procedure that judges functionality by observed
+frequency of use will remove precisely the code that matters when something goes wrong.
+Frequency of exercise is evidence about the ordinary distribution of inputs, whereas necessity is
+a property of the whole operational domain including its tail.
+Mature software also embodies what may be called corrective capital: the knowledge accumulated in the history of a computational system. Corrective capital includes counterexamples
+that exposed defects, the repairs that followed, regression tests that prevent recurrence, and
+architectural changes motivated by earlier failures. It is epistemic in character because it
+records what has been learned about how the system fails. A rewrite from specification alone
+discards this record, and a generative rewrite trained on the surface forms of mature code may
+reproduce the idioms without the lessons. The preservation of such processes of correction as a
+condition of acceptable change is treated at length elsewhere (Flyxion, 2026c).
+Corrective capital is composed of several kinds of knowledge that play different roles, and a
+replacement may reproduce some while omitting others.
+Form of accumulated
+knowledge
+
+Function
+
+Constructive knowledge
+
+Establishes how to produce intended results
+
+Negative knowledge
+
+Identifies transformations and behaviours that fail
+
+Environmental
+knowledge
+
+Records assumptions about deployment conditions
+
+Corrective knowledge
+
+Establishes how failures can be detected and repaired
+
+Historical knowledge
+
+Explains why apparently unnecessary structures exist
+
+Table 1: Forms of knowledge accumulated in a mature software system.
+A generated replacement may reproduce the constructive knowledge of its predecessor, because
+that is what the visible behaviour displays, while failing to reproduce the negative, environmental,
+corrective and historical knowledge, which is displayed only when something goes wrong. The
+consequence is that implementation compression can produce epistemic decompression: a
+smaller implementation may require substantially more external knowledge to operate, verify
+and repair, because knowledge that was formerly embodied in the implementation’s structure
+and history must now be supplied from elsewhere.
+This has consequences for the claim that open-source collaboration becomes pointless once
+implementation text is cheap. The claim is correct if open source is understood only as the
+pooling of implementation labour. It is doubtful if open source is understood as an institution
+for accumulating and distributing corrective capital. When implementations are plentiful, the
+7
+
+scarce shared goods are specifications, test suites, counterexamples, proofs and failure histories,
+which allow many independently generated implementations to be checked against a common
+standard. Collaboration around these artefacts is more valuable, not less, as the number of
+implementations that depend on them grows.
+
+Part II
+
+The Mathematics of Specialization
+3
+
+Classical Partial Evaluation
+
+Let a program p compute a partial function [[p]] : A × B * C. The partiality accommodates
+divergence and undefined computations as well as errors, and keeping it explicit is necessary for
+the semantic preservation condition below. The first argument is designated static, meaning
+known in advance, and the second dynamic, meaning supplied at run time. Given a static value
+a ∈ A, a specializer S is a program that produces a residual program
+pa = [[S]](p, a),
+
+(6)
+
+intended to compute the original function with a fixed.
+Correct specialization is defined through equivalence of observable behaviour. Write u ≃ v for
+Kleene equality, which holds when both sides are undefined or both are defined and equal. The
+specialization condition is
+∀b ∈ Da ,
+
+[[pa ]](b) ≃ [[p]](a, b),
+
+(7)
+
+where Da = { b : (a, b) ∈ D } is the slice of the operational domain D at a. More generally
+the condition is stated for an observation function Obs, so that Obs(pa , b) ≃ Obs(p, (a, b)).
+The returned value is only one of several observables. Depending on the language and the
+application, observation may include termination, raised exceptions, the sequence of state
+transitions, resource bounds and effects visible outside the program. The choice of observation
+function determines which transformations count as correct, and a residual program that is
+correct under returned-value observation may be incorrect under an observation regime that
+includes timing or side effects.
+Binding a parameter and specializing a program are different operations. Currying changes
+the representation of application: it turns a two-argument function into a function returning
+a function and performs no computation on the static value. Partial evaluation exploits the
+known value to simplify the computational structure, by propagating constants, unfolding
+calls, resolving conditionals whose tests are static and constructing residual control flow. The
+trivial specializer that merely wraps the original program with the static argument embedded
+is correct in the sense of the specialization condition, and it is the content of the classical s-m-n
+theorem of recursion theory. It achieves nothing that the definition of correctness requires it to
+achieve beyond equivalence, which matters later when the projections are considered.
+
+8
+
+Which computations may be performed at specialization time is decided by binding-time
+analysis, which classifies each expression as static or dynamic. The classification must be
+congruent: an expression that depends on a dynamic value cannot be classified as static by
+a syntactic analysis. The rule is conservative, because syntactic dependence is not semantic
+dependence. The expression x − x depends syntactically on the dynamic variable x and is
+semantically independent of it under ordinary arithmetic, so a congruent analysis may classify
+it as dynamic although a stronger analysis can show that its value is static. Discovering
+such semantic independences is one legitimate opportunity for sophisticated specialization,
+generative specialization included, provided that the discovery is verified. The consequence of
+misclassification is asymmetric. Treating a static computation as dynamic loses opportunities
+for simplification but preserves correctness. Treating a dynamic computation as static produces
+a residual program that has frozen a value that was not actually known, and so is wrong on
+every input for which the guess fails.
+The simplifications obtained by residualization include constant propagation, inlining, dead-code
+elimination and loop specialization. These should be distinguished from the broader family of
+optimizations that often accompany them. A specializer is defined by its relation to a static
+input, while an optimizer is defined by a cost model, and a transformation may be one without
+being the other. Conflating them hides the fact that specialization can increase residual size
+or cost when unfolding is unrestricted. Specialization is itself a computation and may fail
+to terminate, may unfold recursion without bound, or may duplicate code until the residual
+program is larger than the original. Even the classical theory therefore requires restrictions and
+control mechanisms, which include termination analyses for the specializer, generalization when
+static values grow without bound and limits on unfolding (Jones, Gomard and Sestoft, 1993).
+Partial evaluation also belongs to the older tradition of program transformation by unfolding
+and folding (Burstall and Darlington, 1977).
+Partial evaluation may be understood as a relationally preservative compression. The residual
+program need not retain every structural feature of the original implementation. It must retain
+the relations designated as semantically relevant under the declared domain and the observation
+regime, and it may discard everything else. This view is useful because it makes the preserved
+relations an explicit parameter and so makes it possible to ask what a given transformation
+has preserved, an approach pursued in earlier work on selective retention and the geometry of
+continuation (Flyxion, 2026f).
+
+4
+
+The Three Futamura Projections
+
+An interpreter I for a source language is a program satisfying
+[[I]](p, x) ≃ [[p]](x),
+
+(8)
+
+where p is a source program, x a dynamic input, and [[p]] the meaning of p in the source language.
+The interpreter is a binary computational relation in which the first argument is naturally
+static and the second dynamic.
+The first projection specializes the interpreter with respect to a source program. Setting
+p∗ = [[S]](I, p),
+9
+
+(9)
+
+the specialization condition yields [[p∗ ]](x) ≃ [[I]](p, x) ≃ [[p]](x), so p∗ is a target program
+equivalent to p and expressed in the language in which the interpreter is written. The residual
+program has no further need to interpret p in the original manner, because the dispatch on the
+structure of p was performed at specialization time (Futamura, 1971).
+The second projection specializes the specializer itself. Because S is a program taking a program
+and a static value, it may be specialized with respect to its first argument being fixed to I:
+CI = [[S]](S, I).
+
+(10)
+
+By the specialization condition applied to S as the subject program, [[CI ]](p) ≃ [[S]](I, p) for every
+p. The program CI is therefore a compiler from the source language to the target language:
+given a source program it produces p∗ . The step is from compiling an individual program to
+constructing a compiler for a language.
+The third projection specializes the specializer with respect to itself:
+G = [[S]](S, S).
+
+(11)
+
+Under the same condition, [[G]](I) ≃ [[S]](S, I), so that G maps any interpreter to a compiler.
+It is a compiler generator. The three expressions [[S]](I, p), [[S]](S, I) and [[S]](S, S) are each
+well formed only under representational conditions. The program being specialized must be
+available as data in the representation the specializer accepts. The specializer must be written
+in the language it processes, since it is applied to a representation of itself. The residual output
+of each stage must be a program in the form the next stage expects.
+The notation conceals several distinct requirements, and four properties of self-application
+should be kept apart. Representational self-applicability is the property that the specializer
+can receive its own representation as input. Semantic self-applicability is the property that
+specializing the specializer satisfies the specialization equation. Terminating self-applicability is
+the property that the relevant specialization operations terminate. Effective self-applicability
+is the property that the residual programs exhibit useful computational savings. The first
+three concern the construction and its correctness, and the fourth concerns its practical value.
+Producing a specializer that is self-applicable in all four senses was a significant technical
+achievement and required careful treatment of binding times in the specializer’s own structure
+(Jones, Gomard and Sestoft, 1993). The projections themselves require only the first three
+properties, and the separability of the fourth from the others is what the later counterexample
+uses.
+It is important to state what the projections do not establish. They relate interpretation,
+compilation and compiler generation through the specialization equation. They do not assert that
+a compiler generator is superior to its predecessors on any measure, that repeated application
+of specialization yields monotonic improvement, or that an arbitrary program-producing system
+inherits the guarantees of a classical specializer. The projections are theorems about a family
+of equations, and the equations are satisfied by specializers of widely varying quality, including
+the trivial one described above. A compiler generator in the sense of the third projection may
+generate compilers whose output is no faster than interpretation. The projections supply a
+vocabulary for compiler construction. They do not supply a theory of improvement, and still
+less a theory of improvement of the specializer by itself.
+10
+
+5
+
+Representation Is Not Execution
+
+Four layers of a computational operation should be kept apart: its representation, its interpretation, its execution and its verification. A representation is a description of the operation,
+such as source text, a diagram or a natural-language specification. An interpretation assigns
+the representation a meaning under some semantics. Execution carries out the operation and
+produces an observable result. Verification establishes that the result, or every result over a
+stated domain, satisfies a stated specification. Each layer is logically independent of the others.
+A correct description can be executed incorrectly, a successful execution can be unverified, and
+a verified execution is verified only relative to a specification that may itself be inadequate. The
+separation of representation from execution in exact arithmetic and language design has been
+argued elsewhere (Flyxion, 2026d), and the same separation governs the present discussion.
+A language model that can describe a transformation fluently has demonstrated a competence
+at the first layer. Producing a valid instance of the transformation, that is, a residual program
+that is in fact equivalent to the original over the stated domain, is competence at the third and
+fourth layers. That a system describes constant propagation correctly does not entail that its
+application of constant propagation to a given program is correct, in the same way that an
+accurate description of long division does not guarantee an accurate quotient.
+A prominent analogy treats a system prompt as a static program, a user query as dynamic
+input and the language model as an interpreter, so that fixing the prompt and specializing
+the model is an instance of the first projection (Meijer, 2026). The analogy is productive in
+identifying a sense in which prompting is staging: the prompt is fixed early and the query varies
+late, and the economic reasons for specialization follow from this structure. Its limitation is
+more precise than the absence of a semantics. A fixed model M , tokenizer, sampling procedure,
+context construction mechanism and execution environment E collectively define an operational
+semantics for a prompt,
+[[p]]M,E (x) = ME ( · | p, x),
+(12)
+which may be stochastic, expensive and difficult to characterize, but which is nevertheless a
+reference semantics against which a residual system could be compared. Three objects must be
+distinguished: the intended meaning [[p]]int of the natural-language specification, the operational
+interpretation [[p]]M,E of the original system, and the behaviour [[q]]M 0 ,E 0 of a proposed residual
+system. Preserving the second does not entail preserving the first. A residual system may
+reproduce the behaviour of the original model on a prompt while both depart from what the
+prompt was meant to require, and because natural-language instructions admit several readings,
+the intended meaning is not itself a function that anything computes. Operational equivalence
+and satisfaction of the specification are therefore different requirements. The same prompt
+also induces different behaviours across model versions, sampling parameters, contexts and
+environments, so the operational semantics changes with the pair (M, E), and a residual system
+must say which pair it is equivalent to.
+The generative setting is also stochastic, and a model is better represented as a conditional
+distribution M (y | p, x) over outputs than as a function, so that Kleene equality is not available
+directly. Randomness may be treated as an explicit input, writing the behaviour as f (p, x, r)
+where r is a random tape drawn from a fixed distribution ρ. Two preservation notions then differ.
+Distributional preservation requires that for each x in the domain, f (p, x, R) and g(x, R) have the
+11
+
+same distribution when R ∼ ρ. Random-tape preservation requires f (p, x, r) = g(x, r) for every
+tape r. The second is stronger than the first under a shared tape distribution. Distributional
+preservation is itself a pointwise guarantee over inputs, and what it does not provide is equality
+of individual sampled outcomes when the two systems are run on independently chosen tapes.
+Weaker criteria are also available. Let P and Q be the output distributions of two systems on an
+output space Y , and let ϕ : Y → Z be an observation function. Observable agreement requires
+ϕ∗ P = ϕ∗ Q, and approximate agreement requires TV(P, Q) ≤ ε. Exact equality P = Q implies
+both. The two weaker criteria are incomparable with each other. If P = δa and Q = δb with
+a 6= b and ϕ(a) = ϕ(b), then the pushforwards coincide while TV(P, Q) = 1. Conversely, if
+P = δa and Q = (1 − η)δa + ηδc with ϕ(c) 6= ϕ(a), the total variation distance is η and can
+be arbitrarily small while the pushforwards differ. The general relation between them is the
+contraction inequality
+TV(ϕ∗ P, ϕ∗ Q) ≤ TV(P, Q),
+(13)
+which shows that close distributions have close observable distributions without having equal
+ones. Divergence and failure also need an explicit place, since a stochastic system can fail to
+produce an output and the probability of doing so is part of what has to be preserved. The
+stochastic criteria thus form a family of partially ordered and partly incomparable preservation
+relations, an instance of the general phenomenon that preservation is relative to a designated
+relation.
+These observations isolate a recurrent error. The semantic inheritance fallacy is the inference that
+a system possesses the formal guarantees of an operation because it can generate representations
+resembling the outputs of that operation. A generative specializer produces text that looks like
+a residual program. The resemblance is evidence about the training distribution and about the
+capacity of the model to imitate a familiar form, and it carries no guarantee about the relation
+between the residual text and the program it was derived from. The remainder of the argument
+depends on keeping this distinction in view.
+
+Part III
+
+Generative Specialization and Its Failure
+Modes
+6
+
+Language Models as Candidate Specializers
+
+A generative transformation mechanism may be written as a sampling procedure
+q ∼ G( · | p, a, σ),
+
+(14)
+
+where p is a program, a a static input and σ a specification or collection of constraints. The
+sampled program q is a candidate residual program. It becomes an established specialization
+only when the relation [[q]](b) ≃ [[p]](a, b) has been shown over the declared domain. The
+difference between G and the classical specializer S is therefore not primarily a difference in
+12
+
+output format, since both produce program text, but a difference in the guarantee that governs
+the output. For S the guarantee is a property of the procedure and holds for every input
+on which the procedure terminates. For G no such property is available unless it has been
+established separately for each output.
+Demonstrations on arithmetic functions, small recursive programs or widely used libraries do
+not establish general correctness. They establish that the system can produce correct residual
+programs on those instances, which is a statement about a sample. The point is conceded even
+by advocates of generative specialization, who note that a successful example does not establish
+generality (Meijer, 2026). The argument nonetheless proceeds from examples to self-applicable
+specialization, and the passage from the former to the latter is the step that needs support.
+The insufficiency of finite evidence can be stated precisely. Let p be a program defined on
+a domain D of effectively encoded inputs with decidable equality, and let the output space
+contain at least two values.
+Proposition 1. For every finite set T ( D there is a program q such that [[q]](x) = [[p]](x) for
+all x ∈ T and [[q]](x) 6= [[p]](x) for some x ∈ D \ T .
+Proof. Define q to return [[p]](x) on T , to return a fixed value different from [[p]](x0 ) at some
+chosen x0 ∈ D \ T , and to return [[p]](x) elsewhere. This is computable whenever [[p]] is and T
+is finite.
+The proposition does not describe how models behave. It shows that agreement on any finite
+test set is compatible with disagreement elsewhere, so that tests alone cannot yield a semantic
+guarantee. A weaker statistical guarantee is available under additional assumptions. If the
+test inputs are drawn independently from a distribution µ on D and independently of the
+choice of q, and q agrees with p on all n draws, then the probability of that outcome when
+µ({x : q(x) 6= p(x)}) ≥  is at most (1 − )n ≤ e−n . With confidence 1 − δ, the disagreement
+mass under µ is therefore at most ln(1/δ)/n. This bound concerns only the distribution µ
+that generated the tests, it requires that candidates are not selected using the test sample,
+and it says nothing about inputs that µ rarely or never produces. Specialization restricts the
+operational domain, and the failures that matter are often located in exactly the regions that
+sampling neglects.
+The statistical bound extends to a family of candidates. If K candidates are fixed independently
+of the tests and each has disagreement mass at least , the probability that some incorrect
+candidate passes all n independent tests is at most Ke−n , so that
+n ≥
+
+ln K + ln(1/δ)
+
+
+(15)
+
+independent tests suffice for confidence 1 − δ. The independence requirement is the critical one.
+A generator that receives feedback from the test suite, or whose candidates are selected by their
+performance on it, is no longer independent of the evidence, and the bound fails: such a system
+can specialize to the suite rather than to the specification. Controlling this requires evidence
+that the generating process never sees, or a limit on the information that adaptive procedures
+extract from the evidence (Dwork et al., 2015). The same applies to recursive improvement. A
+system that repeatedly optimizes against its own acceptance procedure may learn to satisfy the
+13
+
+observable tests while violating the intended invariants, so the preservation of a verifier includes
+the preservation of the evidential independence of its tests and not only of its executable code.
+Exhaustive verification is unavailable in general. In a Turing-complete programming system
+the set of programs extensionally equal to a fixed program is a nontrivial extensional property,
+and by Rice’s theorem it is undecidable (Rice, 1953).
+Proposition 2. In a Turing-complete programming system there is no total computable procedure
+that is both sound and complete for extensional equivalence of programs.
+Proof. Fix a program z. A procedure that is sound and complete for equivalence would decide,
+for every p, whether [[p]] = [[z]]. That set of programs is extensional, contains z, and omits some
+program, so it is nontrivial, and its decidability would contradict Rice’s theorem.
+The unresolved verdict introduced later is therefore not only a concession to limited resources.
+In sufficiently expressive settings it reflects a limitation on general verification. Sound verifiers
+exist, and they succeed on restricted program classes and on finite domains.
+A further distinction separates extensional imitation from intensional transformation. A system
+can generate a new implementation that behaves similarly to the original on observed inputs,
+which is extensional imitation. Transformation by justified computational rules, in which each
+step is an application of an equivalence-preserving rewrite to the original text, is intensional.
+Intensional transformation carries its correctness argument with it, whereas imitation must be
+verified from outside. Successful generative specialization may reflect familiarity with common
+patterns in the training distribution rather than command of a procedure that generalizes. A
+residual program for a textbook function is likely to be correct because the pattern is familiar,
+and the same competence may not extend to an unfamiliar program with the same logical
+structure.
+The productive reading of generative systems in this setting is as search procedures over a
+space of candidate transformations. Search proposes, and a separate procedure disposes. This
+reading retains the practical value of the systems, which may find compact residual programs
+that no rule-based specializer would reach, without identifying them prematurely with formally
+correct partial evaluators. It also places the burden of correctness where it can be discharged,
+on the acceptance step.
+
+7
+
+The Geometry of Operational Restriction
+
+Specialization is a restriction of the operational domain. Let D be the original domain and
+D0 ⊆ D a restricted domain over which the specialized program is to be used. The specialized
+program need only satisfy
+∀x ∈ D0 ,
+[[q]](x) ≃ [[p]](x).
+(16)
+The restriction is the source of the efficiency gain, because the program no longer has to handle
+inputs outside D0 , and it is also the source of the risk, because the program is now correct only
+on D0 .
+
+14
+
+Two domains must be distinguished. The declared domain is the set over which preservation
+is claimed. The established domain Dest ⊆ D0 is the set over which preservation has actually
+been shown. A transformation whose established domain is strictly smaller than its declared
+domain has made a claim that exceeds its evidence, and the difference D0 \ Dest measures the
+extent of unsupported assurance. A transformation may also contract competence without any
+declaration at all, so that the program silently fails on inputs that its predecessor handled.
+Such an undocumented contraction is a concealed specialization: a transformation that reduces
+operational competence without making the reduction visible to users or to downstream
+components.
+Behaviour outside the declared domain requires an explicit contract. The specialized program
+need not reproduce the behaviour of the original there, and it usually should not, since
+reproducing it would negate the saving. What is required is that its behaviour on inputs
+outside D0 falls within a set of permitted behaviours R(x) such as rejection, escalation to a
+more general component, or a defined fallback. A domain-aware preservation condition may be
+written
+x ∈ D0 =⇒ [[q]](x) ≃ [[p]](x),
+(17)
+x∈
+/ D0 =⇒ [[q]](x) ∈ R(x).
+The second line is the more difficult to satisfy. A program that was correct on a wide domain
+was also implicitly correct about where it applies, because it handled the question by handling
+everything. A specialized program has to know where it stops, and the knowledge has a cost.
+Restriction reshapes support in several distinct ways: the set of inputs for which the system
+behaves well, the set of outputs it can produce, its internal representations and the set of
+continuations it can still reach from a given state. A specialization may contract any of these
+without contracting the others, so a preservation claim should say which of them it covers. For
+systems whose behaviour is learned and not programmed, reshaping of support is typically not
+confined to the intended region, and a transformation aimed at the output side may alter the
+input side.
+Knowing when an operation may legitimately be applied is part of competence at the operation.
+A system that returns correct answers on the intended domain and confident answers elsewhere
+is less competent than one that returns the same correct answers and declines the rest, even if
+the two are indistinguishable on the intended domain. Admissibility of application is therefore a
+component of operational competence, and a measure of specialization that ignores it overstates
+the quality of aggressive restriction.
+
+8
+
+Neural Specialization and Weight-Space Transformation
+
+A concrete case is the specialization of a ten-class digit classifier so that it recognizes only the
+digits zero through four, with the changes made to the weights or architecture of the network
+(Meijer, 2026). The proposal is attractive because the restricted problem is smaller and the
+specialized network should be correspondingly cheaper. What counts as success depends entirely
+on the equivalence relation chosen, and the relevant mechanisms differ in what they preserve.
+
+15
+
+Mechanism
+
+Primary transformation
+
+Preservation question
+
+Output restriction
+
+Removes or masks classes
+
+Are retained predictions
+unchanged?
+
+Pruning
+
+Removes parameters or
+components
+
+Which behaviours are degraded?
+
+Distillation
+
+Constructs a student model
+
+How closely does the student
+reproduce the teacher?
+
+Fine-tuning
+
+Updates learned parameters
+
+Which prior competencies
+survive?
+
+Architectural rewriting
+
+Changes computational structure
+
+What functional equivalence
+remains?
+
+Exact specialization
+
+Eliminates unnecessary
+computation
+
+Can preservation be established
+formally?
+
+Table 2: Mechanisms of neural specialization and the preservation question each raises.
+Preserving logits, preserving class probabilities and preserving final decisions are three different
+equivalence relations. They permit different compression opportunities and have different
+P
+consequences. Let zj (x) denote the logit for class j, let p(y | x) = ezy (x) / j ezj (x) be the
+original softmax distribution, and let K be the set of retained classes. If the retained logits are
+left unchanged and the others deleted, the new distribution is
+pK (y | x) = P
+
+ezy (x)
+p(y | x)
+=
+,
+z
+(x)
+j
+p(K
+| x)
+j∈K e
+
+p(K | x) =
+
+X
+
+p(j | x).
+
+(18)
+
+j∈K
+
+Preserving retained logits does not preserve the original probabilities, and the decision function
+needs a convention for ties. Fix a deterministic rule that selects the lowest index among
+maximizing classes, and let h(x) and hK (x) be the decisions of the original and restricted
+networks under this rule.
+Proposition 3. Removing classes while preserving retained logits (i) preserves the relative
+ordering of retained classes, (ii) preserves the decision, hK (x) = h(x), on every input for which
+h(x) ∈ K, and (iii) preserves the original class probabilities of retained classes only on inputs
+for which p(K | x) = 1.
+Proof. Claim (i) holds because the normalizing constant is common to all retained classes. For
+(ii), if h(x) ∈ K then h(x) maximizes the logit over all classes and hence over K, and it has the
+lowest index among the maximizers in K because it has the lowest index among all maximizers.
+For (iii), pK (y | x) = p(y | x) for a retained y with p(y | x) > 0 if and only if p(K | x) = 1.
+The distortion introduced by output restriction can be measured exactly. Extend pK to the
+original class space by assigning probability zero to excluded classes.
+Proposition 4. TV(p, pK ) = 1 − p(K | x) for every input x.
+16
+
+
+
+Proof. For retained classes, pK (y) − p(y) = p(y) 1/p(K) − 1 , and summing over K gives
+P
+P
+P
+y∈K |pK (y) − p(y)| = 1 − p(K). For excluded classes,
+y ∈K
+/ |pK (y) − p(y)| =
+y ∈K
+/ p(y) =
+1 − p(K). Half the total is 1 − p(K).
+Retained probabilities are thus inflated by the factor 1/p(K | x), which depends on the input.
+If the original network assigns 70% of its probability to retained classes, the total variation
+distortion is 0.30 and retained probabilities are inflated by a factor of about 1.43. The distortion
+is greatest on inputs that the original network assigned to excluded classes. This has a direct
+consequence for out-of-domain behaviour. When a specialized classifier encounters a digit five
+through nine, a corrupted image or a non-digit, it must still return a distribution over K, whose
+largest entry is at least 1/|K| and can be arbitrarily close to one. Restricted classification and
+unjustified confidence outside the restricted domain are separate properties, and an in-domain
+accuracy figure does not reveal which the network has. The domain-aware condition of the
+preceding section applies directly: a specialized classifier must reject, defer or flag inputs outside
+D0 , and building that capacity may require additional components whose cost offsets part of
+the saving.
+The proposal that language models might manipulate the parameters of networks directly
+extends the picture. Work on direct weight-space programming has been described in the
+presentation under discussion, and its experimental claims and bibliographic status would need
+to be established independently before it is relied on. The relevant point is conceptual. A
+smaller architecture is not necessarily a semantically preserved architecture, and a successful
+weight-space intervention is not necessarily a verified specialization. Compression without
+verification yields a smaller object whose relation to the original is unknown, and the relation
+can be established only by procedures that are independent of the process that produced the
+compressed model (Flyxion, 2026j).
+
+Part IV
+
+Recursive Self-Improvement and the Burden
+of Proof
+9
+
+Self-Reference Is Not Self-Improvement
+
+The appeal of recursive specialization is that a system capable of specializing programs can
+specialize the program that specializes, and the third Futamura projection shows that this
+self-application is mathematically coherent. It has been suggested that self-applicable generative
+partial evaluation therefore provides a mathematically sound route to recursive self-improvement
+(Meijer, 2026). The inference runs together three distinct operations. Self-modification changes
+a system. Self-specialization adapts a system to a restricted computational context. Selfimprovement establishes that a successor is preferable to its predecessor under an independently
+specified criterion. The first does not entail the second, and neither entails the third.
+Consider a sequence of systems M0 , M1 , M2 , . . . generated by Mt+1 = T (Mt ). The existence
+17
+
+of the sequence establishes neither improvement nor convergence. Improvement requires an
+ordering relation Mt ≺ Mt+1 drawn from outside the construction, and the content of a
+claim of recursive self-improvement is the content of that relation together with the evidence
+that each step respects it. Semantic preservation and performance improvement are logically
+independent. A transformation may preserve semantics and reduce nothing, as the identity does.
+A transformation may reduce cost and destroy required semantics, as replacing a function by a
+constant does. The two properties are conjoined in a useful specialization, and the conjunction
+must be established, not presumed.
+The independence of self-applicability from improvement can be exhibited by construction.
+Take an effectively represented, Turing-complete programming system in which programs
+are data and a universal program exists, as in the standard development of recursion theory
+(Kleene, 1952), and fix a cost model κ that charges for every primitive step and in which no
+implementation of the language optimizes away a stored constant or a call. Consider the trivial
+specializer S0 that, given a program p and a static input a, returns a program storing a and
+calling p on (a, b) for each dynamic input b. Its existence is an instance of the s-m-n theorem.
+Proposition 5 (Non-implication of improvement). There exist an effectively represented
+programming system, a cost model κ and a self-applicable specializer satisfying the specialization
+equation, so that the three Futamura projections hold, while every residual program has κ-cost
+at least that of the original program on every input.
+Proof. Take S0 in the system and cost model just described. The specialization equation
+holds because the residual program applies p to the stored static value and the dynamic input.
+The specializer is computable, so by Turing completeness it is expressible in the system itself
+and can be given its own representation as input, which gives representational and semantic
+self-applicability, and it terminates on every input, which gives terminating self-applicability.
+Each projection is an instance of the specialization equation and therefore holds. The residual
+program executes all of p at run time and in addition pays for the wrapper, so no computation
+has moved from run time to specialization time and the κ-cost of the residual program is at
+least that of the original.
+The proposition is existential, and it needs to be nothing more. Under other cost models or
+implementations a compiler might remove the wrapper or exploit the embedded constant. The
+claim is that the Futamura equations do not imply strict computational improvement, and
+a single system in which they hold without improvement is enough to defeat the universal
+inference from the projections to improvement. The third projection applied to S0 yields a
+compiler generator, the compilers it generates are correct, and the programs they compile are
+interpreted programs in disguise. Self-applicability in the first three senses is therefore necessary
+for the projections and is not sufficient for any improvement. The recursive specialization fallacy
+is the inference of indefinite improvement from the repeated applicability of a transformation.
+The third projection establishes a particular generative construction. It is not a universal
+ordering on programs, and it offers no assurance that a second application beats the first.
+Additional counterexamples follow the same pattern. Code duplication is a transformation
+that is repeatedly applicable and strictly increases size. Progressively narrower specialization is
+repeatedly applicable and strictly decreases coverage. A transformation that renders a program
+
+18
+
+faster by making its correctness harder to establish raises the verification cost it should be
+credited against. Each of these is a transformation that can be iterated indefinitely without
+producing a successor that is better in any sense a user would accept.
+
+10
+
+Scalar Inadequacy in Computational Improvement
+
+A claim of improvement requires a criterion, and a single scalar criterion rarely suffices.
+A computational system has execution cost, generation cost, verification cost, repair cost,
+adaptation cost and a risk of failure, and these are heterogeneous, partially incomparable
+quantities. The inadequacy of single scores for systems with heterogeneous and incomparable
+properties has been argued in the setting of claim graphs (Flyxion, 2026a), and it applies here.
+An improvement profile may be written as a vector
+
+
+J(M ) = Cexecution , Cgeneration , Cverification , Crepair , Cadaptation , Rfailure ,
+
+(19)
+
+in which each component is a distinct cost or risk and smaller is better. Dominance is defined
+componentwise: M 0 dominates M when Ji (M 0 ) ≤ Ji (M ) for every i with strict inequality for
+at least one i. Dominance is a strict partial order, and unambiguous improvement is the special
+case of dominance.
+Proposition 6. If J(M ) = (1, 2) and J(M 0 ) = (2, 1) then neither system dominates the other,
+and for the weighted sums w · J with positive weights w = (w1 , w2 ) the ranking of M and M 0 is
+reversed by changing the sign of w1 − w2 .
+Proof. The vectors are incomparable under componentwise order. Their weighted sums are
+w1 + 2w2 and 2w1 + w2 , whose difference is w2 − w1 .
+The preference between the two systems is thus determined by the weights, which encode
+contextual priorities that the profile itself does not contain. This is not an obstacle to automation,
+since priorities can be specified, but it is an obstacle to treating improvement as a contextindependent scalar. Between incomparable profiles the choice requires an explicit statement of
+which trade-off is acceptable and by whom.
+Verification cost deserves particular attention because it is routinely omitted. A faster program
+that is harder to verify has transferred burden from execution to verification and has not
+eliminated it. If the transformation is applied to a component that must be re-verified after each
+change, the transferred burden recurs. Repairability is similarly neglected. Specialization may
+delete structures that appear redundant because they are never exercised, and those structures
+may have supplied alternative pathways, recovery routes and resilience against correlated
+failures. Degeneracy in the biological sense, in which structurally different components can
+perform the same function, is a source of robustness that a single-objective optimization removes
+because it registers as waste (Edelman and Gally, 2001; Flyxion, 2026i). The corresponding loss
+in a computational system is a loss of repairability, and it does not appear in execution cost.
+Improvement must also be distinguished from satisfaction of hard constraints. Negotiable
+objectives such as speed and size may be traded against each other. Some invariants, such
+as the preservation of a safety property or of an audit trail, may not be traded for any gain
+19
+
+in the objectives. An improvement in performance cannot compensate for the violation of an
+invariant designated as mandatory, and an architecture that treats the invariant as one more
+weighted term has made it negotiable. Optimization belongs inside the set of transformations
+that satisfy the hard constraints, and defining that set is logically prior to optimizing within it.
+
+11
+
+Recursive Error Accumulation
+
+Suppose first that every transition satisfies exact equivalence under a fixed equivalence relation
+∼ on a fixed domain. Then Mt+1 ∼ Mt for every t implies Mn ∼ M0 by transitivity, and
+verification against the immediate predecessor suffices. Persistent-reference verification is not
+mathematically necessary in that case, and a control condition of this form should exhibit no
+cumulative semantic drift whatsoever. Observed drift under such a control would indicate a
+defective verifier. The difficulties arise from other mechanisms, which should be kept apart
+because they have different consequences.
+Verification regime
+
+Cumulative semantic drift
+
+Exact equivalence, fixed domain
+
+Excluded by transitivity
+
+Approximate equivalence, fixed
+domain
+
+May accumulate
+
+Exact equivalence, contracting
+domain
+
+Coverage may decline
+
+Changing observation functions
+
+Earlier guarantees may become incomparable
+
+Changing verifier
+
+Acceptance soundness may deteriorate
+
+Table 3: Verification regimes and the form of cumulative departure each permits.
+Approximate preservation accumulates. Suppose that each transformation satisfies d(Mt+1 , Mt ) ≤
+εt for a metric d on a common space of systems with a common observational domain. The
+triangle inequality gives
+d(Mn , M0 ) ≤
+
+n−1
+X
+
+εt .
+
+(20)
+
+t=0
+
+The bound is attained in simple cases. If systems are real-valued functions, d is the supremum
+distance and Mt = M0 + tε, then every step is within ε of its predecessor and d(Mn , M0 ) = nε.
+Small local discrepancies, each acceptable in isolation, accumulate into global drift in proportion
+to the number of steps.
+Domain contraction is a different mechanism, and it admits a restricted triangle inequality.
+Consider a nested sequence of domains
+D0 ⊇ D1 ⊇ D2 ⊇ · · · ,
+
+(21)
+
+and let dD (f, g) = supx∈D |f (x) − g(x)|. Since Dn ⊆ Dt+1 for every t < n, and each Mt is
+
+20
+
+defined on Dt ⊇ Dn ,
+dDn (Mn , M0 ) ≤
+
+n−1
+X
+
+dDn (Mt+1 , Mt ) ≤
+
+t=0
+
+n−1
+X
+
+dDt+1 (Mt+1 , Mt ).
+
+(22)
+
+t=0
+
+The inequality bounds drift on the final surviving domain. What it cannot recover is preservation
+over the original domain D0 . Semantic drift and coverage loss should accordingly be separated.
+For a measure µ on D0 define
+∆cov (t) = µ(D0 \ Dt ).
+
+∆sem (t) = dDt (Mt , M0 ),
+
+(23)
+
+A system may exhibit zero semantic drift over its surviving domain while suffering nearly
+complete coverage loss. Let each Mt agree exactly with p on Dt and reject elsewhere. A test of
+Mt+1 against Mt on the successor’s declared domain Dt+1 always passes, and the final system
+agrees with p only on Dn , which may be far smaller than D0 . This characterizes concealed
+specialization without any appeal to semantic error, and it shows that a verification regime can
+be exact and sound and still permit the loss of what the system could once do.
+Changes of observation function present a third mechanism. A guarantee stated for returned
+values and a guarantee stated for returned values together with timing are different relations,
+and a chain of transformations that changes the observation regime midway yields guarantees
+that cannot be composed. Changes of specification have the same effect. The remedy for these
+mechanisms is to verify each successor against a persistent reference contract that remains
+external to the sequence of generated implementations, consisting of the original specification,
+the declared operational domain with its permitted behaviours outside the domain, and the
+observation function. The measured quantity then does not move with the sequence.
+A distinct and more serious hazard arises when the system is permitted to modify the criteria
+by which its own modifications are accepted. A verifier that checks functional equivalence of
+the object-level system but does not check itself will approve a successor whose only change is
+a weaker verifier, provided object-level behaviour is unchanged. A transformation that weakens
+the verification conditions can raise the apparent acceptance rate without raising the actual
+quality of accepted transformations, and if the acceptance rate is itself used as evidence of
+improvement the circularity is complete. Verification must therefore be independent of the
+process that proposes transformations, and the independence extends to the verifier itself.
+Recursive improvement must also preserve the capacity to identify and correct future failures,
+and not only the results accepted so far. This capacity can be defined. Let F be a family of
+faults, let M [f ] denote a system M subject to fault f ∈ F, and let ReachB (M, f ) denote the
+set of states reachable from M [f ] by permitted repair operations within budget B. Let Sσ be
+the set of states satisfying the specification σ. The recoverable fault set at budget B is
+
+
+RB (M ) = f ∈ F : ReachB (M, f ) ∩ Sσ 6= ∅ ,
+
+(24)
+
+and the minimum repair cost of a fault is r(M, f ) = inf{B : f ∈ RB (M )}. A transformation
+from M to M 0 preserves corrective capacity at budget B if RB (M ) ⊆ RB (M 0 ). The definition
+separates transformations that preserve ordinary execution from transformations that preserve
+the ability to restore ordinary execution after disruption. Two programs may be observationally
+equivalent before a fault while having very different repair geometries, so that one recovers from
+21
+
+a fault in a few operations and the other cannot recover at all. The definition requires that
+faults be specified at a level common to both systems, such as input corruption or environmental
+perturbation, or else that a translation between their fault families be given, since internal
+faults of one representation may have no counterpart in another. The preservation of corrective
+processes across transformations is treated further in earlier work (Flyxion, 2026c).
+
+Part V
+
+Certificate-Bearing Specialization
+12
+
+An Architecture of Generative Proposal and Verified Acceptance
+
+The constructive part of the argument begins from a separation between proposal and acceptance.
+A generative model may construct candidates without possessing authority to incorporate any of
+them into an operational system. Authority rests with an acceptance procedure that is governed
+independently of the proposer and that applies explicit criteria. A candidate transformation is
+recorded as a tuple
+τ = (p, q, D, σ, π),
+(25)
+where p is the original program, q the proposed replacement, D the declared operational domain,
+σ the specification and π a proposed certificate, which is evidence that q satisfies σ on D with
+respect to p. A verification procedure maps the record to a verdict
+V (p, q, D, σ, π) ∈ {accept, reject, unresolved}.
+
+(26)
+
+The third value is essential. Verification takes bounded resources, and failure to establish
+correctness within the budget should be reported as unresolved and should not be silently
+converted into correctness or incorrectness.
+The principal soundness obligation is that acceptance entails the intended equivalence. Let E
+denote the trust model, comprising the assumptions about the verifier implementation, the
+adequacy of the specification and the validity of environmental assumptions.
+Theorem 1 (Sound acceptance). If V is sound with respect to the equivalence ≃D,σ under E,
+and E holds, then V (p, q, D, σ, π) = accept implies p ≃D,σ q.
+The statement is nearly definitional, and its value is in the explicit list of hypotheses. The
+guarantee is conditional on the soundness of the verifier, on whether σ captures what is wanted
+and on whether the environment behaves as assumed. Each hypothesis is a place where
+assurance can be lost, and each can be examined separately. A verifier may be unsound through
+an implementation error, a specification may be too weak, and an environment may differ from
+the one assumed. Stating the theorem in this form assigns responsibility to the component that
+may fail.
+Completeness is not required for safety. A verifier may reject or leave unresolved some valid
+transformations and still never accept an invalid one. The two kinds of error have different costs.
+22
+
+False rejection costs the savings the transformation would have delivered. False acceptance
+costs whatever failures follow from deploying an incorrect program, and may include losses
+that are not reversible. Accepting an economic cost of false rejection in order to bound the
+operational risk of false acceptance is the standard trade in the design of verifiers, and it is
+the opposite of the stance of unconditional acceptance. Completeness is also unavailable in
+general, since by Proposition 2 no total verifier is both sound and complete for equivalence in
+an expressive language, and the unresolved verdict records this limit and not only a limit of
+budget.
+The architecture has a precedent that should be stated plainly. Translation validation separates
+an untrusted transformation from an independently checked result: the transformation is
+not proved correct, but each of its outputs is validated against its input (Pnueli, Siegel and
+Singerman, 1998), and the approach has been applied to optimizations in production compilers
+(Lopes et al., 2021). Proof-carrying code attaches to a program a proof that a consumer can check
+cheaply (Necula, 1997), and verified compilation establishes correctness of the transformation
+once and for all (Leroy, 2009). Certificate-bearing specialization belongs to this lineage. What it
+adds is the application to generative proposers, whose outputs lack a transformation procedure
+to be validated, together with explicit domain contraction, multidimensional improvement
+criteria and the preservation of corrective infrastructure.
+Different forms of evidence establish different kinds of guarantees and must not be treated as
+interchangeable. A machine-checked proof of equivalence for all inputs in the domain has the
+strongest scope and depends on the proof checker. Exhaustive evaluation over a finite domain is
+complete for that domain and is feasible only when the domain is small. Bounded model checking
+establishes equivalence up to a depth. Symbolic equivalence checking by satisfiability procedures
+can cover infinite domains for restricted program classes. Property-based testing samples a
+distribution and yields statistical evidence in the sense of the earlier bound. Benchmarks
+measure behaviour on a selected workload and say nothing about inputs outside it.
+Evidence
+
+Guarantee established
+
+Principal failure mode
+
+Machine-checked
+proof
+
+Equivalence over the stated domain
+
+Specification fails to express the
+intended property
+
+Exhaustive finite
+evaluation
+
+Equivalence on every input of a
+finite domain
+
+Domain too large to enumerate
+
+Bounded model
+checking
+
+Equivalence up to a bound on
+depth or length
+
+Failures beyond the bound
+
+Symbolic
+equivalence
+
+Equivalence over an infinite domain
+for restricted classes
+
+Program outside the supported
+class
+
+Property-based
+testing
+
+Statistical bound under a sampling
+distribution
+
+Distribution differs from
+deployment
+
+Empirical
+benchmark
+
+Behaviour on the measured
+workload
+
+No claim about unmeasured inputs
+
+Table 4: Forms of evidence for acceptance and the guarantee each supplies.
+
+23
+
+Candidate transformations belong to the space of possible continuations of a computational
+state. Verified transformations belong to the subset of admissible continuations, those that
+satisfy independently specified constraints and may be incorporated into later states. The
+acceptance procedure is a layer that determines admissibility, and it is separate from the
+layer that generates possibilities. Keeping the layers apart is what allows generation to be
+unconstrained and cheap while incorporation remains controlled.
+
+13
+
+Obligation-Preserving Dependency Elimination
+
+Let P [L] denote a program that depends on a library L, and let Q be a proposed replacement
+with no such dependency. The question is not merely whether Q executes or reproduces
+the observed behaviour of P [L], but whether it discharges the obligations O(L, P, D) that L
+discharged for P over the declared domain D. Obligations should be inventoried explicitly. The
+inventory distinguishes functional obligations, temporal obligations such as latency bounds,
+security obligations, persistence obligations, interoperability obligations and recovery obligations.
+An inventory that lists only functional behaviour will be satisfied by replacements that fail on
+every other axis.
+For each obligation in the inventory, one of three outcomes holds in a replacement. The
+obligation may be void over D, because specialization has made the circumstance in which it
+arises impossible, as parsing is void for a fixed query set. It may be discharged by Q itself, with
+evidence. It may be transferred to another component or to a restricted operational contract,
+which then carries it. Write Void(D), Disch(Q, D) and Tr(Q, D) for the sets of obligations in
+the respective categories. Transfer does not eliminate an obligation. If a replacement documents
+that durability is delegated to the storage layer, the obligation still binds and its bearer has
+changed. Genuine elimination is confined to the void case.
+Theorem 2 (Dependency elimination). Let ∼D be the declared observational equivalence over
+D and let  be an improvement ordering on profiles. If (i) Q ∼D P [L], (ii) O(L, P, D) ⊆
+Void(D) ∪ Disch(Q, D) ∪ Tr(Q, D) with each membership supported by evidence of the kind the
+obligation requires and the transfers forming a grounded obligation graph in the sense defined
+below, and (iii) J(Q) dominates or is not dominated by J(P [L]) in the manner the ordering 
+requires, then the replacement of P [L] by Q is an admissible specialization over D.
+Proof. Admissibility is defined as the conjunction of observational preservation, discharge or
+documented transfer of every obligation not shown void, and satisfaction of the improvement
+relation. The three hypotheses are these conjuncts.
+Here again the conditions are the content. Condition (i) requires an observation function that
+includes the observables the obligations concern, which a purely functional equivalence does
+not. Condition (ii) requires an obligation inventory that is complete with respect to what L
+actually supplied, a requirement that is hard to satisfy for mature libraries because much of
+what they supply was never written down. Condition (iii) requires a choice of ordering from
+the preceding discussion of scalar inadequacy.
+Transfer of an obligation to another bearer does not by itself establish discharge, because the
+bearer may rely on assumptions of its own. Obligations may be arranged in a directed graph
+24
+
+with an edge oi → oj when discharging oi requires that oj be discharged, and each obligation
+o carries a set A(o) of environmental assumptions. A replacement is not acceptable merely
+because every original obligation has been assigned a bearer, since the resulting graph must
+also be grounded in obligations that are independently discharged.
+Theorem 3 (Grounded discharge). Let G be a finite acyclic obligation graph. Suppose that
+every obligation with no outgoing edge is discharged by independent verification, and that for
+every obligation o with outgoing edges the implication “every obligation to which o points is
+discharged, hence o is discharged” has been verified. Then every obligation in G is discharged.
+Proof. By induction on the length of the longest path leaving o. If the length is zero, o is a
+terminal obligation and is discharged by hypothesis. If it is k + 1, every obligation to which
+o points has longest path at most k and is discharged by the inductive hypothesis, and the
+verified implication then gives the discharge of o.
+Cycles are excluded for a reason. Suppose that a component A guarantees o1 provided that a
+component B guarantees o2 , and that B guarantees o2 provided that A guarantees o1 . Both
+obligations have documented bearers, yet both implications are satisfied by a system in which
+neither obligation holds, so that nothing has been established. Cyclic graphs require an
+assume-guarantee argument with additional conditions, such as an inductive argument over
+time for safety properties (Abadi and Lamport, 1995), and are not covered by the theorem.
+A replacement that transfers obligations among components is acceptable only if its transfer
+graph is grounded in independently discharged terminal obligations.
+A program with no imported third-party packages is not necessarily independent. It depends
+on an operating system, a hardware platform, numerical libraries embedded in its toolchain, the
+language runtime, and when generated by a service, on the model provider and the execution
+environment that produced and will revise it. Dependency elimination at the level of imports
+can transfer dependencies to these less visible places, where they are harder to inventory. The
+environmental assumptions in E include these dependencies and should be stated.
+When a dependency is replaced, its corrective provenance should be preserved or explicitly
+translated. Regression tests, known counterexamples and failure histories attached to the
+replaced library record what has gone wrong in the past, and a replacement that does not
+inherit them will meet the same failures again. The translation of a regression suite to a
+replacement is a modest task relative to the expense of rediscovering the failures it encodes.
+
+14
+
+The Specialization of Verification
+
+Verification is a computational process and may itself be specialized, compressed or optimized.
+Suppose that a verifier V (p, q, D, σ, π) is applied repeatedly to transformations belonging to
+a restricted family F, such as circuits of bounded width or programs in a fixed language
+fragment. For specialization to be an instance of partial evaluation and not merely an intended
+restriction, the verifier must receive an effective representation of the family as a static argument.
+Write V (F, τ ) with F represented, for instance, by a decidable predicate on transformation
+records, and set VF = [[S]](V, F), so that [[VF ]](τ ) ≃ [[V ]](F, τ ). The specialized verifier may
+25
+
+be much cheaper than V , because it need not reason about transformations outside F. This
+is a constructive application of the Futamura framework to the architecture itself, and the
+same preservation problems arise at the verification level. A transformation of the verifier must
+preserve soundness,
+VF (τ ) = accept =⇒ τ ∈ P,
+(27)
+where P is the set of transformation records that satisfy the intended preservation relation.
+It need not preserve every decision of the original verifier, and two transformation objectives
+should be named separately. Exact specialization of a verifier preserves its decisions on the
+family and lowers the cost of reaching them. Sound refinement of a verifier may change its
+decisions by accepting additional valid candidates, or by rejecting fewer of them, while retaining
+soundness. Both are improvements in a definite sense, and they are different improvements.
+The sense can be stated by refinement. Let TG be the candidate relation generated by a model
+and let TV be the set of candidates accepted by a verifier V . Soundness requires TV ⊆ TG ∩ P,
+and completeness would require equality, but safety requires only inclusion. For two verifiers
+with TV1 ⊆ TV2 ⊆ P, the second admits at least as many valid transformations as the first
+without sacrificing soundness. Improvement of the verifier is accordingly the expansion of the
+space of certified continuations without the admission of invalid ones. This is arguably a more
+meaningful form of recursive improvement than an increase in the volume of candidate code
+that a generator produces, because it enlarges what can safely be done and not merely what
+can be proposed.
+The levels at which improvement may occur form a hierarchy.
+Level
+
+Object being improved
+
+Object level
+
+Executable programs
+
+Transformation level
+
+Program specializers
+
+Verification level
+
+Acceptance procedures
+
+Corrective level
+
+Failure detection and repair
+
+Governance level
+
+Procedures authorizing changes to the preceding levels
+
+Table 5: Levels of a transformation-and-acceptance architecture.
+The central difficulty is to improve the higher levels without allowing them to redefine success
+in ways that conceal degradation at the lower levels. Each level is subject to acceptance by the
+level above it or by a distinct trust mechanism, and the topmost level must be small enough to
+be inspected directly.
+
+15
+
+Verified Self-Application
+
+A generative system may be permitted to propose modifications to its own implementation
+provided it cannot authorize them. For a computational state M , define the admissible
+
+26
+
+transformation set
+
+
+A(M ) = T : Pres(M, T (M )) ∧ Imp(M, T (M )) ∧ Inv(T (M )) ,
+
+(28)
+
+in which preservation, improvement and invariant satisfaction are three separate predicates,
+each evaluated by the acceptance procedure against the persistent reference contract and not
+against the immediate predecessor. A verified successor is constructed by the transition rule
+(
+
+Mt+1 =
+
+Tt (Mt ), Tt ∈ A(Mt ),
+Mt ,
+otherwise.
+
+(29)
+
+Rejected and unresolved proposals leave the state unchanged. The rule makes the architecture
+conservative by construction.
+Several properties follow from the rule. Let Imp(M, M 0 ) require that J(M 0 ) dominates or
+equals J(M ) componentwise.
+Proposition 7 (Conditional monotonicity). If the ordering and the verification assumptions
+remain fixed across the sequence, then J(Mt+1 ) ≤ J(Mt ) componentwise for every t, and
+consequently J(Mn ) ≤ J(M0 ) for every n.
+Proof. At each step either the state is unchanged or Tt ∈ A(Mt ) and hence Imp(Mt , Mt+1 )
+holds. Transitivity of componentwise order gives the second claim.
+Proposition 8 (Well-founded improvement). If the strict improvement relation on admissible
+computational states is well-founded, then every trajectory generated by the transition rule
+contains only finitely many strict improvement transitions.
+Proof. Each accepted transition is non-worsening, so Mt+1  Mt for every t. Suppose a
+trajectory contained infinitely many strict improvements at times t1 < t2 < · · · . Then
+Mtk +1 ≺ Mtk , and since Mtk+1  Mtk +1 by transitivity of non-worsening steps, Mtk+1 ≺ Mtk .
+This is an infinite strictly descending chain, contradicting well-foundedness.
+A lower bound on the objective alone does not give well-foundedness, since a bounded and
+strictly decreasing real sequence such as J(Mt ) = 2−t contains infinitely many improvements.
+The relevant conditions are well-foundedness of the improvement relation, discreteness of the
+objective space, or a positive minimum improvement increment. The integer-valued case is a
+quantitative corollary.
+Proposition 9 (Finiteness of strict improvement). Suppose that each component of J takes
+values in the nonnegative integers and that a transition is counted as an improvement only if
+it strictly decreases at least one component. Then the number of improving transitions in any
+P
+sequence is at most i Ji (M0 ).
+Proof. By the previous proposition no component increases, and each improving transition
+decreases some component by at least one. The sum of the components is a nonnegative integer
+that falls by at least one at each improving transition.
+
+27
+
+The second proposition shows how little the architecture promises. Accepted transitions are
+monotone with respect to the specified ordering, and when the improvement relation is wellfounded the supply of improvements is finite. The architecture does not establish unbounded
+improvement, convergence to an optimal system, or the existence of further admissible transformations at any given state. Those are further claims that would require further evidence. A
+fixed point, at which no admissible transformation exists, is a normal outcome.
+Proposition 10 (Invariant preservation). If every accepted transformation satisfies Inv(T (M ))
+and Inv(M0 ) holds, then Inv(Mt ) holds for every t.
+Proof. Induction on t. The base case is the hypothesis on M0 . In the inductive step the
+successor is either the unchanged state or the output of an accepted transformation, and in
+both cases Inv holds.
+Modification of the verifier presents a special case. If the verifier is part of the state M and
+the transformation may rewrite it, the preceding results hold only relative to a fixed verifier.
+Changing the verification procedure should require authorization through a distinct trust
+mechanism, a root of trust whose own modification follows a separate and more demanding
+process. Avoiding an infinite regress requires a small trusted kernel that is stable, inspectable
+and changed rarely, a design principle familiar from proof assistants. A verifier cannot certify
+its own replacement without additional assumptions, since a flawed verifier will certify a flawed
+successor.
+The conclusion is that recursive improvement is a property of an entire transformation-andacceptance architecture. It is not a property of the model that proposes transformations. A
+highly capable proposer inside an architecture with unsound acceptance yields unconstrained
+drift, and a modest proposer inside a sound architecture yields verified, conservative progress.
+The speed at which the second can proceed depends on the quality of the proposals, but its
+safety does not.
+
+Part VI
+
+Experimental Investigation
+16
+
+A Finite Computational Testbed
+
+The experimental question is whether inexpensive generative specialization produces verified
+computational improvement, and how often apparent improvements disappear when verification,
+repairability and domain restrictions are included in the account. The protocol below fixes
+definitions, conditions and measurements in advance, so that each hypothesis is stated together
+with the observations that would count against it. Results are determined by running the
+protocol and are not assumed by the argument. The circuit experiment comes before the neural
+experiment because it is more tractable and permits the central preservation claims to be
+examined without uncertainty about the verifier.
+
+28
+
+A finite environment permits the strongest form of verification. Boolean circuits with designated
+static and dynamic inputs are suitable, because a circuit with n dynamic inputs can be checked
+for equivalence by evaluating all 2n assignments, which is feasible for values of n up to roughly
+twenty and yields a complete decision. Semantic equivalence is therefore established and
+not estimated, and any discrepancy is a counterexample and not a statistical signal. The
+environment extends the structural measurements used in earlier work on structural compression
+(Flyxion, 2026l). Circuits are generated with controlled size, depth and redundancy and with
+a fixed partition of inputs into static and dynamic, and each static assignment defines a
+specialization problem.
+Reference specializations are produced by conventional procedures: constant propagation,
+dead-code elimination, structural hashing, equality saturation (Willsey et al., 2021) and exact
+or bounded circuit minimization. These preserve semantics by construction and provide a
+baseline against which generative proposals are compared. Abstract interpretation (Cousot and
+Cousot, 1977) is the family of sound approximations on which several of them rest. Language
+models are supplied with the circuit description, the static assignment and a specialization
+instruction, and are required to emit a structured residual circuit and not a natural-language
+claim about correctness. Requiring structured output makes verification mechanical and removes
+the persuasive force of prose assertions. The approach shares the propose-and-check structure of
+counterexample-guided synthesis (Solar-Lezama et al., 2006), in which a generator is constrained
+by an independent checker.
+The design must separate specialization from optimization. Transformations that exploit the
+static information are different from transformations that merely optimize the original circuit,
+and a language model may produce a smaller circuit without using the static assignment at all.
+Four generator classes are therefore compared.
+Generator
+
+Static information
+
+Optimization
+
+Conventional residualizer
+
+Available
+
+Basic
+
+Conventional optimizer
+
+Available
+
+Aggressive
+
+Language model optimizer
+
+Unavailable
+
+Requested
+
+Language model specializer
+
+Available
+
+Requested
+
+Table 6: Generator classes separating exploitation of static information from optimization.
+The third class measures whether gains attributed to generative partial evaluation are in fact
+ordinary circuit optimization. Acceptance conditions are compared on identical candidate pools.
+Each generated candidate is evaluated under every acceptance regime and its verdicts are
+recorded as a tuple (Vsample , Vexact , Vstructural , Vrepair ), so that differences between unconditional
+acceptance, sampled testing and exhaustive verification are not confounded by differences
+in candidate quality, and so that it can be computed exactly which candidates each regime
+would have wrongly accepted. Recursive experiments afterwards introduce separate candidate
+trajectories, since acceptance then legitimately affects later generation.
+For sufficiently small circuits the experiment computes the true minimum number A∗ (p, a) of
+gates needed to compute the specialized function under a fixed gate library, by exhaustive
+29
+
+search in the manner of superoptimization (Massalin, 1987). For larger circuits only a certified
+lower bound L ≤ A∗ (p, a) is available, and the two must not be conflated. For a candidate q
+with gate count A(q) the optimality gap is
+Γ(q) = A(q) − A∗ (p, a),
+
+0 ≤ Γ(q) ≤ A(q) − L.
+
+(30)
+
+When only a lower bound is known, the difference A(q) − L is an upper bound on the
+optimality gap and not necessarily the gap itself, and relative gaps are reported as intervals.
+This matters particularly where results are intended to compare generative optimization with
+exact superoptimization. The measurement distinguishes verified improvement from optimal
+specialization. A language model may consistently produce correct residual circuits that remain
+far from the structural optimum, or it may occasionally find compact constructions that
+conventional heuristics miss, and either outcome is informative.
+A non-generative adversarial control isolates the failure mechanism from the capabilities of
+language models. Let f be the reference function and let the verifier expose a finite test set
+T ⊆ D. An ordinary search procedure seeks a minimal circuit qT with qT (x) = f (x) for all x ∈ T
+and no condition outside T . It is compared with a procedure that seeks a minimal circuit qD
+satisfying qD (x) = f (x) for all x ∈ D. If AT and AD are the corresponding minimal gate counts,
+then AT ≤ AD , and the difference AD − AT measures the optimization opportunity created
+by inadequate verification. If an ordinary search algorithm exploits incomplete acceptance
+conditions in this way, the resulting degradation cannot be attributed to hallucination, linguistic
+reasoning or model architecture, and is a structural property of optimization against insufficient
+evidence. The control can be implemented entirely locally, without language-model inference.
+Ordinary random generation tends to produce failures that sampled testing detects easily. To
+examine the verification problem properly, controlled defective candidates are constructed that
+disagree with the reference on exactly k of the 2n dynamic assignments. If m assignments are
+sampled independently and uniformly with replacement, the probability that every discrepancy
+is missed is
+
+k m
+Pmiss = 1 − n ,
+(31)
+2
+which gives a known theoretical baseline against which empirical verification performance can be
+checked. It also shows why exceptional failure paths are hard to preserve through behavioural
+imitation: with k small the discrepancy rate is tiny and sampling is almost certain to miss it.
+Six experimental conditions pair generation methods with acceptance methods.
+
+30
+
+Condition
+
+Generation method
+
+Acceptance method
+
+A
+
+Conventional specialization
+
+Exact equivalence
+
+B
+
+Language model specialization
+
+Unconditional
+
+C
+
+Language model specialization
+
+Sampled testing
+
+D
+
+Language model specialization
+
+Exhaustive verification
+
+E
+
+Language model specialization
+
+Exhaustive verification and improvement criteria
+
+F
+
+Recursive language model specialization
+
+Persistent invariants and provenance
+
+Table 7: Experimental conditions pairing generation methods with acceptance methods.
+Conditions B through E use the same candidate pools. The measurement profile corresponds
+to the improvement vector J: residual gate count and depth for execution cost, generation
+cost in tokens or time, verification cost in evaluations, semantic discrepancy as the fraction
+of the dynamic domain on which the candidate differs, repair cost as the effort needed to
+restore equivalence after a controlled perturbation, lesion tolerance as the fraction of single-gate
+faults that leave behaviour unchanged, and preservation of alternative computational pathways.
+Reproducibility requires publication of model identifiers, prompts, random seeds, generated
+and rejected candidates, verification procedures and raw measurements.
+
+17
+
+Recursive Specialization Experiments
+
+Recursive specialization is studied by applying several rounds of candidate specialization to
+each initial circuit. In independent specialization each round starts from the original circuit
+with a new static assignment. In recursive specialization each round starts from the latest
+accepted successor. The comparison isolates the effect of building on accepted output, which is
+the distinguishing feature of a recursive scheme.
+The verification regime is varied factorially, and the regimes include controls whose outcome is
+known in advance.
+Regime
+
+Preservation criterion
+
+Domain
+
+R1
+
+Exact predecessor equivalence
+
+Fixed
+
+R2
+
+Approximate predecessor equivalence
+
+Fixed
+
+R3
+
+Exact predecessor equivalence
+
+Contracting
+
+R4
+
+Sampled predecessor testing
+
+Fixed
+
+R5
+
+Exact original-reference equivalence
+
+Fixed
+
+R6
+
+Original-reference equivalence and repair constraints
+
+Fixed
+
+Table 8: Verification regimes for recursive specialization.
+
+31
+
+Regimes R1 and R5 should both preserve the original function exactly, assuming a sound verifier,
+because exact equivalence is transitive. R1 is therefore a control, and any cumulative semantic
+drift under it indicates a defect in the experimental verifier. The informative contrasts are
+elsewhere: R2 and R4 show how approximate and sampled evidence accumulate departures, R3
+shows coverage loss under exact verification, measured through the separate quantities ∆sem and
+∆cov , and R6 shows how structural constraints change the space of accepted transformations.
+An apparent improvement is a reduction in the selected optimization metric before verification.
+A verified improvement is an accepted transformation that satisfies both preservation and
+the improvement condition. The gap between the two quantities is the principal object of
+measurement, and the cost of closing it is the verification premium
+∆CV = Cverified − Cunverified ,
+
+(32)
+
+the additional computational expense of distinguishing valid transformations from merely
+plausible ones. A further comparison sets the immediate cost of verification against the
+downstream cost of detecting and repairing transformations that were wrongly accepted.
+Generation and acceptance budgets are varied independently, with BG the generation budget
+and BV the verification budget. The yield of the process is
+Y (BG , BV ) =
+
+number of verified improvements
+.
+total computational expenditure
+
+(33)
+
+The central empirical question is whether increasing generation resources produces diminishing
+returns when verification resources are held fixed, which would give a measurable interpretation
+to the transition from scarcity of production to scarcity of discrimination.
+The experiment tests the following propositions, each paired with the evidence that would
+count against it.
+
+32
+
+Hypothesis
+
+Evidence against it
+
+Generative specialization frequently violates
+semantic preservation
+
+Consistently high exact-equivalence rates
+
+Verification substantially changes apparent im- Negligible difference between verified and unprovement rates
+verified results
+Recursive specialization accumulates errors
+without persistent checks under approximate
+or sampled acceptance
+
+Stable equivalence throughout uncontrolled recursion
+
+Exact predecessor equivalence on a fixed do- Any observed drift, which would indicate a
+main produces no cumulative drift
+verifier defect
+Scalar optimization conceals structural degra- Strong agreement across all measured dimendation
+sions
+Optimization against incomplete acceptance
+evidence degrades correctness independently
+of the generator
+
+No gap between AT and AD
+
+Preserved heterogeneity improves repairability
+
+No measurable repair advantage from retained
+alternative pathways
+
+Table 9: Hypotheses of the circuit experiments and the observations that would falsify them.
+A finite Boolean circuit environment permits strong verification but does not reproduce the
+complexity of general-purpose software, of stochastic neural systems or of large-scale autonomous
+agents. The experiment is therefore designed to establish mechanisms and counterexamples.
+It does not support a claim of universal external validity, and a finding that generative
+specialization performs well on circuits would not transfer automatically to programs whose
+equivalence cannot be decided by enumeration.
+
+18
+
+Neural Specialization Experiments
+
+The neural experiment implements the restricted-domain classification described earlier. A
+baseline classifier is trained on all ten digit classes and is then specialized to the digits
+zero through four by several procedures: output masking, structured pruning, restricteddomain distillation (Hinton, Vinyals and Dean, 2015), retraining on the restricted data, and
+generatively proposed weight-space or architectural transformations. Compression by pruning
+and quantization is the standard comparison class (Han, Mao and Dally, 2016). Controls match
+parameter count, training data, computational budget and evaluation procedure, so that the
+effect of generative intervention can be separated from the effect of ordinary retraining and
+compression. Without matched budgets a reported advantage of generative intervention could
+reflect nothing more than additional computation.
+A particularly simple control retains the complete original classifier internally and exposes only
+the restricted output classes. It preserves the capacity to identify excluded digits while making
+the user-facing problem smaller, and it is compared with genuinely reduced networks.
+33
+
+Architecture
+
+Retained classification
+
+Excluded-class recognition
+
+Original ten-class network
+
+Available
+
+Available
+
+Ten-class network with output filtering
+
+Available
+
+Internally available
+
+Five-class masked network
+
+Available
+
+Not necessarily available
+
+Five-class distilled network
+
+Approximate
+
+Not necessarily available
+
+Five-class network with rejection mecha- Available
+nism
+
+Explicitly addressed
+
+Table 10: Architectures compared in the neural experiment.
+The comparison determines whether the saving from deleting excluded-class representations
+exceeds the cost of reconstructing an adequate rejection mechanism, and so tests the broader
+proposition that removing a computational structure may transfer its obligations without
+eliminating them.
+In-domain preservation is measured by retained-class accuracy, decision agreement with the
+baseline, calibration, logit discrepancy, total variation distortion and computational cost. The
+preceding analysis predicts that logit discrepancy may be zero for output masking while the
+total variation distortion equals one minus the retained mass, so the measurements distinguish
+the equivalence relations that the earlier discussion separated. Out-of-domain behaviour is
+evaluated on the excluded digits, on corrupted images and on unrelated inputs, with the aim of
+distinguishing restricted competence from indiscriminate confidence. The relevant quantities
+are the rejection rate at a fixed in-domain acceptance rate and the distribution of maximum
+retained probability on inadmissible inputs. Preserving rejection boundaries may require an
+explicit reject option or a calibrated abstention rule (El-Yaniv and Wiener, 2010), and the
+experiment measures what these cost in parameters and accuracy. Repeated transformation is
+studied by applying successive compression or specialization operations and tracking retained
+competence, calibration and rejection performance across rounds.
+The verification status of the results must be stated with care. Empirical evidence of behavioural
+preservation on a test set is not a formal guarantee, and for neural networks formal guarantees
+are available only in restricted forms, such as certified properties over bounded input regions
+(Katz et al., 2017). The neural experiment complements the circuit experiment precisely because
+its preservation claims are harder to establish. Where the circuit experiment can enumerate
+the domain, the neural experiment can only sample it, and conclusions drawn from it carry the
+corresponding qualification.
+
+34
+
+Part VII
+
+Institutional and Philosophical
+Consequences
+19
+
+Open Source as Corrective Infrastructure
+
+The institutional role of open source extends beyond the sharing of implementations. As a
+practice it accumulates and distributes corrective knowledge: bug reports, test cases, protocol
+conformance suites, security advisories and the review that precedes the acceptance of changes.
+When implementation text becomes inexpensive to produce, the scarce and valuable portion of
+the practice is the corrective knowledge, and an ecosystem that keeps it shared is better placed
+than one that fragments it.
+An ecosystem in which many independently generated implementations conform to shared
+specifications, test suites and behavioural contracts is coherent. Each implementation can be
+tailored to its user, and each can be checked against the same standard, so that tailoring does
+not require trusting the tailor. The shared artefacts become the commons. Counterexamples
+in particular are public goods. A counterexample discovered against one implementation is
+evidence about every implementation that shares its specification, and its value rises as the
+number of implementations rises. When production of implementations is cheap, discovery and
+preservation of failure cases is the activity with the larger marginal return.
+The contrary development is a fragmentation of corrective knowledge. If each user regenerates
+a bespoke replacement for a shared library, the failures discovered in one replacement are
+not visible to others, the population over which defects are found shrinks to one, and the
+shared repair history is replaced by many private ones. Fragmentation of this kind is a
+plausible equilibrium, because each user bears the cost of verification privately and enjoys the
+benefit of others’ verification only if it is shared. An alternative is a federation of specialized
+implementations that share verification resources, obligation inventories and counterexample
+repositories, so that the benefits of tailoring are retained without the loss of collective correction.
+The relevant notion of diversity in such a federation is degeneracy and not mere duplication.
+Duplicated copies of a single implementation share their defects, and a defect in the source is
+a defect in every copy. Implementations that realize a common function through sufficiently
+different structural mechanisms fail in different ways, and a population of them is resilient
+against correlated failure to the degree that the mechanisms differ (Edelman and Gally, 2001;
+Flyxion, 2026i). The idea has a long history in N-version programming (Avizienis, 1985), and
+the experimental evidence on it is cautionary: independently written versions were found not
+to fail independently when they shared a specification and a difficulty (Knight and Leveson,
+1986). The corresponding design goal is to preserve heterogeneity among implementations that
+share a specification, and to measure it and not merely to assume it.
+A mature computational commons would accordingly preserve specifications, counterexamples,
+regression suites, formal contracts, environmental assumptions, proof obligations and corrective
+histories even when its executable implementations are continually regenerated. The principal
+35
+
+shared resource under implementation abundance is the infrastructure by which implementations
+are judged. The fundamental economic transition is therefore not from proprietary software to
+free software, nor even from generic software to bespoke software, but from implementationcentred production to verification-centred production.
+
+20
+
+Authorship, Attribution and Intellectual Abundance
+
+Ownership and provenance are separable. Intellectual work may be freely reproducible while
+its history of origin remains meaningful: a reader or user may be able to copy a work without
+restriction and still be able to learn who produced it, from what, and by what sequence of
+changes (Flyxion, 2026k). One strand of the presentation under discussion expresses concern
+that institutions appropriate the ideas of others, while another holds that intellectual work
+should not be monopolized (Meijer, 2026). The positions are reconciled by observing that
+appropriation is a failure of attribution and that monopolization is a restriction on reproduction,
+and that a regime may reject the second while maintaining the first. Free reproduction and
+accurate attribution are compatible aims.
+Authorship may be understood as counterfactual dependence: a contributor is an author
+of a work to the extent that the existence or particular form of the work depends on that
+contributor’s input. This criterion is indifferent to the cost of the labour involved and to
+its visibility, and it applies equally to human and to generative contributions, subject to the
+question of whether a system that produced an output is the kind of entity on which dependence
+can be located. It also gives provenance a definite meaning, as the record of the dependencies
+on which a work’s form rests.
+When polished implementations are inexpensive, the appearance of labour ceases to supply
+reliable evidence of originality, understanding or intellectual contribution. A finished artefact
+formerly implied substantial effort, and so served as a signal. The signal degrades when
+finish is cheap, and the evidential role it played has to be taken by something else (Flyxion,
+2026g). The natural replacement is documented provenance. Generated implementations
+should carry information about their specifications, predecessors, transformation histories and
+the verification procedures they have passed, which is the information the certificate-bearing
+architecture already requires for acceptance. Provenance-bearing transformations thus serve
+acceptance and attribution together.
+The philosophical argument for the compatibility of unrestricted reproduction and genealogical
+accuracy is independent of any jurisdiction. It makes no claim about copyright, patents or
+licensing, which are legal instruments that differ by place and that may or may not implement
+the principle. The principle is that no restriction on copying is needed to preserve the record of
+where a work came from, and that the erasure of that record is a loss even where copying is
+free.
+
+36
+
+21
+
+The Reconstitution of Human Computational Agency
+
+The promise of hyper-personalized computation is that software becomes an instrument fitted
+to its user and not a commodity to which the user must adapt. A computational instrument
+should serve the purposes of the person who uses it, rather than requiring that person to adjust
+continually to the institutional priorities of its manufacturer. Individualized environments built
+from personal conventions, such as a compositional keyboard layout or a filesystem organized
+as a lexicon, illustrate the idea at small scale: they accumulate personal transformations and
+operational knowledge, and they present the user’s own vocabulary and not a generic interface.
+Generative specialization extends this possibility to artefacts that were previously too costly to
+tailor.
+The possibility carries a danger. A system that generates bespoke software through an
+inaccessible proprietary service may reproduce the dependencies that it ostensibly removes.
+If the artefact cannot be run, inspected or revised without the service, the user’s autonomy
+has not increased. Autonomy under generative specialization depends on inspectability: local
+execution, portable representations, reproducible construction and verification procedures that
+can be run independently of the producer. A specialized artefact that arrives with its certificate,
+its specification and its provenance can be checked by its user or by a party the user trusts,
+and the check does not depend on the good faith of the generator.
+A claim that human participation should be eliminated because token production scales more
+readily than human labour appears in the presentation (Meijer, 2026), and it merits examination.
+The claim is correct about implementation labour, which is increasingly performed by generative
+systems. It does not follow for the other components of the cost decomposition. Specification
+requires knowing what is wanted. Contextual interpretation requires knowing which of several
+readings of a requirement is intended. Normative judgement determines which incomparable
+profiles are acceptable. Responsibility for accepted consequences cannot be assigned to a process
+that does not bear them. These activities are not labour in the sense that scales with tokens,
+and a regime that removes them removes the means by which the products of generation are
+directed to purposes anyone has.
+The ultimate objective of specialization is not the proliferation of computational structures
+but the restoration of their subordination to intelligible human purposes. The substitution of
+an automated procedure for the exercise of judgement is a loss unless the procedure is itself
+accountable to the judgement it replaces (Flyxion, 2026h), and the acceptance layer of the
+architecture is the place at which that accountability is maintained.
+
+37
+
+Part VIII
+
+Synthesis
+22
+
+A Constraint-First Theory of Computational Transformation
+
+Let M be a space of computational states and let T ⊆ M × M be a candidate transformation
+relation. Candidates are what generation produces, and the relation is typically very large. An
+independently specified predicate Φ on pairs of states encodes the constraints of preservation,
+invariant satisfaction and domain contract, and selects the admissible transformations
+Tadm = { (M, M 0 ) ∈ T : Φ(M, M 0 ) }.
+
+(34)
+
+If both Φ and T are reflexive then Tadm is reflexive, so that every state has the identity
+as an admissible continuation and refusing all changes is always available. Reflexivity of Φ
+alone does not suffice, because the identity pair must also belong to the candidate relation T .
+Alternatively, a refusal transition may be added to the acceptance architecture independently
+of the candidate relation. The set of continuations of a state M that remain possible after
+acceptance is A(M ) = {M 0 : (M, M 0 ) ∈ Tadm }, and this is the sense in which admissibility
+shapes the future of a system and not merely its present.
+Preservation has priority over optimization. Optimization operates within the admissible
+continuation space and does not itself determine admissibility. Given a preorder  on states,
+three sets must be distinguished: the admissible set A(M ), the non-worsening set A≤ (M ) =
+{N ∈ A(M ) : N  M } and the strict improvement set A< (M ) = {N ∈ A(M ) : N ≺ M }.
+Optimization among admissible continuations is not automatically improvement relative to the
+current state. A minimal element of A(M ) may be worse than M when M is absent from the
+set, and even when the identity is included a minimal element may be incomparable with M
+and not strictly better. Improvement is therefore constrained selection of preferable successors
+from A≤ (M ), namely
+M 0 ∈ Min A≤ (M ),
+(35)
+which aligns the synthesis with conditional monotonicity. Because the ordering is partial
+when profiles are incomparable, the set of minimal elements may contain several incomparable
+successors, and choosing among them is a matter for the contextual judgement discussed earlier.
+The set may also be empty. Blum’s speedup theorem shows that there are computable functions
+for which every program has a strictly faster program computing the same function, so a minimal
+element need not exist for time cost even with preservation fixed (Blum, 1967). A theory
+of improvement that presupposes a best successor presupposes more than the mathematics
+supplies.
+The same consideration bears on classical claims of recursive self-improvement, which posit
+a sequence of systems each better than the last and an unbounded outcome (Good, 1966;
+Schmidhuber, 2003; Hutter, 2005). The present account does not deny that sequences of
+successive improvements are mathematically possible. It observes that the claim requires
+an improvement ordering, evidence that each step respects it, and some argument that the
+sequence does not terminate, and that none of these follows from the existence of a self-applicable
+38
+
+transformation. Independent justification of recursive improvement claims is a burden that
+falls on the claimant (Flyxion, 2026b).
+A further distinction is needed between invariants and specifications. Invariants must survive
+ordinary transformations: they are the properties whose violation makes a successor unacceptable regardless of other gains. Specifications may legitimately change, but only through
+explicitly authorized processes that are themselves subject to acceptance, since a specification
+that any transformation can revise places no constraint on transformations. A system in which
+specification and implementation can change together has no fixed point against which change
+can be measured.
+The value of a transformation is not exhausted by the reduction in size of a representation.
+Its value depends on which future computational trajectories remain possible, recoverable and
+legitimate after it is applied. A compression that destroys the means of later correction closes
+off continuations that the original kept open, however compact the result. This suggests that
+intelligence, as exhibited in computational transformation, consists partly in identifying transformations that remove unnecessary structure without destroying the conditions for subsequent
+adaptation and correction. Such a view links structural compression to the preservation of
+viable continuation, and treats the capacity to be corrected as a quantity to be conserved.
+Present equivalence differs from future equivalence. Let ReachT (M ) be the set of states
+reachable from M by finite sequences of admissible transformations. Two systems can satisfy
+M ∼ M 0 while ReachT (M ) 6= ReachT (M 0 ), so that a specialized system preserves everything
+observable in its current execution while losing the capacity to accommodate new requirements,
+survive environmental changes or recover from faults. A stronger relation M ∼cont M 0 would
+require not merely current observational equivalence but preservation of designated reachable
+continuations, with a correspondence between internal representations in place of literal equality
+of reachable state sets. This connects to simulation, bisimulation and refinement, which are
+established tools for comparing the behaviour of systems over time (Milner, 1989) and which
+should be acknowledged as the framework in which a precise definition would be stated. The
+distinctive application is to structural compression and recursive specialization, where present
+behavioural equivalence may conceal the destruction of future computational possibilities. A
+program can become smaller without becoming less correct, yet become substantially less
+capable of remaining correct.
+Corrective capacity as defined by recoverable fault sets records whether recovery remains
+possible, and it does not record how many independent routes to recovery exist. Two systems
+may have identical recoverable fault sets while one has numerous independent routes to a valid
+repaired state and the other has exactly one, which depends on a fragile external component.
+Let ReachB (M ) here denote the states reachable from M by admissible transformations within
+budget B, and define the budget-indexed continuation set
+KB (M ) = { M 0 ∈ ReachB (M ) : M 0 |= σ }.
+
+(36)
+
+A transformation can preserve present behaviour while contracting KB , and so preserve the
+current computation while destroying future adaptability. Preservation requirements then form
+a hierarchy.
+
+39
+
+Preservation relation
+
+What survives
+
+Extensional preservation
+
+Present input-output behaviour
+
+Operational preservation
+
+Required behaviour under deployment conditions
+
+Corrective preservation
+
+Capacity to recover from faults
+
+Continuation preservation
+
+Capacity to undergo future admissible transformations
+
+Governance preservation
+
+Capacity to distinguish and authorize valid transformations
+
+Table 11: A hierarchy of preservation requirements.
+The last two are the most important for recursive self-improvement. A transformation that
+improves current execution while destroying the possibility of further improvement is locally
+advantageous but recursively impoverishing. The common problem is not merely which
+structures can be discarded, but which distinctions must survive because they support future
+admissible operations.
+Under this account the promise of generative specialization is retained and its method is
+disciplined. Economic gains from particularized artefacts, the removal of intermediating dependencies and the compression of models are all admissible when they pass through acceptance.
+What is replaced is unrestricted recursive rewriting, in which proposals incorporate themselves,
+by certificate-bearing admissible transformation, in which proposals are incorporated only when
+an independent procedure has established that they preserve what must be preserved.
+
+23
+
+Abundance Without Epistemic Collapse
+
+Inexpensive construction and established correctness are different things. Generative systems
+may make particularized software economically feasible on a scale not previously available,
+and classical partial evaluation supplies a precise mathematical vocabulary for describing the
+removal of unnecessary computational structure, a vocabulary that is valuable and should be
+retained. The availability of a generative transformation does not establish its correctness.
+Self-applicability does not establish improvement. Improvement along one dimension does
+not establish superiority overall. Four logically independent questions govern any proposed
+transformation: whether it can be generated, whether it preserves semantics, whether it
+constitutes improvement, and whether it preserves the capacity for future correction. Generative
+competence answers the first. The classical framework addresses the second under conditions
+that generation does not itself supply. The third and fourth require independent evidence in
+every case.
+The central institutional challenge of computational abundance is therefore the preservation
+of the conditions under which transformations remain intelligible, verifiable, repairable and
+accountable. These conditions are carried by specifications, certificates, counterexamples,
+provenance records and the standing procedures that apply them, and they are what an
+economy of cheap generation must work to maintain. When candidate structures are scarce,
+production is the bottleneck. When they are abundant, discrimination among them becomes
+the bottleneck, and the future of computational production may depend less on the ability
+40
+
+to generate increasingly elaborate structures than on the ability to discriminate among them.
+Intelligence in this setting is measured not only by the capacity to produce computational
+structures but by the capacity to establish which structures are admissible, to preserve the
+knowledge accumulated through previous failures, and to maintain the conditions under which
+future corrections remain possible.
+
+A
+
+Terminological Distinctions
+
+Specialization is the construction of a program that computes a given program with some of its
+inputs fixed, correct when it preserves behaviour over the declared domain. Compression is any
+reduction in the size of a representation and carries no guarantee of preserved behaviour unless
+one is separately stated. Optimization is a transformation judged by a cost model, and it may
+or may not preserve semantics. Compilation is the translation of a program from one language
+to another with preserved meaning. Distillation is the training of a smaller model to reproduce
+the behaviour of a larger one and preserves behaviour only approximately and with respect to
+a chosen set of inputs.
+Self-reference is the property of a system that operates on a representation of itself. Selfmodification is the alteration of a system by its own operation. Self-improvement is selfmodification whose result is preferable to the original under a criterion stated independently of
+the modification. Preservation is the retention of designated relations or observations across a
+transformation. Verification is the establishment of a stated property by evidence of a stated
+kind, with an explicit trust model. Admissibility is membership in the set of transformations
+that satisfy the independently specified constraints, and corrective capital is the accumulated
+record of failures, counterexamples, repairs and tests that allows a system’s defects to be found
+and fixed.
+
+References
+[1] Abadi, M., and Lamport, L. Conjoining Specifications. ACM Transactions on Programming
+Languages and Systems, 17(3):507–535, 1995.
+[2] Avizienis, A. The N-Version Approach to Fault-Tolerant Software. IEEE Transactions on
+Software Engineering, SE-11(12):1491–1501, 1985.
+[3] Blum, M. A Machine-Independent Theory of the Complexity of Recursive Functions.
+Journal of the ACM, 14(2):322–336, 1967.
+[4] Burstall, R. M., and Darlington, J. A Transformation System for Developing Recursive
+Programs. Journal of the ACM, 24(1):44–67, 1977.
+[5] Cousot, P., and Cousot, R. Abstract Interpretation: A Unified Lattice Model for Static
+Analysis of Programs by Construction or Approximation of Fixpoints. In Proceedings of
+the 4th ACM Symposium on Principles of Programming Languages, pages 238–252, 1977.
+[6] Dwork, C., Feldman, V., Hardt, M., Pitassi, T., Reingold, O., and Roth, A. The Reusable
+Holdout: Preserving Validity in Adaptive Data Analysis. Science, 349(6248):636–638, 2015.
+41
+
+[7] Edelman, G. M., and Gally, J. A. Degeneracy and Complexity in Biological Systems.
+Proceedings of the National Academy of Sciences, 98(24):13763–13768, 2001.
+[8] El-Yaniv, R., and Wiener, Y. On the Foundations of Noise-Free Selective Classification.
+Journal of Machine Learning Research, 11:1605–1641, 2010.
+[9] Flyxion. Adversaria: A Specification for a Public Claim Graph. Unpublished essay, public
+repository, 2026. (Cited as Flyxion, 2026a.)
+[10] Flyxion. Burdens of Proof in Claims About Recursive Self-Improvement and Institutional
+Control: An Evidentiary Analysis of the Tegmark Interview. Unpublished essay, public
+repository, 2026. (Cited as Flyxion, 2026b.)
+[11] Flyxion. The Preservation of Corrective Processes: Selection, Evidence, and the Transmission of Inquiry. Unpublished essay, public repository, 2026. (Cited as Flyxion, 2026c.)
+[12] Flyxion. Representation Is Not Execution: Exact Arithmetic, Language Design, and the
+Costs of Computation. Unpublished essay, public repository, 2026. (Cited as Flyxion,
+2026d.)
+[13] Flyxion. Optimization of the Wrong World: Computational Sophistication and the Misallocation of Civilizational Intelligence. Unpublished essay, public repository, 2026. (Cited as
+Flyxion, 2026e.)
+[14] Flyxion. Selective Retention and the Geometry of Continuation. Unpublished essay, public
+repository, 2026. (Cited as Flyxion, 2026f.)
+[15] Flyxion. Effort as Evidence. Unpublished essay, public repository, 2026. (Cited as Flyxion,
+2026g.)
+[16] Flyxion. The Substitution of Judgement: Credentials, Provenance, and Categorical Contempt. Unpublished essay, public repository, 2026. (Cited as Flyxion, 2026h.)
+[17] Flyxion. Ensemble Before Selection: Redundancy, Random Sampling, and the Limits of
+Recoverability. Unpublished essay, public repository, 2026. (Cited as Flyxion, 2026i.)
+[18] Flyxion. Compression Without Verification: Self-Distillation and the Reshaping of Continuation Geometry. Unpublished essay, public repository, 2026. (Cited as Flyxion, 2026j.)
+[19] Flyxion. Provenance Without Ownership: A Theory of Authorship as Historical Relation.
+Unpublished essay, public repository, 2026. (Cited as Flyxion, 2026k.)
+[20] Flyxion. Intelligence as Structural Compression: Construction Cost, Reuse, and Recovery
+in Generated Systems. Unpublished essay, public repository, 2026. (Cited as Flyxion,
+2026l.)
+[21] Futamura, Y. Partial Evaluation of Computation Process: An Approach to a CompilerCompiler. Systems, Computers, Controls, 2(5):45–50, 1971.
+[22] Good, I. J. Speculations Concerning the First Ultraintelligent Machine. Advances in
+Computers, 6:31–88, 1966.
+
+42
+
+[23] Han, S., Mao, H., and Dally, W. J. Deep Compression: Compressing Deep Neural Networks
+with Pruning, Trained Quantization and Huffman Coding. In International Conference on
+Learning Representations, 2016.
+[24] Hinton, G., Vinyals, O., and Dean, J. Distilling the Knowledge in a Neural Network.
+arXiv:1503.02531, 2015.
+[25] Hutter, M. Universal Artificial Intelligence: Sequential Decisions Based on Algorithmic
+Probability. Springer, 2005.
+[26] Jones, N. D., Gomard, C. K., and Sestoft, P. Partial Evaluation and Automatic Program
+Generation. Prentice Hall, 1993.
+[27] Katz, G., Barrett, C., Dill, D. L., Julian, K., and Kochenderfer, M. J. Reluplex: An
+Efficient SMT Solver for Verifying Deep Neural Networks. In Computer Aided Verification,
+pages 97–117, 2017.
+[28] Kleene, S. C. Introduction to Metamathematics. North-Holland, 1952.
+[29] Knight, J. C., and Leveson, N. G. An Experimental Evaluation of the Assumption of
+Independence in Multiversion Programming. IEEE Transactions on Software Engineering,
+SE-12(1):96–109, 1986.
+[30] Leroy, X. Formal Verification of a Realistic Compiler. Communications of the ACM,
+52(7):107–115, 2009.
+[31] Lopes, N. P., Lee, J., Hur, C.-K., Liu, Z., and Regehr, J. Alive2: Bounded Translation Validation for LLVM. In Proceedings of the 42nd ACM SIGPLAN Conference on Programming
+Language Design and Implementation, pages 65–79, 2021.
+[32] Massalin, H. Superoptimizer: A Look at the Smallest Program. In Proceedings of the
+Second International Conference on Architectural Support for Programming Languages and
+Operating Systems, pages 122–126, 1987.
+[33] Meijer, E. The AI Chop Shop: Everything You Ship Will Be Stolen. Conference presentation,
+2026.
+[34] Milner, R. Communication and Concurrency. Prentice Hall, 1989.
+[35] Necula, G. C. Proof-Carrying Code. In Proceedings of the 24th ACM Symposium on
+Principles of Programming Languages, pages 106–119, 1997.
+[36] Pnueli, A., Siegel, M., and Singerman, E. Translation Validation. In Tools and Algorithms
+for the Construction and Analysis of Systems, pages 151–166, 1998.
+[37] Rice, H. G. Classes of Recursively Enumerable Sets and Their Decision Problems. Transactions of the American Mathematical Society, 74(2):358–366, 1953.
+[38] Schmidhuber, J. Gödel Machines: Self-Referential Universal Problem Solvers Making
+Provably Optimal Self-Improvements. arXiv:cs/0309048, 2003.
+[39] Solar-Lezama, A., Tancau, L., Bodik, R., Seshia, S., and Saraswat, V. Combinatorial
+Sketching for Finite Programs. In Proceedings of the 12th International Conference on
+43
+
+Architectural Support for Programming Languages and Operating Systems, pages 404–415,
+2006.
+[40] Willsey, M., Nandi, C., Wang, Y. R., Flatt, O., Tatlock, Z., and Panchekha, P. egg: Fast
+and Extensible Equality Saturation. Proceedings of the ACM on Programming Languages,
+5(POPL):1–29, 2021.
+
+44
+
+
