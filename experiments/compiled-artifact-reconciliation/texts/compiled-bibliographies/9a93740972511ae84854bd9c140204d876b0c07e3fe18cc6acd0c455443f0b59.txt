@@ -1,0 +1,45 @@
+References
+For further reading:
+• Lurie: Higher Topos Theory, Higher Algebra.
+• Hovey: Model Categories.
+• Dwyer–Hirschhorn–Kan–Smith: Homotopy Theories and Model Categories.
+• Riehl: Category Theory in Context.
+
+Appendix B
+
+Computational Complexity
+Background
+This appendix summarizes the classical theory of computational complexity required for the
+formal development of SpherePop, semantic computation, and distributed lamphrodynamic processes in Volume III. The treatment emphasizes structural complexity (reductions, completeness,
+hierarchies) and those aspects which reappear in homotopy–theoretic or geometric encodings.
+We work predominantly in the classical Turing model and remark on geometric representations
+when appropriate.
+
+B.1
+
+Deterministic and Nondeterministic Computation
+
+Definition B.1 (Turing machine). A (deterministic) Turing machine M consists of a finite set
+of states, a finite tape alphabet with a distinguished blank symbol, a transition function, and a
+distinguished halting configuration. Given an input x ∈ {0, 1}∗ , M either halts with an output
+or continues indefinitely.
+Definition B.2 (Time complexity). The (worst–case) time complexity of M is the function
+TM (n) := max{number of steps M uses on input x : |x| = n}.
+We say that M runs in time T (n) if TM (n) ≤ T (n) for all n.
+Definition B.3 (Complexity classes).
+
+1. P consists of all problems decidable in polynomial
+
+time by a deterministic Turing machine.
+2. NP consists of all problems decidable in polynomial time by a nondeterministic Turing
+machine.
+3. PSPACE consists of problems decidable using polynomial space.
+Remark B.4. The containment P ⊆ NP ⊆ PSPACE is known, but no strict separation of these
+?
+
+classes has been proved. The open question P = NP is central to classical complexity theory.
+65
+
+66
+
+B.2
